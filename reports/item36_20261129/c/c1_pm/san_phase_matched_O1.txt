@@ -1,0 +1,105 @@
+SAN phase-matched powder SHG vs KDP at 1064 nm (INFORMATION ONLY; acceptance stays the non-PM <d_par^2> ratio, PLAN 6.6)
+formula: S_PM = 3/8 J_I + 1/2 J_II, J_t = (1/4pi) Int d_eff,t^2/(n1 n2 n3) delta(f_t) dOmega (large-particle PM limit, Kurtz & Perry J. Appl. Phys. 39, 3798 (1968); Aramburu et al. Appl. Phys. B 116, 211 (2014) PolFact/nFact, generalized to biaxial); ratio = S_PM(SA_NO3)/S_PM(KDP)
+  J_t: d_eff with unit E vectors; acceptance 1/|grad f| on the unit sphere (uniform solid-angle orientations); 1/(n1 n2 n3); PolFact 3/8 (I), 1/2 (II). Not in the main ratio: Fresnel (shown separately), scattering, non-PM terms.
+self-test (KDP Zernike n, d14=d36=1, D vectors, uniaxial closed forms): theta_I 41.21 deg, theta_II 59.13 deg; J_I analytic 1.026114 fib 1.026111 meridian 1.026114; J_II analytic 4.761897 fib 4.761920 meridian 4.761897; max dev 4.7e-06: PASS
+inputs: results/stage3/SA_NO3/optb88_ar1083/optic_hse_analysis.json (md5 0a72bfa6aa23c77e557e8ebebfea0506); results/stage3/KDP_a_Fdd2/production_ar1083/optic_hse_analysis.json (md5 6105ddfb9904e666df1650fbcf0dee54)
+Zernike KDP: n_o/n_e 1064 1.49378/1.45987, 532 1.51242/1.47047
+numerics: Fibonacci N 2000000, meridian nphi 2880 x nth 1801; host piserver; 321.6 s
+
+== SA_NO3: computed Re eps(1064), Re eps(532), d(1064) (HSE scissor, nband_sum 924)
+   frame: calculation frame x || a, y || b, z = x cross y (Cc, point group m); principal n 1064 1.5700, 1.7454, 1.7614; 532 1.5859, 1.7791, 1.7947; dn(1064) 0.1914; 2V_X 30.9 deg; X axis [-0.69368, 0.0, 0.72028]
+   sign changes over the sphere: I (s+s->f) yes, II (s+f->f) yes, f+f->f no, s+s->s no, s+f->s no, f+f->s no
+   type I: J 7.31316e-02 (delta/2 7.31319e-02, meridian 7.31317e-02, D vectors 6.98828e-02); acceptance A 2.5154; d_PM rms 0.3960 pm/V; max|d_eff| 0.6964 pm/V at theta 153.1, phi 270.0 (s = [0.29273, 0.0, -0.9562]); min|d_eff| on locus 0.0000; 1/(n1n2n3) 0.1854
+      theta from X: 16.3-26.9 deg (mean 21.3); roots per meridian (upper) [1]; KP68 F = <d^2>_phi/(dn2w sin 2theta) = 0.1549/(0.2010 sin 42.6) = 1.140
+      PM directions (phi from Y toward Z, theta from X; d_eff pm/V; s in calc frame): phi 0: th 16.3 d +0.212 s [-0.66594, -0.27998, 0.69147]; phi 60: th 23.9 d +0.332 s [-0.3815, -0.20256, 0.9019]; phi 120: th 23.9 d -0.332 s [-0.3815, 0.20256, 0.9019]; phi 180: th 16.3 d -0.212 s [-0.66594, 0.27998, 0.69147]; phi 240: th 23.8 d +0.311 s [-0.88652, 0.20193, 0.4163]; phi 300: th 23.8 d -0.311 s [-0.88652, -0.20193, 0.4163]
+   type II: J 3.00406e-01 (delta/2 3.00409e-01, meridian 3.00403e-01, D vectors 2.72884e-01); acceptance A 4.9953; d_PM rms 0.5555 pm/V; max|d_eff| 1.0096 pm/V at theta 32.4, phi 57.2 (s = [-0.26144, -0.28969, 0.92072]); min|d_eff| on locus 0.0000; 1/(n1n2n3) 0.1949
+      theta from X: 27.4-34.6 deg (mean 30.9); roots per meridian (upper) [1]; KP68 F = <d^2>_phi/(dn2w sin 2theta) = 0.3057/(0.2010 sin 61.7) = 1.727
+      PM directions (phi from Y toward Z, theta from X; d_eff pm/V; s in calc frame): phi 0: th 27.4 d -0.193 s [-0.61598, -0.45988, 0.63959]; phi 60: th 32.7 d +1.002 s [-0.2468, -0.2701, 0.93066]; phi 120: th 32.7 d +1.002 s [-0.2468, 0.2701, 0.93066]; phi 180: th 27.4 d -0.193 s [-0.61598, 0.45988, 0.63959]; phi 240: th 32.5 d -0.478 s [-0.92034, 0.26901, 0.28393]; phi 300: th 32.5 d -0.478 s [-0.92034, -0.26901, 0.28393]
+   S_PM = 3/8 J_I + 1/2 J_II = 1.77627e-01 (with Im 1.77693e-01); Fresnel T1^2 T2 0.8110
+
+== KDP_a_Fdd2: as computed: mm2, biaxial n, full d incl. ordering components
+   frame: Fdd2 calculation frame x || a_o, y || b_o, z || c; principal n 1064 1.5172, 1.5506, 1.5685; 532 1.5255, 1.5595, 1.5781; dn(1064) 0.0513; 2V_X 71.0 deg; X axis [0.0, 0.0, 1.0]
+   sign changes over the sphere: I (s+s->f) yes, II (s+f->f) yes, f+f->f no, s+s->s no, s+f->s no, f+f->s no
+   type I: J 7.63614e-02 (delta/2 7.63613e-02, meridian 8.38290e-02, D vectors 7.25922e-02); acceptance A 7.7624; d_PM rms 0.1924 pm/V; max|d_eff| 0.2838 pm/V at theta 147.9, phi 108.3 (s = [-0.16659, 0.5052, -0.84677]); min|d_eff| on locus 0.0000; 1/(n1n2n3) 0.2657
+      theta from X: 24.2-45.6 deg (mean 34.4); roots per meridian (upper) [2]; KP68 F = <d^2>_phi/(dn2w sin 2theta) = 0.0273/(0.0433 sin 68.8) = 0.676
+      NOTE: locus is not one cone around X (loops around the optic axes / several roots per meridian): meridian estimate has tangent-meridian singularities; KP68 not applicable
+      PM directions (phi from Y toward Z, theta from X; d_eff pm/V; s in calc frame): phi 90: th 24.2 d +0.000 s [0.0, 0.41038, 0.91191]; phi 90: th 45.6 d -0.247 s [0.0, 0.71435, 0.69979]; phi 270: th 24.2 d -0.000 s [-0.0, -0.41038, 0.91191]; phi 270: th 45.6 d -0.247 s [-0.0, -0.71435, 0.69979]
+   type II: J 4.26736e-01 (delta/2 4.26851e-01, meridian 4.27781e-01, D vectors 4.29728e-01); acceptance A 52.9000; d_PM rms 0.1728 pm/V; max|d_eff| 0.3845 pm/V at theta 47.1, phi 115.2 (s = [-0.31241, 0.6624, 0.6809]); min|d_eff| on locus 0.0000; 1/(n1n2n3) 0.2700
+      theta from X: 2.9-55.4 deg (mean 24.3); roots per meridian (upper) [2]; KP68 F = <d^2>_phi/(dn2w sin 2theta) = 0.0352/(0.0433 sin 48.6) = 1.085
+      NOTE: locus is not one cone around X (loops around the optic axes / several roots per meridian): meridian estimate has tangent-meridian singularities; KP68 not applicable
+      PM directions (phi from Y toward Z, theta from X; d_eff pm/V; s in calc frame): phi 60: th 3.8 d -0.019 s [0.03333, 0.05773, 0.99778]; phi 60: th 43.4 d +0.362 s [0.34334, 0.59468, 0.72696]; phi 120: th 3.8 d +0.019 s [-0.03333, 0.05773, 0.99778]; phi 120: th 43.4 d +0.362 s [-0.34334, 0.59468, 0.72696]; phi 240: th 3.8 d +0.019 s [-0.03333, -0.05773, 0.99778]; phi 240: th 43.4 d +0.362 s [-0.34334, -0.59468, 0.72696]; phi 300: th 3.8 d -0.019 s [0.03333, -0.05773, 0.99778]; phi 300: th 43.4 d +0.362 s [0.34334, -0.59468, 0.72696]
+   S_PM = 3/8 J_I + 1/2 J_II = 2.42004e-01 (with Im 2.42030e-01); Fresnel T1^2 T2 0.8674
+
+== KDP_a_42m: KDP_a projected on -42m: eps_o = (eps_xx+eps_yy)/2, eps_e = eps_zz; d36_t, d14_t = d25_t only (ordering components d31_t, d15_t, d33_t dropped)
+   frame: KDP tetragonal frame x_t || a_t, y_t || b_t, z || c; principal n 1064 1.5172, 1.5596, 1.5596; 532 1.5255, 1.5688, 1.5688; dn(1064) 0.0424; 2V_X 0.0 deg; X axis [0.0, 0.0, 1.0]
+   sign changes over the sphere: I (s+s->f) yes, II (s+f->f) yes, f+f->f no, s+s->s no, s+f->s no, f+f->s no
+   type I: J 6.04906e-02 (delta/2 6.04907e-02, meridian 6.04908e-02, D vectors 5.54102e-02); acceptance A 12.6593; d_PM rms 0.1346 pm/V; max|d_eff| 0.1904 pm/V at theta 153.0, phi 225.0 (s = [0.32152, -0.32152, -0.89065]); min|d_eff| on locus 0.0000; 1/(n1n2n3) 0.2636
+      theta from X: 27.0-27.0 deg (mean 27.0); roots per meridian (upper) [1]; KP68 F = <d^2>_phi/(dn2w sin 2theta) = 0.0181/(0.0433 sin 54.1) = 0.517
+      PM directions (phi from Y toward Z, theta from X; d_eff pm/V; s in calc frame): phi 0: th 27.0 d +0.000 s [0.0, 0.45469, 0.89065]; phi 60: th 27.0 d -0.165 s [-0.39378, 0.22735, 0.89065]; phi 120: th 27.0 d +0.165 s [-0.39378, -0.22735, 0.89065]; phi 180: th 27.0 d +0.000 s [-0.0, -0.45469, 0.89065]; phi 240: th 27.0 d -0.165 s [0.39378, -0.22735, 0.89065]; phi 300: th 27.0 d +0.165 s [0.39378, 0.22735, 0.89065]
+   type II: J 6.02363e-01 (delta/2 6.02363e-01, meridian 6.02363e-01, D vectors 5.91973e-01); acceptance A 29.1938; d_PM rms 0.2774 pm/V; max|d_eff| 0.3923 pm/V at theta 140.3, phi 90.0 (s = [-0.63891, 0.0, -0.76928]); min|d_eff| on locus 0.0000; 1/(n1n2n3) 0.2682
+      theta from X: 39.7-39.7 deg (mean 39.7); roots per meridian (upper) [1]; KP68 F = <d^2>_phi/(dn2w sin 2theta) = 0.0769/(0.0433 sin 79.4) = 1.808
+      PM directions (phi from Y toward Z, theta from X; d_eff pm/V; s in calc frame): phi 0: th 39.7 d +0.392 s [0.0, 0.63891, 0.76928]; phi 60: th 39.7 d -0.196 s [-0.55331, 0.31945, 0.76928]; phi 120: th 39.7 d -0.196 s [-0.55331, -0.31945, 0.76928]; phi 180: th 39.7 d +0.392 s [-0.0, -0.63891, 0.76928]; phi 240: th 39.7 d -0.196 s [0.55331, -0.31945, 0.76928]; phi 300: th 39.7 d +0.196 s [0.55331, 0.31945, 0.76928]
+   S_PM = 3/8 J_I + 1/2 J_II = 3.23865e-01 (with Im 3.23901e-01); Fresnel T1^2 T2 0.8674
+
+== KDP_a_42m_nexp: computed -42m d (d36_t, d14_t) with Zernike n
+   frame: KDP tetragonal frame; principal n 1064 1.4599, 1.4938, 1.4938; 532 1.4705, 1.5124, 1.5124; dn(1064) 0.0339; 2V_X 0.0 deg; X axis [0.0, 0.0, 1.0]
+   sign changes over the sphere: I (s+s->f) yes, II (s+f->f) yes, f+f->f no, s+s->s no, s+f->s no, f+f->s no
+   type I: J 1.75372e-01 (delta/2 1.75372e-01, meridian 1.75372e-01, D vectors 1.64808e-01); acceptance A 15.7615; d_PM rms 0.1926 pm/V; max|d_eff| 0.2723 pm/V at theta 138.8, phi 135.0 (s = [-0.46583, -0.46583, -0.75233]); min|d_eff| on locus 0.0000; 1/(n1n2n3) 0.3000
+      theta from X: 41.2-41.2 deg (mean 41.2); roots per meridian (upper) [1]; KP68 F = <d^2>_phi/(dn2w sin 2theta) = 0.0371/(0.0420 sin 82.4) = 0.892
+      PM directions (phi from Y toward Z, theta from X; d_eff pm/V; s in calc frame): phi 0: th 41.2 d +0.000 s [0.0, 0.65879, 0.75233]; phi 60: th 41.2 d -0.236 s [-0.57053, 0.32939, 0.75233]; phi 120: th 41.2 d -0.236 s [-0.57053, -0.32939, 0.75233]; phi 180: th 41.2 d +0.000 s [-0.0, -0.65879, 0.75233]; phi 240: th 41.2 d -0.236 s [0.57053, -0.32939, 0.75233]; phi 300: th 41.2 d -0.236 s [0.57053, 0.32939, 0.75233]
+   type II: J 7.08716e-01 (delta/2 7.08714e-01, meridian 7.08713e-01, D vectors 7.45226e-01); acceptance A 39.8862; d_PM rms 0.2403 pm/V; max|d_eff| 0.3398 pm/V at theta 59.1, phi 0.0 (s = [0.0, 0.85833, 0.5131]); min|d_eff| on locus 0.0000; 1/(n1n2n3) 0.3078
+      theta from X: 59.1-59.1 deg (mean 59.1); roots per meridian (upper) [1]; KP68 F = <d^2>_phi/(dn2w sin 2theta) = 0.0577/(0.0420 sin 118.3) = 1.562
+      PM directions (phi from Y toward Z, theta from X; d_eff pm/V; s in calc frame): phi 0: th 59.1 d +0.340 s [0.0, 0.85833, 0.5131]; phi 60: th 59.1 d -0.170 s [-0.74333, 0.42916, 0.5131]; phi 120: th 59.1 d -0.170 s [-0.74333, -0.42916, 0.5131]; phi 180: th 59.1 d -0.340 s [-0.0, -0.85833, 0.5131]; phi 240: th 59.1 d -0.170 s [0.74333, -0.42916, 0.5131]; phi 300: th 59.1 d -0.170 s [0.74333, 0.42916, 0.5131]
+   S_PM = 3/8 J_I + 1/2 J_II = 4.20122e-01 (with Im 4.20168e-01); Fresnel T1^2 T2 0.8890
+
+== KDP_exp: experimental: d36 = d14 = 0.39 pm/V (Shoji 1997; Kleinman), Zernike n
+   frame: KDP tetragonal frame; principal n 1064 1.4599, 1.4938, 1.4938; 532 1.4705, 1.5124, 1.5124; dn(1064) 0.0339; 2V_X 0.0 deg; X axis [0.0, 0.0, 1.0]
+   sign changes over the sphere: I (s+s->f) yes, II (s+f->f) yes, f+f->f no, s+s->s no, s+f->s no, f+f->s no
+   type I: J 1.66075e-01 (delta/2 1.66075e-01, meridian 1.66076e-01, D vectors 1.56071e-01); acceptance A 15.7615; d_PM rms 0.1874 pm/V; max|d_eff| 0.2650 pm/V at theta 138.8, phi 135.0 (s = [-0.46583, -0.46583, -0.75233]); min|d_eff| on locus 0.0000; 1/(n1n2n3) 0.3000
+      theta from X: 41.2-41.2 deg (mean 41.2); roots per meridian (upper) [1]; KP68 F = <d^2>_phi/(dn2w sin 2theta) = 0.0351/(0.0420 sin 82.4) = 0.845
+      PM directions (phi from Y toward Z, theta from X; d_eff pm/V; s in calc frame): phi 0: th 41.2 d +0.000 s [0.0, 0.65879, 0.75233]; phi 60: th 41.2 d -0.230 s [-0.57053, 0.32939, 0.75233]; phi 120: th 41.2 d -0.230 s [-0.57053, -0.32939, 0.75233]; phi 180: th 41.2 d +0.000 s [-0.0, -0.65879, 0.75233]; phi 240: th 41.2 d -0.230 s [0.57053, -0.32939, 0.75233]; phi 300: th 41.2 d -0.230 s [0.57053, 0.32939, 0.75233]
+   type II: J 6.88711e-01 (delta/2 6.88709e-01, meridian 6.88708e-01, D vectors 7.24289e-01); acceptance A 39.8862; d_PM rms 0.2369 pm/V; max|d_eff| 0.3350 pm/V at theta 59.1, phi 0.0 (s = [0.0, 0.85833, 0.5131]); min|d_eff| on locus 0.0000; 1/(n1n2n3) 0.3078
+      theta from X: 59.1-59.1 deg (mean 59.1); roots per meridian (upper) [1]; KP68 F = <d^2>_phi/(dn2w sin 2theta) = 0.0561/(0.0420 sin 118.3) = 1.518
+      PM directions (phi from Y toward Z, theta from X; d_eff pm/V; s in calc frame): phi 0: th 59.1 d +0.335 s [0.0, 0.85833, 0.5131]; phi 60: th 59.1 d -0.167 s [-0.74333, 0.42916, 0.5131]; phi 120: th 59.1 d -0.167 s [-0.74333, -0.42916, 0.5131]; phi 180: th 59.1 d -0.335 s [-0.0, -0.85833, 0.5131]; phi 240: th 59.1 d -0.167 s [0.74333, -0.42916, 0.5131]; phi 300: th 59.1 d -0.167 s [0.74333, 0.42916, 0.5131]
+   S_PM = 3/8 J_I + 1/2 J_II = 4.06634e-01 (with Im 4.06634e-01); Fresnel T1^2 T2 0.8890
+
+== SA_NO3_aniso0.8: sensitivity: eps anisotropy scaled by 0.8 at 1064 and 532 nm, d unchanged
+   frame: calculation frame x || a, y || b, z = x cross y (Cc, point group m); principal n 1064 1.5957, 1.7353, 1.7482; 532 1.6142, 1.7679, 1.7805; dn(1064) 0.1525; 2V_X 31.6 deg; X axis [-0.69368, 0.0, 0.72028]
+   sign changes over the sphere: I (s+s->f) yes, II (s+f->f) yes, f+f->f no, s+s->s no, s+f->s no, f+f->s no
+   type I: J 1.01188e-01 (delta/2 1.01195e-01, meridian 1.01187e-01, D vectors 9.66833e-02); acceptance A 3.2849; d_PM rms 0.4035 pm/V; max|d_eff| 0.7150 pm/V at theta 150.4, phi 270.0 (s = [0.24744, 0.0, -0.9689]); min|d_eff| on locus 0.0003; 1/(n1n2n3) 0.1892
+      theta from X: 19.7-29.6 deg (mean 24.4); roots per meridian (upper) [1]; KP68 F = <d^2>_phi/(dn2w sin 2theta) = 0.1619/(0.1600 sin 48.9) = 1.343
+      PM directions (phi from Y toward Z, theta from X; d_eff pm/V; s in calc frame): phi 0: th 19.7 d +0.244 s [-0.653, -0.33743, 0.67804]; phi 60: th 26.9 d +0.228 s [-0.33666, -0.22609, 0.91408]; phi 120: th 26.9 d -0.228 s [-0.33666, 0.22609, 0.91408]; phi 180: th 19.7 d -0.244 s [-0.653, 0.33743, 0.67804]; phi 240: th 26.8 d +0.339 s [-0.90044, 0.22547, 0.37199]; phi 300: th 26.8 d -0.339 s [-0.90044, -0.22547, 0.37199]
+   type II: J 4.35874e-01 (delta/2 4.35850e-01, meridian 4.35871e-01, D vectors 4.14835e-01); acceptance A 6.8274; d_PM rms 0.5671 pm/V; max|d_eff| 0.9852 pm/V at theta 143.4, phi 304.4 (s = [0.20215, -0.33679, -0.91963]); min|d_eff| on locus 0.0000; 1/(n1n2n3) 0.1985
+      theta from X: 32.0-38.9 deg (mean 35.4); roots per meridian (upper) [1]; KP68 F = <d^2>_phi/(dn2w sin 2theta) = 0.3195/(0.1600 sin 70.7) = 2.115
+      PM directions (phi from Y toward Z, theta from X; d_eff pm/V; s in calc frame): phi 0: th 32.0 d -0.203 s [-0.58802, -0.53052, 0.61056]; phi 60: th 37.1 d +0.968 s [-0.177, -0.3016, 0.93686]; phi 120: th 37.1 d +0.968 s [-0.177, 0.3016, 0.93686]; phi 180: th 32.0 d -0.203 s [-0.58802, 0.53052, 0.61056]; phi 240: th 37.0 d -0.516 s [-0.92933, 0.30057, 0.21448]; phi 300: th 37.0 d -0.516 s [-0.92933, -0.30057, 0.21448]
+   S_PM = 3/8 J_I + 1/2 J_II = 2.55883e-01 (with Im 2.55978e-01); Fresnel T1^2 T2 0.8107
+
+== SA_NO3_aniso0.6: sensitivity: eps anisotropy scaled by 0.6 at 1064 and 532 nm, d unchanged
+   frame: calculation frame x || a, y || b, z = x cross y (Cc, point group m); principal n 1064 1.6209, 1.7252, 1.7349; 532 1.6419, 1.7567, 1.7662; dn(1064) 0.1140; 2V_X 32.3 deg; X axis [-0.69368, 0.0, 0.72028]
+   sign changes over the sphere: I (s+s->f) yes, II (s+f->f) yes, f+f->f no, s+s->s no, s+f->s no, f+f->s no
+   type I: J 1.56197e-01 (delta/2 1.56192e-01, meridian 1.56199e-01, D vectors 1.49485e-01); acceptance A 4.6654; d_PM rms 0.4163 pm/V; max|d_eff| 0.7469 pm/V at theta 146.4, phi 270.0 (s = [0.17877, 0.0, -0.98389]); min|d_eff| on locus 0.0001; 1/(n1n2n3) 0.1932
+      theta from X: 24.7-33.6 deg (mean 29.0); roots per meridian (upper) [1]; KP68 F = <d^2>_phi/(dn2w sin 2theta) = 0.1730/(0.1195 sin 58.0) = 1.707
+      PM directions (phi from Y toward Z, theta from X; d_eff pm/V; s in calc frame): phi 0: th 24.7 d +0.288 s [-0.63021, -0.4179, 0.65437]; phi 60: th 31.2 d +0.102 s [-0.26954, -0.25934, 0.92741]; phi 120: th 31.2 d -0.102 s [-0.26954, 0.25934, 0.92741]; phi 180: th 24.7 d -0.288 s [-0.63021, 0.4179, 0.65437]; phi 240: th 31.2 d +0.375 s [-0.91638, 0.25874, 0.30547]; phi 300: th 31.2 d -0.375 s [-0.91638, -0.25874, 0.30547]
+   type II: J 6.84350e-01 (delta/2 6.84347e-01, meridian 6.84349e-01, D vectors 6.85992e-01); acceptance A 10.4197; d_PM rms 0.5698 pm/V; max|d_eff| 0.9198 pm/V at theta 43.3, phi 53.6 (s = [-0.10758, -0.40651, 0.90729]); min|d_eff| on locus 0.0000; 1/(n1n2n3) 0.2023
+      theta from X: 39.2-45.5 deg (mean 42.3); roots per meridian (upper) [1]; KP68 F = <d^2>_phi/(dn2w sin 2theta) = 0.3236/(0.1195 sin 84.6) = 2.720
+      PM directions (phi from Y toward Z, theta from X; d_eff pm/V; s in calc frame): phi 0: th 39.2 d -0.220 s [-0.53775, -0.63171, 0.55836]; phi 60: th 43.9 d +0.888 s [-0.06689, -0.34686, 0.93553]; phi 120: th 43.9 d +0.888 s [-0.06689, 0.34686, 0.93553]; phi 180: th 39.2 d -0.220 s [-0.53775, 0.63171, 0.55836]; phi 240: th 43.8 d -0.567 s [-0.93243, 0.34591, 0.10447]; phi 300: th 43.8 d -0.567 s [-0.93243, -0.34591, 0.10447]
+   S_PM = 3/8 J_I + 1/2 J_II = 4.00749e-01 (with Im 4.00900e-01); Fresnel T1^2 T2 0.8105
+
+Ratios SA_NO3/KDP (PM, large-particle limit) vs measured 2.5 x KDP:
+  SA_NO3/KDP_a_Fdd2: total 0.734 (x0.29 of 2.5; within x/2: NO); type I 0.958; type II 0.704; meridian 0.724; D vectors 0.672; with Im 0.734; x Fresnel 0.686; KP68 type I n/a
+      type I factors: d_PM^2 4.235 x acceptance 0.324 x 1/nnn 0.698; type II factors: d_PM^2 10.328 x acceptance 0.094 x 1/nnn 0.722; type-I share of S_PM: sample 0.15, reference 0.12
+  SA_NO3/KDP_a_42m: total 0.548 (x0.22 of 2.5; within x/2: NO); type I 1.209; type II 0.499; meridian 0.548; D vectors 0.513; with Im 0.549; x Fresnel 0.513; KP68 type I 2.204
+      type I factors: d_PM^2 8.650 x acceptance 0.199 x 1/nnn 0.703; type II factors: d_PM^2 4.010 x acceptance 0.171 x 1/nnn 0.727; type-I share of S_PM: sample 0.15, reference 0.07
+  SA_NO3/KDP_a_42m_nexp: total 0.423 (x0.17 of 2.5; within x/2: NO); type I 0.417; type II 0.424; meridian 0.423; D vectors 0.374; with Im 0.423; x Fresnel 0.386; KP68 type I 1.278
+      type I factors: d_PM^2 4.228 x acceptance 0.160 x 1/nnn 0.618; type II factors: d_PM^2 5.344 x acceptance 0.125 x 1/nnn 0.633; type-I share of S_PM: sample 0.15, reference 0.16
+  SA_NO3/KDP_exp: total 0.437 (x0.17 of 2.5; within x/2: NO); type I 0.440; type II 0.436; meridian 0.437; D vectors 0.387; with Im 0.437; x Fresnel 0.399; KP68 type I 1.349
+      type I factors: d_PM^2 4.464 x acceptance 0.160 x 1/nnn 0.618; type II factors: d_PM^2 5.500 x acceptance 0.125 x 1/nnn 0.633; type-I share of S_PM: sample 0.15, reference 0.15
+  SA_NO3_aniso0.8/KDP_a_Fdd2: total 1.057 (x0.42 of 2.5; within x/2: NO); type I 1.325; type II 1.021; meridian 1.043; D vectors 1.007; with Im 1.058; x Fresnel 0.988; KP68 type I n/a
+      type I factors: d_PM^2 4.397 x acceptance 0.423 x 1/nnn 0.712; type II factors: d_PM^2 10.765 x acceptance 0.129 x 1/nnn 0.735; type-I share of S_PM: sample 0.15, reference 0.12
+  SA_NO3_aniso0.8/KDP_a_42m: total 0.790 (x0.32 of 2.5; within x/2: NO); type I 1.673; type II 0.724; meridian 0.790; D vectors 0.769; with Im 0.790; x Fresnel 0.738; KP68 type I 2.598
+      type I factors: d_PM^2 8.981 x acceptance 0.259 x 1/nnn 0.718; type II factors: d_PM^2 4.180 x acceptance 0.234 x 1/nnn 0.740; type-I share of S_PM: sample 0.15, reference 0.07
+  SA_NO3_aniso0.6/KDP_a_Fdd2: total 1.656 (x0.66 of 2.5; within x/2: yes); type I 2.046; type II 1.604; meridian 1.634; D vectors 1.648; with Im 1.656; x Fresnel 1.547; KP68 type I n/a
+      type I factors: d_PM^2 4.681 x acceptance 0.601 x 1/nnn 0.727; type II factors: d_PM^2 10.869 x acceptance 0.197 x 1/nnn 0.749; type-I share of S_PM: sample 0.15, reference 0.12
+  SA_NO3_aniso0.6/KDP_a_42m: total 1.237 (x0.49 of 2.5; within x/2: NO); type I 2.582; type II 1.136; meridian 1.237; D vectors 1.260; with Im 1.238; x Fresnel 1.156; KP68 type I 3.301
+      type I factors: d_PM^2 9.561 x acceptance 0.369 x 1/nnn 0.733; type II factors: d_PM^2 4.221 x acceptance 0.357 x 1/nnn 0.754; type-I share of S_PM: sample 0.15, reference 0.07
+Context: non-PM <d_par^2> ratio at 1064 nm (san_powder_benchmark.json, the plan criterion) = 6.438

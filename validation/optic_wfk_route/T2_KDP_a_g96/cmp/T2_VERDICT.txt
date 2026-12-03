@@ -1,0 +1,18 @@
+D2 T2 verdict (limits of 14 Nov, option (b) of 15 Nov; eigenvalues <= 1e-10 Ha, bands <= 440)
+  PASS  A1 wfk_optics_fullbz (IBZ WFK): optic PASS worst optic check shg_text 7.07e-06 (limit 1e-05); eig 9.46e-11 Ha
+  PASS  A2 wfk_ddk (full-BZ WFK): optic PASS worst optic check linear_text 4.18e-07 (limit 1e-06); eig 0.00e+00 Ha
+  PASS  A3 wfk_ddk (IBZ WFK), linear: optic PASS worst optic check linear_text 2.33e-07 (limit 1e-06)
+  PASS  A4 wfk_fullbz + DFPT DDK: optic PASS worst optic check shg_text 7.07e-06 (limit 1e-05); eig 9.46e-11 Ha
+  PASS  R_evk (EVK instead of 1WF): optic PASS worst optic check linear_text 0.00e+00 (limit 1e-06)
+EVK level, additional criterion (what any optic version reads; matrix elements <= 1e-06 relative, T0 criterion; eigenvalues <= 1e-10 Ha)
+  PASS  A1 wfk_optics_fullbz (IBZ WFK): blocknorm_rel_nbs 2.92e-07; eig 9.46e-11 Ha
+  PASS  A2 wfk_ddk (full-BZ WFK): h1_rel_nbs 4.32e-08; eig 0.00e+00 Ha
+  PASS  A4 wfk_fullbz + DFPT DDK: blocknorm_rel_nbs 2.91e-07; eig 9.46e-11 Ha
+  diag  optic_A1_vs_A4.json: PASS
+  diag  optic_A4_vs_A3_lin.json: PASS
+  diag  optic_A1_vs_A3_lin.json: PASS
+  diag  evk_A1_vs_A4.json: PASS eig 0.00e+00 Ha, h1 4.31e-08
+  spread starspread_A1.txt: 0.00e+00 Ha
+  spread starspread_A4.txt: 0.00e+00 Ha
+  spread starspread_R.txt: 1.01e-10 Ha
+Scope: A PASS validates the routes against the DFPT chain on a commensurate 96^3 grid for KDP_a only, with optic 10.0.3 (resonant route) for the optic legs; the EVK-level verdict is the part that carries to other optic versions. Using the routes for the salts needs a commensurate ngfft in production (a protocol change for Anantha) or T1's default-grid evidence; A3 for SA_Cl/SA_SO4 still needs the centrosymmetric check RESULT.md names (T0b section: the size of the kptopt-2 grid artifact there).

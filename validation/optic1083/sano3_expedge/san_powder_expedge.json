@@ -1,0 +1,114 @@
+{
+ "script": "validation/optic1083/s18/san_powder_benchmark.py",
+ "formula": "scripts/optics_tools.py powder(): <d_par^2> over 40,000 Fibonacci-sphere field directions of the full Re d tensor (pm/V)^2; ratio = <d_par^2>(SA_NO3)/<d_par^2>(KDP_a)",
+ "selftest": {
+  "kdp_type": 0.3428571428571937,
+  "kdp_type_exact": 0.34285714285714286,
+  "d33_only": 0.14285714223214285,
+  "d33_only_exact": 0.14285714285714285,
+  "ok": true
+ },
+ "inputs": {
+  "SA_NO3": {
+   "json": "results/stage3/SA_NO3/expedge_ar1083/optic_expedge_analysis.json",
+   "root": "optic_expedge",
+   "scissor_Ha": 0.0330156,
+   "nband_sum": 924,
+   "frame": "calculation frame x || a, y || b, z = x cross y (Cc, point group m)"
+  },
+  "KDP": {
+   "json": "results/stage3/KDP_a_Fdd2/expedge_ar1083/optic_expedge_analysis.json",
+   "system": "KDP_a_Fdd2",
+   "root": "optic_expedge",
+   "scissor_Ha": 0.0822634,
+   "nband_sum": 440,
+   "frame": "Fdd2 calculation frame (powder average is rotation-invariant); d36 in the tetragonal frame"
+  }
+ },
+ "measured": {
+  "value": 2.5,
+  "source": "Zhang et al., Chem. Sci. 2026, 17, 9930-9937, doi:10.1039/d5sc09306f, Fig. 5c and abstract (modified Kurtz-Perry, 1064 nm, 150-200 um, phase-matchable)",
+  "window": [
+   1.25,
+   5.0
+  ],
+  "criterion": "HANDOVER Stage 3: within a factor of 2 of experiment"
+ },
+ "points": {
+  "1064": {
+   "E_eV_SA_NO3": 1.1652650187969924,
+   "E_eV_KDP": 1.1652650187969924,
+   "SA_NO3": {
+    "d_par2": 0.8092917529111932,
+    "d_perp2": 0.4324749971487405,
+    "d_eff_rms": 0.8996064433468632,
+    "d_par2_Im_part": 0.0005836329081243539,
+    "max_abs_d": 1.3457802193662056,
+    "max_abs_d_component": "d33"
+   },
+   "KDP_a": {
+    "d_par2": 0.04802455971816547,
+    "d_perp2": 0.028189375924227135,
+    "d_eff_rms": 0.21914506546615525,
+    "d_par2_Im_part": 5.076936832860207e-06,
+    "d36_t_Re": 0.3537138519927391
+   },
+   "powder_ratio": 16.85162253772991,
+   "powder_ratio_complex": 16.86199276577362,
+   "powder_ratio_perp": 15.341772670357463,
+   "ratio_to_measured": 6.740649015091964,
+   "within_factor_2": false,
+   "max_abs_d_over_d36": 3.804714493889347
+  },
+  "1550": {
+   "E_eV_SA_NO3": 0.7998980516129032,
+   "E_eV_KDP": 0.7998980516129032,
+   "SA_NO3": {
+    "d_par2": 0.6412083199011471,
+    "d_perp2": 0.34514302095901567,
+    "d_eff_rms": 0.8007548438199716,
+    "d_par2_Im_part": 0.0002562464528778828,
+    "max_abs_d": 1.218193739978411,
+    "max_abs_d_component": "d33"
+   },
+   "KDP_a": {
+    "d_par2": 0.044705339197608024,
+    "d_perp2": 0.026305241007933296,
+    "d_eff_rms": 0.21143637151069355,
+    "d_par2_Im_part": 3.523379443529276e-06,
+    "d36_t_Re": 0.3418204989359264
+   },
+   "powder_ratio": 14.34299194256992,
+   "powder_ratio_complex": 14.347593058278338,
+   "powder_ratio_perp": 13.120694117758713,
+   "ratio_to_measured": 5.737196777027968,
+   "within_factor_2": false,
+   "max_abs_d_over_d36": 3.5638405062616187
+  },
+  "static": {
+   "E_eV_SA_NO3": 0.008163,
+   "E_eV_KDP": 0.008163,
+   "SA_NO3": {
+    "d_par2": 0.5301061139276885,
+    "d_perp2": 0.2867919999338506,
+    "d_eff_rms": 0.7280838646252837,
+    "d_par2_Im_part": 6.43147572135707e-05,
+    "max_abs_d": 1.1290824120689438,
+    "max_abs_d_component": "d11"
+   },
+   "KDP_a": {
+    "d_par2": 0.04199032364732601,
+    "d_perp2": 0.024759223754324027,
+    "d_eff_rms": 0.20491540607608302,
+    "d_par2_Im_part": 1.7371319165746502e-06,
+    "d36_t_Re": 0.33173874999999997
+   },
+   "powder_ratio": 12.62448268748808,
+   "powder_ratio_complex": 12.625492029840427,
+   "powder_ratio_perp": 11.583238746883751,
+   "ratio_to_measured": 5.049793074995232,
+   "within_factor_2": false,
+   "max_abs_d_over_d36": 3.4035288674263824
+  }
+ }
+}

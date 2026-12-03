@@ -1,0 +1,646 @@
+{
+ "what": "PLAN.md 6.5 LF chi(2) pilot, step 0 (Trinquet et al. KDP mp-696752 reproduction), full-DFPT chain on s5",
+ "code": "ABINIT 10.0.3 (env abinit), optdriver 5; DS7 usepead 0 (full DFPT, rf2_dkdk DS5 + rf2_dkde DS6), DS8 usepead 1 (PEAD) in the same run; LDA (ixc -1012), PseudoDojo NC-SR LDA v0.3, ecut 44 Ha, nband 40 = nocc, no scissor; s5 (snlo-s5, gcp-skdt-2, t2d-standard-4 Spot), 4 ranks",
+ "frame": "x || a_conv, y || b_conv, z || c_conv (DESIGN.md section 3); |d36| is compared",
+ "reference": {
+  "source": "Trinquet et al., Sci. Data 11, 757 (2024), nlodb.json entry mp-696752",
+  "d36_pm_per_V": 0.5579263994634123,
+  "eps_xx": 2.466252004067571,
+  "eps_zz": 2.335742329446576
+ },
+ "analyse_step0_on_full": {
+  "run": "s5/full",
+  "abinit_d": {
+   "full_DFPT_DS7": {
+    "d14_xyz": -0.566441195,
+    "d36_zxy": -0.566441195,
+    "perm_spread_rel": 0.0,
+    "max_forbidden_rel": 1.1457500014630821e-06,
+    "d36_vs_ref_rel": 0.015261503210417748
+   },
+   "PEAD_DS8": {
+    "d14_xyz": -0.557926408,
+    "d36_zxy": -0.557926408,
+    "perm_spread_rel": 0.0,
+    "max_forbidden_rel": 0.0,
+    "d36_vs_ref_rel": 1.5300562594688927e-08
+   }
+  },
+  "eps_inf": {
+   "xx": 2.4662520033,
+   "yy": 2.4662520033,
+   "zz": 2.3357423254,
+   "xx_vs_ref_rel": -3.1122970867158983e-10,
+   "zz_vs_ref_rel": -1.732458176917362e-09
+  },
+  "anaddb": {
+   "full": {
+    "d14": -0.566441,
+    "d36": -0.566441
+   },
+   "pead": {
+    "d14": -0.557926,
+    "d36": -0.557926
+   }
+  },
+  "full_minus_pead_rel": 0.015261487676345942,
+  "acceptance": {
+   "d36_PEAD_within_3pct": true,
+   "d14_eq_d36_and_symmetric_1e-4": true,
+   "eps_xx_zz_within_1pct": true
+  }
+ },
+ "acceptance_section5_pass_items": {
+  "d36_PEAD_within_3pct (s5 DS8)": true,
+  "eps_xx_zz_within_1pct (s5 DS4)": true,
+  "d14_eq_d36_and_symmetric_1e-4 (PEAD DS8; analyse_step0)": true,
+  "d14_eq_d36_and_symmetric_1e-4 (full DFPT DS7)": true,
+  "anaddb_voigt_eq_abinit_cartesian (full)": true,
+  "anaddb_voigt_eq_abinit_cartesian (pead)": true
+ },
+ "anaddb_worst_abs_diff": {
+  "full": 4.42e-07,
+  "pead": 4.080000000072914e-07,
+  "print_half_ulp": 5e-07
+ },
+ "verdict_section5": "PASS",
+ "reported_without_window": {
+  "full_DFPT_d36_4cubed": -0.566441195,
+  "full_DFPT_d36_vs_ref_rel": 0.015261503210417748,
+  "full_minus_PEAD_rel_4cubed": 0.015261487676345942,
+  "s5_DS8_PEAD_vs_msi_PEAD": {
+   "4^3": {
+    "msi_abo": "msi/pead/dfpt/step0_pead.abo",
+    "msi_abo_md5": "21cc9c9abc581855c14e17c5bdf11950",
+    "d36_s5_DS8": -0.557926408,
+    "d36_msi": -0.557926408,
+    "d36_rel_diff": 0.0,
+    "max_abs_diff_27_elements_rel_to_largest": 0.0,
+    "eps_max_rel_diff": 0.0
+   },
+   "3^3": {
+    "msi_abo": "msi/peaddry/dfpt/step0_pead_dry_k3.abo",
+    "msi_abo_md5": "8fc9f4aafd828d896d1ed086afaa049d",
+    "d36_s5_DS8": -0.551496108,
+    "d36_msi": -0.551496108,
+    "d36_rel_diff": 0.0,
+    "max_abs_diff_27_elements_rel_to_largest": 0.0,
+    "eps_max_rel_diff": 0.0
+   },
+   "2^3": {
+    "msi_abo": "msi/peaddry/dfpt/step0_pead_dry_k2.abo",
+    "msi_abo_md5": "ec3dec3b485a9524a048ac2b6e63b933",
+    "d36_s5_DS8": -0.534239014,
+    "d36_msi": -0.534239014,
+    "d36_rel_diff": 0.0,
+    "max_abs_diff_27_elements_rel_to_largest": 0.0,
+    "eps_max_rel_diff": 0.0
+   }
+  }
+ },
+ "k_series_both_routes": [
+  {
+   "label": "2x2x2 x 2 shifts",
+   "half_BZ_k": 8,
+   "abo": "s5/fulldry/dfpt/step0_full_dry_k2.abo",
+   "abo_md5": "93c77845a59cef199268b00a6cba6d32",
+   "full_DFPT_DS7": {
+    "d14_xyz": -0.567269518,
+    "d36_zxy": -0.567269518,
+    "perm_spread_rel": 0.0,
+    "max_forbidden_rel": 0.000252832199596524,
+    "d36_vs_ref_rel": 0.016746148856862764
+   },
+   "PEAD_DS8": {
+    "d14_xyz": -0.534239014,
+    "d36_zxy": -0.534239014,
+    "perm_spread_rel": 0.0,
+    "max_forbidden_rel": 0.0,
+    "d36_vs_ref_rel": -0.04245611156990192
+   },
+   "full_minus_pead_rel": 0.061827203057843505,
+   "eps_xx": 2.4646192489,
+   "eps_yy": 2.4646192489,
+   "eps_zz": 2.3344744615,
+   "eps_xx_vs_ref_rel": -0.0006620390636796758,
+   "eps_zz_vs_ref_rel": -0.0005428115638407283,
+   "anaddb": {
+    "full": {
+     "file": "s5/fulldry/ddb/anaddb_step0_full_dry_k2_full.abo",
+     "md5": "cf9e6ee3d54767fde1e9aa78f5e9706f",
+     "d14": -0.56727,
+     "d36": -0.56727,
+     "voigt": [
+      [
+       -9.8e-05,
+       -9.8e-05,
+       2.9e-05,
+       -0.56727,
+       -3.1e-05,
+       9.8e-05
+      ],
+      [
+       9.8e-05,
+       9.8e-05,
+       -0.000143,
+       9.2e-05,
+       -0.56727,
+       -9.8e-05
+      ],
+      [
+       -3.1e-05,
+       9.2e-05,
+       8.1e-05,
+       -0.000143,
+       2.9e-05,
+       -0.56727
+      ]
+     ]
+    },
+    "pead": {
+     "file": "s5/fulldry/ddb/anaddb_step0_full_dry_k2_pead.abo",
+     "md5": "52495496e7131714eb86e0df2375c1b7",
+     "d14": -0.534239,
+     "d36": -0.534239,
+     "voigt": [
+      [
+       -0.0,
+       -0.0,
+       0.0,
+       -0.534239,
+       -0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       -0.0,
+       0.0,
+       -0.534239,
+       -0.0
+      ],
+      [
+       -0.0,
+       0.0,
+       0.0,
+       -0.0,
+       0.0,
+       -0.534239
+      ]
+     ]
+    }
+   },
+   "convergence": {
+    "datasets": {
+     "DS1": {
+      "n_converged": 1,
+      "worst": 7.81e-20,
+      "tol": [
+       "1.00E-18"
+      ],
+      "nscf_residm_max": 2.063e-24
+     },
+     "DS2": {
+      "n_converged": 0,
+      "worst": null,
+      "tol": [],
+      "nscf_residm_max": 9.085e-23
+     },
+     "DS3": {
+      "n_converged": 3,
+      "worst": 9.99e-23,
+      "tol": [
+       "1.00E-22"
+      ],
+      "nscf_residm_max": null
+     },
+     "DS4": {
+      "n_converged": 3,
+      "worst": 3.99e-13,
+      "tol": [
+       "1.00E-12"
+      ],
+      "nscf_residm_max": null
+     },
+     "DS5": {
+      "n_converged": 6,
+      "worst": 9.95e-23,
+      "tol": [
+       "1.00E-22"
+      ],
+      "nscf_residm_max": null
+     },
+     "DS6": {
+      "n_converged": 9,
+      "worst": 9.96e-23,
+      "tol": [
+       "1.00E-22"
+      ],
+      "nscf_residm_max": null
+     },
+     "DS7": {
+      "n_converged": 0,
+      "worst": null,
+      "tol": [],
+      "nscf_residm_max": null
+     },
+     "DS8": {
+      "n_converged": 0,
+      "worst": null,
+      "tol": [],
+      "nscf_residm_max": null
+     }
+    },
+    "completed": true
+   },
+   "timing": {
+    "wall": "25:49.63",
+    "max_rss_kB": 444416,
+    "summed_rss_peak_kB": 1725400,
+    "dataset_wall": {
+     "DS1": "01:02 minutes",
+     "DS3": "04:40 minutes",
+     "DS4": "06:44 minutes",
+     "DS5": "05:12 minutes",
+     "DS6": "07:38 minutes",
+     "DS8": "14.70 s"
+    }
+   }
+  },
+  {
+   "label": "3x3x3 x 2 shifts",
+   "half_BZ_k": 27,
+   "abo": "s5/fulldry/dfpt/step0_full_dry_k3.abo",
+   "abo_md5": "b3337bfeee0db81e9e25172e72155d74",
+   "full_DFPT_DS7": {
+    "d14_xyz": -0.566463028,
+    "d36_zxy": -0.566463028,
+    "perm_spread_rel": 0.0,
+    "max_forbidden_rel": 1.2389158079351297e-05,
+    "d36_vs_ref_rel": 0.015300635612148561
+   },
+   "PEAD_DS8": {
+    "d14_xyz": -0.551496108,
+    "d36_zxy": -0.551496108,
+    "perm_spread_rel": 0.0,
+    "max_forbidden_rel": 0.0,
+    "d36_vs_ref_rel": -0.0115253400262052
+   },
+   "full_minus_pead_rel": 0.02713875906446095,
+   "eps_xx": 2.4662010798,
+   "eps_yy": 2.4662010798,
+   "eps_zz": 2.3356969392,
+   "eps_xx_vs_ref_rel": -2.0648444476578653e-05,
+   "eps_zz_vs_ref_rel": -1.9432899769689094e-05,
+   "anaddb": {
+    "full": {
+     "file": "s5/fulldry/ddb/anaddb_step0_full_dry_k3_full.abo",
+     "md5": "c240b8230e4e79724e197168e97b9dcc",
+     "d14": -0.566463,
+     "d36": -0.566463,
+     "voigt": [
+      [
+       -5e-06,
+       -5e-06,
+       1e-06,
+       -0.566463,
+       -1e-06,
+       5e-06
+      ],
+      [
+       5e-06,
+       5e-06,
+       -7e-06,
+       4e-06,
+       -0.566463,
+       -5e-06
+      ],
+      [
+       -1e-06,
+       4e-06,
+       4e-06,
+       -7e-06,
+       1e-06,
+       -0.566463
+      ]
+     ]
+    },
+    "pead": {
+     "file": "s5/fulldry/ddb/anaddb_step0_full_dry_k3_pead.abo",
+     "md5": "e935e91df6fcbe844894a30fe0f23ef7",
+     "d14": -0.551496,
+     "d36": -0.551496,
+     "voigt": [
+      [
+       0.0,
+       0.0,
+       -0.0,
+       -0.551496,
+       0.0,
+       -0.0
+      ],
+      [
+       -0.0,
+       -0.0,
+       0.0,
+       -0.0,
+       -0.551496,
+       0.0
+      ],
+      [
+       0.0,
+       -0.0,
+       -0.0,
+       0.0,
+       -0.0,
+       -0.551496
+      ]
+     ]
+    }
+   },
+   "convergence": {
+    "datasets": {
+     "DS1": {
+      "n_converged": 1,
+      "worst": 2.28e-19,
+      "tol": [
+       "1.00E-18"
+      ],
+      "nscf_residm_max": 8.679e-24
+     },
+     "DS2": {
+      "n_converged": 0,
+      "worst": null,
+      "tol": [],
+      "nscf_residm_max": 9.949e-23
+     },
+     "DS3": {
+      "n_converged": 3,
+      "worst": 1e-22,
+      "tol": [
+       "1.00E-22"
+      ],
+      "nscf_residm_max": null
+     },
+     "DS4": {
+      "n_converged": 3,
+      "worst": 2.27e-13,
+      "tol": [
+       "1.00E-12"
+      ],
+      "nscf_residm_max": null
+     },
+     "DS5": {
+      "n_converged": 6,
+      "worst": 1e-22,
+      "tol": [
+       "1.00E-22"
+      ],
+      "nscf_residm_max": null
+     },
+     "DS6": {
+      "n_converged": 9,
+      "worst": 1e-22,
+      "tol": [
+       "1.00E-22"
+      ],
+      "nscf_residm_max": null
+     },
+     "DS7": {
+      "n_converged": 0,
+      "worst": null,
+      "tol": [],
+      "nscf_residm_max": null
+     },
+     "DS8": {
+      "n_converged": 0,
+      "worst": null,
+      "tol": [],
+      "nscf_residm_max": null
+     }
+    },
+    "completed": true
+   },
+   "timing": {
+    "wall": "1:28:23",
+    "max_rss_kB": 752684,
+    "summed_rss_peak_kB": 2899680,
+    "dataset_wall": {
+     "DS1": "01:57 minutes",
+     "DS2": "18.57 s",
+     "DS3": "16:09 minutes",
+     "DS4": "23:50 minutes",
+     "DS5": "17:53 minutes",
+     "DS6": "27:08 minutes",
+     "DS7": "17.14 s",
+     "DS8": "43.29 s"
+    }
+   },
+   "full_d36_change_from_previous_mesh_rel": -0.0014217051584992646,
+   "pead_d36_change_from_previous_mesh_rel": 0.03230219723339056
+  },
+  {
+   "label": "4x4x4 x 2 shifts (reproduction mesh)",
+   "half_BZ_k": 64,
+   "abo": "s5/full/dfpt/step0_full.abo",
+   "abo_md5": "8c95b9ff00c424c9de5536551af3f0ea",
+   "full_DFPT_DS7": {
+    "d14_xyz": -0.566441195,
+    "d36_zxy": -0.566441195,
+    "perm_spread_rel": 0.0,
+    "max_forbidden_rel": 1.1457500014630821e-06,
+    "d36_vs_ref_rel": 0.015261503210417748
+   },
+   "PEAD_DS8": {
+    "d14_xyz": -0.557926408,
+    "d36_zxy": -0.557926408,
+    "perm_spread_rel": 0.0,
+    "max_forbidden_rel": 0.0,
+    "d36_vs_ref_rel": 1.5300562594688927e-08
+   },
+   "full_minus_pead_rel": 0.015261487676345942,
+   "eps_xx": 2.4662520033,
+   "eps_yy": 2.4662520033,
+   "eps_zz": 2.3357423254,
+   "eps_xx_vs_ref_rel": -3.1122970867158983e-10,
+   "eps_zz_vs_ref_rel": -1.732458176917362e-09,
+   "anaddb": {
+    "full": {
+     "file": "s5/full/ddb/anaddb_step0_full_full.abo",
+     "md5": "c549b68029dd5bec4692956fbe43eae7",
+     "d14": -0.566441,
+     "d36": -0.566441,
+     "voigt": [
+      [
+       -0.0,
+       -0.0,
+       0.0,
+       -0.566441,
+       -0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       -1e-06,
+       0.0,
+       -0.566441,
+       -0.0
+      ],
+      [
+       -0.0,
+       0.0,
+       0.0,
+       -1e-06,
+       0.0,
+       -0.566441
+      ]
+     ]
+    },
+    "pead": {
+     "file": "s5/full/ddb/anaddb_step0_full_pead.abo",
+     "md5": "a9f16de493cf77e3faccb859768f80fd",
+     "d14": -0.557926,
+     "d36": -0.557926,
+     "voigt": [
+      [
+       -0.0,
+       -0.0,
+       0.0,
+       -0.557926,
+       -0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       -0.0,
+       0.0,
+       -0.557926,
+       -0.0
+      ],
+      [
+       -0.0,
+       0.0,
+       0.0,
+       -0.0,
+       0.0,
+       -0.557926
+      ]
+     ]
+    }
+   },
+   "convergence": {
+    "datasets": {
+     "DS1": {
+      "n_converged": 1,
+      "worst": 1.02e-19,
+      "tol": [
+       "1.00E-18"
+      ],
+      "nscf_residm_max": 3.59e-24
+     },
+     "DS2": {
+      "n_converged": 0,
+      "worst": null,
+      "tol": [],
+      "nscf_residm_max": 9.966e-23
+     },
+     "DS3": {
+      "n_converged": 3,
+      "worst": 1e-22,
+      "tol": [
+       "1.00E-22"
+      ],
+      "nscf_residm_max": null
+     },
+     "DS4": {
+      "n_converged": 3,
+      "worst": 1.52e-13,
+      "tol": [
+       "1.00E-12"
+      ],
+      "nscf_residm_max": null
+     },
+     "DS5": {
+      "n_converged": 6,
+      "worst": 1e-22,
+      "tol": [
+       "1.00E-22"
+      ],
+      "nscf_residm_max": null
+     },
+     "DS6": {
+      "n_converged": 9,
+      "worst": 1e-22,
+      "tol": [
+       "1.00E-22"
+      ],
+      "nscf_residm_max": null
+     },
+     "DS7": {
+      "n_converged": 0,
+      "worst": null,
+      "tol": [],
+      "nscf_residm_max": null
+     },
+     "DS8": {
+      "n_converged": 0,
+      "worst": null,
+      "tol": [],
+      "nscf_residm_max": null
+     }
+    },
+    "completed": true
+   },
+   "timing": {
+    "wall": "3:20:04",
+    "max_rss_kB": 1309728,
+    "summed_rss_peak_kB": 5178716,
+    "dataset_wall": {
+     "DS1": "02:55 minutes",
+     "DS2": "44.56 s",
+     "DS3": "37:44 minutes",
+     "DS4": "52:59 minutes",
+     "DS5": "41:17 minutes",
+     "DS6": "01:01:31 hours",
+     "DS7": "01:09 minutes",
+     "DS8": "01:37 minutes"
+    }
+   },
+   "full_d36_change_from_previous_mesh_rel": -3.854267431557812e-05,
+   "pead_d36_change_from_previous_mesh_rel": 0.011659737769173839
+  }
+ ],
+ "memory_gate": {
+  "mem_extrapolate": {
+   "peak_kB": {
+    "dfpt/step0_full_dry_k2.abi.time": 1725400,
+    "dfpt/step0_full_dry_k3.abi.time": 2899680
+   },
+   "nk": [
+    8,
+    27
+   ],
+   "slope_kB_per_k": 61804.2,
+   "base_kB": 1230966,
+   "nk_target": 64,
+   "predicted_peak_GB": 5.186,
+   "margin": 1.15,
+   "limit_GB": 14.0,
+   "pass": true
+  },
+  "source": "s5/fulldry/_queue/LFC2-KDP0-fulldry/logs/step10.seg12.log",
+  "measured_summed_rss_peak_kB_4cubed": 5178716
+ },
+ "preempted_partial_outputs_not_read": [
+  "step0_full.abo0001",
+  "step0_full_dry_k3.abo0001",
+  "step0_full_dry_k3.abo0002"
+ ],
+ "script_md5": {
+  "report_step0_full.py": "91f0e8e44e7ac9cea4b49da95c5dd576",
+  "analyse_step0.py": "4621ed1003f020b656282122c5a4c533",
+  "report_step0_pead.py": "64e6d7aa3e9d6d1093b77be963cf9944"
+ }
+}

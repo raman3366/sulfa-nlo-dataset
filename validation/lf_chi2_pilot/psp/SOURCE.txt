@@ -1,0 +1,13 @@
+PseudoDojo NC scalar-relativistic LDA (PW, pspxc -1012) v0.3, GitHub PseudoDojo/ONCVPSP-LDA-PDv0.3,
+commit c5fe331b2371f264e2bdf26d18d215436a7d50d3 (tree listing via api.github.com, 17 Nov 2026).
+Downloaded 17 Nov 2026 from
+  https://raw.githubusercontent.com/PseudoDojo/ONCVPSP-LDA-PDv0.3/c5fe331b2371f264e2bdf26d18d215436a7d50d3/<El>/<file>
+  H/H.psp8, K/K-sp.psp8, O/O.psp8 (not O-high.psp8), P/P.psp8
+The four md5 sums (MD5SUMS.txt) equal, in order H, K, O, P, the "pseudopotential_md5" list of the KDP entry
+mp-696752 in Trinquet et al.'s nlodb.json (source/nlodb_KDP_entries.json):
+  0fc3e6344aabf33cd3c7209e54d0eebd eda19c81798c3b8849a5539ee0299160 6a67bb186574a0a5520a65058db4c223 8f0c7b8a958a80a8fb54c5edbccaafb8
+Headers: zion H 1, K 9 (3s3p4s), O 6, P 5 -> 80 valence electrons in the 16-atom cell -> nband 40 (nocc).
+lmax H 1, K 2, O 2, P 2; non-linear core correction (fchrg > 0) in K, O, P; none in H.
+PseudoDojo hints (djrepo, Ha, low/normal/high): H 31/37/43, K-sp 32/36/42, O 38/44/50, P 18/24/30.
+ecut 44 Ha (Trinquet's value for mp-696752) = the "normal" hint of O, the hardest element.
+Used only for the PLAN.md section 6.5 step-0 reproduction (PLAN D11: LDA v0.3 only for the Trinquet reproduction).

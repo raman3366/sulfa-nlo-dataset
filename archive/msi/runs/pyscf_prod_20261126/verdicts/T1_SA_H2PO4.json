@@ -1,0 +1,70 @@
+{
+ "salt": "SA_H2PO4",
+ "radii_A": [
+  15.0,
+  20.0
+ ],
+ "reference_radius_A": 20.0,
+ "floor_au": 4.756500827267886,
+ "floor_rule": "1 % of the bare cation |beta_vec| (P5)",
+ "cation": {
+  "ref": "/data/runs/pyscf_prod_20261126/runs/SA_H2PO4/P1/results.json",
+  "test": "/data/runs/pyscf_prod_20261126/runs/SA_H2PO4/P2/results.json",
+  "alpha_iso_rel": 0.0007846329724636896,
+  "alpha_principal_rel": [
+   0.004293744109451743,
+   0.0012481166508939068,
+   0.0049321587252425724
+  ],
+  "beta_vec_norm": [
+   65.61833410729706,
+   93.60732666041625
+  ],
+  "beta_vec_norm_rel": 0.299004293271361,
+  "beta_frob_rel": 0.20240764935933392,
+  "beta_vec_angle_deg": 19.348902263035715,
+  "beta_vec_abs_diff": 27.98899255311919,
+  "beta_frob_abs_diff": 23.95718228672544,
+  "beta_vec_vector_diff": 38.43491397111316,
+  "beta_vec_passed_by_floor": false,
+  "beta_frob_passed_by_floor": false,
+  "angle_passed_by_floor": false,
+  "checks": {
+   "alpha_iso": true,
+   "alpha_principal": true,
+   "beta_vec": false,
+   "beta_frob": false,
+   "angle": false
+  },
+  "pass": false
+ },
+ "anion": {
+  "ref": "/data/runs/pyscf_prod_20261126/runs/SA_H2PO4/A1/results.json",
+  "test": "/data/runs/pyscf_prod_20261126/runs/SA_H2PO4/A2/results.json",
+  "alpha_iso_rel": 0.00048712771824516935,
+  "alpha_principal_rel": [
+   0.0006514456393101676,
+   0.0009860295126591318,
+   0.00013951469397028215
+  ],
+  "beta_vec_norm": [
+   44.811032119215874,
+   44.59211946407389
+  ],
+  "beta_vec_norm_rel": 0.004909222924879226,
+  "beta_frob_rel": 0.009239595281030273,
+  "beta_vec_angle_deg": 7.022580988522978,
+  "beta_vec_abs_diff": 0.21891265514198466,
+  "beta_frob_abs_diff": 0.5349390170208466,
+  "beta_vec_vector_diff": 5.479874267304309,
+  "checks": {
+   "alpha_iso": true,
+   "alpha_principal": true,
+   "beta_frob": true
+  },
+  "pass": true
+ },
+ "cation_pass": false,
+ "anion_pass": true,
+ "pass": false
+}

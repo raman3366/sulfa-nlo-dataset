@@ -1,0 +1,28 @@
+# ABINIT 10.0.3 (conda env abinit, msi) dry runs, 2 MPI ranks, OMP_NUM_THREADS=1, 19 Nov 2026 ~03:40 UTC (dryrun_msi.sh).
+# Work dir msi:/data/runs/validation/balanced_k_SA_SO4_dryrun_20261119b (396K). Input nscf_ibz.abi md5 a18b555b... =
+# stage_v4/nb6/SA_SO4/03_abinit_optics/nscf_ibz.abi. A first try (..._20261119, 104K) ran 'abinit --dry-run nscf_ibz.abi':
+# ABINIT then asked for a files file on stdin and stopped at m_dtfil.F90:1656 (End of file) before reading kpt_distrb;
+# the script was corrected to 'abinit nscf_ibz.abi --dry-run' (input first). Output of the corrected run, verbatim:
+== d1_rank0_k2: kpt_distrb '1 0 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1' rc=0
+   -    mband =        2008        mffmem =           1         mkmem =           1
+   P This job should need less than                    5541.880 Mbytes of memory.
+== d2_rank0_k1k3: kpt_distrb '0 1 0 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1' rc=0
+   -    mband =        2008        mffmem =           1         mkmem =           2
+   P This job should need less than                   10250.316 Mbytes of memory.
+== d3_map14_on_2ranks: kpt_distrb '10 0 10 1 2 3 11 4 11 12 5 12 6 7 8 13 9 13' rc=13
+   --- !ERROR
+   src_file: m_mpinfo.F90
+   src_line: 2407
+   mpi_rank: 0
+       The number of processors mentioned in the kpt_distrb file
+       must be lower or equal to the actual number of processors =1
+       Action: change the kpt_distrb file, or increase the  number of processors.
+== d4_17_entries: kpt_distrb '1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1' rc=2
+   At line 2373 of file m_mpinfo.F90 (unit = 1024, file = 'kpt_distrb')
+   Fortran runtime error: End of file
+# MD5SUMS on msi:
+4aa3dcaeef74f92fdd8b615c0ddd3f9c  d1_rank0_k2/kpt_distrb
+899bc8e01130a829cd5cd16a8a041f6a  d2_rank0_k1k3/kpt_distrb
+e7957ec22e6ae6ebd47631821426598d  d3_map14_on_2ranks/kpt_distrb
+f61b9dbadc73c95b231cfb297554492c  d4_17_entries/kpt_distrb
+a18b555b8f17321ecc57f070f9370493  d{1,2,3,4}*/nscf_ibz.abi

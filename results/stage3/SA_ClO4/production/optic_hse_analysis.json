@@ -1,0 +1,807 @@
+{
+ "results": [
+  {
+   "dir": "/data/work/R012_sulfa-nlo/results/stage3/SA_ClO4/production",
+   "root": "optic_hse",
+   "optic_input": "results/stage3/SA_ClO4/production/optic_hse.in",
+   "units": "column 3 of ChiTotRe/ChiTotIm = chi(2)(-2w;w,w) in 1e-12 m/V = pm/V: file header '# eV *10^-7 esu *10^-12 m/V SI units' and ABINIT 10.0.3 (f77dbb1) src/67_common/m_optic_tools.F90 nlinopt: write(fout2,'(f15.6,2es15.6)') ene,totre,totre*4._dp*pi*(1._dp/30000._dp)*(1._dp/1.d-5) with totre = Re chi_esu/1.d-7 (chi_SI = 4 pi/3e4 chi_esu); column 1 = hbar omega (fundamental) in eV; column3/column2 = 4 pi/0.3 checked in every file",
+   "optic_parameters": {
+    "broadening": 0.002,
+    "scissor": 0.0439566,
+    "nband_sum": 1012,
+    "domega": 0.0003,
+    "maxomega": 0.4,
+    "tolerance": 0.002
+   },
+   "system_info": "systems/SA_ClO4/system_info.json",
+   "frame": {
+    "definition": "Cartesian frame of the conventional cell as read from the input: x || a, y in the a-b plane (y || b for orthorhombic and b-unique monoclinic cells), z = x cross y. Every QE CELL_PARAMETERS and ABINIT rprim (calculation cell) is written in this frame, so tensors from optic/DFPT/ph.x are in this frame.",
+    "model_frame": null,
+    "conventional_lattice_A": [
+     [
+      4.9158,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      10.514,
+      0.0
+     ],
+     [
+      -0.6360549218,
+      0.0,
+      9.7933666395
+     ]
+    ],
+    "source": "systems/SA_ClO4/system_info.json"
+   },
+   "system": {
+    "name": "SA_ClO4",
+    "centrosymmetric": false,
+    "ecut_Ha": 42.0,
+    "k_optics": [
+     7,
+     3,
+     4
+    ],
+    "nocc": 92,
+    "nband_optics": 1116,
+    "nband_converged": 1012
+   },
+   "symmetry": {
+    "structure": "systems/SA_ClO4/03_abinit_optics/gs.abi",
+    "pointgroup": "2",
+    "spacegroup": "P2_1",
+    "n_rotations": 2,
+    "symprec_A": 0.001
+   },
+   "chi2": {
+    "computed": [
+     "xxx",
+     "xyy",
+     "xzz",
+     "xyz",
+     "xxz",
+     "xxy",
+     "yxx",
+     "yyy",
+     "yzz",
+     "yyz",
+     "yxz",
+     "yxy",
+     "zxx",
+     "zyy",
+     "zzz",
+     "zyz",
+     "zxz",
+     "zxy"
+    ],
+    "im_read": true,
+    "lowest_omega_eV": 0.008163,
+    "at": {
+     "1064": {
+      "E_eV": 1.1652650187969924,
+      "in_range": true,
+      "chi_pm_V": {
+       "xxx": [
+        0.0,
+        0.0
+       ],
+       "xyy": [
+        0.0,
+        0.0
+       ],
+       "xzz": [
+        0.0,
+        0.0
+       ],
+       "xyz": [
+        -0.19012893437507772,
+        -0.004076151572988885
+       ],
+       "xxz": [
+        0.0,
+        0.0
+       ],
+       "xxy": [
+        -0.3107743229131723,
+        -0.004201038895727466
+       ],
+       "yxx": [
+        -0.21007664266767614,
+        -0.010177348178683569
+       ],
+       "yyy": [
+        -0.3932358376521053,
+        0.003195073133929089
+       ],
+       "yzz": [
+        0.4885510221272125,
+        0.025086047788476153
+       ],
+       "yyz": [
+        0.0,
+        0.0
+       ],
+       "yxz": [
+        -0.14033665067206788,
+        -0.004771297107912652
+       ],
+       "yxy": [
+        0.0,
+        0.0
+       ],
+       "zxx": [
+        0.0,
+        0.0
+       ],
+       "zyy": [
+        0.0,
+        0.0
+       ],
+       "zzz": [
+        0.0,
+        0.0
+       ],
+       "zyz": [
+        0.2527068691278453,
+        0.026237516629537827
+       ],
+       "zxz": [
+        0.0,
+        0.0
+       ],
+       "zxy": [
+        -0.37568258471334526,
+        -0.01657603287844289
+       ]
+      },
+      "d_pm_V": {
+       "d11": [
+        0.0,
+        0.0
+       ],
+       "d12": [
+        0.0,
+        0.0
+       ],
+       "d13": [
+        0.0,
+        0.0
+       ],
+       "d14": [
+        -0.09506446718753886,
+        -0.0020380757864944424
+       ],
+       "d15": [
+        0.0,
+        0.0
+       ],
+       "d16": [
+        -0.15538716145658615,
+        -0.002100519447863733
+       ],
+       "d21": [
+        -0.10503832133383807,
+        -0.0050886740893417845
+       ],
+       "d22": [
+        -0.19661791882605265,
+        0.0015975365669645444
+       ],
+       "d23": [
+        0.24427551106360626,
+        0.012543023894238076
+       ],
+       "d24": [
+        0.0,
+        0.0
+       ],
+       "d25": [
+        -0.07016832533603394,
+        -0.002385648553956326
+       ],
+       "d26": [
+        0.0,
+        0.0
+       ],
+       "d31": [
+        0.0,
+        0.0
+       ],
+       "d32": [
+        0.0,
+        0.0
+       ],
+       "d33": [
+        0.0,
+        0.0
+       ],
+       "d34": [
+        0.12635343456392265,
+        0.013118758314768914
+       ],
+       "d35": [
+        0.0,
+        0.0
+       ],
+       "d36": [
+        -0.18784129235667263,
+        -0.008288016439221444
+       ]
+      },
+      "max_abs_d_pm_V": 0.24459732777321475,
+      "max_abs_d_component": "d23",
+      "symmetry": {
+       "n_allowed": 8,
+       "forbidden": [
+        "xxx",
+        "xyy",
+        "xzz",
+        "xxz",
+        "yyz",
+        "yxy",
+        "zxx",
+        "zyy",
+        "zzz",
+        "zxz"
+       ],
+       "computed": [
+        "xxx",
+        "xyy",
+        "xzz",
+        "xyz",
+        "xxz",
+        "xxy",
+        "yxx",
+        "yyy",
+        "yzz",
+        "yyz",
+        "yxz",
+        "yxy",
+        "zxx",
+        "zyy",
+        "zzz",
+        "zyz",
+        "zxz",
+        "zxy"
+       ],
+       "inferred_from_symmetry": [],
+       "missing": [],
+       "forbidden_computed_max_rel": 0.0,
+       "symmetric_fit_residual_rel": 5.680816033676027e-16
+      }
+     },
+     "1550": {
+      "E_eV": 0.7998980516129032,
+      "in_range": true,
+      "chi_pm_V": {
+       "xxx": [
+        0.0,
+        0.0
+       ],
+       "xyy": [
+        0.0,
+        0.0
+       ],
+       "xzz": [
+        0.0,
+        0.0
+       ],
+       "xyz": [
+        -0.1641302473705173,
+        -0.003613541598456639
+       ],
+       "xxz": [
+        0.0,
+        0.0
+       ],
+       "xxy": [
+        -0.28425366974190386,
+        -0.0036959238163582053
+       ],
+       "yxx": [
+        -0.15798927977351393,
+        -0.005918973192831628
+       ],
+       "yyy": [
+        -0.4021069908566326,
+        -6.242494018255648e-05
+       ],
+       "yzz": [
+        0.34808812173365367,
+        0.017297441739082674
+       ],
+       "yyz": [
+        0.0,
+        0.0
+       ],
+       "yxz": [
+        -0.11196086257945977,
+        -0.0037064736601381356
+       ],
+       "yxy": [
+        0.0,
+        0.0
+       ],
+       "zxx": [
+        0.0,
+        0.0
+       ],
+       "zyy": [
+        0.0,
+        0.0
+       ],
+       "zzz": [
+        0.0,
+        0.0
+       ],
+       "zyz": [
+        0.11893219676731834,
+        0.015015589161021635
+       ],
+       "zxz": [
+        0.0,
+        0.0
+       ],
+       "zxy": [
+        -0.28575426387310143,
+        -0.010829747157560335
+       ]
+      },
+      "d_pm_V": {
+       "d11": [
+        0.0,
+        0.0
+       ],
+       "d12": [
+        0.0,
+        0.0
+       ],
+       "d13": [
+        0.0,
+        0.0
+       ],
+       "d14": [
+        -0.08206512368525865,
+        -0.0018067707992283195
+       ],
+       "d15": [
+        0.0,
+        0.0
+       ],
+       "d16": [
+        -0.14212683487095193,
+        -0.0018479619081791026
+       ],
+       "d21": [
+        -0.07899463988675696,
+        -0.002959486596415814
+       ],
+       "d22": [
+        -0.2010534954283163,
+        -3.121247009127824e-05
+       ],
+       "d23": [
+        0.17404406086682683,
+        0.008648720869541337
+       ],
+       "d24": [
+        0.0,
+        0.0
+       ],
+       "d25": [
+        -0.05598043128972988,
+        -0.0018532368300690678
+       ],
+       "d26": [
+        0.0,
+        0.0
+       ],
+       "d31": [
+        0.0,
+        0.0
+       ],
+       "d32": [
+        0.0,
+        0.0
+       ],
+       "d33": [
+        0.0,
+        0.0
+       ],
+       "d34": [
+        0.05946609838365917,
+        0.007507794580510817
+       ],
+       "d35": [
+        0.0,
+        0.0
+       ],
+       "d36": [
+        -0.14287713193655072,
+        -0.005414873578780168
+       ]
+      },
+      "max_abs_d_pm_V": 0.20105349785110005,
+      "max_abs_d_component": "d22",
+      "symmetry": {
+       "n_allowed": 8,
+       "forbidden": [
+        "xxx",
+        "xyy",
+        "xzz",
+        "xxz",
+        "yyz",
+        "yxy",
+        "zxx",
+        "zyy",
+        "zzz",
+        "zxz"
+       ],
+       "computed": [
+        "xxx",
+        "xyy",
+        "xzz",
+        "xyz",
+        "xxz",
+        "xxy",
+        "yxx",
+        "yyy",
+        "yzz",
+        "yyz",
+        "yxz",
+        "yxy",
+        "zxx",
+        "zyy",
+        "zzz",
+        "zyz",
+        "zxz",
+        "zxy"
+       ],
+       "inferred_from_symmetry": [],
+       "missing": [],
+       "forbidden_computed_max_rel": 0.0,
+       "symmetric_fit_residual_rel": 5.52354436252635e-16
+      }
+     }
+    },
+    "frame": "calculation frame (see 'frame')",
+    "kleinman_lowest_omega": [
+     {
+      "set": "xxy/yxx",
+      "status": "ok",
+      "voigt": "d16/d21",
+      "re_chi_pm_V": [
+       -0.237801,
+       -0.102097
+      ],
+      "ratios_to_first": [
+       1.0,
+       0.4293379758705808
+      ],
+      "spread": 0.5706620241294191,
+      "relative_size": 0.6236780009656739
+     },
+     {
+      "set": "xxz/zxx",
+      "status": "zero (forbidden)",
+      "values": [
+       0.0,
+       0.0
+      ]
+     },
+     {
+      "set": "xyy/yxy",
+      "status": "zero (forbidden)",
+      "values": [
+       0.0,
+       0.0
+      ]
+     },
+     {
+      "set": "yyz/zyy",
+      "status": "zero (forbidden)",
+      "values": [
+       0.0,
+       0.0
+      ]
+     },
+     {
+      "set": "xzz/zxz",
+      "status": "zero (forbidden)",
+      "values": [
+       0.0,
+       0.0
+      ]
+     },
+     {
+      "set": "yzz/zyz",
+      "status": "ok",
+      "voigt": "d23/d34",
+      "re_chi_pm_V": [
+       0.173081,
+       -0.01491946
+      ],
+      "ratios_to_first": [
+       1.0,
+       -0.08619929397218642
+      ],
+      "spread": 1.0861992939721865,
+      "relative_size": 0.45393758682738855
+     },
+     {
+      "set": "xyz/yxz/zxy",
+      "status": "ok",
+      "voigt": "d14/d25/d36",
+      "re_chi_pm_V": [
+       -0.1204849,
+       -0.07091554,
+       -0.1764455
+      ],
+      "ratios_to_first": [
+       1.0,
+       0.5885844616213317,
+       1.4644615217342587
+      ],
+      "spread": 0.598088134863173,
+      "relative_size": 0.4627616230351799
+     }
+    ]
+   },
+   "linear": {
+    "computed": [
+     "xx",
+     "yy",
+     "zz",
+     "yz",
+     "xz",
+     "xy"
+    ],
+    "at": {
+     "1064": {
+      "E_eV": 1.1652650187969924,
+      "in_range": true,
+      "re_eps": {
+       "xx": 2.868986709773331,
+       "yy": 2.87677893690262,
+       "zz": 3.1378131240707425,
+       "yz": 0.0,
+       "xz": -0.18150783764298656,
+       "xy": 0.0
+      },
+      "im_eps_diag_max": 0.003838364619912976,
+      "symmetry": {
+       "n_allowed": 4,
+       "forbidden": [
+        "yz",
+        "xy"
+       ],
+       "computed": [
+        "xx",
+        "yy",
+        "zz",
+        "yz",
+        "xz",
+        "xy"
+       ],
+       "inferred_from_symmetry": [],
+       "missing": [],
+       "forbidden_computed_max_rel": 0.0,
+       "symmetric_fit_residual_rel": 1.4152825305094573e-16
+      },
+      "principal_eps": [
+       2.777541542311234,
+       2.87677893690262,
+       3.2292582915328394
+      ],
+      "n_principal": [
+       1.666595794519845,
+       1.6961069945326621,
+       1.7970137148983698
+      ],
+      "delta_n": 0.13041792037852473,
+      "principal_axes_columns": [
+       [
+        -0.8930626080322183,
+        0.0,
+        -0.4499324150744116
+       ],
+       [
+        0.0,
+        1.0,
+        0.0
+       ],
+       [
+        -0.4499324150744116,
+        0.0,
+        0.8930626080322183
+       ]
+      ]
+     },
+     "532": {
+      "E_eV": 2.330530037593985,
+      "in_range": true,
+      "re_eps": {
+       "xx": 2.954397168023562,
+       "yy": 2.962717137410528,
+       "zz": 3.275027596373958,
+       "yz": 0.0,
+       "xz": -0.2059909504070686,
+       "xy": 0.0
+      },
+      "im_eps_diag_max": 0.009539697820313277,
+      "symmetry": {
+       "n_allowed": 4,
+       "forbidden": [
+        "yz",
+        "xy"
+       ],
+       "computed": [
+        "xx",
+        "yy",
+        "zz",
+        "yz",
+        "xz",
+        "xy"
+       ],
+       "inferred_from_symmetry": [],
+       "missing": [],
+       "forbidden_computed_max_rel": 0.0,
+       "symmetric_fit_residual_rel": 1.355986161282271e-16
+      },
+      "principal_eps": [
+       2.8536889358464315,
+       2.962717137410528,
+       3.3757358285510883
+      ],
+      "n_principal": [
+       1.6892865168012297,
+       1.7212545242963133,
+       1.8373175633382184
+      ],
+      "delta_n": 0.14803104653698873,
+      "principal_axes_columns": [
+       [
+        -0.8983817016273542,
+        0.0,
+        -0.439215571423805
+       ],
+       [
+        0.0,
+        1.0,
+        0.0
+       ],
+       [
+        -0.439215571423805,
+        0.0,
+        0.8983817016273542
+       ]
+      ]
+     },
+     "546": {
+      "E_eV": 2.270772857142857,
+      "in_range": true,
+      "re_eps": {
+       "xx": 2.9481481058479737,
+       "yy": 2.9564427642787146,
+       "zz": 3.2647733355672988,
+       "yz": 0.0,
+       "xz": -0.20412128484286413,
+       "xy": 0.0
+      },
+      "im_eps_diag_max": 0.00914852447142507,
+      "symmetry": {
+       "n_allowed": 4,
+       "forbidden": [
+        "yz",
+        "xy"
+       ],
+       "computed": [
+        "xx",
+        "yy",
+        "zz",
+        "yz",
+        "xz",
+        "xy"
+       ],
+       "inferred_from_symmetry": [],
+       "missing": [],
+       "forbidden_computed_max_rel": 0.0,
+       "symmetric_fit_residual_rel": 1.3602451509023246e-16
+      },
+      "principal_eps": [
+       2.848142345539307,
+       2.9564427642787137,
+       3.3647790958759645
+      ],
+      "n_principal": [
+       1.6876440221620514,
+       1.7194309419917724,
+       1.8343334200400876
+      ],
+      "delta_n": 0.14668939787803614,
+      "principal_axes_columns": [
+       [
+        0.8980140620693651,
+        -3.666142436368948e-15,
+        0.4399667536594994
+       ],
+       [
+        -3.219646771412954e-15,
+        -0.9999999999999999,
+        -1.7763568394002505e-15
+       ],
+       [
+        0.43996675365949933,
+        -1.1102230246251565e-16,
+        -0.898014062069365
+       ]
+      ]
+     },
+     "lowest_omega": {
+      "E_eV": 0.008163415,
+      "in_range": true,
+      "re_eps": {
+       "xx": 2.843479,
+       "yy": 2.851047,
+       "zz": 3.098049,
+       "yz": 0.0,
+       "xz": -0.1746422,
+       "xy": 0.0
+      },
+      "im_eps_diag_max": 2.520234e-05,
+      "symmetry": {
+       "n_allowed": 4,
+       "forbidden": [
+        "yz",
+        "xy"
+       ],
+       "computed": [
+        "xx",
+        "yy",
+        "zz",
+        "yz",
+        "xz",
+        "xy"
+       ],
+       "inferred_from_symmetry": [],
+       "missing": [],
+       "forbidden_computed_max_rel": 0.0,
+       "symmetric_fit_residual_rel": 1.433447985651817e-16
+      },
+      "principal_eps": [
+       2.7546590041164247,
+       2.851047,
+       3.186868995883575
+      ],
+      "n_principal": [
+       1.6597165433038332,
+       1.6885043677764058,
+       1.7851803818896217
+      ],
+      "delta_n": 0.12546383858578847,
+      "principal_axes_columns": [
+       [
+        -0.8913462012829462,
+        0.0,
+        -0.453323228456762
+       ],
+       [
+        0.0,
+        1.0,
+        0.0
+       ],
+       [
+        -0.453323228456762,
+        0.0,
+        0.8913462012829462
+       ]
+      ]
+     }
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,11 @@
+# 2026-12-01 18:27 IST, Pi, repository root: python3 -I validation/q2_SA_SO4_rithpc_20261129/analysis_sciss0/ddb_merge_check.py --sciss-from /root/sulfa-nlo-archive/rit-hpc/autobackup/SA_SO4-dfpt_efield_x_sciss0/work/efield_x_sciss0.abi results/stage5/SA_SO4/eps_sciss0_DDB /root/sulfa-nlo-archive/rit-hpc/autobackup/SA_SO4-dfpt_efield_x_sciss0/work/efield_x_sciss0o_DDB /root/sulfa-nlo-archive/rit-hpc/autobackup/SA_SO4-dfpt_efield_y_sciss0/work/efield_y_sciss0o_DDB /root/sulfa-nlo-archive/rit-hpc/autobackup/SA_SO4-dfpt_efield_z_sciss0/work/efield_z_sciss0o_DDB
+expected dfpt_sciss '0.0000000000' Ha from /root/sulfa-nlo-archive/rit-hpc/autobackup/SA_SO4-dfpt_efield_x_sciss0/work/efield_x_sciss0.abi
+merged: results/stage5/SA_SO4/eps_sciss0_DDB | SA_SO4 DFPT eps_inf, dfpt_sciss 0.0000000000 Ha | 2nd derivatives (non-stat.)  - # elements :        3313 | natom 180 nkpt 20 | header dfpt_sciss [0.0]
+lane: /root/sulfa-nlo-archive/rit-hpc/autobackup/SA_SO4-dfpt_efield_x_sciss0/work/efield_x_sciss0o_DDB | title: '' | 2nd derivatives (non-stat.)  - # elements :        1175 | E-E elements [(1, 1), (1, 2), (1, 3), (2, 1), (2, 3), (3, 1), (3, 2)] | header dfpt_sciss [0.0]
+lane: /root/sulfa-nlo-archive/rit-hpc/autobackup/SA_SO4-dfpt_efield_y_sciss0/work/efield_y_sciss0o_DDB | title: '' | 2nd derivatives (non-stat.)  - # elements :        1167 | E-E elements [(1, 2), (1, 3), (2, 1), (2, 2), (2, 3), (3, 1), (3, 2)] | header dfpt_sciss [0.0]
+lane: /root/sulfa-nlo-archive/rit-hpc/autobackup/SA_SO4-dfpt_efield_z_sciss0/work/efield_z_sciss0o_DDB | title: '' | 2nd derivatives (non-stat.)  - # elements :        1175 | E-E elements [(1, 2), (1, 3), (2, 1), (2, 3), (3, 1), (3, 2), (3, 3)] | header dfpt_sciss [0.0]
+merged elements 3313 | sequential overwrite of lanes 3313 | string-identical: True
+E-E diagonal d of the merged DDB = lane d's own element (x->1, y->2, z->3): [True, True, True]
+dfpt_sciss: merged title 0.0, merged header [0.0], lane headers [[0.0], [0.0], [0.0]]; max |value - expected| 0.0 (exact equality required)
+E-E off-diagonal elements: 6 in the merged DDB, 6 present in more than one lane; max |element| over lanes 3.6e-14 (reduced); largest change of any eps_ij if another lane's value were kept 4.2e-16
+MERGE_CHECK PASS

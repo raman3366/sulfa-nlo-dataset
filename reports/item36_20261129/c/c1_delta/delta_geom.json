@@ -1,0 +1,1241 @@
+{
+ "script": "reports/item36_20261129/c/delta_geom.py",
+ "definition": "delta_geom(X) = X(optB88) / X(PBE-D3(BJ) production) - 1; O1 = optB88 NC scissor (protocol-identical), O2 = production scissor (geometry only)",
+ "frame": "calculation frame x || a, y || b, z = x cross y (Cc, point group m); SHG ratios to KDP same protocol; KDP geometry = production PBE-D3(BJ)",
+ "files": {
+  "prod": {
+   "path": "results/stage3/SA_NO3/production_ar1083/optic_hse_analysis.json",
+   "md5": "81730d4eb02993f24fc9bddac0eae84f"
+  },
+  "prod_p300": {
+   "path": "results/stage3/SA_NO3/production_ar1083/optic_hse_plus300meV_analysis.json",
+   "md5": "bc4fd850ee96b196f32cb2e2cff0a483"
+  },
+  "prod_m300": {
+   "path": "results/stage3/SA_NO3/production_ar1083/optic_hse_minus300meV_analysis.json",
+   "md5": "3e10a96f4b2291659fcebb2f95b1f1b4"
+  },
+  "O1": {
+   "path": "results/stage3/SA_NO3/optb88_ar1083/optic_hse_analysis.json",
+   "md5": "0a72bfa6aa23c77e557e8ebebfea0506"
+  },
+  "O2": {
+   "path": "results/stage3/SA_NO3/optb88_ar1083/optic_hse_prodsc_analysis.json",
+   "md5": "109e214ad71181157006ce90ac0fcef4"
+  },
+  "O3": {
+   "path": "results/stage3/SA_NO3/optb88_ar1083/optic_hse_nbs462_analysis.json",
+   "md5": "7bbced3b370fdf5101aff2e15570d417"
+  },
+  "lin": {
+   "path": "reports/item36_20261129/c/c1_lin/lin1550.json",
+   "md5": "3322e25c6b754b479c1066a018fea17f"
+  },
+  "sc_prod": {
+   "path": "results/stage2/SA_NO3/scissor_nc.json",
+   "md5": "50481a5951658ffa7f858c3721b72183"
+  },
+  "sc_opt": {
+   "path": "conv/optb88/SA_NO3/scissor_nc.json",
+   "md5": "10559bb75e19353245f10fe5191f3e3a"
+  },
+  "pw_prod": {
+   "path": "validation/optic1083/s18/san_powder_benchmark.json",
+   "md5": "9ae95f520d2955cc0169a3bd7a392928"
+  },
+  "pw_O1": {
+   "path": "reports/item36_20261129/c/c1_powder/san_powder_benchmark_O1.json",
+   "md5": "23d455b046dfe18c8fb2621976f506f8"
+  },
+  "pw_O2": {
+   "path": "reports/item36_20261129/c/c1_powder/san_powder_benchmark_O2.json",
+   "md5": "a6d5a26ef82fa04b42fef667139becdb"
+  },
+  "kb_prod": {
+   "path": "validation/optic1083/p6/kdpb_benchmarks.json",
+   "md5": "e956cd44a205e2b4834f823a93d12dbd"
+  },
+  "kb": {
+   "path": "reports/item36_20261129/c/c1_powder/powder_kdpb.json",
+   "md5": "dc1fd438d136c9b762adbcb61a995ec6"
+  },
+  "pm_prod": {
+   "path": "validation/optic1083/s18/san_phase_matched.json",
+   "md5": "d7853ff522140525edda77e948ab7bdb"
+  },
+  "pm_O1": {
+   "path": "reports/item36_20261129/c/c1_pm/san_phase_matched_O1.json",
+   "md5": "b0f7d970d85c9057036ceed06e28edf8"
+  },
+  "pm_O2": {
+   "path": "reports/item36_20261129/c/c1_pm/san_phase_matched_O2.json",
+   "md5": "e4978e8d6939b1fdb93dbad306cca968"
+  },
+  "lf_prod": {
+   "path": "validation/optic1083/s18/san_pm_lf.json",
+   "md5": "c2aac38f6f732a63ca3e8bd3e74bb99c"
+  },
+  "lf": {
+   "path": "reports/item36_20261129/c/c1_pm/pm_lf_optb88.json",
+   "md5": "9f138636beef6ac7df59180f1c552e2b"
+  },
+  "q2": {
+   "path": "reports/item36_20261129/c/c1_q2/q2_range.json",
+   "md5": "f44a82988bccfbb8de85554f75b103f1"
+  },
+  "g8": {
+   "path": "reports/item36_20261129/c/c1_g8/scan_SA_NO3_optb88_steps.json",
+   "md5": "48445e70b2e01a50531b171bf68a114e"
+  },
+  "g8_prod": {
+   "path": "validation/optic1083/reruns/scan_SA_NO3_ar1083_steps.json",
+   "md5": "91769996483919287410e46524297de2"
+  }
+ },
+ "rows": [
+  {
+   "group": "gaps",
+   "quantity": "E_g(PBE, QE NC, Gamma)",
+   "production": 3.7146,
+   "O1": 3.6681,
+   "O2": 3.6681,
+   "unit": "eV",
+   "production_source": "results/stage2/SA_NO3/scissor_nc.json",
+   "delta_O1": -0.012518171539331324,
+   "delta_O2": -0.012518171539331324
+  },
+  {
+   "group": "gaps",
+   "quantity": "E_g(PBE, ABINIT psp8, Gamma)",
+   "production": 3.714661,
+   "O1": 3.668107,
+   "O2": 3.668107,
+   "unit": "eV",
+   "production_source": "results/stage2/SA_NO3/scissor_nc.json",
+   "delta_O1": -0.01253250296595032,
+   "delta_O2": -0.01253250296595032
+  },
+  {
+   "group": "gaps",
+   "quantity": "E_g(HSE06, QE NC, Gamma)",
+   "production": 5.3405,
+   "O1": 5.3035,
+   "O2": 5.3035,
+   "unit": "eV",
+   "production_source": "results/stage2/SA_NO3/scissor_nc.json",
+   "delta_O1": -0.006928190244359089,
+   "delta_O2": -0.006928190244359089
+  },
+  {
+   "group": "gaps",
+   "quantity": "Delta_HSE^NC = HSE - PBE",
+   "production": 1.6259,
+   "O1": 1.6354,
+   "O2": 1.6354,
+   "unit": "eV",
+   "production_source": "results/stage2/SA_NO3/scissor_nc.json",
+   "delta_O1": 0.005842917768620559,
+   "delta_O2": 0.005842917768620559
+  },
+  {
+   "group": "gaps",
+   "quantity": "delta_NC (|raw| < 0.0005 eV -> 0)",
+   "production": 0.0,
+   "O1": 0.0,
+   "O2": 0.0,
+   "unit": "eV",
+   "production_source": "results/stage2/SA_NO3/scissor_nc.json",
+   "delta_O1": null,
+   "delta_O2": null
+  },
+  {
+   "group": "gaps",
+   "quantity": "scissor_NC (eV)",
+   "production": 1.6259,
+   "O1": 1.6354,
+   "O2": 1.6259,
+   "unit": "eV",
+   "production_source": "results/stage2/SA_NO3/scissor_nc.json",
+   "delta_O1": 0.005842917768620559,
+   "delta_O2": 0.0
+  },
+  {
+   "group": "gaps",
+   "quantity": "scissor_NC (Ha) used in the optic input",
+   "production": 0.0597507,
+   "O1": 0.0600998,
+   "O2": 0.0597507,
+   "unit": "Ha",
+   "production_source": "results/stage2/SA_NO3/scissor_nc.json",
+   "delta_O1": 0.005842609375287688,
+   "delta_O2": 0.0
+  },
+  {
+   "group": "d",
+   "quantity": "max|d| 1064 nm",
+   "production": 0.9578207739840388,
+   "O1": 1.0316914573041454,
+   "O2": 1.0364280804285577,
+   "unit": "pm/V",
+   "production_source": "results/stage3/SA_NO3/production_ar1083/optic_hse_analysis.json",
+   "delta_O1": 0.07712370135055924,
+   "delta_O2": 0.08206890952840085,
+   "components": [
+    "d11",
+    "d11",
+    "d11"
+   ]
+  },
+  {
+   "group": "d_1064",
+   "quantity": "Re d11 1064 nm",
+   "production": -0.9576818963952513,
+   "O1": -1.0315366563817436,
+   "O2": -1.0362717844046214,
+   "unit": "pm/V",
+   "production_source": "results/stage3/SA_NO3/production_ar1083/optic_hse_analysis.json",
+   "delta_O1": 0.07711825843684039,
+   "delta_O2": 0.08206262257351349
+  },
+  {
+   "group": "d_1064",
+   "quantity": "Re d12 1064 nm",
+   "production": 0.7682316295816949,
+   "O1": 0.8091707399907109,
+   "O2": 0.8115953722198275,
+   "unit": "pm/V",
+   "production_source": "results/stage3/SA_NO3/production_ar1083/optic_hse_analysis.json",
+   "delta_O1": 0.053290061008432366,
+   "delta_O2": 0.056446182334023876
+  },
+  {
+   "group": "d_1064",
+   "quantity": "Re d13 1064 nm",
+   "production": -0.4031817413068227,
+   "O1": -0.3684927142298736,
+   "O2": -0.3705909524000648,
+   "unit": "pm/V",
+   "production_source": "results/stage3/SA_NO3/production_ar1083/optic_hse_analysis.json",
+   "delta_O1": -0.08603818953832687,
+   "delta_O2": -0.08083399015323023
+  },
+  {
+   "group": "d_1064",
+   "quantity": "Re d15 1064 nm",
+   "production": -0.5915848109581654,
+   "O1": -0.6335023038580003,
+   "O2": -0.637125045445523,
+   "unit": "pm/V",
+   "production_source": "results/stage3/SA_NO3/production_ar1083/optic_hse_analysis.json",
+   "delta_O1": 0.07085626967322378,
+   "delta_O2": 0.07698006041365035
+  },
+  {
+   "group": "d_1064",
+   "quantity": "Re d24 1064 nm",
+   "production": -0.4388034747397711,
+   "O1": -0.49081181280148184,
+   "O2": -0.49389188404203727,
+   "unit": "pm/V",
+   "production_source": "results/stage3/SA_NO3/production_ar1083/optic_hse_analysis.json",
+   "delta_O1": 0.11852307708491572,
+   "delta_O2": 0.12554232697208212
+  },
+  {
+   "group": "d_1064",
+   "quantity": "Re d26 1064 nm",
+   "production": 0.641235917437843,
+   "O1": 0.675114224481868,
+   "O2": 0.6774851067109846,
+   "unit": "pm/V",
+   "production_source": "results/stage3/SA_NO3/production_ar1083/optic_hse_analysis.json",
+   "delta_O1": 0.052832828172493684,
+   "delta_O2": 0.056530191599342805
+  },
+  {
+   "group": "d_1064",
+   "quantity": "Re d31 1064 nm",
+   "production": -0.5692450825165634,
+   "O1": -0.6121423669515805,
+   "O2": -0.6151367449744584,
+   "unit": "pm/V",
+   "production_source": "results/stage3/SA_NO3/production_ar1083/optic_hse_analysis.json",
+   "delta_O1": 0.07535819939870803,
+   "delta_O2": 0.08061846095360803
+  },
+  {
+   "group": "d_1064",
+   "quantity": "Re d32 1064 nm",
+   "production": -0.47456441111898634,
+   "O1": -0.5180700609581653,
+   "O2": -0.5212003669515806,
+   "unit": "pm/V",
+   "production_source": "results/stage3/SA_NO3/production_ar1083/optic_hse_analysis.json",
+   "delta_O1": 0.09167491033850594,
+   "delta_O2": 0.09827107709705873
+  },
+  {
+   "group": "d_1064",
+   "quantity": "Re d33 1064 nm",
+   "production": 0.9430724163720353,
+   "O1": 0.8658020783103247,
+   "O2": 0.8694694147980204,
+   "unit": "pm/V",
+   "production_source": "results/stage3/SA_NO3/production_ar1083/optic_hse_analysis.json",
+   "delta_O1": -0.08193468149452054,
+   "delta_O2": -0.07804597006151759
+  },
+  {
+   "group": "d_1064",
+   "quantity": "Re d35 1064 nm",
+   "production": -0.5565021064454825,
+   "O1": -0.5305140149626408,
+   "O2": -0.5329855599151544,
+   "unit": "pm/V",
+   "production_source": "results/stage3/SA_NO3/production_ar1083/optic_hse_analysis.json",
+   "delta_O1": -0.0466989993062813,
+   "delta_O2": -0.04225778529489155
+  },
+  {
+   "group": "d",
+   "quantity": "max|d| 1550 nm",
+   "production": 0.8923253189160556,
+   "O1": 0.959698618342085,
+   "O2": 0.9638895166043244,
+   "unit": "pm/V",
+   "production_source": "results/stage3/SA_NO3/production_ar1083/optic_hse_analysis.json",
+   "delta_O1": 0.0755030682171729,
+   "delta_O2": 0.08019967176903697,
+   "components": [
+    "d11",
+    "d11",
+    "d11"
+   ]
+  },
+  {
+   "group": "d_1550",
+   "quantity": "Re d11 1550 nm",
+   "production": -0.8922436566736736,
+   "O1": -0.9596083703294164,
+   "O2": -0.9637984914054227,
+   "unit": "pm/V",
+   "production_source": "results/stage3/SA_NO3/production_ar1083/optic_hse_analysis.json",
+   "delta_O1": 0.07550035593066773,
+   "delta_O2": 0.08019651829020447
+  },
+  {
+   "group": "d_1550",
+   "quantity": "Re d12 1550 nm",
+   "production": 0.7261201287809581,
+   "O1": 0.7645960163919885,
+   "O2": 0.7667757090924356,
+   "unit": "pm/V",
+   "production_source": "results/stage3/SA_NO3/production_ar1083/optic_hse_analysis.json",
+   "delta_O1": 0.05298832257360142,
+   "delta_O2": 0.05599015741339097
+  },
+  {
+   "group": "d_1550",
+   "quantity": "Re d13 1550 nm",
+   "production": -0.3634824846930268,
+   "O1": -0.32861174901791496,
+   "O2": -0.33038442023103004,
+   "unit": "pm/V",
+   "production_source": "results/stage3/SA_NO3/production_ar1083/optic_hse_analysis.json",
+   "delta_O1": -0.09593511969238722,
+   "delta_O2": -0.09105821010866366
+  },
+  {
+   "group": "d_1550",
+   "quantity": "Re d15 1550 nm",
+   "production": -0.5257140893159978,
+   "O1": -0.5625766646751671,
+   "O2": -0.5656080250075074,
+   "unit": "pm/V",
+   "production_source": "results/stage3/SA_NO3/production_ar1083/optic_hse_analysis.json",
+   "delta_O1": 0.07011905541114727,
+   "delta_O2": 0.07588523211050946
+  },
+  {
+   "group": "d_1550",
+   "quantity": "Re d24 1550 nm",
+   "production": -0.38744756310138134,
+   "O1": -0.43212713350824233,
+   "O2": -0.4346960153279148,
+   "unit": "pm/V",
+   "production_source": "results/stage3/SA_NO3/production_ar1083/optic_hse_analysis.json",
+   "delta_O1": 0.11531772209177604,
+   "delta_O2": 0.12194799174455051
+  },
+  {
+   "group": "d_1550",
+   "quantity": "Re d26 1550 nm",
+   "production": 0.6020471236751435,
+   "O1": 0.6333102433800635,
+   "O2": 0.6354244324992888,
+   "unit": "pm/V",
+   "production_source": "results/stage3/SA_NO3/production_ar1083/optic_hse_analysis.json",
+   "delta_O1": 0.05192802768340976,
+   "delta_O2": 0.0554396948537792
+  },
+  {
+   "group": "d_1550",
+   "quantity": "Re d31 1550 nm",
+   "production": -0.5081139853070522,
+   "O1": -0.545851032016445,
+   "O2": -0.5483081602548956,
+   "unit": "pm/V",
+   "production_source": "results/stage3/SA_NO3/production_ar1083/optic_hse_analysis.json",
+   "delta_O1": 0.0742688605325208,
+   "delta_O2": 0.07910464208843648
+  },
+  {
+   "group": "d_1550",
+   "quantity": "Re d32 1550 nm",
+   "production": -0.41587090857679665,
+   "O1": -0.4528173937198717,
+   "O2": -0.455378264795878,
+   "unit": "pm/V",
+   "production_source": "results/stage3/SA_NO3/production_ar1083/optic_hse_analysis.json",
+   "delta_O1": 0.08884123505900954,
+   "delta_O2": 0.09499908602475804
+  },
+  {
+   "group": "d_1550",
+   "quantity": "Re d33 1550 nm",
+   "production": 0.8728552750075074,
+   "O1": 0.8031383156185298,
+   "O2": 0.8063494581818684,
+   "unit": "pm/V",
+   "production_source": "results/stage3/SA_NO3/production_ar1083/optic_hse_analysis.json",
+   "delta_O1": -0.07987230115367971,
+   "delta_O2": -0.07619340654734197
+  },
+  {
+   "group": "d_1550",
+   "quantity": "Re d35 1550 nm",
+   "production": -0.5094767012444485,
+   "O1": -0.4832366797571162,
+   "O2": -0.4853448473890092,
+   "unit": "pm/V",
+   "production_source": "results/stage3/SA_NO3/production_ar1083/optic_hse_analysis.json",
+   "delta_O1": -0.05150386940803853,
+   "delta_O2": -0.047365961576839255
+  },
+  {
+   "group": "d",
+   "quantity": "max|d| lowest omega 0.008163 eV",
+   "production": 0.840765376802241,
+   "O1": 0.9032146517780099,
+   "O2": 0.9069998834653386,
+   "unit": "pm/V",
+   "production_source": "results/stage3/SA_NO3/production_ar1083/optic_hse_analysis.json",
+   "delta_O1": 0.07427669680367655,
+   "delta_O2": 0.07877882283284943,
+   "components": [
+    "d11",
+    "d11",
+    "d11"
+   ]
+  },
+  {
+   "group": "d_static",
+   "quantity": "Re d11 lowest omega 0.008163 eV",
+   "production": -0.84073525,
+   "O1": -0.90318175,
+   "O2": -0.90696675,
+   "unit": "pm/V",
+   "production_source": "results/stage3/SA_NO3/production_ar1083/optic_hse_analysis.json",
+   "delta_O1": 0.07427605777205115,
+   "delta_O2": 0.07877806955281108
+  },
+  {
+   "group": "d_static",
+   "quantity": "Re d12 lowest omega 0.008163 eV",
+   "production": 0.6919265,
+   "O1": 0.728374,
+   "O2": 0.730367,
+   "unit": "pm/V",
+   "production_source": "results/stage3/SA_NO3/production_ar1083/optic_hse_analysis.json",
+   "delta_O1": 0.05267539254530651,
+   "delta_O2": 0.0555557562833624
+  },
+  {
+   "group": "d_static",
+   "quantity": "Re d13 lowest omega 0.008163 eV",
+   "production": -0.33280475,
+   "O1": -0.298125,
+   "O2": -0.29966225,
+   "unit": "pm/V",
+   "production_source": "results/stage3/SA_NO3/production_ar1083/optic_hse_analysis.json",
+   "delta_O1": -0.10420449227362294,
+   "delta_O2": -0.09958541757592088
+  },
+  {
+   "group": "d_static",
+   "quantity": "Re d15 lowest omega 0.008163 eV",
+   "production": -0.4755475,
+   "O1": -0.50868975,
+   "O2": -0.51129725,
+   "unit": "pm/V",
+   "production_source": "results/stage3/SA_NO3/production_ar1083/optic_hse_analysis.json",
+   "delta_O1": 0.06969282774065699,
+   "delta_O2": 0.07517598136884329
+  },
+  {
+   "group": "d_static",
+   "quantity": "Re d24 lowest omega 0.008163 eV",
+   "production": -0.3484975,
+   "O1": -0.387927,
+   "O2": -0.3901315,
+   "unit": "pm/V",
+   "production_source": "results/stage3/SA_NO3/production_ar1083/optic_hse_analysis.json",
+   "delta_O1": 0.11314141421387536,
+   "delta_O2": 0.11946714108422585
+  },
+  {
+   "group": "d_static",
+   "quantity": "Re d26 lowest omega 0.008163 eV",
+   "production": 0.570381,
+   "O1": 0.599602,
+   "O2": 0.60152175,
+   "unit": "pm/V",
+   "production_source": "results/stage3/SA_NO3/production_ar1083/optic_hse_analysis.json",
+   "delta_O1": 0.05123066862325354,
+   "delta_O2": 0.054596401352779766
+  },
+  {
+   "group": "d_static",
+   "quantity": "Re d31 lowest omega 0.008163 eV",
+   "production": -0.4616485,
+   "O1": -0.495581,
+   "O2": -0.4976575,
+   "unit": "pm/V",
+   "production_source": "results/stage3/SA_NO3/production_ar1083/optic_hse_analysis.json",
+   "delta_O1": 0.07350289235208174,
+   "delta_O2": 0.07800090328464182
+  },
+  {
+   "group": "d_static",
+   "quantity": "Re d32 lowest omega 0.008163 eV",
+   "production": -0.37182975,
+   "O1": -0.404013,
+   "O2": -0.40617325,
+   "unit": "pm/V",
+   "production_source": "results/stage3/SA_NO3/production_ar1083/optic_hse_analysis.json",
+   "delta_O1": 0.0865537251927797,
+   "delta_O2": 0.09236350776128055
+  },
+  {
+   "group": "d_static",
+   "quantity": "Re d33 lowest omega 0.008163 eV",
+   "production": 0.81778425,
+   "O1": 0.753793,
+   "O2": 0.756661,
+   "unit": "pm/V",
+   "production_source": "results/stage3/SA_NO3/production_ar1083/optic_hse_analysis.json",
+   "delta_O1": -0.07824955053854354,
+   "delta_O2": -0.07474251307725721
+  },
+  {
+   "group": "d_static",
+   "quantity": "Re d35 lowest omega 0.008163 eV",
+   "production": -0.4729715,
+   "O1": -0.44676325,
+   "O2": -0.448608,
+   "unit": "pm/V",
+   "production_source": "results/stage3/SA_NO3/production_ar1083/optic_hse_analysis.json",
+   "delta_O1": -0.05541190113992067,
+   "delta_O2": -0.05151156042171667
+  },
+  {
+   "group": "kleinman",
+   "quantity": "Kleinman spread d15/d31 (lowest omega)",
+   "production": 0.02922736424857663,
+   "O1": 0.025769636600698278,
+   "O2": 0.026676752124131432,
+   "unit": "fraction",
+   "production_source": "results/stage3/SA_NO3/production_ar1083/optic_hse_analysis.json",
+   "delta_O1": -0.11830446353186785,
+   "delta_O2": -0.08726794871930377
+  },
+  {
+   "group": "kleinman",
+   "quantity": "Kleinman spread d12/d26 (lowest omega)",
+   "production": 0.17566244391564706,
+   "O1": 0.17679379000348722,
+   "O2": 0.17641165331949557,
+   "unit": "fraction",
+   "production_source": "results/stage3/SA_NO3/production_ar1083/optic_hse_analysis.json",
+   "delta_O1": 0.006440455128720712,
+   "delta_O2": 0.004265051693168376
+  },
+  {
+   "group": "kleinman",
+   "quantity": "Kleinman spread d24/d32 (lowest omega)",
+   "production": 0.06274982031427016,
+   "O1": 0.039815550489711936,
+   "O2": 0.03949484610323296,
+   "unit": "fraction",
+   "production_source": "results/stage3/SA_NO3/production_ar1083/optic_hse_analysis.json",
+   "delta_O1": -0.3654874182857646,
+   "delta_O2": -0.3705982597969083
+  },
+  {
+   "group": "kleinman",
+   "quantity": "Kleinman spread d13/d35 (lowest omega)",
+   "production": 0.29635348007226653,
+   "O1": 0.33270026126813257,
+   "O2": 0.3320175966545402,
+   "unit": "fraction",
+   "production_source": "results/stage3/SA_NO3/production_ar1083/optic_hse_analysis.json",
+   "delta_O1": 0.12264671630312152,
+   "delta_O2": 0.12034316780615129
+  },
+  {
+   "group": "n",
+   "quantity": "n1 532 nm",
+   "production": 1.586135427137675,
+   "O1": 1.5859167239981482,
+   "O2": 1.5863359925365899,
+   "unit": "",
+   "production_source": "results/stage3/SA_NO3/production_ar1083/optic_hse_analysis.json",
+   "delta_O1": -0.00013788427884842136,
+   "delta_O2": 0.0001264491010561919
+  },
+  {
+   "group": "n",
+   "quantity": "n2 532 nm",
+   "production": 1.775438795931896,
+   "O1": 1.77911488229503,
+   "O2": 1.779850744356333,
+   "unit": "",
+   "production_source": "results/stage3/SA_NO3/production_ar1083/optic_hse_analysis.json",
+   "delta_O1": 0.0020705227189792286,
+   "delta_O2": 0.002484990434221679
+  },
+  {
+   "group": "n",
+   "quantity": "n3 532 nm",
+   "production": 1.791124855403517,
+   "O1": 1.7946804260681133,
+   "O2": 1.795415606026773,
+   "unit": "",
+   "production_source": "results/stage3/SA_NO3/production_ar1083/optic_hse_analysis.json",
+   "delta_O1": 0.0019851048651744474,
+   "delta_O2": 0.0023955619901714353
+  },
+  {
+   "group": "dn",
+   "quantity": "Delta n 532 nm",
+   "production": 0.204989428265842,
+   "O1": 0.20876370206996508,
+   "O2": 0.2090796134901831,
+   "unit": "",
+   "production_source": "results/stage3/SA_NO3/production_ar1083/optic_hse_analysis.json",
+   "delta_O1": 0.018412041225991382,
+   "delta_O2": 0.019953152018340914
+  },
+  {
+   "group": "n",
+   "quantity": "n1 546 nm",
+   "production": 1.5849979219637302,
+   "O1": 1.5847806602841281,
+   "O2": 1.5851958306588092,
+   "unit": "",
+   "production_source": "results/stage3/SA_NO3/production_ar1083/optic_hse_analysis.json",
+   "delta_O1": -0.00013707379460348168,
+   "delta_O2": 0.00012486369372255446
+  },
+  {
+   "group": "n",
+   "quantity": "n2 546 nm",
+   "production": 1.772994214379516,
+   "O1": 1.7766547580429635,
+   "O2": 1.7773797995373508,
+   "unit": "",
+   "production_source": "results/stage3/SA_NO3/production_ar1083/optic_hse_analysis.json",
+   "delta_O1": 0.00206461117230905,
+   "delta_O2": 0.0024735473597523594
+  },
+  {
+   "group": "n",
+   "quantity": "n3 546 nm",
+   "production": 1.788716776113391,
+   "O1": 1.7922565922911267,
+   "O2": 1.7929812961451377,
+   "unit": "",
+   "production_source": "results/stage3/SA_NO3/production_ar1083/optic_hse_analysis.json",
+   "delta_O1": 0.0019789696306349303,
+   "delta_O2": 0.002384122566912339
+  },
+  {
+   "group": "dn",
+   "quantity": "Delta n 546 nm",
+   "production": 0.20371885414966084,
+   "O1": 0.20747593200699854,
+   "O2": 0.20778546548632848,
+   "unit": "",
+   "production_source": "results/stage3/SA_NO3/production_ar1083/optic_hse_analysis.json",
+   "delta_O1": 0.018442465097401328,
+   "delta_O2": 0.019961880080476613
+  },
+  {
+   "group": "n",
+   "quantity": "n1 1064 nm",
+   "production": 1.5701878778921938,
+   "O1": 1.5699913243250145,
+   "O2": 1.5703578207645994,
+   "unit": "",
+   "production_source": "results/stage3/SA_NO3/production_ar1083/optic_hse_analysis.json",
+   "delta_O1": -0.00012517837511472063,
+   "delta_O2": 0.00010823091605671742
+  },
+  {
+   "group": "n",
+   "quantity": "n2 1064 nm",
+   "production": 1.7419524069890466,
+   "O1": 1.7454108112696798,
+   "O2": 1.7460081285177176,
+   "unit": "",
+   "production_source": "results/stage3/SA_NO3/production_ar1083/optic_hse_analysis.json",
+   "delta_O1": 0.0019853609471518485,
+   "delta_O2": 0.00232826196192204
+  },
+  {
+   "group": "n",
+   "quantity": "n3 1064 nm",
+   "production": 1.7580190624401009,
+   "O1": 1.761359687630184,
+   "O2": 1.7619613403262855,
+   "unit": "",
+   "production_source": "results/stage3/SA_NO3/production_ar1083/optic_hse_analysis.json",
+   "delta_O1": 0.0019002212555343512,
+   "delta_O2": 0.002242454573110786
+  },
+  {
+   "group": "dn",
+   "quantity": "Delta n 1064 nm",
+   "production": 0.18783118454790704,
+   "O1": 0.1913683633051695,
+   "O2": 0.1916035195616861,
+   "unit": "",
+   "production_source": "results/stage3/SA_NO3/production_ar1083/optic_hse_analysis.json",
+   "delta_O1": 0.01883169062568668,
+   "delta_O2": 0.02008364597635226
+  },
+  {
+   "group": "n",
+   "quantity": "n1 1550 nm",
+   "production": 1.5675601937371557,
+   "O1": 1.5673673768111234,
+   "O2": 1.567726160212993,
+   "unit": "",
+   "production_source": "reports/item36_20261129/c/c1_lin/lin1550.json (lin1550.py on the archived production linopt, s1 archive)",
+   "delta_O1": -0.00012300447970203798,
+   "delta_O2": 0.00010587566365893863
+  },
+  {
+   "group": "n",
+   "quantity": "n2 1550 nm",
+   "production": 1.7365924254066072,
+   "O1": 1.7400152857876097,
+   "O2": 1.7405921965740676,
+   "unit": "",
+   "production_source": "reports/item36_20261129/c/c1_lin/lin1550.json (lin1550.py on the archived production linopt, s1 archive)",
+   "delta_O1": 0.0019710211394023958,
+   "delta_O2": 0.002303229651899441
+  },
+  {
+   "group": "n",
+   "quantity": "n3 1550 nm",
+   "production": 1.7526971061197067,
+   "O1": 1.756003302558573,
+   "O2": 1.756585533405198,
+   "unit": "",
+   "production_source": "reports/item36_20261129/c/c1_lin/lin1550.json (lin1550.py on the archived production linopt, s1 archive)",
+   "delta_O1": 0.0018863478620021468,
+   "delta_O2": 0.002218539228435068
+  },
+  {
+   "group": "dn",
+   "quantity": "Delta n 1550 nm",
+   "production": 0.18513691238255103,
+   "O1": 0.1886359257474497,
+   "O2": 0.18885937319220503,
+   "unit": "",
+   "production_source": "reports/item36_20261129/c/c1_lin/lin1550.json (lin1550.py on the archived production linopt, s1 archive)",
+   "delta_O1": 0.018899598788104433,
+   "delta_O2": 0.020106529604221768
+  },
+  {
+   "group": "n",
+   "quantity": "n1 static (lowest omega)",
+   "production": 1.5652602814257917,
+   "O1": 1.5650709466728665,
+   "O2": 1.5654227434138266,
+   "unit": "",
+   "production_source": "results/stage3/SA_NO3/production_ar1083/optic_hse_analysis.json",
+   "delta_O1": -0.00012096055536059414,
+   "delta_O2": 0.00010379231490298402
+  },
+  {
+   "group": "n",
+   "quantity": "n2 static (lowest omega)",
+   "production": 1.731936488442922,
+   "O1": 1.7353282110309853,
+   "O2": 1.735887957213829,
+   "unit": "",
+   "production_source": "results/stage3/SA_NO3/production_ar1083/optic_hse_analysis.json",
+   "delta_O1": 0.001958341204019831,
+   "delta_O2": 0.00228153214466853
+  },
+  {
+   "group": "n",
+   "quantity": "n3 static (lowest omega)",
+   "production": 1.7480692925026888,
+   "O1": 1.7513457488116095,
+   "O2": 1.751911137701547,
+   "unit": "",
+   "production_source": "results/stage3/SA_NO3/production_ar1083/optic_hse_analysis.json",
+   "delta_O1": 0.0018743286224254252,
+   "delta_O2": 0.0021977648227879953
+  },
+  {
+   "group": "dn",
+   "quantity": "Delta n static (lowest omega)",
+   "production": 0.18280901107689718,
+   "O1": 0.18627480213874303,
+   "O2": 0.18648839428772046,
+   "unit": "",
+   "production_source": "results/stage3/SA_NO3/production_ar1083/optic_hse_analysis.json",
+   "delta_O1": 0.018958535147854283,
+   "delta_O2": 0.020126924756874054
+  },
+  {
+   "group": "powder",
+   "quantity": "<d_par^2> SA_NO3 1064 nm",
+   "production": 0.3732460860785671,
+   "O1": 0.4005552111750382,
+   "O2": 0.4044844546281132,
+   "unit": "(pm/V)^2",
+   "production_source": "validation/optic1083/s18/san_powder_benchmark.json",
+   "delta_O1": 0.07316654109729259,
+   "delta_O2": 0.0836937605367698
+  },
+  {
+   "group": "powder",
+   "quantity": "powder ratio x KDP_a 1064 nm",
+   "production": 5.999489885942104,
+   "O1": 6.438451809244679,
+   "O2": 6.501609755798915,
+   "unit": "x KDP_a",
+   "production_source": "validation/optic1083/s18/san_powder_benchmark.json",
+   "delta_O1": 0.07316654109729259,
+   "delta_O2": 0.0836937605367698
+  },
+  {
+   "group": "powder",
+   "quantity": "powder ratio x KDP_b 1064 nm",
+   "production": 6.380749005144776,
+   "O1": 6.847606339461211,
+   "O2": 6.914777884426595,
+   "unit": "x KDP_b",
+   "production_source": "validation/optic1083/p6/kdpb_benchmarks.json",
+   "delta_O1": 0.07316654109729281,
+   "delta_O2": 0.0836937605367698
+  },
+  {
+   "group": "powder",
+   "quantity": "max|d| / d36(KDP_a) 1064 nm",
+   "production": 2.3899677001924995,
+   "O1": 2.574290855339629,
+   "O2": 2.586109743155398,
+   "unit": "",
+   "production_source": "validation/optic1083/s18/san_powder_benchmark.json",
+   "delta_O1": 0.07712370135055924,
+   "delta_O2": 0.08206890952840085
+  },
+  {
+   "group": "powder",
+   "quantity": "max|d| / d36(KDP_b) 1064 nm",
+   "production": 2.2879395701355416,
+   "O1": 2.464393938250802,
+   "O2": 2.4757082757234437,
+   "unit": "",
+   "production_source": "validation/optic1083/p6/kdpb_benchmarks.json",
+   "delta_O1": 0.07712370135055924,
+   "delta_O2": 0.08206890952840085
+  },
+  {
+   "group": "powder",
+   "quantity": "<d_par^2> SA_NO3 1550 nm",
+   "production": 0.3130623523710111,
+   "O1": 0.33315521771815765,
+   "O2": 0.33620534618126247,
+   "unit": "(pm/V)^2",
+   "production_source": "validation/optic1083/s18/san_powder_benchmark.json",
+   "delta_O1": 0.0641816724207529,
+   "delta_O2": 0.07392455092404249
+  },
+  {
+   "group": "powder",
+   "quantity": "powder ratio x KDP_a 1550 nm",
+   "production": 5.435772825582357,
+   "O1": 5.784649816427515,
+   "O2": 5.837609890638647,
+   "unit": "x KDP_a",
+   "production_source": "validation/optic1083/s18/san_powder_benchmark.json",
+   "delta_O1": 0.0641816724207529,
+   "delta_O2": 0.07392455092404249
+  },
+  {
+   "group": "powder",
+   "quantity": "powder ratio x KDP_b 1550 nm",
+   "production": 5.771844143153707,
+   "O1": 6.142290753213239,
+   "O2": 6.19852512943991,
+   "unit": "x KDP_b",
+   "production_source": "validation/optic1083/p6/kdpb_benchmarks.json",
+   "delta_O1": 0.0641816724207529,
+   "delta_O2": 0.07392455092404249
+  },
+  {
+   "group": "powder",
+   "quantity": "max|d| / d36(KDP_a) 1550 nm",
+   "production": 2.310050307978922,
+   "O1": 2.4844661939673554,
+   "O2": 2.495315584448794,
+   "unit": "",
+   "production_source": "validation/optic1083/s18/san_powder_benchmark.json",
+   "delta_O1": 0.07550306821717268,
+   "delta_O2": 0.08019967176903697
+  },
+  {
+   "group": "powder",
+   "quantity": "max|d| / d36(KDP_b) 1550 nm",
+   "production": 2.2138052639078727,
+   "O1": 2.380954353768245,
+   "O2": 2.39135171943385,
+   "unit": "",
+   "production_source": "validation/optic1083/p6/kdpb_benchmarks.json",
+   "delta_O1": 0.07550306821717268,
+   "delta_O2": 0.08019967176903675
+  },
+  {
+   "group": "powder",
+   "quantity": "<d_par^2> SA_NO3 lowest omega 0.008163 eV",
+   "production": 0.27040808870452293,
+   "O1": 0.28588967417478034,
+   "O2": 0.28836147748257757,
+   "unit": "(pm/V)^2",
+   "production_source": "validation/optic1083/s18/san_powder_benchmark.json",
+   "delta_O1": 0.05725267148784985,
+   "delta_O2": 0.06639368246736299
+  },
+  {
+   "group": "powder",
+   "quantity": "powder ratio x KDP_a lowest omega 0.008163 eV",
+   "production": 5.022435270100664,
+   "O1": 5.309983106688728,
+   "O2": 5.355893242636613,
+   "unit": "x KDP_a",
+   "production_source": "validation/optic1083/s18/san_powder_benchmark.json",
+   "delta_O1": 0.05725267148784985,
+   "delta_O2": 0.06639368246736321
+  },
+  {
+   "group": "powder",
+   "quantity": "powder ratio x KDP_b lowest omega 0.008163 eV",
+   "production": 5.3256080393335985,
+   "O1": 5.6305133268826175,
+   "O2": 5.679194768442749,
+   "unit": "x KDP_b",
+   "production_source": "validation/optic1083/p6/kdpb_benchmarks.json",
+   "delta_O1": 0.05725267148784985,
+   "delta_O2": 0.06639368246736299
+  },
+  {
+   "group": "powder",
+   "quantity": "max|d| / d36(KDP_a) lowest omega 0.008163 eV",
+   "production": 2.247748037072102,
+   "O1": 2.4147033365127655,
+   "O2": 2.4248229814574898,
+   "unit": "",
+   "production_source": "validation/optic1083/s18/san_powder_benchmark.json",
+   "delta_O1": 0.07427669680367655,
+   "delta_O2": 0.0787788228328492
+  },
+  {
+   "group": "powder",
+   "quantity": "max|d| / d36(KDP_b) lowest omega 0.008163 eV",
+   "production": 2.1560449941685684,
+   "O1": 2.316188894495512,
+   "O2": 2.325895680783826,
+   "unit": "",
+   "production_source": "validation/optic1083/p6/kdpb_benchmarks.json",
+   "delta_O1": 0.07427669680367655,
+   "delta_O2": 0.07877882283284943
+  },
+  {
+   "group": "pm",
+   "quantity": "PM ratio IPA SA_NO3/KDP_a_Fdd2",
+   "production": 0.6999663617937479,
+   "O1": 0.7339863636947505,
+   "O2": 0.7392446913784818,
+   "unit": "x KDP",
+   "production_source": "validation/optic1083/s18/san_phase_matched.json",
+   "delta_O1": 0.048602338280688384,
+   "delta_O2": 0.05611459597012414
+  },
+  {
+   "group": "pm",
+   "quantity": "PM ratio IPA SA_NO3/KDP_a_42m",
+   "production": 0.5230398198555491,
+   "O1": 0.5484607665473237,
+   "O2": 0.5523899763730469,
+   "unit": "x KDP",
+   "production_source": "validation/optic1083/s18/san_phase_matched.json",
+   "delta_O1": 0.048602316165517134,
+   "delta_O2": 0.056114573696518066
+  },
+  {
+   "group": "pm",
+   "quantity": "PM ratio IPA SA_NO3/KDP_a_42m_nexp",
+   "production": 0.4032027112258998,
+   "O1": 0.4227993114886712,
+   "O2": 0.42582827419728636,
+   "unit": "x KDP",
+   "production_source": "validation/optic1083/s18/san_phase_matched.json",
+   "delta_O1": 0.048602352407774774,
+   "delta_O2": 0.05611461019841779
+  },
+  {
+   "group": "pm",
+   "quantity": "PM ratio IPA SA_NO3/KDP_exp",
+   "production": 0.41657746065571843,
+   "O1": 0.43682410523814896,
+   "O2": 0.4399535425126133,
+   "unit": "x KDP",
+   "production_source": "validation/optic1083/s18/san_phase_matched.json",
+   "delta_O1": 0.048602352490605405,
+   "delta_O2": 0.056114610281841726
+  },
+  {
+   "group": "pm",
+   "quantity": "PM ratio LFmul SA_NO3/KDP_a_Fdd2 (DFPT axes, main; production LF factors reused)",
+   "production": 0.8052656375561983,
+   "O1": 0.8601594358419961,
+   "O2": 0.8660402274008905,
+   "unit": "x KDP_a",
+   "production_source": "validation/optic1083/s18/san_pm_lf.json",
+   "delta_O1": 0.06816855920040021,
+   "delta_O2": 0.07547148047832941
+  },
+  {
+   "group": "pm",
+   "quantity": "PM ratio LFmul SA_NO3/KDP_a_Fdd2 (own IPA axes; production LF factors reused)",
+   "production": 0.7952097296351329,
+   "O1": 0.8354349780371827,
+   "O2": 0.8410951755669892,
+   "unit": "x KDP_a",
+   "production_source": "validation/optic1083/s18/san_pm_lf.json",
+   "delta_O1": 0.05058445200426109,
+   "delta_O2": 0.05770231955399985
+  },
+  {
+   "group": "pm",
+   "quantity": "PM ratio LFadd SA_NO3/KDP_a_Fdd2 (DFPT axes, main; production LF factors reused)",
+   "production": 0.7781275824999467,
+   "O1": 0.8255047954039013,
+   "O2": 0.830609647961502,
+   "unit": "x KDP_a",
+   "production_source": "validation/optic1083/s18/san_pm_lf.json",
+   "delta_O1": 0.06088617595554502,
+   "delta_O2": 0.06744660726836393
+  },
+  {
+   "group": "pm",
+   "quantity": "PM ratio LFadd SA_NO3/KDP_a_Fdd2 (own IPA axes; production LF factors reused)",
+   "production": 0.7677478818055533,
+   "O1": 0.8000136735277389,
+   "O2": 0.8049098944067128,
+   "unit": "x KDP_a",
+   "production_source": "validation/optic1083/s18/san_pm_lf.json",
+   "delta_O1": 0.042026546066534776,
+   "delta_O2": 0.04840392722903197
+  },
+  {
+   "group": "q2",
+   "quantity": "Q2 apparent Delta n span at 546 nm, lower end (smallest principal cut)",
+   "production": 0.015722561733874985,
+   "O1": 0.015601834248163193,
+   "O2": 0.015601496607786647,
+   "unit": "",
+   "production_source": "reports/item36_20261129/c/c1_q2/q2_range.json (production row recomputed = GONOGO_TABLE span)",
+   "delta_O1": -0.007678614195018807,
+   "delta_O2": -0.007700089090920681
+  },
+  {
+   "group": "q2",
+   "quantity": "Q2 apparent Delta n span at 546 nm, upper end (n_max - n_min)",
+   "production": 0.2037188541496604,
+   "O1": 0.20747593200699854,
+   "O2": 0.20778546548632826,
+   "unit": "",
+   "production_source": "reports/item36_20261129/c/c1_q2/q2_range.json (production row recomputed = GONOGO_TABLE span)",
+   "delta_O1": 0.01844246509740355,
+   "delta_O2": 0.019961880080477723
+  }
+ ],
+ "G8": {
+  "files": {
+   "462": "optic_hse_nbs462_analysis.json",
+   "924": "optic_hse_analysis.json"
+  },
+  "scissor_note": "O3 and O1 share the optB88 NC scissor 0.0600998 Ha",
+  "points": {
+   "1064": {
+    "max_abs_d_462": 0.9781194240563459,
+    "comp_462": "d12",
+    "max_abs_d_924": 1.0316914573041454,
+    "comp_924": "d11",
+    "rel_change": 0.05192640965331391,
+    "meets_5pct": false,
+    "worst_component": "d12",
+    "worst_component_change_of_max": 0.16367814566668526,
+    "re_sign_changes": [],
+    "production_rel_change": 0.02409722756474243
+   },
+   "1550": {
+    "max_abs_d_462": 0.9233636231634892,
+    "comp_462": "d12",
+    "max_abs_d_924": 0.959698618342085,
+    "comp_924": "d11",
+    "rel_change": 0.03786083931366484,
+    "meets_5pct": true,
+    "worst_component": "d12",
+    "worst_component_change_of_max": 0.16537928632851476,
+    "re_sign_changes": [],
+    "production_rel_change": 0.010790291388346019
+   },
+   "static": {
+    "max_abs_d_462": 0.8791865607144721,
+    "comp_462": "d12",
+    "max_abs_d_924": 0.9032146517780099,
+    "comp_924": "d11",
+    "rel_change": 0.0266028579322065,
+    "meets_5pct": true,
+    "worst_component": "d12",
+    "worst_component_change_of_max": 0.16694829654656979,
+    "re_sign_changes": [],
+    "production_rel_change": 3.650462543490403e-05
+   }
+  },
+  "verdict": "FAIL"
+ },
+ "reading": {
+  "powder_1064_KDP_a": {
+   "production": 5.999489885942104,
+   "O1": 6.438451809244679,
+   "O2": 6.501609755798915,
+   "above_5_O1": true,
+   "above_5_O2": true
+  },
+  "powder_1064_KDP_b": {
+   "production": 6.380749005144776,
+   "O1": 6.847606339461211,
+   "O2": 6.914777884426595,
+   "above_5_O1": true,
+   "above_5_O2": true
+  },
+  "branch": "SAN powder ratio stays above 5.0 x KDP_a (and x KDP_b): geometry is not the reason SAN lies outside x2; the Q1 caveats stand as written",
+  "error_budget_geometry_entry": {
+   "max|d| 1064 nm": {
+    "abs_delta_O1": 0.07712370135055924,
+    "delta_O1": 0.07712370135055924,
+    "delta_O2": 0.08206890952840085
+   },
+   "max|d| 1550 nm": {
+    "abs_delta_O1": 0.0755030682171729,
+    "delta_O1": 0.0755030682171729,
+    "delta_O2": 0.08019967176903697
+   },
+   "max|d| lowest omega 0.008163 eV": {
+    "abs_delta_O1": 0.07427669680367655,
+    "delta_O1": 0.07427669680367655,
+    "delta_O2": 0.07877882283284943
+   },
+   "Delta n 1064 nm": {
+    "abs_delta_O1": 0.01883169062568668,
+    "delta_O1": 0.01883169062568668,
+    "delta_O2": 0.02008364597635226
+   },
+   "Delta n 532 nm": {
+    "abs_delta_O1": 0.018412041225991382,
+    "delta_O1": 0.018412041225991382,
+    "delta_O2": 0.019953152018340914
+   },
+   "Delta n 546 nm": {
+    "abs_delta_O1": 0.018442465097401328,
+    "delta_O1": 0.018442465097401328,
+    "delta_O2": 0.019961880080476613
+   },
+   "Delta n 1550 nm": {
+    "abs_delta_O1": 0.018899598788104433,
+    "delta_O1": 0.018899598788104433,
+    "delta_O2": 0.020106529604221768
+   },
+   "Delta n static (lowest omega)": {
+    "abs_delta_O1": 0.018958535147854283,
+    "delta_O1": 0.018958535147854283,
+    "delta_O2": 0.020126924756874054
+   },
+   "powder ratio x KDP_a 1064 nm": {
+    "abs_delta_O1": 0.07316654109729259,
+    "delta_O1": 0.07316654109729259,
+    "delta_O2": 0.0836937605367698
+   },
+   "powder ratio x KDP_b 1064 nm": {
+    "abs_delta_O1": 0.07316654109729281,
+    "delta_O1": 0.07316654109729281,
+    "delta_O2": 0.0836937605367698
+   },
+   "<d_par^2> SA_NO3 1064 nm": {
+    "abs_delta_O1": 0.07316654109729259,
+    "delta_O1": 0.07316654109729259,
+    "delta_O2": 0.0836937605367698
+   }
+  },
+  "scissor_pm_0p3eV_production": {
+   "max|d| 1064 nm": {
+    "plus300": -0.11815524793249566,
+    "minus300": 0.13816473839757903
+   },
+   "max|d| 1550 nm": {
+    "plus300": -0.1124054017692997,
+    "minus300": 0.12939199309572502
+   },
+   "max|d| lowest omega 0.008163 eV": {
+    "plus300": -0.10783383759423848,
+    "minus300": 0.12260186872639478
+   },
+   "Delta n 1064": {
+    "plus300": -0.037180095694249515,
+    "minus300": 0.0407388158602191
+   },
+   "Delta n 532": {
+    "plus300": -0.04516458471709772,
+    "minus300": 0.050975752244006856
+   },
+   "Delta n 546": {
+    "plus300": -0.044570985848557454,
+    "minus300": 0.05019939115999317
+   },
+   "Delta n lowest_omega": {
+    "plus300": -0.03485743658410001,
+    "minus300": 0.03784127481049704
+   }
+  }
+ }
+}

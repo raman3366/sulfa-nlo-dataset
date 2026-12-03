@@ -1,0 +1,21 @@
+{
+ "system": "SA_NO3",
+ "nocc": 84,
+ "gap_pbe_eV": 3.7209,
+ "gap_hse_eV": 5.3612,
+ "delta_hse_eV": 1.6403,
+ "gap_qe_kopt_eV": 3.6682,
+ "gap_abinit_kopt_eV": 3.6624,
+ "abinit_kpoints": 33,
+ "qe_minus_abinit_eV": 0.0058,
+ "plan_6_3_check": "pass (<= 0.05 eV)",
+ "scissor_eV": 1.6461,
+ "scissor_Ha": 0.0604938,
+ "sources": {
+  "qe_scf": "results/stage2/SA_NO3/hse_gap.out",
+  "qe_hse": "results/stage2/SA_NO3/hse_gap.out",
+  "pbe_from_hse": true,
+  "qe_kopt": "results/stage2/SA_NO3/nscf_kopt.out",
+  "abinit_eig": "results/stage2/SA_NO3/nscf_ibzo_EIG"
+ }
+}

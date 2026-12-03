@@ -1,0 +1,1448 @@
+  ABINIT 10.0.3
+  
+-instrng: 51 lines of input have been read from file ipa_a1.abi
+
+
+.Version 10.0.3 of ABINIT, released Apr 2024.
+.(MPI version, prepared for a aarch64_linux_gnu14.3 computer) 
+
+.Copyright (C) 1998-2024 ABINIT group . 
+ ABINIT comes with ABSOLUTELY NO WARRANTY.
+ It is free software, and you are welcome to redistribute it
+ under certain conditions (GNU General Public License,
+ see ~abinit/COPYING or http://www.gnu.org/copyleft/gpl.txt).
+
+ ABINIT is a project of the Universite Catholique de Louvain,
+ Corning Inc. and other collaborators, see ~abinit/doc/developers/contributors.txt .
+ Please read https://docs.abinit.org/theory/acknowledgments for suggested
+ acknowledgments of the ABINIT effort.
+ For more information, see https://www.abinit.org .
+
+.Starting date : Fri 27 Nov 2026.
+- ( at 15h23 )
+  
+- The starting date is more than 2 years after the initial release
+- of this version of ABINIT, namely Apr 2024.
+- Note that the use beyond 3 years after the release will not be supported.
+- Action: please, switch to a more recent version of ABINIT.
+
+
+ ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+ === Build Information === 
+  Version       : 10.0.3
+  Build target  : aarch64_linux_gnu14.3
+  Build date    : 20260406
+
+ === Compiler Suite === 
+  C compiler       : gnu
+  C++ compiler     : gnu14.3
+  Fortran compiler : gnu14.3
+  CFLAGS           : -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O3 -pipe  ...
+  CXXFLAGS         : -fvisibility-inlines-hidden -fmessage-length=0 -ftree-vectorize -fP ...
+  FCFLAGS          : -g -ffree-line-length-none -fallow-argument-mismatch   -fallow-argument-mismatch
+  FC_LDFLAGS       : 
+
+ === Optimizations === 
+  Debug level        : basic
+  Optimization level : standard
+  Architecture       : _
+
+ === Multicore === 
+  Parallel build : yes
+  Parallel I/O   : yes
+  openMP support : 
+  GPU support    : 
+
+ === Connectors / Fallbacks === 
+  LINALG flavor  : netlib
+  FFT flavor     : fftw3
+  HDF5           : yes
+  NetCDF         : yes
+  NetCDF Fortran : yes
+  LibXC          : yes
+  Wannier90      : no
+
+ === Experimental features === 
+  Exports             : 
+  GW double-precision : 
+
+ ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+
+ ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ Default optimizations:
+   -O2
+
+
+ Optimizations for 43_ptgroups:
+   -O0
+
+
+ ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+
+ ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ CPP options activated during the build:
+
+                    CC_GNU                   CXX_GNU                    FC_GNU
+ 
+ HAVE_FC_ALLOCATABLE_DT...             HAVE_FC_ASYNC         HAVE_FC_BACKTRACE
+ 
+  HAVE_FC_COMMAND_ARGUMENT      HAVE_FC_COMMAND_LINE        HAVE_FC_CONTIGUOUS
+ 
+           HAVE_FC_CPUTIME              HAVE_FC_EXIT             HAVE_FC_FLUSH
+ 
+             HAVE_FC_GAMMA            HAVE_FC_GETENV   HAVE_FC_IEEE_ARITHMETIC
+ 
+   HAVE_FC_IEEE_EXCEPTIONS          HAVE_FC_INT_QUAD             HAVE_FC_IOMSG
+ 
+     HAVE_FC_ISO_C_BINDING  HAVE_FC_ISO_FORTRAN_2008        HAVE_FC_LONG_LINES
+ 
+        HAVE_FC_MOVE_ALLOC  HAVE_FC_ON_THE_FLY_SHAPE           HAVE_FC_PRIVATE
+ 
+         HAVE_FC_PROTECTED           HAVE_FC_SHIFTLR         HAVE_FC_STREAM_IO
+ 
+            HAVE_FC_SYSTEM                HAVE_FFTW3          HAVE_FORTRAN2003
+ 
+                 HAVE_HDF5             HAVE_HDF5_MPI        HAVE_LIBPAW_ABINIT
+ 
+      HAVE_LIBTETRA_ABINIT                HAVE_LIBXC                  HAVE_MPI
+ 
+                 HAVE_MPI2         HAVE_MPI2_INPLACE       HAVE_MPI_IALLGATHER
+ 
+       HAVE_MPI_IALLREDUCE        HAVE_MPI_IALLTOALL       HAVE_MPI_IALLTOALLV
+ 
+           HAVE_MPI_IBCAST         HAVE_MPI_IGATHERV        HAVE_MPI_INTEGER16
+ 
+               HAVE_MPI_IO HAVE_MPI_TYPE_CREATE_S...               HAVE_NETCDF
+ 
+       HAVE_NETCDF_FORTRAN   HAVE_NETCDF_FORTRAN_MPI           HAVE_NETCDF_MPI
+ 
+             HAVE_OS_LINUX         HAVE_TIMER_ABINIT                            
+ ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+- input  file    -> ipa_a1.abi
+- output file    -> ipa_a1.abo
+- root for input  files -> ipa_a1i
+- root for output files -> a1o
+
+ Netcdf library supports MPI-IO
+-instrng: 51 lines of input have been read from file ipa_a1.abi
+
+ For atom type 1, psp file is /data/runs/validation/lf_chi2_pilot/psp/ONCVPSP-LDA-PDv0.4_ed48f67/H.psp8
+ For atom type 2, psp file is /data/runs/validation/lf_chi2_pilot/psp/ONCVPSP-LDA-PDv0.4_ed48f67/O.psp8
+ For atom type 3, psp file is /data/runs/validation/lf_chi2_pilot/psp/ONCVPSP-LDA-PDv0.4_ed48f67/P.psp8
+ For atom type 4, psp file is /data/runs/validation/lf_chi2_pilot/psp/ONCVPSP-LDA-PDv0.4_ed48f67/K-sp.psp8
+  read the values zionpsp=  1.0 , pspcod=   8 , lmax=   1
+  read the values zionpsp=  6.0 , pspcod=   8 , lmax=   2
+  read the values zionpsp=  5.0 , pspcod=   8 , lmax=   2
+  read the values zionpsp=  9.0 , pspcod=   8 , lmax=   2
+
+ inpspheads: deduce mpsang = 3, n1xccc = 2501.
+
+======================================================= 
+ invars1m : enter jdtset= 0
+  xred   is defined in input file
+ ingeo: takes atomic coordinates from input array xred
+
+--- !COMMENT
+src_file: m_symfind.F90
+src_line: 823
+message: |
+    The tolerance on symmetries =   1.000E-05 is bigger than 1.0e-8.
+    In order to avoid spurious effects, the atomic coordinates have been
+    symmetrized before storing them in the dataset internal variable.
+    So, do not be surprised by the fact that your input variables (xcart, xred, ...)
+    do not correspond exactly to the ones echoed by ABINIT, the latter being used to do the calculations.
+    This is not a problem per se.
+    Still, in order to avoid this symmetrization (e.g. for specific debugging/development), decrease tolsym to 1.0e-8 or lower,
+    or (much preferred) use input primitive vectors that are accurate to better than 1.0e-8.
+    This message will only be printed once, even if there are other datasets where tolsym is bigger than 1.0e-8.
+...
+
+
+ symlatt: the Bravais lattice is oF (face-centered orthorhombic)
+ symspgr: spgroup=  43  Fd d 2   (=C2v^19)
+ Slater exchange
+ P. A. M. Dirac.,  Math. Proc. Cambridge Philos. Soc. 26, 376 (1930)
+ F. Bloch.,  Z. Phys. 57, 545 (1929)
+ Perdew & Wang
+ J. P. Perdew and Y. Wang.,  Phys. Rev. B 45, 13244 (1992)
+
+ LMac pawujat is:            0
+ For input ecut=  4.200000E+01 best grid ngfft=      72      72      90
+       max ecut=  4.520518E+01
+ However, must be changed due to symmetry =>      90      90      90
+       with max ecut=  0.509170E+02
+ input values of ngfft(1) = 96 ngfft(2) = 96 ngfft(3) = 96 are alright and will be used
+
+ ==== FFT mesh ====
+  FFT mesh divisions ........................    96   96   96
+  Augmented FFT divisions ...................    97   97   96
+  FFT algorithm .............................   312
+  FFT cache size ............................    16
+ getmpw: optimal value of mpw= 16675
+ Symmetries : space group Fd d 2 (# 43); Bravais oF (face-center ortho.)
+
+ getdim_nloc: deduce lmnmax  =  18, lnmax  =   6,
+                      lmnmaxso=  18, lnmaxso=   6.
+memory: analysis of memory needs
+================================================================================
+ Values of the parameters that define the memory need of the present run
+     intxc =       0    ionmov =       0      iscf =       7    lmnmax =       6
+     lnmax =       6     mgfft =      96  mpssoang =       3    mqgrid =    3001
+     natom =      16  nloc_mem =       1    nspden =       1   nspinor =       1
+    nsppol =       1      nsym =       4    n1xccc =    2501    ntypat =       4
+    occopt =       1   xclevel =       1
+-    mband =         484        mffmem =           1         mkmem =          46
+       mpw =       16675          nfft =      884736          nkpt =          46
+================================================================================
+P This job should need less than                    5972.054 Mbytes of memory.
+  Rough estimation (10% accuracy) of disk space for files :
+_ WF disk file :   5664.861 Mbytes ; DEN or POT disk file :      6.752 Mbytes.
+================================================================================
+
+ Biggest array : cg(disk), with   1568.8610 MBytes.
+ memana : allocated an array of   1568.861 Mbytes, for testing purposes.
+ memana: allocated    5972.054Mbytes, for testing purposes. 
+ The job will continue.
+--------------------------------------------------------------------------------
+------------- Echo of variables that govern the present computation ------------
+--------------------------------------------------------------------------------
+-
+- outvars: echo of selected default values                                      
+-   iomode0 =  0 , fftalg0 =312 , wfoptalg0 =  0
+-
+- outvars: echo of global parameters not present in the input file              
+-  max_nthreads =    0
+-
+ -outvars: echo values of preprocessed input variables --------
+ 
+ These variables are accessible in NetCDF format (a1o_OUT.nc)
+
+            acell      1.8897261329E+00  1.8897261329E+00  1.8897261329E+00 Bohr
+              amu      1.00794000E+00  1.59994000E+01  3.09737620E+01
+                       3.90983000E+01
+             ecut      4.20000000E+01 Hartree
+-          fftalg         312
+           istwfk        2    0    0    3    0    0    0    0    0    0
+                         0    0    7    0    0    0    0    0    0    0
+                         0    0    0    0    0    0    0    0    0    0
+                         0    0    0    0    0    0    0    0    0    0
+                         0    0    5    0    0    8
+              ixc       -1012
+              kpt      0.00000000E+00  0.00000000E+00  0.00000000E+00
+                       1.66666667E-01  0.00000000E+00  0.00000000E+00
+                       3.33333333E-01  0.00000000E+00  0.00000000E+00
+                       5.00000000E-01  0.00000000E+00  0.00000000E+00
+                       1.66666667E-01  1.66666667E-01  0.00000000E+00
+                       3.33333333E-01  1.66666667E-01  0.00000000E+00
+                       5.00000000E-01  1.66666667E-01  0.00000000E+00
+                      -3.33333333E-01  1.66666667E-01  0.00000000E+00
+                      -1.66666667E-01  1.66666667E-01  0.00000000E+00
+                       3.33333333E-01  3.33333333E-01  0.00000000E+00
+                       5.00000000E-01  3.33333333E-01  0.00000000E+00
+                      -3.33333333E-01  3.33333333E-01  0.00000000E+00
+                       5.00000000E-01  5.00000000E-01  0.00000000E+00
+                       1.66666667E-01  0.00000000E+00  1.66666667E-01
+                       3.33333333E-01  0.00000000E+00  1.66666667E-01
+                       5.00000000E-01  0.00000000E+00  1.66666667E-01
+                      -3.33333333E-01  0.00000000E+00  1.66666667E-01
+                      -1.66666667E-01  0.00000000E+00  1.66666667E-01
+                       0.00000000E+00  1.66666667E-01  1.66666667E-01
+                       3.33333333E-01  1.66666667E-01  1.66666667E-01
+                       5.00000000E-01  1.66666667E-01  1.66666667E-01
+                      -3.33333333E-01  1.66666667E-01  1.66666667E-01
+                      -1.66666667E-01  1.66666667E-01  1.66666667E-01
+                       5.00000000E-01  3.33333333E-01  1.66666667E-01
+                      -3.33333333E-01  3.33333333E-01  1.66666667E-01
+                      -1.66666667E-01  3.33333333E-01  1.66666667E-01
+                       3.33333333E-01  5.00000000E-01  1.66666667E-01
+                      -3.33333333E-01  5.00000000E-01  1.66666667E-01
+                       3.33333333E-01 -3.33333333E-01  1.66666667E-01
+                       5.00000000E-01 -3.33333333E-01  1.66666667E-01
+                       3.33333333E-01 -1.66666667E-01  1.66666667E-01
+                       3.33333333E-01  0.00000000E+00  3.33333333E-01
+                       5.00000000E-01  0.00000000E+00  3.33333333E-01
+                      -3.33333333E-01  0.00000000E+00  3.33333333E-01
+                       5.00000000E-01  1.66666667E-01  3.33333333E-01
+                      -3.33333333E-01  1.66666667E-01  3.33333333E-01
+                      -1.66666667E-01  1.66666667E-01  3.33333333E-01
+                       0.00000000E+00  3.33333333E-01  3.33333333E-01
+                      -3.33333333E-01  3.33333333E-01  3.33333333E-01
+                      -1.66666667E-01  3.33333333E-01  3.33333333E-01
+                      -1.66666667E-01  5.00000000E-01  3.33333333E-01
+                       5.00000000E-01 -1.66666667E-01  3.33333333E-01
+                       5.00000000E-01  0.00000000E+00  5.00000000E-01
+                      -3.33333333E-01  1.66666667E-01  5.00000000E-01
+                      -1.66666667E-01  3.33333333E-01  5.00000000E-01
+                       0.00000000E+00  5.00000000E-01  5.00000000E-01
+         kptrlatt        6    0    0      0    6    0      0    0    6
+          kptrlen      7.09448783E+01
+P           mkmem          46
+            natom          16
+            nband         484
+           nbdbuf          44
+            ngfft          96      96      96
+             nkpt          46
+             nsym           4
+           ntypat           4
+              occ      2.000000  2.000000  2.000000  2.000000  2.000000  2.000000
+                       2.000000  2.000000  2.000000  2.000000  2.000000  2.000000
+                       2.000000  2.000000  2.000000  2.000000  2.000000  2.000000
+                       2.000000  2.000000  2.000000  2.000000  2.000000  2.000000
+                       2.000000  2.000000  2.000000  2.000000  2.000000  2.000000
+                       2.000000  2.000000  2.000000  2.000000  2.000000  2.000000
+                       2.000000  2.000000  2.000000  2.000000  0.000000  0.000000
+                       0.000000  0.000000  0.000000  0.000000  0.000000  0.000000
+                       0.000000  0.000000  0.000000  0.000000  0.000000  0.000000
+                       0.000000  0.000000  0.000000  0.000000  0.000000  0.000000
+                       0.000000  0.000000  0.000000  0.000000  0.000000  0.000000
+                       0.000000  0.000000  0.000000  0.000000  0.000000  0.000000
+                       0.000000  0.000000  0.000000  0.000000  0.000000  0.000000
+                       0.000000  0.000000  0.000000  0.000000  0.000000  0.000000
+                       0.000000  0.000000  0.000000  0.000000  0.000000  0.000000
+                       0.000000  0.000000  0.000000  0.000000  0.000000  0.000000
+                       0.000000  0.000000  0.000000  0.000000  0.000000  0.000000
+                       0.000000  0.000000  0.000000  0.000000  0.000000  0.000000
+                       0.000000  0.000000  0.000000  0.000000  0.000000  0.000000
+                       0.000000  0.000000  0.000000  0.000000  0.000000  0.000000
+                       0.000000  0.000000  0.000000  0.000000  0.000000  0.000000
+                       0.000000  0.000000  0.000000  0.000000  0.000000  0.000000
+                       0.000000  0.000000  0.000000  0.000000  0.000000  0.000000
+                       0.000000  0.000000  0.000000  0.000000  0.000000  0.000000
+                       0.000000  0.000000  0.000000  0.000000  0.000000  0.000000
+                       0.000000  0.000000  0.000000  0.000000  0.000000  0.000000
+                       0.000000  0.000000  0.000000  0.000000  0.000000  0.000000
+                       0.000000  0.000000  0.000000  0.000000  0.000000  0.000000
+                       0.000000  0.000000  0.000000  0.000000  0.000000  0.000000
+                       0.000000  0.000000  0.000000  0.000000  0.000000  0.000000
+                       0.000000  0.000000  0.000000  0.000000  0.000000  0.000000
+                       0.000000  0.000000  0.000000  0.000000  0.000000  0.000000
+                       0.000000  0.000000  0.000000  0.000000  0.000000  0.000000
+                       0.000000  0.000000  0.000000  0.000000  0.000000  0.000000
+                       0.000000  0.000000  0.000000  0.000000  0.000000  0.000000
+                       0.000000  0.000000  0.000000  0.000000  0.000000  0.000000
+                       0.000000  0.000000  0.000000  0.000000  0.000000  0.000000
+                       0.000000  0.000000  0.000000  0.000000  0.000000  0.000000
+                       0.000000  0.000000  0.000000  0.000000  0.000000  0.000000
+                       0.000000  0.000000  0.000000  0.000000  0.000000  0.000000
+                       0.000000  0.000000  0.000000  0.000000  0.000000  0.000000
+                       0.000000  0.000000  0.000000  0.000000  0.000000  0.000000
+                       0.000000  0.000000  0.000000  0.000000  0.000000  0.000000
+                       0.000000  0.000000  0.000000  0.000000  0.000000  0.000000
+                       0.000000  0.000000  0.000000  0.000000  0.000000  0.000000
+                       0.000000  0.000000  0.000000  0.000000  0.000000  0.000000
+                       0.000000  0.000000  0.000000  0.000000  0.000000  0.000000
+                       0.000000  0.000000  0.000000  0.000000  0.000000  0.000000
+                       0.000000  0.000000  0.000000  0.000000  0.000000  0.000000
+                       0.000000  0.000000  0.000000  0.000000  0.000000  0.000000
+                       0.000000  0.000000  0.000000  0.000000  0.000000  0.000000
+                       0.000000  0.000000  0.000000  0.000000  0.000000  0.000000
+                       0.000000  0.000000  0.000000  0.000000  0.000000  0.000000
+                       0.000000  0.000000  0.000000  0.000000  0.000000  0.000000
+                       0.000000  0.000000  0.000000  0.000000  0.000000  0.000000
+                       0.000000  0.000000  0.000000  0.000000  0.000000  0.000000
+                       0.000000  0.000000  0.000000  0.000000  0.000000  0.000000
+                       0.000000  0.000000  0.000000  0.000000  0.000000  0.000000
+                       0.000000  0.000000  0.000000  0.000000  0.000000  0.000000
+                       0.000000  0.000000  0.000000  0.000000  0.000000  0.000000
+                       0.000000  0.000000  0.000000  0.000000  0.000000  0.000000
+                       0.000000  0.000000  0.000000  0.000000  0.000000  0.000000
+                       0.000000  0.000000  0.000000  0.000000  0.000000  0.000000
+                       0.000000  0.000000  0.000000  0.000000  0.000000  0.000000
+                       0.000000  0.000000  0.000000  0.000000  0.000000  0.000000
+                       0.000000  0.000000  0.000000  0.000000  0.000000  0.000000
+                       0.000000  0.000000  0.000000  0.000000  0.000000  0.000000
+                       0.000000  0.000000  0.000000  0.000000  0.000000  0.000000
+                       0.000000  0.000000  0.000000  0.000000  0.000000  0.000000
+                       0.000000  0.000000  0.000000  0.000000  0.000000  0.000000
+                       0.000000  0.000000  0.000000  0.000000  0.000000  0.000000
+                       0.000000  0.000000  0.000000  0.000000  0.000000  0.000000
+                       0.000000  0.000000  0.000000  0.000000  0.000000  0.000000
+                       0.000000  0.000000  0.000000  0.000000  0.000000  0.000000
+                       0.000000  0.000000  0.000000  0.000000  0.000000  0.000000
+                       0.000000  0.000000  0.000000  0.000000  0.000000  0.000000
+                       0.000000  0.000000  0.000000  0.000000  0.000000  0.000000
+                       0.000000  0.000000  0.000000  0.000000  0.000000  0.000000
+                       0.000000  0.000000  0.000000  0.000000  0.000000  0.000000
+                       0.000000  0.000000  0.000000  0.000000  0.000000  0.000000
+                       0.000000  0.000000  0.000000  0.000000
+        optdriver           8
+            rprim      0.0000000000E+00  5.2200028137E+00  3.4499971489E+00
+                       5.2649973900E+00  0.0000000000E+00  3.4499971489E+00
+                       5.2649973900E+00  5.2200028137E+00  0.0000000000E+00
+          spgroup          43
+           symrel      1  0  0   0  1  0   0  0  1       1  0  0   1  0 -1   1 -1  0
+                       0  1 -1   1  0 -1   0  0 -1       0  1 -1   0  1  0  -1  1  0
+            tnons      0.0000000  0.0000000  0.0000000    -0.2500000 -0.2500000 -0.2500000
+                       0.0000000 -0.0000000  0.0000000    -0.2500000 -0.2500000 -0.2500000
+            typat      3  3  2  2  2  2  2  2  2  2  1  1  1  1  4  4
+         wfk_task           7
+              wtk        0.00463    0.03704    0.03704    0.01852    0.00926    0.03704
+                         0.03704    0.03704    0.01852    0.00926    0.03704    0.01852
+                         0.00463    0.00926    0.03704    0.03704    0.03704    0.01852
+                         0.00926    0.01852    0.03704    0.03704    0.03704    0.01852
+                         0.03704    0.01852    0.01852    0.00926    0.03704    0.00926
+                         0.01852    0.00926    0.03704    0.01852    0.01852    0.03704
+                         0.01852    0.00926    0.01852    0.03704    0.00926    0.00926
+                         0.00463    0.00926    0.00926    0.00463
+           xangst      5.2649973900E+00  5.2200028137E+00  6.8788364610E+00
+                       7.8974960850E+00  7.8300042206E+00  5.1538378865E+00
+                       1.2223186111E+00  3.6827084537E-01  9.3099257828E-01
+                       4.0426787789E+00  4.8517319683E+00  9.3099257828E-01
+                       6.6751774739E+00  2.9782722522E+00  2.6559911527E+00
+                       3.8548173061E+00  7.4617333752E+00  2.6559911527E+00
+                       4.8973527063E+00  1.2418925790E+00  2.6083916337E+00
+                       3.6764468369E-01  3.9781102347E+00  2.6083916337E+00
+                       3.0001433787E+00  3.8518939858E+00  4.3333902081E+00
+                       7.5298514013E+00  6.5881116416E+00  4.3333902081E+00
+                       1.9772364582E+00  4.8409483004E+00  4.3576026441E+00
+                       8.5527583218E+00  5.5990573270E+00  4.3576026441E+00
+                       5.9202596268E+00  2.2309468936E+00  2.6326040697E+00
+                       4.6097351532E+00  8.2090587338E+00  2.6326040697E+00
+                       5.2649973900E+00  5.2200028137E+00  3.5333681702E+00
+                       2.6324986950E+00  2.6100014069E+00  1.8083695958E+00
+            xcart      9.9494031575E+00  9.8643757308E+00  1.2999117024E+01
+                       1.4924104736E+01  1.4796563596E+01  9.7393421388E+00
+                       2.3098474221E+00  6.9593104048E-01  1.7593210047E+00
+                       7.6395557353E+00  9.1684446903E+00  1.7593210047E+00
+                       1.2614257314E+01  5.6281189059E+00  5.0190958900E+00
+                       7.2845490009E+00  1.4100632556E+01  5.0190958900E+00
+                       9.2546553911E+00  2.3468368607E+00  4.9291458349E+00
+                       6.9474776639E-01  7.5175388701E+00  4.9291458349E+00
+                       5.6694493451E+00  7.2790247261E+00  8.1889207203E+00
+                       1.4229356970E+01  1.2449726735E+01  8.1889207203E+00
+                       3.7364354059E+00  9.1480665113E+00  8.2346755934E+00
+                       1.6162370909E+01  1.0580684950E+01  8.2346755934E+00
+                       1.1187669330E+01  4.2158786459E+00  4.9749007081E+00
+                       8.7111369846E+00  1.5512872816E+01  4.9749007081E+00
+                       9.9494031575E+00  9.8643757308E+00  6.6770981684E+00
+                       4.9747015787E+00  4.9321878654E+00  3.4173232831E+00
+             xred      9.9693364430E-01  9.9693364430E-01  3.0663557000E-03
+                       7.4693364430E-01  7.4693364430E-01  7.5306635570E-01
+                       5.4121840575E-02  2.1573130367E-01  1.6428091775E-02
+                       2.1573130367E-01  5.4121840575E-02  7.1371876398E-01
+                       3.6281236025E-02  7.3357190822E-01  5.3426869633E-01
+                       7.3357190823E-01  3.6281236025E-02  6.9587815943E-01
+                       3.1897291500E-02  7.2415887930E-01  2.0601303600E-01
+                       7.2415887930E-01  3.1897291500E-02  3.7930793200E-02
+                       7.1206920680E-01  5.4398696400E-01  2.5841120700E-02
+                       5.4398696400E-01  7.1206920680E-01  7.1810270850E-01
+                       9.0745741650E-01  3.5561685750E-01  1.9926815500E-02
+                       3.5561685750E-01  9.0745741650E-01  7.1699891050E-01
+                       3.3001089500E-02  7.3007318450E-01  3.9438314250E-01
+                       7.3007318450E-01  3.3001089500E-02  8.4254258350E-01
+                       5.1208276670E-01  5.1208276670E-01  4.8791723330E-01
+                       2.6208276670E-01  2.6208276670E-01  2.3791723330E-01
+            znucl        1.00000    8.00000   15.00000   19.00000
+
+================================================================================
+
+ chkinp: Checking input parameters for consistency.
+ Slater exchange
+ P. A. M. Dirac.,  Math. Proc. Cambridge Philos. Soc. 26, 376 (1930)
+ F. Bloch.,  Z. Phys. 57, 545 (1929)
+ Perdew & Wang
+ J. P. Perdew and Y. Wang.,  Phys. Rev. B 45, 13244 (1992)
+
+ DATA TYPE INFORMATION: 
+ REAL:      Data type name: REAL(DP) 
+            Kind value:      8
+            Precision:      15
+            Smallest nonnegligible quantity relative to 1:  0.22204460E-015
+            Smallest positive number:                       0.22250739E-307
+            Largest representable number:                   0.17976931E+309
+ INTEGER:   Data type name: INTEGER(default) 
+            Kind value: 4
+            Bit size:   32
+            Largest representable number: 2147483647
+ LOGICAL:   Data type name: LOGICAL 
+            Kind value: 4
+ CHARACTER: Data type name: CHARACTER             Kind value: 1
+
+  ==== OpenMP parallelism is OFF ====
+ 
+  ==== Using MPI-2 specifications ==== 
+  MPI-IO support is ON
+  xmpi_tag_ub ................   1073741823
+  xmpi_bsize_ch ..............            1
+  xmpi_bsize_int .............            4
+  xmpi_bsize_sp ..............            4
+  xmpi_bsize_dp ..............            8
+  xmpi_bsize_spc .............            8
+  xmpi_bsize_dpc .............           16
+  xmpio_bsize_frm ............            4
+  xmpi_address_kind ..........            8
+  xmpi_offset_kind ...........            8
+  MPI_WTICK ..................    1.0000000000000001E-009
+
+================================================================================
+== DATASET  1 ==================================================================
+-   mpi_nproc: 1, omp_nthreads: -1 (-1 if OMP is not activated)
+
+
+--- !COMMENT
+src_file: m_xgScalapack.F90
+src_line: 236
+message: |
+    xgScalapack in auto mode
+...
+
+ mkfilename: getwfk from: nscf_ibzo_WFK
+
+
+ getdim_nloc: deduce lmnmax  =  18, lnmax  =   6,
+                      lmnmaxso=  18, lnmaxso=   6.
+ Slater exchange
+ P. A. M. Dirac.,  Math. Proc. Cambridge Philos. Soc. 26, 376 (1930)
+ F. Bloch.,  Z. Phys. 57, 545 (1929)
+ Perdew & Wang
+ J. P. Perdew and Y. Wang.,  Phys. Rev. B 45, 13244 (1992)
+
+ Reading eigenvalues from: nscf_ibzo_WFK , with iomode: IO_MODE_FORTRAN
+ wfk_read_eigenvalues_io , wall:  0.33 [s] , cpu:  0.33 [s] <<< TIME
+ wfk_read_eigenvalues , wall:  0.33 [s] , cpu:  0.33 [s] <<< TIME
+
+  ==== Crystal structure from WFK file ====
+ Real(R)+Recip(G) space primitive vectors, cartesian coordinates (Bohr,Bohr^-1):
+ R(1)=  0.0000000  9.8643757  6.5195498  G(1)= -0.0502543  0.0506874  0.0766924
+ R(2)=  9.9494032  0.0000000  6.5195498  G(2)=  0.0502543 -0.0506874  0.0766924
+ R(3)=  9.9494032  9.8643757  0.0000000  G(3)=  0.0502543  0.0506874 -0.0766924
+ Unit cell volume ucvol=  1.2797179E+03 bohr^3
+ Angles (23,13,12)=  5.35605204E+01  5.40292750E+01  7.24102046E+01 degrees
+ Time-reversal symmetry is present
+ Reduced atomic positions [iatom, xred, symbol]:
+    1)    0.9969336  0.9969336  0.0030664   P
+    2)    0.7469336  0.7469336  0.7530664   P
+    3)    0.0541218  0.2157313  0.0164281   O
+    4)    0.2157313  0.0541218  0.7137188   O
+    5)    0.0362812  0.7335719  0.5342687   O
+    6)    0.7335719  0.0362812  0.6958782   O
+    7)    0.0318973  0.7241589  0.2060130   O
+    8)    0.7241589  0.0318973  0.0379308   O
+    9)    0.7120692  0.5439870  0.0258411   O
+   10)    0.5439870  0.7120692  0.7181027   O
+   11)    0.9074574  0.3556169  0.0199268   H
+   12)    0.3556169  0.9074574  0.7169989   H
+   13)    0.0330011  0.7300732  0.3943831   H
+   14)    0.7300732  0.0330011  0.8425426   H
+   15)    0.5120828  0.5120828  0.4879172   K
+   16)    0.2620828  0.2620828  0.2379172   K
+ ==== Ground state energies ====
+  Number of spinorial components ...... 1
+  Number of spin polarizations ........ 1
+  Number of k-points in the IBZ ....... 46
+  kptopt .............................. 1
+  Maximum number of bands ............. 484
+  Occupation option ................... 1
+
+  kptrlatt .............. [6, 0, 0, 0, 6, 0, 0, 0, 6]
+  shiftk ................ [   0.0000E+00,    0.0000E+00,    0.0000E+00]
+  Number of valence electrons .........          80.00
+  Extra cell charge (from GS run)......           0.00
+  Extra electrons (after GS run).......           0.00
+  Fermi level  ........................       0.004594
+  Entropy .............................       0.000000
+  Tsmear value ........................       0.010000
+  Tphysel value .......................       0.000000
+
+
+ getcut: wavevector=  0.0000  0.0000  0.0000  ngfft=  96  96  96
+         ecut(hartree)=     42.000   => boxcut(ratio)=   2.34877
+
+ getcut : COMMENT -
+  Note that boxcut > 2.2 ; recall that boxcut=Gcut(box)/Gcut(sphere) = 2
+  is sufficient for exact treatment of convolution.
+  Such a large boxcut is a waste : you could raise ecut
+  e.g. ecut=   57.925740 Hartrees makes boxcut=2
+
+
+ ==== Coarse FFT mesh used for the wavefunctions ====
+  FFT mesh divisions ........................    96   96   96
+  Augmented FFT divisions ...................    97   97   96
+  FFT algorithm .............................   312
+  FFT cache size ............................    16
+
+ ==== Dense FFT mesh used for densities and potentials ====
+  FFT mesh divisions ........................    96   96   96
+  Augmented FFT divisions ...................    97   97   96
+  FFT algorithm .............................   312
+  FFT cache size ............................    16
+- pspini: atom type   1  psp file is /data/runs/validation/lf_chi2_pilot/psp/ONCVPSP-LDA-PDv0.4_ed48f67/H.psp8
+- pspatm: opening atomic psp file    /data/runs/validation/lf_chi2_pilot/psp/ONCVPSP-LDA-PDv0.4_ed48f67/H.psp8
+- H     ONCVPSP-3.3.0  r_core=   1.00957   0.90680
+-  1.00000   1.00000    171101                znucl, zion, pspdat
+    8   -1012    1    4       300   0.00000   pspcod,pspxc,lmax,lloc,mmax,r2well
+    2.99000000000000    0.00000000000000    0.00000000000000   rchrg,fchrg,qchrg
+     nproj     2     1
+     extension_switch     1
+  valence charge (before rescaling) integrates to:   0.89642925612054136     
+  pspatm : epsatm=    0.35491505
+         --- l  ekb(1:nproj) -->
+             0   -1.665338   -0.519510
+             1   -0.275071
+ pspatm: atomic psp has been read  and splines computed
+
+- pspini: atom type   2  psp file is /data/runs/validation/lf_chi2_pilot/psp/ONCVPSP-LDA-PDv0.4_ed48f67/O.psp8
+- pspatm: opening atomic psp file    /data/runs/validation/lf_chi2_pilot/psp/ONCVPSP-LDA-PDv0.4_ed48f67/O.psp8
+- O     ONCVPSP-3.3.0  r_core=   1.35509   1.45563   1.35509
+-  8.00000   6.00000    171101                znucl, zion, pspdat
+    8   -1012    2    4       600   0.00000   pspcod,pspxc,lmax,lloc,mmax,r2well
+    5.99000000000000    4.00000000000000    0.00000000000000   rchrg,fchrg,qchrg
+     nproj     2     2     1
+     extension_switch     1
+  valence charge (before rescaling) integrates to:    5.9991245059025342     
+  pspatm : epsatm=    6.27558977
+         --- l  ekb(1:nproj) -->
+             0    6.026028    0.816167
+             1   -4.798959   -1.172522
+             2   -1.033686
+ pspatm: atomic psp has been read  and splines computed
+
+- pspini: atom type   3  psp file is /data/runs/validation/lf_chi2_pilot/psp/ONCVPSP-LDA-PDv0.4_ed48f67/P.psp8
+- pspatm: opening atomic psp file    /data/runs/validation/lf_chi2_pilot/psp/ONCVPSP-LDA-PDv0.4_ed48f67/P.psp8
+- P     ONCVPSP-3.3.0  r_core=   1.46089   1.55067   1.70594
+- 15.00000   5.00000    171102                znucl, zion, pspdat
+    8   -1012    2    4       600   0.00000   pspcod,pspxc,lmax,lloc,mmax,r2well
+    5.99000000000000    5.00000000000000    0.00000000000000   rchrg,fchrg,qchrg
+     nproj     2     2     2
+     extension_switch     1
+  valence charge (before rescaling) integrates to:    4.9781124470228679     
+  pspatm : epsatm=    7.03163490
+         --- l  ekb(1:nproj) -->
+             0    6.795192    1.078292
+             1    3.452929    0.907117
+             2   -3.024864   -0.802189
+ pspatm: atomic psp has been read  and splines computed
+
+- pspini: atom type   4  psp file is /data/runs/validation/lf_chi2_pilot/psp/ONCVPSP-LDA-PDv0.4_ed48f67/K-sp.psp8
+- pspatm: opening atomic psp file    /data/runs/validation/lf_chi2_pilot/psp/ONCVPSP-LDA-PDv0.4_ed48f67/K-sp.psp8
+- K     ONCVPSP-3.3.0  r_core=   1.36296   1.46408   1.61068
+- 19.00000   9.00000    171102                znucl, zion, pspdat
+    8   -1012    2    4       400   0.00000   pspcod,pspxc,lmax,lloc,mmax,r2well
+    3.99000000000000    5.00000000000000    0.00000000000000   rchrg,fchrg,qchrg
+     nproj     2     2     2
+     extension_switch     1
+  valence charge (before rescaling) integrates to:    8.3350041852574304     
+  pspatm : epsatm=    8.21745989
+         --- l  ekb(1:nproj) -->
+             0   10.940065    0.829722
+             1    4.437415    0.568178
+             2   -3.386874   -1.066382
+ pspatm: atomic psp has been read  and splines computed
+
+   6.56980543E+03                                ecore*ucvol(ha*bohr**3)
+ ==== Info on pseudopotentials ====
+  Norm-conserving pseudopotentials
+  Number of pseudopotentials ..    4
+  Number of types of atoms   ..    4
+  Scalar calculation (no spin-orbit term)
+  Nonlocal part applied using Legendre polynomials
+  Max number of non-local projectors over l and type   2
+  Highest angular momentum +1 .......   3
+  Max number of (l,n)   components ..   6
+  Max number of (l,m,n) components ..   6
+
+ Pseudo-Core Charge Info: 
+   Number of radial points for pseudo-core charge .. 2501
+   XC core-correction treatment (optnlxccc) ........    1
+   Radius for pseudo-core charge for each type ..... 
+
+  - Atom type    1 has pseudo-core radius ..  0.0000
+  - Atom type    2 has pseudo-core radius ..  5.9900
+  - Atom type    3 has pseudo-core radius ..  5.9900
+  - Atom type    4 has pseudo-core radius ..  3.9900
+
+ Info on the Q-grid used for form factors in spline form: 
+   Number of q-points for radial functions ffspl ..   3001
+   Number of q-points for vlspl ...................   3001
+   vloc is computed in Reciprocal Space
+   model core charge treated in real-space
+
+  XC functional for type 1 is -1012
+  Pseudo valence available: yes
+  XC functional for type 2 is -1012
+  Pseudo valence available: yes
+  XC functional for type 3 is -1012
+  Pseudo valence available: yes
+  XC functional for type 4 is -1012
+  Pseudo valence available: yes
+
+ Converting: nscf_ibzo_WFK to a1o_WFK
+ Reading eigenvalues from: nscf_ibzo_WFK , with iomode: IO_MODE_FORTRAN
+ wfk_read_eigenvalues_io , wall:  0.33 [s] , cpu:  0.33 [s] <<< TIME
+ wfk_read_eigenvalues , wall:  0.33 [s] , cpu:  0.33 [s] <<< TIME
+ FILE_OPEN , wall:  0.00 [s] , cpu:  0.00 [s] <<< TIME
+ write_frmarkers , wall: 54.79 [s] , cpu: 14.23 [s] <<< TIME
+ Using MPI-IO to generate full WFK file
+ wfk_write_band_block , wall:  0.29 [s] , cpu:  0.12 [s] <<< TIME
+ wfk_write_band_block , wall:  0.29 [s] , cpu:  0.12 [s] <<< TIME
+ wfk_write_band_block , wall:  0.12 [s] , cpu:  0.12 [s] <<< TIME
+ wfk_write_band_block , wall:  0.13 [s] , cpu:  0.12 [s] <<< TIME
+ wfk_write_band_block , wall:  0.10 [s] , cpu:  0.10 [s] <<< TIME
+ wfk_write_band_block , wall:  0.28 [s] , cpu:  0.11 [s] <<< TIME
+ wfk_write_band_block , wall:  0.11 [s] , cpu:  0.11 [s] <<< TIME
+ wfk_write_band_block , wall:  0.28 [s] , cpu:  0.12 [s] <<< TIME
+ wfk_write_band_block , wall:  0.12 [s] , cpu:  0.12 [s] <<< TIME
+ wfk_write_band_block , wall:  0.29 [s] , cpu:  0.11 [s] <<< TIME
+ wfk_write_band_block , wall:  0.40 [s] , cpu:  0.12 [s] <<< TIME
+ wfk_write_band_block , wall:  0.29 [s] , cpu:  0.12 [s] <<< TIME
+ wfk_write_band_block , wall:  0.29 [s] , cpu:  0.12 [s] <<< TIME
+ wfk_write_band_block , wall:  0.28 [s] , cpu:  0.11 [s] <<< TIME
+ wfk_write_band_block , wall:  0.29 [s] , cpu:  0.11 [s] <<< TIME
+ wfk_write_band_block , wall:  0.29 [s] , cpu:  0.11 [s] <<< TIME
+ wfk_write_band_block , wall:  0.10 [s] , cpu:  0.10 [s] <<< TIME
+ wfk_write_band_block , wall:  0.29 [s] , cpu:  0.11 [s] <<< TIME
+ wfk_write_band_block , wall:  0.28 [s] , cpu:  0.12 [s] <<< TIME
+ wfk_write_band_block , wall:  0.29 [s] , cpu:  0.13 [s] <<< TIME
+ wfk_write_band_block , wall:  0.29 [s] , cpu:  0.12 [s] <<< TIME
+ wfk_write_band_block , wall:  0.29 [s] , cpu:  0.11 [s] <<< TIME
+ wfk_write_band_block , wall:  0.12 [s] , cpu:  0.12 [s] <<< TIME
+ wfk_write_band_block , wall:  0.16 [s] , cpu:  0.11 [s] <<< TIME
+ wfk_write_band_block , wall:  0.11 [s] , cpu:  0.11 [s] <<< TIME
+ wfk_write_band_block , wall:  0.28 [s] , cpu:  0.11 [s] <<< TIME
+ wfk_write_band_block , wall:  0.28 [s] , cpu:  0.11 [s] <<< TIME
+ wfk_write_band_block , wall:  0.10 [s] , cpu:  0.10 [s] <<< TIME
+ wfk_write_band_block , wall:  0.08 [s] , cpu:  0.08 [s] <<< TIME
+ wfk_write_band_block , wall:  0.30 [s] , cpu:  0.12 [s] <<< TIME
+ wfk_write_band_block , wall:  0.29 [s] , cpu:  0.13 [s] <<< TIME
+ wfk_write_band_block , wall:  0.29 [s] , cpu:  0.11 [s] <<< TIME
+ wfk_write_band_block , wall:  0.29 [s] , cpu:  0.12 [s] <<< TIME
+ wfk_write_band_block , wall:  0.29 [s] , cpu:  0.12 [s] <<< TIME
+ wfk_write_band_block , wall:  0.29 [s] , cpu:  0.11 [s] <<< TIME
+ wfk_write_band_block , wall:  0.29 [s] , cpu:  0.12 [s] <<< TIME
+ wfk_write_band_block , wall:  0.28 [s] , cpu:  0.11 [s] <<< TIME
+ wfk_write_band_block , wall:  0.32 [s] , cpu:  0.12 [s] <<< TIME
+ wfk_write_band_block , wall:  0.11 [s] , cpu:  0.11 [s] <<< TIME
+ wfk_write_band_block , wall:  0.11 [s] , cpu:  0.11 [s] <<< TIME
+ wfk_write_band_block , wall:  0.27 [s] , cpu:  0.12 [s] <<< TIME
+ wfk_write_band_block , wall:  0.30 [s] , cpu:  0.11 [s] <<< TIME
+ wfk_write_band_block , wall:  0.29 [s] , cpu:  0.11 [s] <<< TIME
+ wfk_write_band_block , wall:  0.29 [s] , cpu:  0.11 [s] <<< TIME
+ wfk_write_band_block , wall:  0.29 [s] , cpu:  0.12 [s] <<< TIME
+ wfk_write_band_block , wall:  0.30 [s] , cpu:  0.12 [s] <<< TIME
+ wfk_write_band_block , wall:  0.28 [s] , cpu:  0.12 [s] <<< TIME
+ wfk_write_band_block , wall:  0.29 [s] , cpu:  0.13 [s] <<< TIME
+ wfk_write_band_block , wall:  0.29 [s] , cpu:  0.13 [s] <<< TIME
+ wfk_write_band_block , wall:  0.34 [s] , cpu:  0.12 [s] <<< TIME
+ wfk_write_band_block , wall:  0.11 [s] , cpu:  0.11 [s] <<< TIME
+ wfk_write_band_block , wall:  0.28 [s] , cpu:  0.11 [s] <<< TIME
+ wfk_write_band_block , wall:  0.11 [s] , cpu:  0.11 [s] <<< TIME
+ wfk_write_band_block , wall:  0.27 [s] , cpu:  0.11 [s] <<< TIME
+ wfk_write_band_block , wall:  0.21 [s] , cpu:  0.11 [s] <<< TIME
+ wfk_write_band_block , wall:  0.09 [s] , cpu:  0.09 [s] <<< TIME
+ wfk_write_band_block , wall:  0.09 [s] , cpu:  0.09 [s] <<< TIME
+ wfk_write_band_block , wall:  0.28 [s] , cpu:  0.11 [s] <<< TIME
+ wfk_write_band_block , wall:  0.30 [s] , cpu:  0.11 [s] <<< TIME
+ wfk_write_band_block , wall:  0.30 [s] , cpu:  0.11 [s] <<< TIME
+ wfk_write_band_block , wall:  0.29 [s] , cpu:  0.10 [s] <<< TIME
+ wfk_write_band_block , wall:  0.29 [s] , cpu:  0.11 [s] <<< TIME
+ wfk_write_band_block , wall:  0.45 [s] , cpu:  0.11 [s] <<< TIME
+ wfk_write_band_block , wall:  0.29 [s] , cpu:  0.11 [s] <<< TIME
+ wfk_write_band_block , wall:  0.28 [s] , cpu:  0.11 [s] <<< TIME
+ wfk_write_band_block , wall:  0.29 [s] , cpu:  0.10 [s] <<< TIME
+ wfk_write_band_block , wall:  0.27 [s] , cpu:  0.11 [s] <<< TIME
+ wfk_write_band_block , wall:  0.11 [s] , cpu:  0.11 [s] <<< TIME
+ wfk_write_band_block , wall:  0.27 [s] , cpu:  0.10 [s] <<< TIME
+ wfk_write_band_block , wall:  0.12 [s] , cpu:  0.12 [s] <<< TIME
+ wfk_write_band_block , wall:  0.28 [s] , cpu:  0.10 [s] <<< TIME
+ wfk_write_band_block , wall:  0.28 [s] , cpu:  0.11 [s] <<< TIME
+ wfk_write_band_block , wall:  0.29 [s] , cpu:  0.11 [s] <<< TIME
+ wfk_write_band_block , wall:  0.30 [s] , cpu:  0.12 [s] <<< TIME
+ wfk_write_band_block , wall:  0.28 [s] , cpu:  0.11 [s] <<< TIME
+ wfk_write_band_block , wall:  0.28 [s] , cpu:  0.11 [s] <<< TIME
+ wfk_write_band_block , wall:  0.30 [s] , cpu:  0.10 [s] <<< TIME
+ wfk_write_band_block , wall:  0.28 [s] , cpu:  0.11 [s] <<< TIME
+ wfk_write_band_block , wall:  0.29 [s] , cpu:  0.13 [s] <<< TIME
+ wfk_write_band_block , wall:  0.30 [s] , cpu:  0.11 [s] <<< TIME
+ wfk_write_band_block , wall:  0.27 [s] , cpu:  0.11 [s] <<< TIME
+ wfk_write_band_block , wall:  0.28 [s] , cpu:  0.11 [s] <<< TIME
+ wfk_write_band_block , wall:  0.11 [s] , cpu:  0.11 [s] <<< TIME
+ wfk_write_band_block , wall:  0.27 [s] , cpu:  0.11 [s] <<< TIME
+ wfk_write_band_block , wall:  0.27 [s] , cpu:  0.12 [s] <<< TIME
+ wfk_write_band_block , wall:  0.28 [s] , cpu:  0.11 [s] <<< TIME
+ wfk_write_band_block , wall:  0.35 [s] , cpu:  0.11 [s] <<< TIME
+ wfk_write_band_block , wall:  0.34 [s] , cpu:  0.11 [s] <<< TIME
+ wfk_write_band_block , wall:  0.12 [s] , cpu:  0.12 [s] <<< TIME
+ wfk_write_band_block , wall:  0.29 [s] , cpu:  0.12 [s] <<< TIME
+ wfk_write_band_block , wall:  0.28 [s] , cpu:  0.12 [s] <<< TIME
+ wfk_write_band_block , wall:  0.28 [s] , cpu:  0.11 [s] <<< TIME
+ wfk_write_band_block , wall:  0.29 [s] , cpu:  0.11 [s] <<< TIME
+ wfk_write_band_block , wall:  0.12 [s] , cpu:  0.12 [s] <<< TIME
+ wfk_write_band_block , wall:  0.29 [s] , cpu:  0.12 [s] <<< TIME
+ wfk_write_band_block , wall:  0.28 [s] , cpu:  0.11 [s] <<< TIME
+ wfk_write_band_block , wall:  0.27 [s] , cpu:  0.11 [s] <<< TIME
+ wfk_write_band_block , wall:  0.11 [s] , cpu:  0.11 [s] <<< TIME
+ wfk_write_band_block , wall:  0.27 [s] , cpu:  0.11 [s] <<< TIME
+ wfk_write_band_block , wall:  0.27 [s] , cpu:  0.11 [s] <<< TIME
+ wfk_write_band_block , wall:  0.13 [s] , cpu:  0.12 [s] <<< TIME
+ wfk_write_band_block , wall:  0.32 [s] , cpu:  0.12 [s] <<< TIME
+ wfk_write_band_block , wall:  0.29 [s] , cpu:  0.11 [s] <<< TIME
+ wfk_write_band_block , wall:  0.29 [s] , cpu:  0.11 [s] <<< TIME
+ wfk_write_band_block , wall:  0.12 [s] , cpu:  0.12 [s] <<< TIME
+ wfk_write_band_block , wall:  0.29 [s] , cpu:  0.12 [s] <<< TIME
+ wfk_write_band_block , wall:  0.29 [s] , cpu:  0.12 [s] <<< TIME
+ wfk_write_band_block , wall:  0.28 [s] , cpu:  0.11 [s] <<< TIME
+ wfk_write_band_block , wall:  0.30 [s] , cpu:  0.12 [s] <<< TIME
+ wfk_write_band_block , wall:  0.29 [s] , cpu:  0.11 [s] <<< TIME
+ wfk_write_band_block , wall:  0.28 [s] , cpu:  0.11 [s] <<< TIME
+ wfk_write_band_block , wall:  0.27 [s] , cpu:  0.12 [s] <<< TIME
+ wfk_write_band_block , wall:  0.26 [s] , cpu:  0.12 [s] <<< TIME
+ wfk_write_band_block , wall:  0.27 [s] , cpu:  0.11 [s] <<< TIME
+ wfk_write_band_block , wall:  0.27 [s] , cpu:  0.11 [s] <<< TIME
+ wfk_write_band_block , wall:  0.24 [s] , cpu:  0.11 [s] <<< TIME
+ wfk_write_band_block , wall:  0.29 [s] , cpu:  0.12 [s] <<< TIME
+ wfk_write_band_block , wall:  0.30 [s] , cpu:  0.12 [s] <<< TIME
+ wfk_write_band_block , wall:  0.28 [s] , cpu:  0.12 [s] <<< TIME
+ wfk_write_band_block , wall:  0.29 [s] , cpu:  0.13 [s] <<< TIME
+ wfk_write_band_block , wall:  0.28 [s] , cpu:  0.13 [s] <<< TIME
+ wfk_write_band_block , wall:  0.29 [s] , cpu:  0.12 [s] <<< TIME
+ wfk_write_band_block , wall:  0.30 [s] , cpu:  0.12 [s] <<< TIME
+ wfk_write_band_block , wall:  0.28 [s] , cpu:  0.12 [s] <<< TIME
+ wfk_write_band_block , wall:  0.35 [s] , cpu:  0.11 [s] <<< TIME
+ wfk_write_band_block , wall:  0.27 [s] , cpu:  0.11 [s] <<< TIME
+ wfk_write_band_block , wall:  0.27 [s] , cpu:  0.10 [s] <<< TIME
+ wfk_write_band_block , wall:  0.27 [s] , cpu:  0.10 [s] <<< TIME
+ wfk_write_band_block , wall:  0.27 [s] , cpu:  0.11 [s] <<< TIME
+ wfk_write_band_block , wall:  0.27 [s] , cpu:  0.11 [s] <<< TIME
+ wfk_write_band_block , wall:  0.29 [s] , cpu:  0.12 [s] <<< TIME
+ wfk_write_band_block , wall:  0.28 [s] , cpu:  0.11 [s] <<< TIME
+ wfk_write_band_block , wall:  0.28 [s] , cpu:  0.11 [s] <<< TIME
+ wfk_write_band_block , wall:  0.30 [s] , cpu:  0.10 [s] <<< TIME
+ wfk_write_band_block , wall:  0.28 [s] , cpu:  0.11 [s] <<< TIME
+ wfk_write_band_block , wall:  0.40 [s] , cpu:  0.12 [s] <<< TIME
+ wfk_write_band_block , wall:  0.29 [s] , cpu:  0.11 [s] <<< TIME
+ wfk_write_band_block , wall:  0.29 [s] , cpu:  0.11 [s] <<< TIME
+ wfk_write_band_block , wall:  0.28 [s] , cpu:  0.10 [s] <<< TIME
+ wfk_write_band_block , wall:  0.27 [s] , cpu:  0.10 [s] <<< TIME
+ wfk_write_band_block , wall:  0.27 [s] , cpu:  0.10 [s] <<< TIME
+ wfk_write_band_block , wall:  0.27 [s] , cpu:  0.11 [s] <<< TIME
+ wfk_write_band_block , wall:  0.27 [s] , cpu:  0.10 [s] <<< TIME
+ wfk_write_band_block , wall:  0.27 [s] , cpu:  0.11 [s] <<< TIME
+ wfk_write_band_block , wall:  0.28 [s] , cpu:  0.11 [s] <<< TIME
+ wfk_write_band_block , wall:  0.29 [s] , cpu:  0.12 [s] <<< TIME
+ wfk_write_band_block , wall:  0.30 [s] , cpu:  0.11 [s] <<< TIME
+ wfk_write_band_block , wall:  0.28 [s] , cpu:  0.11 [s] <<< TIME
+ wfk_write_band_block , wall:  0.30 [s] , cpu:  0.11 [s] <<< TIME
+ wfk_write_band_block , wall:  0.29 [s] , cpu:  0.11 [s] <<< TIME
+ wfk_write_band_block , wall:  0.29 [s] , cpu:  0.11 [s] <<< TIME
+ wfk_write_band_block , wall:  0.29 [s] , cpu:  0.11 [s] <<< TIME
+ wfk_write_band_block , wall:  0.30 [s] , cpu:  0.11 [s] <<< TIME
+ wfk_write_band_block , wall:  0.30 [s] , cpu:  0.11 [s] <<< TIME
+ wfk_write_band_block , wall:  0.27 [s] , cpu:  0.11 [s] <<< TIME
+ wfk_write_band_block , wall:  0.27 [s] , cpu:  0.12 [s] <<< TIME
+ wfk_write_band_block , wall:  0.27 [s] , cpu:  0.10 [s] <<< TIME
+ wfk_write_band_block , wall:  0.27 [s] , cpu:  0.10 [s] <<< TIME
+ wfk_write_band_block , wall:  0.27 [s] , cpu:  0.10 [s] <<< TIME
+ wfk_write_band_block , wall:  0.29 [s] , cpu:  0.11 [s] <<< TIME
+ wfk_write_band_block , wall:  0.29 [s] , cpu:  0.11 [s] <<< TIME
+ wfk_write_band_block , wall:  0.29 [s] , cpu:  0.12 [s] <<< TIME
+ wfk_write_band_block , wall:  0.29 [s] , cpu:  0.12 [s] <<< TIME
+ wfk_write_band_block , wall:  0.29 [s] , cpu:  0.11 [s] <<< TIME
+ wfk_write_band_block , wall:  0.28 [s] , cpu:  0.11 [s] <<< TIME
+ wfk_write_band_block , wall:  0.29 [s] , cpu:  0.11 [s] <<< TIME
+ wfk_write_band_block , wall:  0.30 [s] , cpu:  0.11 [s] <<< TIME
+ wfk_write_band_block , wall:  0.30 [s] , cpu:  0.10 [s] <<< TIME
+ wfk_write_band_block , wall:  0.28 [s] , cpu:  0.12 [s] <<< TIME
+ wfk_write_band_block , wall:  0.27 [s] , cpu:  0.12 [s] <<< TIME
+ wfk_write_band_block , wall:  0.27 [s] , cpu:  0.11 [s] <<< TIME
+ wfk_write_band_block , wall:  0.27 [s] , cpu:  0.11 [s] <<< TIME
+ wfk_write_band_block , wall:  0.27 [s] , cpu:  0.11 [s] <<< TIME
+ wfk_write_band_block , wall:  0.27 [s] , cpu:  0.11 [s] <<< TIME
+ wfk_write_band_block , wall:  0.28 [s] , cpu:  0.11 [s] <<< TIME
+ wfk_write_band_block , wall:  0.29 [s] , cpu:  0.11 [s] <<< TIME
+ wfk_write_band_block , wall:  0.31 [s] , cpu:  0.12 [s] <<< TIME
+ wfk_write_band_block , wall:  0.29 [s] , cpu:  0.13 [s] <<< TIME
+ wfk_write_band_block , wall:  0.29 [s] , cpu:  0.13 [s] <<< TIME
+ wfk_write_band_block , wall:  0.30 [s] , cpu:  0.11 [s] <<< TIME
+ wfk_write_band_block , wall:  0.29 [s] , cpu:  0.12 [s] <<< TIME
+ wfk_write_band_block , wall:  0.30 [s] , cpu:  0.11 [s] <<< TIME
+ wfk_write_band_block , wall:  0.30 [s] , cpu:  0.11 [s] <<< TIME
+ wfk_write_band_block , wall:  0.28 [s] , cpu:  0.11 [s] <<< TIME
+ wfk_write_band_block , wall:  0.27 [s] , cpu:  0.11 [s] <<< TIME
+ wfk_write_band_block , wall:  0.27 [s] , cpu:  0.10 [s] <<< TIME
+ wfk_write_band_block , wall:  0.27 [s] , cpu:  0.11 [s] <<< TIME
+ wfk_write_band_block , wall:  0.27 [s] , cpu:  0.11 [s] <<< TIME
+ wfk_write_band_block , wall:  0.27 [s] , cpu:  0.10 [s] <<< TIME
+ wfk_write_band_block , wall:  0.28 [s] , cpu:  0.11 [s] <<< TIME
+ wfk_write_band_block , wall:  0.29 [s] , cpu:  0.11 [s] <<< TIME
+ wfk_write_band_block , wall:  0.34 [s] , cpu:  0.11 [s] <<< TIME
+ wfk_write_band_block , wall:  0.29 [s] , cpu:  0.10 [s] <<< TIME
+ wfk_write_band_block , wall:  0.29 [s] , cpu:  0.11 [s] <<< TIME
+ wfk_write_band_block , wall:  0.28 [s] , cpu:  0.10 [s] <<< TIME
+ wfk_write_band_block , wall:  0.29 [s] , cpu:  0.10 [s] <<< TIME
+ wfk_write_band_block , wall:  0.29 [s] , cpu:  0.11 [s] <<< TIME
+ wfk_write_band_block , wall:  0.28 [s] , cpu:  0.11 [s] <<< TIME
+ wfk_write_band_block , wall:  0.27 [s] , cpu:  0.12 [s] <<< TIME
+ wfk_write_band_block , wall:  0.27 [s] , cpu:  0.10 [s] <<< TIME
+ wfk_write_band_block , wall:  0.27 [s] , cpu:  0.11 [s] <<< TIME
+ wfk_write_band_block , wall:  0.27 [s] , cpu:  0.11 [s] <<< TIME
+ wfk_write_band_block , wall:  0.27 [s] , cpu:  0.12 [s] <<< TIME
+ wfk_write_band_block , wall:  0.28 [s] , cpu:  0.11 [s] <<< TIME
+ wfk_write_band_block , wall:  0.30 [s] , cpu:  0.12 [s] <<< TIME
+ wfk_write_band_block , wall:  0.29 [s] , cpu:  0.12 [s] <<< TIME
+ wfk_write_band_block , wall:  0.29 [s] , cpu:  0.11 [s] <<< TIME
+ wfk_write_band_block , wall:  0.28 [s] , cpu:  0.11 [s] <<< TIME
+ wfk_write_band_block , wall:  0.29 [s] , cpu:  0.11 [s] <<< TIME
+ wfk_write_band_block , wall:  0.28 [s] , cpu:  0.11 [s] <<< TIME
+ wfk_write_band_block , wall:  0.28 [s] , cpu:  0.11 [s] <<< TIME
+ wfk_write_band_block , wall:  0.29 [s] , cpu:  0.11 [s] <<< TIME
+ wfk_write_band_block , wall:  0.27 [s] , cpu:  0.11 [s] <<< TIME
+ wfk_write_band_block , wall:  0.27 [s] , cpu:  0.11 [s] <<< TIME
+ wfk_write_band_block , wall:  0.27 [s] , cpu:  0.11 [s] <<< TIME
+ wfk_write_band_block , wall:  0.27 [s] , cpu:  0.11 [s] <<< TIME
+ FULL_WFK written to: a1o_WFK , wall: 02:26 [minutes] , cpu: 01:07 [minutes] <<< TIME
+ Computation of velocity matrix elements (DDK)
+
+ Reading eigenvalues from: a1o_WFK , with iomode: IO_MODE_FORTRAN
+ wfk_read_eigenvalues_io , wall: 35.07 [s] , cpu:  5.86 [s] <<< TIME
+ wfk_read_eigenvalues , wall: 35.07 [s] , cpu:  5.86 [s] <<< TIME
+ Rank: 0 will treat 50599296
+ Memory needed for Fourier components u(G):  13300.1 [Mb] <<< MEM
+ Storing wavefunctions in single precision as `enable_gw_dpc="no"`
+ Memory needed for real-space u(r):      0.0 [Mb] <<< MEM
+ wfd_init , wall: 11.27 [s] , cpu: 11.24 [s] <<< TIME
+ ==== Wavefunctions on the k-points grid ====
+  Number of irreducible k-points ........ 216
+  Number of spinorial components ........ 1
+  Number of spin-density components ..... 1
+  Number of spin polarizations .......... 1
+  Plane wave cutoff energy ..............  42.0
+  Max number of G-vectors ............... 16675
+  Total number of FFT points ............ 884736
+  Number of FFT points treated by me .... 884736
+
+
+ ==== FFT mesh for wavefunctions ====
+  FFT mesh divisions ........................    96   96   96
+  Augmented FFT divisions ...................    97   97   96
+  FFT algorithm .............................   312
+  FFT cache size ............................    16
+
+ Total number of (b,k,s) states stored by this rank: 104544
+ Memory allocated for Fourier components u(G):  13300.1 [Mb] <<< MEM
+ Memory needed for wfd%s datastructure:      0.0 [Mb] <<< MEM
+ Memory needed for wfd%s(0)%k datastructure:      0.0 [Mb] <<< MEM
+ Memory allocated for Kdata array:      0.1 [Mb] <<< MEM
+
+
+
+ wfd_read_wfk: Reading file: a1o_WFK  with iomode: IO_MODE_MPI , master_only: yes
+ If MPI-IO is too slow, use the command line option `abinit --enforce-fortran-io ...` 
+  to make the master proc read data with Fortran-IO and then broadcast (requires more memory)
+ About to read: 104544  (b, k, s) states in total.
+ For spin: 1 , will read: 216  k-points out of: 216
+    Reading kpt [1/216] spin [1/1] , wall:  0.64 [s] , cpu:  0.47 [s] <<< TIME
+    Reading kpt [2/216] spin [1/1] , wall:  0.47 [s] , cpu:  0.34 [s] <<< TIME
+    Reading kpt [3/216] spin [1/1] , wall:  0.61 [s] , cpu:  0.43 [s] <<< TIME
+    Reading kpt [4/216] spin [1/1] , wall:  0.44 [s] , cpu:  0.26 [s] <<< TIME
+    Reading kpt [5/216] spin [1/1] , wall:  0.45 [s] , cpu:  0.27 [s] <<< TIME
+    Reading kpt [6/216] spin [1/1] , wall:  0.43 [s] , cpu:  0.25 [s] <<< TIME
+    Reading kpt [7/216] spin [1/1] , wall:  0.43 [s] , cpu:  0.25 [s] <<< TIME
+    Reading kpt [8/216] spin [1/1] , wall:  0.43 [s] , cpu:  0.25 [s] <<< TIME
+    Reading kpt [9/216] spin [1/1] , wall:  0.42 [s] , cpu:  0.24 [s] <<< TIME
+    Reading kpt [10/216] spin [1/1] , wall:  0.43 [s] , cpu:  0.24 [s] <<< TIME
+    Reading kpt [200/216] spin [1/1] , wall:  0.43 [s] , cpu:  0.25 [s] <<< TIME
+ WFK IO , wall: 01:33 [minutes] , cpu: 54.69 [s] <<< TIME
+
+
+ k-point [1/216] , wall: 35.82 [s] , cpu: 35.43 [s] <<< TIME
+ k-point [2/216] , wall: 35.72 [s] , cpu: 35.49 [s] <<< TIME
+ k-point [3/216] , wall: 35.58 [s] , cpu: 35.49 [s] <<< TIME
+ k-point [4/216] , wall: 35.64 [s] , cpu: 35.54 [s] <<< TIME
+ k-point [5/216] , wall: 35.55 [s] , cpu: 35.48 [s] <<< TIME
+ k-point [6/216] , wall: 35.50 [s] , cpu: 35.43 [s] <<< TIME
+ k-point [7/216] , wall: 35.62 [s] , cpu: 35.48 [s] <<< TIME
+ k-point [8/216] , wall: 35.64 [s] , cpu: 35.50 [s] <<< TIME
+ k-point [9/216] , wall: 35.66 [s] , cpu: 35.50 [s] <<< TIME
+ k-point [10/216] , wall: 35.66 [s] , cpu: 35.48 [s] <<< TIME
+ k-point [11/216] , wall: 35.52 [s] , cpu: 35.37 [s] <<< TIME
+ k-point [12/216] , wall: 35.51 [s] , cpu: 35.37 [s] <<< TIME
+ k-point [13/216] , wall: 35.53 [s] , cpu: 35.45 [s] <<< TIME
+ k-point [14/216] , wall: 35.58 [s] , cpu: 35.49 [s] <<< TIME
+ k-point [15/216] , wall: 35.50 [s] , cpu: 35.38 [s] <<< TIME
+ k-point [16/216] , wall: 35.49 [s] , cpu: 35.42 [s] <<< TIME
+ k-point [17/216] , wall: 35.53 [s] , cpu: 35.37 [s] <<< TIME
+ k-point [18/216] , wall: 35.37 [s] , cpu: 35.28 [s] <<< TIME
+ k-point [19/216] , wall: 35.77 [s] , cpu: 35.59 [s] <<< TIME
+ k-point [20/216] , wall: 35.60 [s] , cpu: 35.52 [s] <<< TIME
+ k-point [21/216] , wall: 35.46 [s] , cpu: 35.39 [s] <<< TIME
+ k-point [22/216] , wall: 35.63 [s] , cpu: 35.44 [s] <<< TIME
+ k-point [23/216] , wall: 35.55 [s] , cpu: 35.43 [s] <<< TIME
+ k-point [24/216] , wall: 35.64 [s] , cpu: 35.53 [s] <<< TIME
+ k-point [25/216] , wall: 35.69 [s] , cpu: 35.51 [s] <<< TIME
+ k-point [26/216] , wall: 35.62 [s] , cpu: 35.45 [s] <<< TIME
+ k-point [27/216] , wall: 35.50 [s] , cpu: 35.39 [s] <<< TIME
+ k-point [28/216] , wall: 35.63 [s] , cpu: 35.43 [s] <<< TIME
+ k-point [29/216] , wall: 35.53 [s] , cpu: 35.40 [s] <<< TIME
+ k-point [30/216] , wall: 35.58 [s] , cpu: 35.47 [s] <<< TIME
+ k-point [31/216] , wall: 35.54 [s] , cpu: 35.47 [s] <<< TIME
+ k-point [32/216] , wall: 35.45 [s] , cpu: 35.35 [s] <<< TIME
+ k-point [33/216] , wall: 35.47 [s] , cpu: 35.35 [s] <<< TIME
+ k-point [34/216] , wall: 35.57 [s] , cpu: 35.48 [s] <<< TIME
+ k-point [35/216] , wall: 35.72 [s] , cpu: 35.58 [s] <<< TIME
+ k-point [36/216] , wall: 35.66 [s] , cpu: 35.49 [s] <<< TIME
+ k-point [37/216] , wall: 35.50 [s] , cpu: 35.42 [s] <<< TIME
+ k-point [38/216] , wall: 35.41 [s] , cpu: 35.30 [s] <<< TIME
+ k-point [39/216] , wall: 35.56 [s] , cpu: 35.44 [s] <<< TIME
+ k-point [40/216] , wall: 35.73 [s] , cpu: 35.46 [s] <<< TIME
+ k-point [41/216] , wall: 35.60 [s] , cpu: 35.48 [s] <<< TIME
+ k-point [42/216] , wall: 35.59 [s] , cpu: 35.49 [s] <<< TIME
+ k-point [43/216] , wall: 35.48 [s] , cpu: 35.37 [s] <<< TIME
+ k-point [44/216] , wall: 35.42 [s] , cpu: 35.33 [s] <<< TIME
+ k-point [45/216] , wall: 35.64 [s] , cpu: 35.45 [s] <<< TIME
+ k-point [46/216] , wall: 35.55 [s] , cpu: 35.37 [s] <<< TIME
+ k-point [47/216] , wall: 35.44 [s] , cpu: 35.35 [s] <<< TIME
+ k-point [48/216] , wall: 35.49 [s] , cpu: 35.37 [s] <<< TIME
+ k-point [49/216] , wall: 35.51 [s] , cpu: 35.40 [s] <<< TIME
+ k-point [50/216] , wall: 35.49 [s] , cpu: 35.41 [s] <<< TIME
+ k-point [51/216] , wall: 35.61 [s] , cpu: 35.45 [s] <<< TIME
+ k-point [52/216] , wall: 35.60 [s] , cpu: 35.43 [s] <<< TIME
+ k-point [53/216] , wall: 35.61 [s] , cpu: 35.49 [s] <<< TIME
+ k-point [54/216] , wall: 35.54 [s] , cpu: 35.43 [s] <<< TIME
+ k-point [55/216] , wall: 35.62 [s] , cpu: 35.50 [s] <<< TIME
+ k-point [56/216] , wall: 35.53 [s] , cpu: 35.44 [s] <<< TIME
+ k-point [57/216] , wall: 35.54 [s] , cpu: 35.43 [s] <<< TIME
+ k-point [58/216] , wall: 35.50 [s] , cpu: 35.41 [s] <<< TIME
+ k-point [59/216] , wall: 35.60 [s] , cpu: 35.40 [s] <<< TIME
+ k-point [60/216] , wall: 35.48 [s] , cpu: 35.34 [s] <<< TIME
+ k-point [61/216] , wall: 35.77 [s] , cpu: 35.51 [s] <<< TIME
+ k-point [62/216] , wall: 35.63 [s] , cpu: 35.43 [s] <<< TIME
+ k-point [63/216] , wall: 35.66 [s] , cpu: 35.48 [s] <<< TIME
+ k-point [64/216] , wall: 35.84 [s] , cpu: 35.57 [s] <<< TIME
+ k-point [65/216] , wall: 35.77 [s] , cpu: 35.48 [s] <<< TIME
+ k-point [66/216] , wall: 35.66 [s] , cpu: 35.40 [s] <<< TIME
+ k-point [67/216] , wall: 35.62 [s] , cpu: 35.52 [s] <<< TIME
+ k-point [68/216] , wall: 35.66 [s] , cpu: 35.51 [s] <<< TIME
+ k-point [69/216] , wall: 35.59 [s] , cpu: 35.45 [s] <<< TIME
+ k-point [70/216] , wall: 35.54 [s] , cpu: 35.46 [s] <<< TIME
+ k-point [71/216] , wall: 35.49 [s] , cpu: 35.39 [s] <<< TIME
+ k-point [72/216] , wall: 35.55 [s] , cpu: 35.45 [s] <<< TIME
+ k-point [73/216] , wall: 35.61 [s] , cpu: 35.49 [s] <<< TIME
+ k-point [74/216] , wall: 35.74 [s] , cpu: 35.58 [s] <<< TIME
+ k-point [75/216] , wall: 35.56 [s] , cpu: 35.48 [s] <<< TIME
+ k-point [76/216] , wall: 35.48 [s] , cpu: 35.41 [s] <<< TIME
+ k-point [77/216] , wall: 35.38 [s] , cpu: 35.31 [s] <<< TIME
+ k-point [78/216] , wall: 35.55 [s] , cpu: 35.46 [s] <<< TIME
+ k-point [79/216] , wall: 35.64 [s] , cpu: 35.47 [s] <<< TIME
+ k-point [80/216] , wall: 35.72 [s] , cpu: 35.44 [s] <<< TIME
+ k-point [81/216] , wall: 35.77 [s] , cpu: 35.59 [s] <<< TIME
+ k-point [82/216] , wall: 35.55 [s] , cpu: 35.45 [s] <<< TIME
+ k-point [83/216] , wall: 35.52 [s] , cpu: 35.43 [s] <<< TIME
+ k-point [84/216] , wall: 35.50 [s] , cpu: 35.40 [s] <<< TIME
+ k-point [85/216] , wall: 35.60 [s] , cpu: 35.50 [s] <<< TIME
+ k-point [86/216] , wall: 35.52 [s] , cpu: 35.42 [s] <<< TIME
+ k-point [87/216] , wall: 35.67 [s] , cpu: 35.51 [s] <<< TIME
+ k-point [88/216] , wall: 35.73 [s] , cpu: 35.56 [s] <<< TIME
+ k-point [89/216] , wall: 35.50 [s] , cpu: 35.38 [s] <<< TIME
+ k-point [90/216] , wall: 35.50 [s] , cpu: 35.40 [s] <<< TIME
+ k-point [91/216] , wall: 35.59 [s] , cpu: 35.43 [s] <<< TIME
+ k-point [92/216] , wall: 35.56 [s] , cpu: 35.42 [s] <<< TIME
+ k-point [93/216] , wall: 35.73 [s] , cpu: 35.53 [s] <<< TIME
+ k-point [94/216] , wall: 35.61 [s] , cpu: 35.45 [s] <<< TIME
+ k-point [95/216] , wall: 35.49 [s] , cpu: 35.37 [s] <<< TIME
+ k-point [96/216] , wall: 35.56 [s] , cpu: 35.37 [s] <<< TIME
+ k-point [97/216] , wall: 35.43 [s] , cpu: 35.35 [s] <<< TIME
+ k-point [98/216] , wall: 35.47 [s] , cpu: 35.36 [s] <<< TIME
+ k-point [99/216] , wall: 35.43 [s] , cpu: 35.35 [s] <<< TIME
+ k-point [100/216] , wall: 35.50 [s] , cpu: 35.40 [s] <<< TIME
+ k-point [101/216] , wall: 35.62 [s] , cpu: 35.46 [s] <<< TIME
+ k-point [102/216] , wall: 35.53 [s] , cpu: 35.40 [s] <<< TIME
+ k-point [103/216] , wall: 35.61 [s] , cpu: 35.48 [s] <<< TIME
+ k-point [104/216] , wall: 35.67 [s] , cpu: 35.49 [s] <<< TIME
+ k-point [105/216] , wall: 35.60 [s] , cpu: 35.48 [s] <<< TIME
+ k-point [106/216] , wall: 35.64 [s] , cpu: 35.54 [s] <<< TIME
+ k-point [107/216] , wall: 35.77 [s] , cpu: 35.60 [s] <<< TIME
+ k-point [108/216] , wall: 35.60 [s] , cpu: 35.48 [s] <<< TIME
+ k-point [109/216] , wall: 35.78 [s] , cpu: 35.56 [s] <<< TIME
+ k-point [110/216] , wall: 35.55 [s] , cpu: 35.44 [s] <<< TIME
+ k-point [111/216] , wall: 35.64 [s] , cpu: 35.44 [s] <<< TIME
+ k-point [112/216] , wall: 35.80 [s] , cpu: 35.55 [s] <<< TIME
+ k-point [113/216] , wall: 35.72 [s] , cpu: 35.43 [s] <<< TIME
+ k-point [114/216] , wall: 35.85 [s] , cpu: 35.56 [s] <<< TIME
+ k-point [115/216] , wall: 35.79 [s] , cpu: 35.54 [s] <<< TIME
+ k-point [116/216] , wall: 35.55 [s] , cpu: 35.43 [s] <<< TIME
+ k-point [117/216] , wall: 35.43 [s] , cpu: 35.35 [s] <<< TIME
+ k-point [118/216] , wall: 35.52 [s] , cpu: 35.42 [s] <<< TIME
+ k-point [119/216] , wall: 35.56 [s] , cpu: 35.47 [s] <<< TIME
+ k-point [120/216] , wall: 35.57 [s] , cpu: 35.49 [s] <<< TIME
+ k-point [121/216] , wall: 35.52 [s] , cpu: 35.45 [s] <<< TIME
+ k-point [122/216] , wall: 35.50 [s] , cpu: 35.41 [s] <<< TIME
+ k-point [123/216] , wall: 35.44 [s] , cpu: 35.37 [s] <<< TIME
+ k-point [124/216] , wall: 35.46 [s] , cpu: 35.38 [s] <<< TIME
+ k-point [125/216] , wall: 35.57 [s] , cpu: 35.49 [s] <<< TIME
+ k-point [126/216] , wall: 35.56 [s] , cpu: 35.47 [s] <<< TIME
+ k-point [127/216] , wall: 35.41 [s] , cpu: 35.33 [s] <<< TIME
+ k-point [128/216] , wall: 35.47 [s] , cpu: 35.38 [s] <<< TIME
+ k-point [129/216] , wall: 35.60 [s] , cpu: 35.49 [s] <<< TIME
+ k-point [130/216] , wall: 35.72 [s] , cpu: 35.56 [s] <<< TIME
+ k-point [131/216] , wall: 35.79 [s] , cpu: 35.56 [s] <<< TIME
+ k-point [132/216] , wall: 35.69 [s] , cpu: 35.48 [s] <<< TIME
+ k-point [133/216] , wall: 35.69 [s] , cpu: 35.47 [s] <<< TIME
+ k-point [134/216] , wall: 35.48 [s] , cpu: 35.40 [s] <<< TIME
+ k-point [135/216] , wall: 35.47 [s] , cpu: 35.39 [s] <<< TIME
+ k-point [136/216] , wall: 35.54 [s] , cpu: 35.44 [s] <<< TIME
+ k-point [137/216] , wall: 35.51 [s] , cpu: 35.43 [s] <<< TIME
+ k-point [138/216] , wall: 35.51 [s] , cpu: 35.43 [s] <<< TIME
+ k-point [139/216] , wall: 35.56 [s] , cpu: 35.44 [s] <<< TIME
+ k-point [140/216] , wall: 35.73 [s] , cpu: 35.47 [s] <<< TIME
+ k-point [141/216] , wall: 35.95 [s] , cpu: 35.59 [s] <<< TIME
+ k-point [142/216] , wall: 35.88 [s] , cpu: 35.54 [s] <<< TIME
+ k-point [143/216] , wall: 35.57 [s] , cpu: 35.49 [s] <<< TIME
+ k-point [144/216] , wall: 35.49 [s] , cpu: 35.42 [s] <<< TIME
+ k-point [145/216] , wall: 35.53 [s] , cpu: 35.46 [s] <<< TIME
+ k-point [146/216] , wall: 35.68 [s] , cpu: 35.58 [s] <<< TIME
+ k-point [147/216] , wall: 35.46 [s] , cpu: 35.39 [s] <<< TIME
+ k-point [148/216] , wall: 35.44 [s] , cpu: 35.37 [s] <<< TIME
+ k-point [149/216] , wall: 35.46 [s] , cpu: 35.39 [s] <<< TIME
+ k-point [150/216] , wall: 35.55 [s] , cpu: 35.47 [s] <<< TIME
+ k-point [151/216] , wall: 35.52 [s] , cpu: 35.44 [s] <<< TIME
+ k-point [152/216] , wall: 35.51 [s] , cpu: 35.45 [s] <<< TIME
+ k-point [153/216] , wall: 35.47 [s] , cpu: 35.41 [s] <<< TIME
+ k-point [154/216] , wall: 35.46 [s] , cpu: 35.37 [s] <<< TIME
+ k-point [155/216] , wall: 35.52 [s] , cpu: 35.44 [s] <<< TIME
+ k-point [156/216] , wall: 35.47 [s] , cpu: 35.40 [s] <<< TIME
+ k-point [157/216] , wall: 35.47 [s] , cpu: 35.41 [s] <<< TIME
+ k-point [158/216] , wall: 35.51 [s] , cpu: 35.43 [s] <<< TIME
+ k-point [159/216] , wall: 35.63 [s] , cpu: 35.55 [s] <<< TIME
+ k-point [160/216] , wall: 35.49 [s] , cpu: 35.42 [s] <<< TIME
+ k-point [161/216] , wall: 35.43 [s] , cpu: 35.35 [s] <<< TIME
+ k-point [162/216] , wall: 35.55 [s] , cpu: 35.47 [s] <<< TIME
+ k-point [163/216] , wall: 35.48 [s] , cpu: 35.40 [s] <<< TIME
+ k-point [164/216] , wall: 35.55 [s] , cpu: 35.46 [s] <<< TIME
+ k-point [165/216] , wall: 35.48 [s] , cpu: 35.40 [s] <<< TIME
+ k-point [166/216] , wall: 35.64 [s] , cpu: 35.55 [s] <<< TIME
+ k-point [167/216] , wall: 35.64 [s] , cpu: 35.55 [s] <<< TIME
+ k-point [168/216] , wall: 35.68 [s] , cpu: 35.47 [s] <<< TIME
+ k-point [169/216] , wall: 35.74 [s] , cpu: 35.47 [s] <<< TIME
+ k-point [170/216] , wall: 35.51 [s] , cpu: 35.37 [s] <<< TIME
+ k-point [171/216] , wall: 35.48 [s] , cpu: 35.37 [s] <<< TIME
+ k-point [172/216] , wall: 35.57 [s] , cpu: 35.43 [s] <<< TIME
+ k-point [173/216] , wall: 35.77 [s] , cpu: 35.50 [s] <<< TIME
+ k-point [174/216] , wall: 35.62 [s] , cpu: 35.44 [s] <<< TIME
+ k-point [175/216] , wall: 35.49 [s] , cpu: 35.40 [s] <<< TIME
+ k-point [176/216] , wall: 35.52 [s] , cpu: 35.44 [s] <<< TIME
+ k-point [177/216] , wall: 35.44 [s] , cpu: 35.36 [s] <<< TIME
+ k-point [178/216] , wall: 35.44 [s] , cpu: 35.37 [s] <<< TIME
+ k-point [179/216] , wall: 35.83 [s] , cpu: 35.47 [s] <<< TIME
+ k-point [180/216] , wall: 35.80 [s] , cpu: 35.45 [s] <<< TIME
+ k-point [181/216] , wall: 35.89 [s] , cpu: 35.53 [s] <<< TIME
+ k-point [182/216] , wall: 36.17 [s] , cpu: 35.83 [s] <<< TIME
+ k-point [183/216] , wall: 35.98 [s] , cpu: 35.62 [s] <<< TIME
+ k-point [184/216] , wall: 35.84 [s] , cpu: 35.50 [s] <<< TIME
+ k-point [185/216] , wall: 35.92 [s] , cpu: 35.55 [s] <<< TIME
+ k-point [186/216] , wall: 35.95 [s] , cpu: 35.62 [s] <<< TIME
+ k-point [187/216] , wall: 36.01 [s] , cpu: 35.65 [s] <<< TIME
+ k-point [188/216] , wall: 36.02 [s] , cpu: 35.65 [s] <<< TIME
+ k-point [189/216] , wall: 35.83 [s] , cpu: 35.52 [s] <<< TIME
+ k-point [190/216] , wall: 35.90 [s] , cpu: 35.55 [s] <<< TIME
+ k-point [191/216] , wall: 35.82 [s] , cpu: 35.48 [s] <<< TIME
+ k-point [192/216] , wall: 35.87 [s] , cpu: 35.54 [s] <<< TIME
+ k-point [193/216] , wall: 35.92 [s] , cpu: 35.54 [s] <<< TIME
+ k-point [194/216] , wall: 35.81 [s] , cpu: 35.52 [s] <<< TIME
+ k-point [195/216] , wall: 35.92 [s] , cpu: 35.57 [s] <<< TIME
+ k-point [196/216] , wall: 35.90 [s] , cpu: 35.60 [s] <<< TIME
+ k-point [197/216] , wall: 35.87 [s] , cpu: 35.55 [s] <<< TIME
+ k-point [198/216] , wall: 35.84 [s] , cpu: 35.54 [s] <<< TIME
+ k-point [199/216] , wall: 35.83 [s] , cpu: 35.54 [s] <<< TIME
+ k-point [200/216] , wall: 35.83 [s] , cpu: 35.54 [s] <<< TIME
+ k-point [201/216] , wall: 35.77 [s] , cpu: 35.48 [s] <<< TIME
+ k-point [202/216] , wall: 35.80 [s] , cpu: 35.48 [s] <<< TIME
+ k-point [203/216] , wall: 35.74 [s] , cpu: 35.44 [s] <<< TIME
+ k-point [204/216] , wall: 35.91 [s] , cpu: 35.61 [s] <<< TIME
+ k-point [205/216] , wall: 35.75 [s] , cpu: 35.48 [s] <<< TIME
+ k-point [206/216] , wall: 35.81 [s] , cpu: 35.57 [s] <<< TIME
+ k-point [207/216] , wall: 35.76 [s] , cpu: 35.43 [s] <<< TIME
+ k-point [208/216] , wall: 35.80 [s] , cpu: 35.46 [s] <<< TIME
+ k-point [209/216] , wall: 35.94 [s] , cpu: 35.61 [s] <<< TIME
+ k-point [210/216] , wall: 35.92 [s] , cpu: 35.59 [s] <<< TIME
+ k-point [211/216] , wall: 35.88 [s] , cpu: 35.52 [s] <<< TIME
+ k-point [212/216] , wall: 35.74 [s] , cpu: 35.45 [s] <<< TIME
+ k-point [213/216] , wall: 35.93 [s] , cpu: 35.58 [s] <<< TIME
+ k-point [214/216] , wall: 35.86 [s] , cpu: 35.56 [s] <<< TIME
+ k-point [215/216] , wall: 35.92 [s] , cpu: 35.63 [s] <<< TIME
+ k-point [216/216] , wall: 35.88 [s] , cpu: 35.57 [s] <<< TIME
+ k-point [216/216] , wall: 02:08:16 [hours] , cpu: 02:07:40 [hours] <<< TIME
+- Creating HDf5 file with MPI-IO support: a1o_1_EVK.nc
+- Creating HDf5 file with MPI-IO support: a1o_2_EVK.nc
+- Creating HDf5 file with MPI-IO support: a1o_3_EVK.nc
+ dataset: 1 , wall: 02:13:42 [hours] , cpu: 02:10:16 [hours] <<< TIME
+
+== END DATASET(S) ==============================================================
+================================================================================
+  
+ -outvars: echo values of variables after computation  --------
+ 
+ These variables are accessible in NetCDF format (a1o_OUT.nc)
+
+            acell      1.8897261329E+00  1.8897261329E+00  1.8897261329E+00 Bohr
+              amu      1.00794000E+00  1.59994000E+01  3.09737620E+01
+                       3.90983000E+01
+             ecut      4.20000000E+01 Hartree
+           etotal      0.0000000000E+00
+            fcart      0.0000000000E+00  0.0000000000E+00  0.0000000000E+00
+                       0.0000000000E+00  0.0000000000E+00  0.0000000000E+00
+                       0.0000000000E+00  0.0000000000E+00  0.0000000000E+00
+                       0.0000000000E+00  0.0000000000E+00  0.0000000000E+00
+                       0.0000000000E+00  0.0000000000E+00  0.0000000000E+00
+                       0.0000000000E+00  0.0000000000E+00  0.0000000000E+00
+                       0.0000000000E+00  0.0000000000E+00  0.0000000000E+00
+                       0.0000000000E+00  0.0000000000E+00  0.0000000000E+00
+                       0.0000000000E+00  0.0000000000E+00  0.0000000000E+00
+                       0.0000000000E+00  0.0000000000E+00  0.0000000000E+00
+                       0.0000000000E+00  0.0000000000E+00  0.0000000000E+00
+                       0.0000000000E+00  0.0000000000E+00  0.0000000000E+00
+                       0.0000000000E+00  0.0000000000E+00  0.0000000000E+00
+                       0.0000000000E+00  0.0000000000E+00  0.0000000000E+00
+                       0.0000000000E+00  0.0000000000E+00  0.0000000000E+00
+                       0.0000000000E+00  0.0000000000E+00  0.0000000000E+00
+-          fftalg         312
+           istwfk        2    0    0    3    0    0    0    0    0    0
+                         0    0    7    0    0    0    0    0    0    0
+                         0    0    0    0    0    0    0    0    0    0
+                         0    0    0    0    0    0    0    0    0    0
+                         0    0    5    0    0    8
+              ixc       -1012
+              kpt      0.00000000E+00  0.00000000E+00  0.00000000E+00
+                       1.66666667E-01  0.00000000E+00  0.00000000E+00
+                       3.33333333E-01  0.00000000E+00  0.00000000E+00
+                       5.00000000E-01  0.00000000E+00  0.00000000E+00
+                       1.66666667E-01  1.66666667E-01  0.00000000E+00
+                       3.33333333E-01  1.66666667E-01  0.00000000E+00
+                       5.00000000E-01  1.66666667E-01  0.00000000E+00
+                      -3.33333333E-01  1.66666667E-01  0.00000000E+00
+                      -1.66666667E-01  1.66666667E-01  0.00000000E+00
+                       3.33333333E-01  3.33333333E-01  0.00000000E+00
+                       5.00000000E-01  3.33333333E-01  0.00000000E+00
+                      -3.33333333E-01  3.33333333E-01  0.00000000E+00
+                       5.00000000E-01  5.00000000E-01  0.00000000E+00
+                       1.66666667E-01  0.00000000E+00  1.66666667E-01
+                       3.33333333E-01  0.00000000E+00  1.66666667E-01
+                       5.00000000E-01  0.00000000E+00  1.66666667E-01
+                      -3.33333333E-01  0.00000000E+00  1.66666667E-01
+                      -1.66666667E-01  0.00000000E+00  1.66666667E-01
+                       0.00000000E+00  1.66666667E-01  1.66666667E-01
+                       3.33333333E-01  1.66666667E-01  1.66666667E-01
+                       5.00000000E-01  1.66666667E-01  1.66666667E-01
+                      -3.33333333E-01  1.66666667E-01  1.66666667E-01
+                      -1.66666667E-01  1.66666667E-01  1.66666667E-01
+                       5.00000000E-01  3.33333333E-01  1.66666667E-01
+                      -3.33333333E-01  3.33333333E-01  1.66666667E-01
+                      -1.66666667E-01  3.33333333E-01  1.66666667E-01
+                       3.33333333E-01  5.00000000E-01  1.66666667E-01
+                      -3.33333333E-01  5.00000000E-01  1.66666667E-01
+                       3.33333333E-01 -3.33333333E-01  1.66666667E-01
+                       5.00000000E-01 -3.33333333E-01  1.66666667E-01
+                       3.33333333E-01 -1.66666667E-01  1.66666667E-01
+                       3.33333333E-01  0.00000000E+00  3.33333333E-01
+                       5.00000000E-01  0.00000000E+00  3.33333333E-01
+                      -3.33333333E-01  0.00000000E+00  3.33333333E-01
+                       5.00000000E-01  1.66666667E-01  3.33333333E-01
+                      -3.33333333E-01  1.66666667E-01  3.33333333E-01
+                      -1.66666667E-01  1.66666667E-01  3.33333333E-01
+                       0.00000000E+00  3.33333333E-01  3.33333333E-01
+                      -3.33333333E-01  3.33333333E-01  3.33333333E-01
+                      -1.66666667E-01  3.33333333E-01  3.33333333E-01
+                      -1.66666667E-01  5.00000000E-01  3.33333333E-01
+                       5.00000000E-01 -1.66666667E-01  3.33333333E-01
+                       5.00000000E-01  0.00000000E+00  5.00000000E-01
+                      -3.33333333E-01  1.66666667E-01  5.00000000E-01
+                      -1.66666667E-01  3.33333333E-01  5.00000000E-01
+                       0.00000000E+00  5.00000000E-01  5.00000000E-01
+         kptrlatt        6    0    0      0    6    0      0    0    6
+          kptrlen      7.09448783E+01
+P           mkmem          46
+            natom          16
+            nband         484
+           nbdbuf          44
+            ngfft          96      96      96
+             nkpt          46
+             nsym           4
+           ntypat           4
+              occ      2.000000  2.000000  2.000000  2.000000  2.000000  2.000000
+                       2.000000  2.000000  2.000000  2.000000  2.000000  2.000000
+                       2.000000  2.000000  2.000000  2.000000  2.000000  2.000000
+                       2.000000  2.000000  2.000000  2.000000  2.000000  2.000000
+                       2.000000  2.000000  2.000000  2.000000  2.000000  2.000000
+                       2.000000  2.000000  2.000000  2.000000  2.000000  2.000000
+                       2.000000  2.000000  2.000000  2.000000  0.000000  0.000000
+                       0.000000  0.000000  0.000000  0.000000  0.000000  0.000000
+                       0.000000  0.000000  0.000000  0.000000  0.000000  0.000000
+                       0.000000  0.000000  0.000000  0.000000  0.000000  0.000000
+                       0.000000  0.000000  0.000000  0.000000  0.000000  0.000000
+                       0.000000  0.000000  0.000000  0.000000  0.000000  0.000000
+                       0.000000  0.000000  0.000000  0.000000  0.000000  0.000000
+                       0.000000  0.000000  0.000000  0.000000  0.000000  0.000000
+                       0.000000  0.000000  0.000000  0.000000  0.000000  0.000000
+                       0.000000  0.000000  0.000000  0.000000  0.000000  0.000000
+                       0.000000  0.000000  0.000000  0.000000  0.000000  0.000000
+                       0.000000  0.000000  0.000000  0.000000  0.000000  0.000000
+                       0.000000  0.000000  0.000000  0.000000  0.000000  0.000000
+                       0.000000  0.000000  0.000000  0.000000  0.000000  0.000000
+                       0.000000  0.000000  0.000000  0.000000  0.000000  0.000000
+                       0.000000  0.000000  0.000000  0.000000  0.000000  0.000000
+                       0.000000  0.000000  0.000000  0.000000  0.000000  0.000000
+                       0.000000  0.000000  0.000000  0.000000  0.000000  0.000000
+                       0.000000  0.000000  0.000000  0.000000  0.000000  0.000000
+                       0.000000  0.000000  0.000000  0.000000  0.000000  0.000000
+                       0.000000  0.000000  0.000000  0.000000  0.000000  0.000000
+                       0.000000  0.000000  0.000000  0.000000  0.000000  0.000000
+                       0.000000  0.000000  0.000000  0.000000  0.000000  0.000000
+                       0.000000  0.000000  0.000000  0.000000  0.000000  0.000000
+                       0.000000  0.000000  0.000000  0.000000  0.000000  0.000000
+                       0.000000  0.000000  0.000000  0.000000  0.000000  0.000000
+                       0.000000  0.000000  0.000000  0.000000  0.000000  0.000000
+                       0.000000  0.000000  0.000000  0.000000  0.000000  0.000000
+                       0.000000  0.000000  0.000000  0.000000  0.000000  0.000000
+                       0.000000  0.000000  0.000000  0.000000  0.000000  0.000000
+                       0.000000  0.000000  0.000000  0.000000  0.000000  0.000000
+                       0.000000  0.000000  0.000000  0.000000  0.000000  0.000000
+                       0.000000  0.000000  0.000000  0.000000  0.000000  0.000000
+                       0.000000  0.000000  0.000000  0.000000  0.000000  0.000000
+                       0.000000  0.000000  0.000000  0.000000  0.000000  0.000000
+                       0.000000  0.000000  0.000000  0.000000  0.000000  0.000000
+                       0.000000  0.000000  0.000000  0.000000  0.000000  0.000000
+                       0.000000  0.000000  0.000000  0.000000  0.000000  0.000000
+                       0.000000  0.000000  0.000000  0.000000  0.000000  0.000000
+                       0.000000  0.000000  0.000000  0.000000  0.000000  0.000000
+                       0.000000  0.000000  0.000000  0.000000  0.000000  0.000000
+                       0.000000  0.000000  0.000000  0.000000  0.000000  0.000000
+                       0.000000  0.000000  0.000000  0.000000  0.000000  0.000000
+                       0.000000  0.000000  0.000000  0.000000  0.000000  0.000000
+                       0.000000  0.000000  0.000000  0.000000  0.000000  0.000000
+                       0.000000  0.000000  0.000000  0.000000  0.000000  0.000000
+                       0.000000  0.000000  0.000000  0.000000  0.000000  0.000000
+                       0.000000  0.000000  0.000000  0.000000  0.000000  0.000000
+                       0.000000  0.000000  0.000000  0.000000  0.000000  0.000000
+                       0.000000  0.000000  0.000000  0.000000  0.000000  0.000000
+                       0.000000  0.000000  0.000000  0.000000  0.000000  0.000000
+                       0.000000  0.000000  0.000000  0.000000  0.000000  0.000000
+                       0.000000  0.000000  0.000000  0.000000  0.000000  0.000000
+                       0.000000  0.000000  0.000000  0.000000  0.000000  0.000000
+                       0.000000  0.000000  0.000000  0.000000  0.000000  0.000000
+                       0.000000  0.000000  0.000000  0.000000  0.000000  0.000000
+                       0.000000  0.000000  0.000000  0.000000  0.000000  0.000000
+                       0.000000  0.000000  0.000000  0.000000  0.000000  0.000000
+                       0.000000  0.000000  0.000000  0.000000  0.000000  0.000000
+                       0.000000  0.000000  0.000000  0.000000  0.000000  0.000000
+                       0.000000  0.000000  0.000000  0.000000  0.000000  0.000000
+                       0.000000  0.000000  0.000000  0.000000  0.000000  0.000000
+                       0.000000  0.000000  0.000000  0.000000  0.000000  0.000000
+                       0.000000  0.000000  0.000000  0.000000  0.000000  0.000000
+                       0.000000  0.000000  0.000000  0.000000  0.000000  0.000000
+                       0.000000  0.000000  0.000000  0.000000  0.000000  0.000000
+                       0.000000  0.000000  0.000000  0.000000  0.000000  0.000000
+                       0.000000  0.000000  0.000000  0.000000  0.000000  0.000000
+                       0.000000  0.000000  0.000000  0.000000  0.000000  0.000000
+                       0.000000  0.000000  0.000000  0.000000  0.000000  0.000000
+                       0.000000  0.000000  0.000000  0.000000  0.000000  0.000000
+                       0.000000  0.000000  0.000000  0.000000  0.000000  0.000000
+                       0.000000  0.000000  0.000000  0.000000  0.000000  0.000000
+                       0.000000  0.000000  0.000000  0.000000  0.000000  0.000000
+                       0.000000  0.000000  0.000000  0.000000
+        optdriver           8
+            rprim      0.0000000000E+00  5.2200028137E+00  3.4499971489E+00
+                       5.2649973900E+00  0.0000000000E+00  3.4499971489E+00
+                       5.2649973900E+00  5.2200028137E+00  0.0000000000E+00
+          spgroup          43
+           strten      0.0000000000E+00  0.0000000000E+00  0.0000000000E+00
+                       0.0000000000E+00  0.0000000000E+00  0.0000000000E+00
+           symrel      1  0  0   0  1  0   0  0  1       1  0  0   1  0 -1   1 -1  0
+                       0  1 -1   1  0 -1   0  0 -1       0  1 -1   0  1  0  -1  1  0
+            tnons      0.0000000  0.0000000  0.0000000    -0.2500000 -0.2500000 -0.2500000
+                       0.0000000 -0.0000000  0.0000000    -0.2500000 -0.2500000 -0.2500000
+            typat      3  3  2  2  2  2  2  2  2  2  1  1  1  1  4  4
+         wfk_task           7
+              wtk        0.00463    0.03704    0.03704    0.01852    0.00926    0.03704
+                         0.03704    0.03704    0.01852    0.00926    0.03704    0.01852
+                         0.00463    0.00926    0.03704    0.03704    0.03704    0.01852
+                         0.00926    0.01852    0.03704    0.03704    0.03704    0.01852
+                         0.03704    0.01852    0.01852    0.00926    0.03704    0.00926
+                         0.01852    0.00926    0.03704    0.01852    0.01852    0.03704
+                         0.01852    0.00926    0.01852    0.03704    0.00926    0.00926
+                         0.00463    0.00926    0.00926    0.00463
+           xangst      5.2649973900E+00  5.2200028137E+00  6.8788364610E+00
+                       7.8974960850E+00  7.8300042206E+00  5.1538378865E+00
+                       1.2223186111E+00  3.6827084537E-01  9.3099257828E-01
+                       4.0426787789E+00  4.8517319683E+00  9.3099257828E-01
+                       6.6751774739E+00  2.9782722522E+00  2.6559911527E+00
+                       3.8548173061E+00  7.4617333752E+00  2.6559911527E+00
+                       4.8973527063E+00  1.2418925790E+00  2.6083916337E+00
+                       3.6764468369E-01  3.9781102347E+00  2.6083916337E+00
+                       3.0001433787E+00  3.8518939858E+00  4.3333902081E+00
+                       7.5298514013E+00  6.5881116416E+00  4.3333902081E+00
+                       1.9772364582E+00  4.8409483004E+00  4.3576026441E+00
+                       8.5527583218E+00  5.5990573270E+00  4.3576026441E+00
+                       5.9202596268E+00  2.2309468936E+00  2.6326040697E+00
+                       4.6097351532E+00  8.2090587338E+00  2.6326040697E+00
+                       5.2649973900E+00  5.2200028137E+00  3.5333681702E+00
+                       2.6324986950E+00  2.6100014069E+00  1.8083695958E+00
+            xcart      9.9494031575E+00  9.8643757308E+00  1.2999117024E+01
+                       1.4924104736E+01  1.4796563596E+01  9.7393421388E+00
+                       2.3098474221E+00  6.9593104048E-01  1.7593210047E+00
+                       7.6395557353E+00  9.1684446903E+00  1.7593210047E+00
+                       1.2614257314E+01  5.6281189059E+00  5.0190958900E+00
+                       7.2845490009E+00  1.4100632556E+01  5.0190958900E+00
+                       9.2546553911E+00  2.3468368607E+00  4.9291458349E+00
+                       6.9474776639E-01  7.5175388701E+00  4.9291458349E+00
+                       5.6694493451E+00  7.2790247261E+00  8.1889207203E+00
+                       1.4229356970E+01  1.2449726735E+01  8.1889207203E+00
+                       3.7364354059E+00  9.1480665113E+00  8.2346755934E+00
+                       1.6162370909E+01  1.0580684950E+01  8.2346755934E+00
+                       1.1187669330E+01  4.2158786459E+00  4.9749007081E+00
+                       8.7111369846E+00  1.5512872816E+01  4.9749007081E+00
+                       9.9494031575E+00  9.8643757308E+00  6.6770981684E+00
+                       4.9747015787E+00  4.9321878654E+00  3.4173232831E+00
+             xred      9.9693364430E-01  9.9693364430E-01  3.0663557000E-03
+                       7.4693364430E-01  7.4693364430E-01  7.5306635570E-01
+                       5.4121840575E-02  2.1573130367E-01  1.6428091775E-02
+                       2.1573130367E-01  5.4121840575E-02  7.1371876398E-01
+                       3.6281236025E-02  7.3357190822E-01  5.3426869633E-01
+                       7.3357190823E-01  3.6281236025E-02  6.9587815943E-01
+                       3.1897291500E-02  7.2415887930E-01  2.0601303600E-01
+                       7.2415887930E-01  3.1897291500E-02  3.7930793200E-02
+                       7.1206920680E-01  5.4398696400E-01  2.5841120700E-02
+                       5.4398696400E-01  7.1206920680E-01  7.1810270850E-01
+                       9.0745741650E-01  3.5561685750E-01  1.9926815500E-02
+                       3.5561685750E-01  9.0745741650E-01  7.1699891050E-01
+                       3.3001089500E-02  7.3007318450E-01  3.9438314250E-01
+                       7.3007318450E-01  3.3001089500E-02  8.4254258350E-01
+                       5.1208276670E-01  5.1208276670E-01  4.8791723330E-01
+                       2.6208276670E-01  2.6208276670E-01  2.3791723330E-01
+            znucl        1.00000    8.00000   15.00000   19.00000
+
+================================================================================
+
+ symlatt: the Bravais lattice is oF (face-centered orthorhombic)
+ symspgr: spgroup=  43  Fd d 2   (=C2v^19)
+ Symmetries : space group Fd d 2 (# 43); Bravais oF (face-center ortho.)
+
+================================================================================
+  
+ Proc.   0 individual time (sec): cpu=       7816.6  wall=       8022.4
+
+ Calculation completed.
+.Delivered   0 WARNINGs and   3 COMMENTs to log file.
+
+--- !FinalSummary
+program: abinit
+version: 10.0.3
+start_datetime: Fri Nov 27 15:23:15 2026
+end_datetime: Fri Nov 27 17:36:58 2026
+overall_cpu_time:        7816.6
+overall_wall_time:        8022.4
+exit_requested_by_user: no 
+timelimit: 0
+pseudos: 
+    H   : 314bcaf03656e059fe5e18308886932b
+    O   : 53efa4611cf1d581a18f615e1ccbb85d
+    P   : 2a0308b6be4894e5247c756ed155c369
+    K   : c046f2e14fdca37f2c42ce3579e19be5
+usepaw: 0
+mpi_procs: 1
+omp_threads: 1
+num_warnings: 0
+num_comments: 3
+...

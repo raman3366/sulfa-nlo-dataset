@@ -1,0 +1,19 @@
+== KDP_a_Fdd2: DFPT eps_inf with local fields (static) vs IPA optic at its lowest frequency, same scissor
+Frame: Fdd2 calculation frame (x||a, y||b, z||c of the orthorhombic cell; point group mm2, eps diagonal)
+DFPT: ABINIT 10.0.3 DFPT (PBE), k 6x6x6 Gamma-centred half (kptopt 2), nband nocc (40), ecut 42 Ha, tolvrs 1e-12; GS rerun on s5 (ab_gs); snlo-s5 (gcp-skdt-2) 18 Nov 2026
+
+-- sciss0: dfpt_sciss 0.0000000 Ha 
+   DFPT eps_inf (calc frame): xx 2.38818 yy 2.41829 zz 2.26223 xz -0.00000 xy -0.0e+00 yz -2.8e-16 (asym 2.8e-16; DDB check 2.7e-14)
+   DFPT principal eps 2.26223 2.38818 2.41829; n 1.50407 1.54537 1.55509; Delta n 0.05102; xz-plane axes at [-90.0, 0.0] deg from x (y principal |e_y| 1.000000)
+   IPA (ABINIT 10.0.3 optic PBE, no scissor, nband_sum 440 (no 10.8.3 PBE run for KDP_a; linear optics identical between the builds); scissor 0.0 Ha, nband_sum 440, E 0.00816 eV): xx 2.58399 yy 2.65260 zz 2.46683 xz 0.00000
+   IPA principal eps 2.46683 2.58399 2.65260; n 1.57062 1.60748 1.62868; Delta n 0.05807; xz-plane axes at [-90.0, 0.0] deg
+   local fields: Delta n -12.1 %; principal eps -8.29, -7.58, -8.83 %; principal n -4.24, -3.86, -4.52 %; mean eps -8.24 % (eps-1 -13.49 %)
+   vs previous (r1 run 29 Oct (summary row 6f8811e)): max |d eps| 0.00e+00; Delta n 0.05102 -> 0.05102 (+0.00 %)
+
+-- hse: dfpt_sciss 0.0665493 Ha (NC HSE scissor 1.8109 eV, results/stage2/KDP_a_Fdd2/scissor_nc.json)
+   DFPT eps_inf (calc frame): xx 2.23077 yy 2.25595 zz 2.12203 xz 0.00000 xy 3.5e-16 yz -0.0e+00 (asym 4.9e-16; DDB check 1.2e-14)
+   DFPT principal eps 2.12203 2.23077 2.25595; n 1.45672 1.49358 1.50198; Delta n 0.04526; xz-plane axes at [-90.0, 0.0] deg from x (y principal |e_y| 1.000000)
+   IPA (ABINIT 10.8.3 optic, NC scissor, nband_sum 440; scissor 0.0665493 Ha, nband_sum 440, E 0.00816 eV): xx 2.39553 yy 2.45034 zz 2.29376 xz 0.00000
+   IPA principal eps 2.29376 2.39553 2.45034; n 1.51452 1.54775 1.56536; Delta n 0.05084; xz-plane axes at [-90.0, 0.0] deg
+   local fields: Delta n -11.0 %; principal eps -7.49, -6.88, -7.93 %; principal n -3.82, -3.50, -4.05 %; mean eps -7.44 % (eps-1 -12.82 %)
+

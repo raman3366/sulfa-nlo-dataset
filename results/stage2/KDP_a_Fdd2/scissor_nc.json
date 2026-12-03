@@ -1,0 +1,64 @@
+{
+ "system": "KDP_a_Fdd2",
+ "protocol": "NC (reports/PLAN_2026-11-16_decisions.md \u00a71, D1 option b)",
+ "nocc": 40,
+ "gap_pbe_eV": 5.7614,
+ "gap_hse_eV": 7.5723,
+ "delta_hse_eV": 1.8109,
+ "gap_qe_kopt_eV": 5.7867,
+ "gap_abinit_kopt_eV": 5.786773,
+ "abinit_kpoints": 1,
+ "qe_minus_abinit_eV": -7.3e-05,
+ "plan_6_3_check": "pass (<= 0.05 eV)",
+ "delta_nc_kset": {
+  "kset": "gamma",
+  "qe_k_reduced": [
+   [
+    0.0,
+    0.0,
+    0.0
+   ]
+  ],
+  "abinit_k_reduced": [
+   [
+    0.0,
+    0.0,
+    0.0
+   ]
+  ],
+  "qe_direct_gaps_eV": [
+   5.7867
+  ],
+  "abinit_direct_gaps_eV": [
+   5.786773
+  ],
+  "definition": "band-edge gap over the k-set (max HOMO, min LUMO), each code's own IBZ representatives"
+ },
+ "delta_nc_raw_eV": -7.3e-05,
+ "delta_nc_rule": "|delta_NC| < 0.0005 eV counts as 0; otherwise used as measured, rounded to 1e-4 eV (QE prints eigenvalues to 1e-4 eV; 0.0005 eV moves d by <= 0.02 %)",
+ "delta_nc_eV": 0.0,
+ "scissor_eV": 1.8109,
+ "scissor_Ha": 0.0665493,
+ "scissor_plus300meV_Ha": 0.0775741,
+ "scissor_minus300meV_Ha": 0.0555246,
+ "formula": "scissor_NC = Delta_HSE^NC + delta_NC; Delta_HSE^NC = E_g(HSE06) - E_g(PBE) of one QE NC run (PBE = its first SCF); delta_NC = E_g(PBE, QE NC) - E_g(PBE, ABINIT psp8) on the k-set",
+ "sources": {
+  "qe_hse_nc": "validation/hse_nc_crosscheck/KDP_a_Fdd2/hse_nc_e90.out",
+  "qe_hse_nc_md5": "4a3339dfd70b955c4503122201625f5b",
+  "pbe_from_hse": true,
+  "delta_qe": "validation/hse_nc_crosscheck/KDP_a_Fdd2/hse_nc_e90.out",
+  "delta_qe_md5": "4a3339dfd70b955c4503122201625f5b",
+  "delta_abinit": "results/stage2/KDP_a_Fdd2/nscf_ibzo_EIG",
+  "delta_abinit_md5": "89a83901993f1d2902e317c112cf29d6"
+ },
+ "us_comparison": {
+  "file": "results/stage2/KDP_a_Fdd2/scissor.json",
+  "us_scissor_eV": 1.8524,
+  "us_scissor_Ha": 0.0680757,
+  "us_delta_hse_eV": 1.8755,
+  "us_qe_minus_abinit_eV": -0.0231,
+  "nc_minus_us_scissor_eV": -0.0415,
+  "nc_minus_us_delta_hse_eV": -0.0646
+ },
+ "note": "Delta_HSE^NC on the production HSE k-set (4x4x4, 36 k; QE NC run on snlo-s1, job KDP_a_Fdd2-nc_hse90, validation/hse_nc_crosscheck/KDP_a_Fdd2). delta_NC at Gamma (QE 5.7867 vs ABINIT 5.786773 eV). The plan's 2x2x2 sub-grid check (--delta-kset sub2) stops on a count mismatch: QE lists 8 representatives (it keeps the 4 points of the (1/2,0,0)-type star separately), ABINIT 5 stars. Compared by hand over the same 5 stars: direct gaps QE 5.7867/7.5621/7.7533/7.9444/8.2089 vs ABINIT 5.78677/7.56232/7.75334/7.94436/8.20886 eV; band-edge gap QE 5.76140 vs ABINIT 5.76147 eV, delta -7e-05 eV -> 0 by the same rule. Both k-sets give delta_NC = 0."
+}

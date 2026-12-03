@@ -1,0 +1,20 @@
+G7 EVK/GSR md5 item (Pi, 2026-11-30T11:05:09Z): s8 optic O1-O3 read /data/runs/conv/optb88/SA_NO3/03_abinit_optics/{ddk_x,y,zo_EVK.nc,nscf_fullbzo_GSR.nc} (run_meta src line); the finisher pulled exactly those files with tools/vm_pull_md5.sh (md5 list computed on s8, rsync, md5 on the Pi, cmp of the two lists):
+2026-11-30T09:47:23Z EVK/GSR pull rc 0: PULL_OK s8:/data/runs/conv/optb88/SA_NO3/03_abinit_optics -> /root/sulfa-nlo-archive/skdt/s8/item36/evk_gsr 4 files 4.7G MD5SUMS.pull 9614fceb
+MD5SUMS.pull (= the s8 md5 list, cmp OK), md5 9614fceb55664b8735442f76007977f1:
+74958700a633e116bccfad3149743efb  ddk_xo_EVK.nc
+fa3652f9748ea10601a6bca96e42f600  ddk_yo_EVK.nc
+d207c5423f5887b34eddfcc12c6cab68  ddk_zo_EVK.nc
+78b26209c41c57a323b43796053de626  nscf_fullbzo_GSR.nc
+re-check now on the Pi (md5sum -c evk_gsr/MD5SUMS.pull):
+ddk_xo_EVK.nc: OK
+ddk_yo_EVK.nc: OK
+ddk_zo_EVK.nc: OK
+nscf_fullbzo_GSR.nc: OK
+sizes:
+1676755732 evk_gsr/ddk_xo_EVK.nc
+1676755732 evk_gsr/ddk_yo_EVK.nc
+1676755732 evk_gsr/ddk_zo_EVK.nc
+12137272 evk_gsr/nscf_fullbzo_GSR.nc
+run_meta optic_hse: start 2026-11-30T08:59:10Z host snlo-s8 stem optic_hse input md5 73b8d178da101785752b9d8d7e0852cd src /data/runs/conv/optb88/SA_NO3/03_abinit_optics
+run_meta optic_hse_prodsc: start 2026-11-30T08:59:10Z host snlo-s8 stem optic_hse_prodsc input md5 f8e13d8f82a2e7763af8d82fb0398a1d src /data/runs/conv/optb88/SA_NO3/03_abinit_optics
+run_meta optic_hse_nbs462: start 2026-11-30T08:59:10Z host snlo-s8 stem optic_hse_nbs462 input md5 acaf1dfe3ecd3bac965ebfada662734d src /data/runs/conv/optb88/SA_NO3/03_abinit_optics

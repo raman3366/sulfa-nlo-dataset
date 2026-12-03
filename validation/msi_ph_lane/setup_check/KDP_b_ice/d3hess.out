@@ -1,0 +1,1361 @@
+
+     Program d3hess v.7.5 starts on 18Nov2026 at 20:19:24 
+
+     This program is part of the open-source Quantum ESPRESSO suite
+     for quantum simulation of materials; please cite
+         "P. Giannozzi et al., J. Phys.:Condens. Matter 21 395502 (2009);
+         "P. Giannozzi et al., J. Phys.:Condens. Matter 29 465901 (2017);
+         "P. Giannozzi et al., J. Chem. Phys. 152 154105 (2020);
+          URL http://www.quantum-espresso.org", 
+     in publications or presentations arising from this work. More details at
+     http://www.quantum-espresso.org/quote
+
+     Parallel version (MPI & OpenMP), running on       1 processor cores
+     Number of MPI processes:                 1
+     Threads/MPI process:                     1
+
+     MPI processes distributed on     1 nodes
+     1909 MiB available memory on the printing compute node when the environment starts
+
+
+     Reading xml data from directory:
+
+     ./tmp/KDP_b_ice_ph.save/
+     file O.pbe-n-kjpaw_psl.0.1.UPF: wavefunction(s)  2P renormalized
+     file K.pbe-spn-kjpaw_psl.1.0.0.UPF: wavefunction(s)  3S renormalized
+
+     IMPORTANT: XC functional enforced from input :
+     Exchange-correlation= PBE
+                           (   1   4   3   4   0   0   0)
+     Any further DFT definition will be discarded
+     Please, verify this is what you really want
+
+
+     G-vector sticks info
+     --------------------
+     sticks:   dense  smooth     PW     G-vecs:    dense   smooth      PW
+     Sum        8841    4421   1185               584843   206923   28405
+
+     Using Slab Decomposition
+
+
+     Check: negative core charge=   -0.000001
+
+     Differentiation step:           0.000020000000
+     DFT-D3 version:    4
+     DFT-D3 threebody: F
+     Using a general (and memory consuming) algorithm for any q 
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1352566947373445E-002  supercell gradient
+ |G(force)| =   3.5099343970711201E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099343970711201E-003  unit cell gradient
+
+     Number of images for CN:    3   3   4
+
+     Number of images for VdW:    7   7   8
+
+     DFT-D3 dispersion forces in the unit cell:
+     atom    1 type  4   force =    -0.00001879   -0.00000796    0.00000030
+     atom    2 type  4   force =     0.00001874    0.00000791    0.00000036
+     atom    3 type  4   force =    -0.00001871    0.00000799   -0.00000035
+     atom    4 type  4   force =     0.00001879   -0.00000790   -0.00000030
+     atom    5 type  3   force =     0.00002635   -0.00003336    0.00000302
+     atom    6 type  3   force =    -0.00002632    0.00003339    0.00000299
+     atom    7 type  3   force =     0.00002631    0.00003334   -0.00000300
+     atom    8 type  3   force =    -0.00002636   -0.00003340   -0.00000303
+     atom    9 type  2   force =     0.00006509    0.00011102   -0.00021623
+     atom   10 type  2   force =     0.00004085    0.00011770   -0.00020078
+     atom   11 type  2   force =    -0.00013211   -0.00006420   -0.00019432
+     atom   12 type  2   force =    -0.00009638   -0.00004279   -0.00022323
+     atom   13 type  2   force =     0.00009638   -0.00004278    0.00022322
+     atom   14 type  2   force =     0.00013211   -0.00006421    0.00019432
+     atom   15 type  2   force =    -0.00006510    0.00011103    0.00021623
+     atom   16 type  2   force =    -0.00004085    0.00011769    0.00020079
+     atom   17 type  2   force =    -0.00004085   -0.00011769   -0.00020079
+     atom   18 type  2   force =    -0.00006510   -0.00011103   -0.00021623
+     atom   19 type  2   force =     0.00009638    0.00004278   -0.00022322
+     atom   20 type  2   force =     0.00013210    0.00006420   -0.00019433
+     atom   21 type  2   force =    -0.00013211    0.00006420    0.00019432
+     atom   22 type  2   force =    -0.00009638    0.00004278    0.00022322
+     atom   23 type  2   force =     0.00004085   -0.00011769    0.00020079
+     atom   24 type  2   force =     0.00006510   -0.00011103    0.00021623
+     atom   25 type  1   force =     0.00004505   -0.00000249   -0.00005092
+     atom   26 type  1   force =     0.00004505    0.00000249    0.00005092
+     atom   27 type  1   force =    -0.00000261   -0.00004290   -0.00001655
+     atom   28 type  1   force =     0.00000261   -0.00004290    0.00001655
+     atom   29 type  1   force =    -0.00004505   -0.00000249    0.00005092
+     atom   30 type  1   force =    -0.00004505    0.00000249   -0.00005092
+     atom   31 type  1   force =    -0.00000261    0.00004290    0.00001655
+     atom   32 type  1   force =     0.00000261    0.00004290   -0.00001655
+
+     Number of cells replicated along each semiaxis:    7   7   8
+
+     Number of cells used for Hessian allocations:    7   7   8
+     Number of cells in the supercell (Hessian):      3825
+     Number of atoms in the supercell (Hessian):    122400
+     Hessian allocation dimensions:  35251200
+
+     Three body terms in DFT-D3 disabled for Hessian calculation
+     Displacement step:    1   1  -1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1427263474001588E-002  supercell gradient
+ |G(force)| =   3.5099333995516585E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099333995516585E-003  unit cell gradient
+     Displacement step:    1   1   1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1427259960216436E-002  supercell gradient
+ |G(force)| =   3.5099353947051172E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099353947051172E-003  unit cell gradient
+ |H(unit cell)| =   2.4081145785223959E-008
+     Displacement step:    1   2  -1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1427258779710146E-002  supercell gradient
+ |G(force)| =   3.5099332387428382E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099332387428382E-003  unit cell gradient
+     Displacement step:    1   2   1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1427264654619705E-002  supercell gradient
+ |G(force)| =   3.5099355555644534E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099355555644534E-003  unit cell gradient
+ |H(unit cell)| =   2.6399733548143908E-008
+     Displacement step:    1   3  -1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1427269420914120E-002  supercell gradient
+ |G(force)| =   3.5099386458777859E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099386458777859E-003  unit cell gradient
+     Displacement step:    1   3   1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1427254013376707E-002  supercell gradient
+ |G(force)| =   3.5099301484068442E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099301484068442E-003  unit cell gradient
+ |H(unit cell)| =   3.6511272281141467E-008
+     Displacement step:    2   1  -1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1352570268040700E-002  supercell gradient
+ |G(force)| =   3.5099361925886603E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099361925886603E-003  unit cell gradient
+     Displacement step:    2   1   1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1352563626951563E-002  supercell gradient
+ |G(force)| =   3.5099326016982371E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099326016982371E-003  unit cell gradient
+ |H(unit cell)| =   2.1258531414006925E-008
+     Displacement step:    2   2  -1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1352570282317557E-002  supercell gradient
+ |G(force)| =   3.5099356967878267E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099356967878267E-003  unit cell gradient
+     Displacement step:    2   2   1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1352563612701614E-002  supercell gradient
+ |G(force)| =   3.5099330975222835E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099330975222835E-003  unit cell gradient
+ |H(unit cell)| =   2.0438966042491405E-008
+     Displacement step:    2   3  -1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1352575455882953E-002  supercell gradient
+ |G(force)| =   3.5099412787312502E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099412787312502E-003  unit cell gradient
+     Displacement step:    2   3   1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1352558439194894E-002  supercell gradient
+ |G(force)| =   3.5099275155814052E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099275155814052E-003  unit cell gradient
+ |H(unit cell)| =   2.1546322326577871E-008
+     Displacement step:    3   1  -1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1381201512101764E-002  supercell gradient
+ |G(force)| =   3.5099320599208603E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099320599208603E-003  unit cell gradient
+     Displacement step:    3   1   1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1381208698964702E-002  supercell gradient
+ |G(force)| =   3.5099367343448791E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099367343448791E-003  unit cell gradient
+ |H(unit cell)| =   2.7746881976993089E-008
+     Displacement step:    3   2  -1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1381207513218159E-002  supercell gradient
+ |G(force)| =   3.5099345890849671E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099345890849671E-003  unit cell gradient
+     Displacement step:    3   2   1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1381202697845101E-002  supercell gradient
+ |G(force)| =   3.5099342052270430E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099342052270430E-003  unit cell gradient
+ |H(unit cell)| =   2.3187885130075106E-008
+     Displacement step:    3   3  -1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1381198683714281E-002  supercell gradient
+ |G(force)| =   3.5099293829067651E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099293829067651E-003  unit cell gradient
+     Displacement step:    3   3   1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1381211527363620E-002  supercell gradient
+ |G(force)| =   3.5099394113867581E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099394113867581E-003  unit cell gradient
+ |H(unit cell)| =   2.7316443928054345E-008
+     Displacement step:    4   1  -1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1328780017446770E-002  supercell gradient
+ |G(force)| =   3.5099373387740768E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099373387740768E-003  unit cell gradient
+     Displacement step:    4   1   1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1328765455738694E-002  supercell gradient
+ |G(force)| =   3.5099314554940838E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099314554940838E-003  unit cell gradient
+ |H(unit cell)| =   2.1070243704572114E-008
+     Displacement step:    4   2  -1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1328771075508760E-002  supercell gradient
+ |G(force)| =   3.5099347342628859E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099347342628859E-003  unit cell gradient
+     Displacement step:    4   2   1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1328774397761983E-002  supercell gradient
+ |G(force)| =   3.5099340600379136E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099340600379136E-003  unit cell gradient
+ |H(unit cell)| =   2.6311946776645032E-008
+     Displacement step:    4   3  -1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1328765479574974E-002  supercell gradient
+ |G(force)| =   3.5099296823154313E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099296823154313E-003  unit cell gradient
+     Displacement step:    4   3   1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1328779993688288E-002  supercell gradient
+ |G(force)| =   3.5099391119862143E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099391119862143E-003  unit cell gradient
+ |H(unit cell)| =   2.7595983731093535E-008
+     Displacement step:    5   1  -1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1333195939533462E-002  supercell gradient
+ |G(force)| =   3.5099393630838422E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099393630838422E-003  unit cell gradient
+     Displacement step:    5   1   1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1333179515928181E-002  supercell gradient
+ |G(force)| =   3.5099294312226962E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099294312226962E-003  unit cell gradient
+ |H(unit cell)| =   3.7772170566725959E-008
+     Displacement step:    5   2  -1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1333192698013659E-002  supercell gradient
+ |G(force)| =   3.5099356247663108E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099356247663108E-003  unit cell gradient
+     Displacement step:    5   2   1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1333182757369893E-002  supercell gradient
+ |G(force)| =   3.5099331694531666E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099331694531666E-003  unit cell gradient
+ |H(unit cell)| =   3.7618980812153448E-008
+     Displacement step:    5   3  -1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1333188206087356E-002  supercell gradient
+ |G(force)| =   3.5099362239174757E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099362239174757E-003  unit cell gradient
+     Displacement step:    5   3   1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1333187249404471E-002  supercell gradient
+ |G(force)| =   3.5099325703562426E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099325703562426E-003  unit cell gradient
+ |H(unit cell)| =   4.2907656992189591E-008
+     Displacement step:    6   1  -1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1289965812883225E-002  supercell gradient
+ |G(force)| =   3.5099343391203188E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099343391203188E-003  unit cell gradient
+     Displacement step:    6   1   1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1289964271037268E-002  supercell gradient
+ |G(force)| =   3.5099344551873068E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099344551873068E-003  unit cell gradient
+ |H(unit cell)| =   1.2615216313622816E-008
+     Displacement step:    6   2  -1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1289956691598872E-002  supercell gradient
+ |G(force)| =   3.5099306710274069E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099306710274069E-003  unit cell gradient
+     Displacement step:    6   2   1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1289973392342438E-002  supercell gradient
+ |G(force)| =   3.5099381232977364E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099381232977364E-003  unit cell gradient
+ |H(unit cell)| =   1.1719290540632881E-008
+     Displacement step:    6   3  -1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1289968757948722E-002  supercell gradient
+ |G(force)| =   3.5099384032776879E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099384032776879E-003  unit cell gradient
+     Displacement step:    6   3   1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1289961326081947E-002  supercell gradient
+ |G(force)| =   3.5099303910219913E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099303910219913E-003  unit cell gradient
+ |H(unit cell)| =   1.6429482620762623E-008
+     Displacement step:    7   1  -1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1289203777048444E-002  supercell gradient
+ |G(force)| =   3.5099347259583752E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099347259583752E-003  unit cell gradient
+     Displacement step:    7   1   1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1289204783373620E-002  supercell gradient
+ |G(force)| =   3.5099340682961553E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099340682961553E-003  unit cell gradient
+ |H(unit cell)| =   2.2758697586711729E-008
+     Displacement step:    7   2  -1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1289197671167268E-002  supercell gradient
+ |G(force)| =   3.5099332742989462E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099332742989462E-003  unit cell gradient
+     Displacement step:    7   2   1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1289210889278846E-002  supercell gradient
+ |G(force)| =   3.5099355200041140E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099355200041140E-003  unit cell gradient
+ |H(unit cell)| =   1.9987680534693370E-008
+     Displacement step:    7   3  -1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1289200303063178E-002  supercell gradient
+ |G(force)| =   3.5099294418039378E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099294418039378E-003  unit cell gradient
+     Displacement step:    7   3   1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1289208257454712E-002  supercell gradient
+ |G(force)| =   3.5099393524944066E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099393524944066E-003  unit cell gradient
+ |H(unit cell)| =   2.5150343697420363E-008
+     Displacement step:    8   1  -1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1280213926815531E-002  supercell gradient
+ |G(force)| =   3.5099338505413863E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099338505413863E-003  unit cell gradient
+     Displacement step:    8   1   1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1280220495409186E-002  supercell gradient
+ |G(force)| =   3.5099349437993266E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099349437993266E-003  unit cell gradient
+ |H(unit cell)| =   2.0265339723021542E-008
+     Displacement step:    8   2  -1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1280219519349189E-002  supercell gradient
+ |G(force)| =   3.5099359600249741E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099359600249741E-003  unit cell gradient
+     Displacement step:    8   2   1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1280214902876388E-002  supercell gradient
+ |G(force)| =   3.5099328342759082E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099328342759082E-003  unit cell gradient
+ |H(unit cell)| =   2.4269230070055876E-008
+     Displacement step:    8   3  -1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1280211108319345E-002  supercell gradient
+ |G(force)| =   3.5099305255743675E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099305255743675E-003  unit cell gradient
+     Displacement step:    8   3   1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1280223313973429E-002  supercell gradient
+ |G(force)| =   3.5099382687342035E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099382687342035E-003  unit cell gradient
+ |H(unit cell)| =   2.5323169093259412E-008
+     Displacement step:    9   1  -1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1290053972170206E-002  supercell gradient
+ |G(force)| =   3.5099360432110853E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099360432110853E-003  unit cell gradient
+     Displacement step:    9   1   1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1290051747062442E-002  supercell gradient
+ |G(force)| =   3.5099327510841813E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099327510841813E-003  unit cell gradient
+ |H(unit cell)| =   1.7203687490170028E-008
+     Displacement step:    9   2  -1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1290050944216943E-002  supercell gradient
+ |G(force)| =   3.5099339758995428E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099339758995428E-003  unit cell gradient
+     Displacement step:    9   2   1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1290054774634704E-002  supercell gradient
+ |G(force)| =   3.5099348180592277E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099348180592277E-003  unit cell gradient
+ |H(unit cell)| =   1.9821830102902535E-008
+     Displacement step:    9   3  -1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1290050912110598E-002  supercell gradient
+ |G(force)| =   3.5099335191564802E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099335191564802E-003  unit cell gradient
+     Displacement step:    9   3   1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1290054807137302E-002  supercell gradient
+ |G(force)| =   3.5099352751551392E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099352751551392E-003  unit cell gradient
+ |H(unit cell)| =   1.5921501290605879E-008
+     Displacement step:   10   1  -1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1290843083333564E-002  supercell gradient
+ |G(force)| =   3.5099338713988500E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099338713988500E-003  unit cell gradient
+     Displacement step:   10   1   1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1290849584130687E-002  supercell gradient
+ |G(force)| =   3.5099349228921357E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099349228921357E-003  unit cell gradient
+ |H(unit cell)| =   7.1506859307222951E-009
+     Displacement step:   10   2  -1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1290845954415866E-002  supercell gradient
+ |G(force)| =   3.5099338838824631E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099338838824631E-003  unit cell gradient
+     Displacement step:   10   2   1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1290846713021864E-002  supercell gradient
+ |G(force)| =   3.5099349103875094E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099349103875094E-003  unit cell gradient
+ |H(unit cell)| =   1.0393864287789572E-008
+     Displacement step:   10   3  -1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1290846277079970E-002  supercell gradient
+ |G(force)| =   3.5099353324297396E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099353324297396E-003  unit cell gradient
+     Displacement step:   10   3   1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1290846390395285E-002  supercell gradient
+ |G(force)| =   3.5099334618852777E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099334618852777E-003  unit cell gradient
+ |H(unit cell)| =   8.6444898602405549E-009
+     Displacement step:   11   1  -1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1290904568967079E-002  supercell gradient
+ |G(force)| =   3.5099341745923446E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099341745923446E-003  unit cell gradient
+     Displacement step:   11   1   1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1290903964887404E-002  supercell gradient
+ |G(force)| =   3.5099346195678789E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099346195678789E-003  unit cell gradient
+ |H(unit cell)| =   1.2502154263379407E-008
+     Displacement step:   11   2  -1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1290905870184560E-002  supercell gradient
+ |G(force)| =   3.5099354399950669E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099354399950669E-003  unit cell gradient
+     Displacement step:   11   2   1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1290902663841078E-002  supercell gradient
+ |G(force)| =   3.5099333542773859E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099333542773859E-003  unit cell gradient
+ |H(unit cell)| =   1.1322260831959695E-008
+     Displacement step:   11   3  -1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1290904720017459E-002  supercell gradient
+ |G(force)| =   3.5099343056518161E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099343056518161E-003  unit cell gradient
+     Displacement step:   11   3   1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1290903814042970E-002  supercell gradient
+ |G(force)| =   3.5099344886616590E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099344886616590E-003  unit cell gradient
+ |H(unit cell)| =   1.0486448709659519E-008
+     Displacement step:   12   1  -1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1290170867344247E-002  supercell gradient
+ |G(force)| =   3.5099342787752504E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099342787752504E-003  unit cell gradient
+     Displacement step:   12   1   1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1290172645691439E-002  supercell gradient
+ |G(force)| =   3.5099345156113558E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099345156113558E-003  unit cell gradient
+ |H(unit cell)| =   1.2693362446442065E-008
+     Displacement step:   12   2  -1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1290173289704726E-002  supercell gradient
+ |G(force)| =   3.5099350189781594E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099350189781594E-003  unit cell gradient
+     Displacement step:   12   2   1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1290170223272826E-002  supercell gradient
+ |G(force)| =   3.5099337753256572E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099337753256572E-003  unit cell gradient
+ |H(unit cell)| =   1.0230639932115708E-008
+     Displacement step:   12   3  -1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1290171823132931E-002  supercell gradient
+ |G(force)| =   3.5099350542440876E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099350542440876E-003  unit cell gradient
+     Displacement step:   12   3   1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1290171689847979E-002  supercell gradient
+ |G(force)| =   3.5099337400782103E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099337400782103E-003  unit cell gradient
+ |H(unit cell)| =   1.1599467359140643E-008
+     Displacement step:   13   1  -1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1290097102828363E-002  supercell gradient
+ |G(force)| =   3.5099357990780559E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099357990780559E-003  unit cell gradient
+     Displacement step:   13   1   1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1290097473292522E-002  supercell gradient
+ |G(force)| =   3.5099329953238462E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099329953238462E-003  unit cell gradient
+ |H(unit cell)| =   1.7513706527395958E-008
+     Displacement step:   13   2  -1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1290099442336894E-002  supercell gradient
+ |G(force)| =   3.5099343259758671E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099343259758671E-003  unit cell gradient
+     Displacement step:   13   2   1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1290095133655274E-002  supercell gradient
+ |G(force)| =   3.5099344683200005E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099344683200005E-003  unit cell gradient
+ |H(unit cell)| =   1.5854989859781711E-008
+     Displacement step:   13   3  -1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1290098383903026E-002  supercell gradient
+ |G(force)| =   3.5099339436298889E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099339436298889E-003  unit cell gradient
+     Displacement step:   13   3   1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1290096192117689E-002  supercell gradient
+ |G(force)| =   3.5099348506890098E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099348506890098E-003  unit cell gradient
+ |H(unit cell)| =   1.6089606269565252E-008
+     Displacement step:   14   1  -1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1290710138494093E-002  supercell gradient
+ |G(force)| =   3.5099348604072768E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099348604072768E-003  unit cell gradient
+     Displacement step:   14   1   1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1290713418921676E-002  supercell gradient
+ |G(force)| =   3.5099339337585542E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099339337585542E-003  unit cell gradient
+ |H(unit cell)| =   1.0930017987978609E-008
+     Displacement step:   14   2  -1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1290714383783463E-002  supercell gradient
+ |G(force)| =   3.5099347106831774E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099347106831774E-003  unit cell gradient
+     Displacement step:   14   2   1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1290709173838585E-002  supercell gradient
+ |G(force)| =   3.5099340836055588E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099340836055588E-003  unit cell gradient
+ |H(unit cell)| =   8.7664403134223557E-009
+     Displacement step:   14   3  -1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1290711685299374E-002  supercell gradient
+ |G(force)| =   3.5099342951866713E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099342951866713E-003  unit cell gradient
+     Displacement step:   14   3   1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1290711872323201E-002  supercell gradient
+ |G(force)| =   3.5099344991262453E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099344991262453E-003  unit cell gradient
+ |H(unit cell)| =   8.4584035757053596E-009
+     Displacement step:   15   1  -1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1289676286985399E-002  supercell gradient
+ |G(force)| =   3.5099328947565756E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099328947565756E-003  unit cell gradient
+     Displacement step:   15   1   1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1289678380227354E-002  supercell gradient
+ |G(force)| =   3.5099358995298894E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099358995298894E-003  unit cell gradient
+ |H(unit cell)| =   1.1774070398967288E-008
+     Displacement step:   15   2  -1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1289675519879132E-002  supercell gradient
+ |G(force)| =   3.5099329180394477E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099329180394477E-003  unit cell gradient
+     Displacement step:   15   2   1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1289679146932803E-002  supercell gradient
+ |G(force)| =   3.5099358759186614E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099358759186614E-003  unit cell gradient
+ |H(unit cell)| =   1.4074769074277386E-008
+     Displacement step:   15   3  -1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1289678517842634E-002  supercell gradient
+ |G(force)| =   3.5099351829852177E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099351829852177E-003  unit cell gradient
+     Displacement step:   15   3   1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1289676149408935E-002  supercell gradient
+ |G(force)| =   3.5099336113285592E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099336113285592E-003  unit cell gradient
+ |H(unit cell)| =   1.1422476293360929E-008
+     Displacement step:   16   1  -1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1290207551483529E-002  supercell gradient
+ |G(force)| =   3.5099341685751817E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099341685751817E-003  unit cell gradient
+     Displacement step:   16   1   1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1290206755499195E-002  supercell gradient
+ |G(force)| =   3.5099346257183961E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099346257183961E-003  unit cell gradient
+ |H(unit cell)| =   9.3724161625413475E-009
+     Displacement step:   16   2  -1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1290204810862979E-002  supercell gradient
+ |G(force)| =   3.5099341548300070E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099341548300070E-003  unit cell gradient
+     Displacement step:   16   2   1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1290209496101093E-002  supercell gradient
+ |G(force)| =   3.5099346394593662E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099346394593662E-003  unit cell gradient
+ |H(unit cell)| =   1.2247712696872196E-008
+     Displacement step:   16   3  -1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1290206321619762E-002  supercell gradient
+ |G(force)| =   3.5099334766069096E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099334766069096E-003  unit cell gradient
+     Displacement step:   16   3   1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1290207985397808E-002  supercell gradient
+ |G(force)| =   3.5099353177290237E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099353177290237E-003  unit cell gradient
+ |H(unit cell)| =   1.1505726482734171E-008
+     Displacement step:   17   1  -1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1288075987545366E-002  supercell gradient
+ |G(force)| =   3.5099344618840988E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099344618840988E-003  unit cell gradient
+     Displacement step:   17   1   1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1288072305906164E-002  supercell gradient
+ |G(force)| =   3.5099343323971187E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099343323971187E-003  unit cell gradient
+ |H(unit cell)| =   1.6914578791515543E-008
+     Displacement step:   17   2  -1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1288073180571935E-002  supercell gradient
+ |G(force)| =   3.5099324369715829E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099324369715829E-003  unit cell gradient
+     Displacement step:   17   2   1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1288075112873351E-002  supercell gradient
+ |G(force)| =   3.5099363573040635E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099363573040635E-003  unit cell gradient
+ |H(unit cell)| =   2.0435731852593681E-008
+     Displacement step:   17   3  -1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1288073852852305E-002  supercell gradient
+ |G(force)| =   3.5099350081534897E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099350081534897E-003  unit cell gradient
+     Displacement step:   17   3   1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1288074440643926E-002  supercell gradient
+ |G(force)| =   3.5099337861671841E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099337861671841E-003  unit cell gradient
+ |H(unit cell)| =   1.6999678887951736E-008
+     Displacement step:   18   1  -1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1290657472296496E-002  supercell gradient
+ |G(force)| =   3.5099331486484128E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099331486484128E-003  unit cell gradient
+     Displacement step:   18   1   1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1290659519045072E-002  supercell gradient
+ |G(force)| =   3.5099356456155095E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099356456155095E-003  unit cell gradient
+ |H(unit cell)| =   7.9316521814026963E-009
+     Displacement step:   18   2  -1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1290662656426774E-002  supercell gradient
+ |G(force)| =   3.5099351896127995E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099351896127995E-003  unit cell gradient
+     Displacement step:   18   2   1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1290654334449583E-002  supercell gradient
+ |G(force)| =   3.5099336043419482E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099336043419482E-003  unit cell gradient
+ |H(unit cell)| =   1.0740392268305251E-008
+     Displacement step:   18   3  -1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1290657642151085E-002  supercell gradient
+ |G(force)| =   3.5099341692869227E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099341692869227E-003  unit cell gradient
+     Displacement step:   18   3   1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1290659349211355E-002  supercell gradient
+ |G(force)| =   3.5099346250101779E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099346250101779E-003  unit cell gradient
+ |H(unit cell)| =   9.1000384518315419E-009
+     Displacement step:   19   1  -1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1290648307642932E-002  supercell gradient
+ |G(force)| =   3.5099338644706446E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099338644706446E-003  unit cell gradient
+     Displacement step:   19   1   1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1290650278844120E-002  supercell gradient
+ |G(force)| =   3.5099349299355723E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099349299355723E-003  unit cell gradient
+ |H(unit cell)| =   1.2830720655977580E-008
+     Displacement step:   19   2  -1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1290648046493733E-002  supercell gradient
+ |G(force)| =   3.5099341273672115E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099341273672115E-003  unit cell gradient
+     Displacement step:   19   2   1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1290650539864256E-002  supercell gradient
+ |G(force)| =   3.5099346669295291E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099346669295291E-003  unit cell gradient
+ |H(unit cell)| =   1.0671929676154200E-008
+     Displacement step:   19   3  -1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1290648877846053E-002  supercell gradient
+ |G(force)| =   3.5099350931852443E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099350931852443E-003  unit cell gradient
+     Displacement step:   19   3   1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1290649708551654E-002  supercell gradient
+ |G(force)| =   3.5099337011437388E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099337011437388E-003  unit cell gradient
+ |H(unit cell)| =   1.1984909450910841E-008
+     Displacement step:   20   1  -1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1289952830016915E-002  supercell gradient
+ |G(force)| =   3.5099329595106965E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099329595106965E-003  unit cell gradient
+     Displacement step:   20   1   1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1289955308938400E-002  supercell gradient
+ |G(force)| =   3.5099358346664250E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099358346664250E-003  unit cell gradient
+ |H(unit cell)| =   1.4411363264212396E-008
+     Displacement step:   20   2  -1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1289952198922918E-002  supercell gradient
+ |G(force)| =   3.5099343744267341E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099343744267341E-003  unit cell gradient
+     Displacement step:   20   2   1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1289955940245739E-002  supercell gradient
+ |G(force)| =   3.5099344198555918E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099344198555918E-003  unit cell gradient
+ |H(unit cell)| =   1.1031029991607747E-008
+     Displacement step:   20   3  -1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1289952956383457E-002  supercell gradient
+ |G(force)| =   3.5099347608907494E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099347608907494E-003  unit cell gradient
+     Displacement step:   20   3   1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1289955182805212E-002  supercell gradient
+ |G(force)| =   3.5099340334160014E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099340334160014E-003  unit cell gradient
+ |H(unit cell)| =   1.1991292915871227E-008
+     Displacement step:   21   1  -1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1289268019558880E-002  supercell gradient
+ |G(force)| =   3.5099353310803685E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099353310803685E-003  unit cell gradient
+     Displacement step:   21   1   1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1289263784173449E-002  supercell gradient
+ |G(force)| =   3.5099334630860775E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099334630860775E-003  unit cell gradient
+ |H(unit cell)| =   2.0813906764188751E-008
+     Displacement step:   21   2  -1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1289264693596458E-002  supercell gradient
+ |G(force)| =   3.5099343136725607E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099343136725607E-003  unit cell gradient
+     Displacement step:   21   2   1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1289267110314312E-002  supercell gradient
+ |G(force)| =   3.5099344805880352E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099344805880352E-003  unit cell gradient
+ |H(unit cell)| =   1.6890565925515181E-008
+     Displacement step:   21   3  -1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1289266447176101E-002  supercell gradient
+ |G(force)| =   3.5099343065926160E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099343065926160E-003  unit cell gradient
+     Displacement step:   21   3   1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1289265356788237E-002  supercell gradient
+ |G(force)| =   3.5099344877080317E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099344877080317E-003  unit cell gradient
+ |H(unit cell)| =   1.5961316260333460E-008
+     Displacement step:   22   1  -1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1290581972566348E-002  supercell gradient
+ |G(force)| =   3.5099349883540520E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099349883540520E-003  unit cell gradient
+     Displacement step:   22   1   1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1290579124088283E-002  supercell gradient
+ |G(force)| =   3.5099338060317494E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099338060317494E-003  unit cell gradient
+ |H(unit cell)| =   1.0868610816151586E-008
+     Displacement step:   22   2  -1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1290578018095597E-002  supercell gradient
+ |G(force)| =   3.5099346463259638E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099346463259638E-003  unit cell gradient
+     Displacement step:   22   2   1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1290583078457448E-002  supercell gradient
+ |G(force)| =   3.5099341479728190E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099341479728190E-003  unit cell gradient
+ |H(unit cell)| =   6.9303162101252678E-009
+     Displacement step:   22   3  -1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1290580134295631E-002  supercell gradient
+ |G(force)| =   3.5099332621917295E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099332621917295E-003  unit cell gradient
+     Displacement step:   22   3   1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1290580962280090E-002  supercell gradient
+ |G(force)| =   3.5099355321259362E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099355321259362E-003  unit cell gradient
+ |H(unit cell)| =   9.0298743634407032E-009
+     Displacement step:   23   1  -1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1288988346693375E-002  supercell gradient
+ |G(force)| =   3.5099337277866090E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099337277866090E-003  unit cell gradient
+     Displacement step:   23   1   1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1288993514986585E-002  supercell gradient
+ |G(force)| =   3.5099350665036655E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099350665036655E-003  unit cell gradient
+ |H(unit cell)| =   1.2232918326155696E-008
+     Displacement step:   23   2  -1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1288991555858808E-002  supercell gradient
+ |G(force)| =   3.5099347308052520E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099347308052520E-003  unit cell gradient
+     Displacement step:   23   2   1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1288990305825828E-002  supercell gradient
+ |G(force)| =   3.5099340634760150E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099340634760150E-003  unit cell gradient
+ |H(unit cell)| =   1.3458919106982762E-008
+     Displacement step:   23   3  -1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1288989750969654E-002  supercell gradient
+ |G(force)| =   3.5099334922447083E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099334922447083E-003  unit cell gradient
+     Displacement step:   23   3   1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1288992110770508E-002  supercell gradient
+ |G(force)| =   3.5099353020839595E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099353020839595E-003  unit cell gradient
+ |H(unit cell)| =   1.1643178722502432E-008
+     Displacement step:   24   1  -1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1289986316023091E-002  supercell gradient
+ |G(force)| =   3.5099354246994631E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099354246994631E-003  unit cell gradient
+     Displacement step:   24   1   1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1289987735837094E-002  supercell gradient
+ |G(force)| =   3.5099333696060712E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099333696060712E-003  unit cell gradient
+ |H(unit cell)| =   9.0805013757636050E-009
+     Displacement step:   24   2  -1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1289987730506025E-002  supercell gradient
+ |G(force)| =   3.5099356239283153E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099356239283153E-003  unit cell gradient
+     Displacement step:   24   2   1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1289986320924684E-002  supercell gradient
+ |G(force)| =   3.5099331700637051E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099331700637051E-003  unit cell gradient
+ |H(unit cell)| =   1.1489642403252141E-008
+     Displacement step:   24   3  -1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1289986997975294E-002  supercell gradient
+ |G(force)| =   3.5099340107194077E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099340107194077E-003  unit cell gradient
+     Displacement step:   24   3   1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1289987053898574E-002  supercell gradient
+ |G(force)| =   3.5099347835996376E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099347835996376E-003  unit cell gradient
+ |H(unit cell)| =   1.0440107117516766E-008
+     Displacement step:   25   1  -1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1290286145761184E-002  supercell gradient
+ |G(force)| =   3.5099348931881057E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099348931881057E-003  unit cell gradient
+     Displacement step:   25   1   1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1290285938735704E-002  supercell gradient
+ |G(force)| =   3.5099339011123790E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099339011123790E-003  unit cell gradient
+ |H(unit cell)| =   1.3466961992137753E-008
+     Displacement step:   25   2  -1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1290285383172359E-002  supercell gradient
+ |G(force)| =   3.5099355827902154E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099355827902154E-003  unit cell gradient
+     Displacement step:   25   2   1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1290286701288947E-002  supercell gradient
+ |G(force)| =   3.5099332114641897E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099332114641897E-003  unit cell gradient
+ |H(unit cell)| =   1.8259662095426412E-008
+     Displacement step:   25   3  -1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1290285268254270E-002  supercell gradient
+ |G(force)| =   3.5099349988406228E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099349988406228E-003  unit cell gradient
+     Displacement step:   25   3   1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1290286816298185E-002  supercell gradient
+ |G(force)| =   3.5099337955043358E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099337955043358E-003  unit cell gradient
+ |H(unit cell)| =   1.4542590451941677E-008
+     Displacement step:   26   1  -1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1290650424963848E-002  supercell gradient
+ |G(force)| =   3.5099349413878350E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099349413878350E-003  unit cell gradient
+     Displacement step:   26   1   1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1290653933392520E-002  supercell gradient
+ |G(force)| =   3.5099338529087152E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099338529087152E-003  unit cell gradient
+ |H(unit cell)| =   7.4194828248502362E-009
+     Displacement step:   26   2  -1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1290652377816311E-002  supercell gradient
+ |G(force)| =   3.5099341433795510E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099341433795510E-003  unit cell gradient
+     Displacement step:   26   2   1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1290651980492887E-002  supercell gradient
+ |G(force)| =   3.5099346508661068E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099346508661068E-003  unit cell gradient
+ |H(unit cell)| =   1.1379740389351502E-008
+     Displacement step:   26   3  -1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1290651060237695E-002  supercell gradient
+ |G(force)| =   3.5099333395205955E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099333395205955E-003  unit cell gradient
+     Displacement step:   26   3   1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1290653298121629E-002  supercell gradient
+ |G(force)| =   3.5099354548059790E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099354548059790E-003  unit cell gradient
+ |H(unit cell)| =   1.0142028439280506E-008
+     Displacement step:   27   1  -1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1290419112407877E-002  supercell gradient
+ |G(force)| =   3.5099296085951402E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099296085951402E-003  unit cell gradient
+     Displacement step:   27   1   1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1290429222248939E-002  supercell gradient
+ |G(force)| =   3.5099391857092675E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099391857092675E-003  unit cell gradient
+ |H(unit cell)| =   1.6905066453123246E-008
+     Displacement step:   27   2  -1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1290425061999017E-002  supercell gradient
+ |G(force)| =   3.5099345789307269E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099345789307269E-003  unit cell gradient
+     Displacement step:   27   2   1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1290423272659937E-002  supercell gradient
+ |G(force)| =   3.5099342153756801E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099342153756801E-003  unit cell gradient
+ |H(unit cell)| =   1.1579325157222644E-008
+     Displacement step:   27   3  -1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1290425661332932E-002  supercell gradient
+ |G(force)| =   3.5099342544053958E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099342544053958E-003  unit cell gradient
+     Displacement step:   27   3   1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1290422673363977E-002  supercell gradient
+ |G(force)| =   3.5099345399348522E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099345399348522E-003  unit cell gradient
+ |H(unit cell)| =   1.2729529573327718E-008
+     Displacement step:   28   1  -1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1290646618155868E-002  supercell gradient
+ |G(force)| =   3.5099387009826090E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099387009826090E-003  unit cell gradient
+     Displacement step:   28   1   1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1290639394819564E-002  supercell gradient
+ |G(force)| =   3.5099300933164562E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099300933164562E-003  unit cell gradient
+ |H(unit cell)| =   1.4030717211021829E-008
+     Displacement step:   28   2  -1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1290645132709213E-002  supercell gradient
+ |G(force)| =   3.5099342916353150E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099342916353150E-003  unit cell gradient
+     Displacement step:   28   2   1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1290640880305923E-002  supercell gradient
+ |G(force)| =   3.5099345026853176E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099345026853176E-003  unit cell gradient
+ |H(unit cell)| =   9.0413953596316720E-009
+     Displacement step:   28   3  -1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1290642415988185E-002  supercell gradient
+ |G(force)| =   3.5099348212629601E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099348212629601E-003  unit cell gradient
+     Displacement step:   28   3   1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1290643597023385E-002  supercell gradient
+ |G(force)| =   3.5099339730788365E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099339730788365E-003  unit cell gradient
+ |H(unit cell)| =   1.0456585323264674E-008
+     Displacement step:   29   1  -1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1290112060006109E-002  supercell gradient
+ |G(force)| =   3.5099342951247377E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099342951247377E-003  unit cell gradient
+     Displacement step:   29   1   1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1290111602351001E-002  supercell gradient
+ |G(force)| =   3.5099344991694138E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099344991694138E-003  unit cell gradient
+ |H(unit cell)| =   1.2027328217644088E-008
+     Displacement step:   29   2  -1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1290112737756784E-002  supercell gradient
+ |G(force)| =   3.5099358387813244E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099358387813244E-003  unit cell gradient
+     Displacement step:   29   2   1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1290110924572639E-002  supercell gradient
+ |G(force)| =   3.5099329554745149E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099329554745149E-003  unit cell gradient
+ |H(unit cell)| =   1.7007177638536365E-008
+     Displacement step:   29   3  -1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1290110029633877E-002  supercell gradient
+ |G(force)| =   3.5099338159754298E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099338159754298E-003  unit cell gradient
+     Displacement step:   29   3   1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1290113632788541E-002  supercell gradient
+ |G(force)| =   3.5099349783638896E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099349783638896E-003  unit cell gradient
+ |H(unit cell)| =   1.3935340518655970E-008
+     Displacement step:   30   1  -1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1290340215314838E-002  supercell gradient
+ |G(force)| =   3.5099335045269010E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099335045269010E-003  unit cell gradient
+     Displacement step:   30   1   1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1290341524880044E-002  supercell gradient
+ |G(force)| =   3.5099352897536139E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099352897536139E-003  unit cell gradient
+ |H(unit cell)| =   7.4438091566703033E-009
+     Displacement step:   30   2  -1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1290338463132938E-002  supercell gradient
+ |G(force)| =   3.5099320634396176E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099320634396176E-003  unit cell gradient
+     Displacement step:   30   2   1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1290343277035895E-002  supercell gradient
+ |G(force)| =   3.5099367308092108E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099367308092108E-003  unit cell gradient
+ |H(unit cell)| =   1.3167633146559882E-008
+     Displacement step:   30   3  -1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1290341094953339E-002  supercell gradient
+ |G(force)| =   3.5099355285098111E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099355285098111E-003  unit cell gradient
+     Displacement step:   30   3   1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1290340645291989E-002  supercell gradient
+ |G(force)| =   3.5099332658272459E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099332658272459E-003  unit cell gradient
+ |H(unit cell)| =   1.0614447454773258E-008
+     Displacement step:   31   1  -1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1290108689271473E-002  supercell gradient
+ |G(force)| =   3.5099305930397927E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099305930397927E-003  unit cell gradient
+     Displacement step:   31   1   1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1290115075912300E-002  supercell gradient
+ |G(force)| =   3.5099382012563230E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099382012563230E-003  unit cell gradient
+ |H(unit cell)| =   1.5751880731449381E-008
+     Displacement step:   31   2  -1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1290111410283319E-002  supercell gradient
+ |G(force)| =   3.5099344648466075E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099344648466075E-003  unit cell gradient
+     Displacement step:   31   2   1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1290112354894084E-002  supercell gradient
+ |G(force)| =   3.5099343294561435E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099343294561435E-003  unit cell gradient
+ |H(unit cell)| =   1.1374973727043017E-008
+     Displacement step:   31   3  -1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1290112802722803E-002  supercell gradient
+ |G(force)| =   3.5099345162075630E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099345162075630E-003  unit cell gradient
+     Displacement step:   31   3   1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1290110962502840E-002  supercell gradient
+ |G(force)| =   3.5099342781296024E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099342781296024E-003  unit cell gradient
+ |H(unit cell)| =   1.3693037755537419E-008
+     Displacement step:   32   1  -1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1290107364190761E-002  supercell gradient
+ |G(force)| =   3.5099377017419587E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099377017419587E-003  unit cell gradient
+     Displacement step:   32   1   1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1290101849570556E-002  supercell gradient
+ |G(force)| =   3.5099310925468348E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099310925468348E-003  unit cell gradient
+ |H(unit cell)| =   1.1967175290209201E-008
+     Displacement step:   32   2  -1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1290102565465122E-002  supercell gradient
+ |G(force)| =   3.5099346783682007E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099346783682007E-003  unit cell gradient
+     Displacement step:   32   2   1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1290106648310170E-002  supercell gradient
+ |G(force)| =   3.5099341159445328E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099341159445328E-003  unit cell gradient
+ |H(unit cell)| =   7.8323980709263582E-009
+     Displacement step:   32   3  -1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1290102486085397E-002  supercell gradient
+ |G(force)| =   3.5099337229703982E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099337229703982E-003  unit cell gradient
+     Displacement step:   32   3   1
+
+ doing analytical gradient for version...           4
+ |G(force)| =   8.1290106727710004E-002  supercell gradient
+ |G(force)| =   3.5099350713702830E-003  supercell gradient for atoms in the unit cell 
+ |G(force)| =   3.5099350713702830E-003  unit cell gradient
+ |H(unit cell)| =   1.0561924682515698E-008
+
+     Writing Hessian on file: ./tmp/KDP_b_ice_ph.hess
+     force_dftd3  :      0.56s CPU      0.57s WALL (       1 calls)
+     hessian_dftd :    108.27s CPU    108.58s WALL (       1 calls)
+
+     d3hess       :   2m19.06s CPU   2m21.89s WALL
+
+
+   This run was terminated on:  20:21:45  18Nov2026            
+
+=------------------------------------------------------------------------------=
+   JOB DONE.
+=------------------------------------------------------------------------------=
+Note: The following floating-point exceptions are signalling: IEEE_UNDERFLOW_FLAG IEEE_DENORMAL

@@ -1,0 +1,149 @@
+{
+ "dest": "<scratch>/q2tree",
+ "nscf_half": {
+  "rit-hpc": {
+   "file": "<scratch>/q2tree/SA_Cl/05_abinit_dfpt_eps/nscf_half.abo",
+   "completed": true,
+   "residm_last": 8.396e-25,
+   "nonvar_2DEtotal_Ha": null,
+   "ek2": null,
+   "fsum_ratio": null,
+   "components": {},
+   "rank0_wall_s": 642.1,
+   "mpi_nproc": 6
+  },
+  "s6": {
+   "file": "/root/workspace/R012_sulfa-nlo/validation/q2_SA_Cl_rithpc_20261126/ref_s6/nscf_half.abo",
+   "completed": true,
+   "residm_last": 8.396e-25,
+   "nonvar_2DEtotal_Ha": null,
+   "ek2": null,
+   "fsum_ratio": null,
+   "components": {},
+   "rank0_wall_s": 414.4,
+   "mpi_nproc": 6
+  },
+  "abs_diff": {
+   "residm_last": 0.0
+  }
+ },
+ "eigcheck": {
+  "verdict": "PASS",
+  "max_abs_delta_Ha": 3.4416913763379853e-15,
+  "matched": 11,
+  "nconv": 272,
+  "tol_Ha": 1e-06,
+  "at": {
+   "ibz_k": 3,
+   "fullbz_k": 3,
+   "kpt": [
+    0.0,
+    0.25,
+    0.0
+   ],
+   "spin": 0,
+   "band": 21
+  }
+ },
+ "ddk_x": {
+  "rit-hpc": {
+   "file": "<scratch>/q2tree/lanes/dfpt_ddk_x/SA_Cl/05_abinit_dfpt_eps/ddk_x.abo",
+   "completed": true,
+   "residm_last": null,
+   "iterations": 20,
+   "etot_last_Ha": -108.00514280728,
+   "nonvar_2DEtotal_Ha": -108.00514281,
+   "ek2": 216.08274182,
+   "fsum_ratio": 0.99999458853,
+   "components": {
+    "kin0": 262.189295,
+    "eigvalue": 25.323982,
+    "local": -169.720983,
+    "Hartree": 0.0,
+    "xc": 0.0,
+    "edocc": 0.0,
+    "enl0": -9.78715154,
+    "enl1": 0.0712868804,
+    "erelax": -108.005143
+   },
+   "rank0_wall_s": 26579.0,
+   "mpi_nproc": 11
+  },
+  "s6": {
+   "file": "/root/workspace/R012_sulfa-nlo/validation/q2_SA_Cl_rithpc_20261126/ref_s6/ddk_x.abo",
+   "completed": true,
+   "residm_last": null,
+   "iterations": 20,
+   "etot_last_Ha": -108.00514280728,
+   "nonvar_2DEtotal_Ha": -108.00514281,
+   "ek2": 216.08274182,
+   "fsum_ratio": 0.99999458853,
+   "components": {
+    "kin0": 262.189295,
+    "eigvalue": 25.323982,
+    "local": -169.720983,
+    "Hartree": 0.0,
+    "xc": 0.0,
+    "edocc": 0.0,
+    "enl0": -9.78715154,
+    "enl1": 0.0712868804,
+    "erelax": -108.005143
+   },
+   "rank0_wall_s": 39140.3,
+   "mpi_nproc": 6
+  },
+  "abs_diff": {
+   "iterations": 0,
+   "etot_last_Ha": 0.0,
+   "nonvar_2DEtotal_Ha": 0.0,
+   "ek2": 0.0,
+   "fsum_ratio": 0.0,
+   "component Hartree": 0.0,
+   "component edocc": 0.0,
+   "component eigvalue": 0.0,
+   "component enl0": 0.0,
+   "component enl1": 0.0,
+   "component erelax": 0.0,
+   "component kin0": 0.0,
+   "component local": 0.0,
+   "component xc": 0.0
+  }
+ },
+ "memory": {
+  "dfpt_ddk_x": {
+   "peak_rss_sum_GiB": 35.31,
+   "min_MemAvailable_GiB": 66.0,
+   "estimate_peak_GiB": 35.1
+  },
+  "dfpt_ddk_y": {
+   "peak_rss_sum_GiB": 35.3,
+   "min_MemAvailable_GiB": 65.83,
+   "estimate_peak_GiB": 35.1
+  },
+  "dfpt_ddk_z": {
+   "peak_rss_sum_GiB": 35.3,
+   "min_MemAvailable_GiB": 65.98,
+   "estimate_peak_GiB": 35.1
+  },
+  "dfpt_efield_x_sciss0": {
+   "peak_rss_sum_GiB": 55.76,
+   "min_MemAvailable_GiB": 64.31,
+   "estimate_peak_GiB": 57.2
+  },
+  "dfpt_efield_y_sciss0": {
+   "peak_rss_sum_GiB": 55.78,
+   "min_MemAvailable_GiB": 64.31,
+   "estimate_peak_GiB": 57.2
+  },
+  "dfpt_efield_z_sciss0": {
+   "peak_rss_sum_GiB": 55.75,
+   "min_MemAvailable_GiB": 26.57,
+   "estimate_peak_GiB": 57.2
+  },
+  "dfpt_nscf_half": {
+   "peak_rss_sum_GiB": 11.81,
+   "min_MemAvailable_GiB": 147.56,
+   "estimate_peak_GiB": 11.6
+  }
+ }
+}

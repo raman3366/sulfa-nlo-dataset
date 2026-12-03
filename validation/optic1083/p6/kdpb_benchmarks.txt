@@ -1,0 +1,72 @@
+KDP_b_ice on the 10.8.3 (R+AR)/2 route: benchmarks and ratios (validation/optic1083/p6/kdpb_benchmarks.py)
+inputs (results/stage3/<ID>/production_ar1083/optic_hse{,_plus300meV,_minus300meV}_analysis.json):
+  KDP_b_ice: NC scissor 0.0642709 Ha, nband_sum 880, md5 eeae75c7; _plus300meV scissor 0.0752957 Ha, nband_sum 880, md5 f65264e6; _minus300meV scissor 0.0532461 Ha, nband_sum 880, md5 55aa42b8
+     frame: KDP tetragonal frame = calculation frame (P2_12_12_1 ice-rule model, R = 1)
+  KDP_a_Fdd2: NC scissor 0.0665493 Ha, nband_sum 440, md5 6105ddfb; _plus300meV scissor 0.0775741 Ha, nband_sum 440, md5 b68b66c7; _minus300meV scissor 0.0555246 Ha, nband_sum 440, md5 9cec87e9
+     frame: KDP tetragonal frame = R (45 deg about c) x Fdd2 calculation frame
+  SA_NO3: NC scissor 0.0597507 Ha, nband_sum 924, md5 81730d4e; _plus300meV scissor 0.0707755 Ha, nband_sum 924, md5 bc4fd850; _minus300meV scissor 0.0487259 Ha, nband_sum 924, md5 3e10a96f
+     frame: calculation frame x || a, y || b, z = x cross y (Cc, point group m)
+  SA_H2PO4: NC scissor 0.044926 Ha, nband_sum 1012, md5 0c13fb5e; _plus300meV scissor 0.0559508 Ha, nband_sum 1012, md5 33eca53a; _minus300meV scissor 0.0339012 Ha, nband_sum 1012, md5 887628f3
+     frame: calculation frame x || a, y || b, z = x cross y (Pc, point group m)
+
+regression: the imported powder code against KDP_a reproduces the 5 s18 SAN files exactly (30 values: powder_ratio and max_abs_d_over_d36 at 1064 nm, 1550 nm, static): PASS
+
+1. KDP benchmarks (Re d36 in the KDP tetragonal frame, pm/V; Delta n = n_max - n_min, IPA, no lattice term)
+  KDP_b_ice (NC scissor (production)): 1064 d36 0.4186 (d14 0.4125, d25 0.4080), /0.39 = 1.073; 1550 d36 0.4031 (d14 0.3973, d25 0.3929), /0.39 = 1.034; static d36 0.3900 (d14 0.3844, d25 0.3801), /0.39 = 1.000
+      factor-2 window 0.195-0.78 at 1064 nm: PASS; literature range 0.38-0.41: outside; Delta n 1064 0.03850, 532 0.03925 (-6.6 % vs 0.042: PASS +-30 %), static 0.03825
+  KDP_b_ice_plus300meV (NC + 0.3 eV): 1064 d36 0.3828 (d14 0.3771, d25 0.3726), /0.39 = 0.982; 1550 d36 0.3693 (d14 0.3638, d25 0.3595), /0.39 = 0.947; static d36 0.3579 (d14 0.3526, d25 0.3483), /0.39 = 0.918
+      factor-2 window 0.195-0.78 at 1064 nm: PASS; literature range 0.38-0.41: inside; Delta n 1064 0.03781, 532 0.03851 (-8.3 % vs 0.042: PASS +-30 %), static 0.03758
+  KDP_b_ice_minus300meV (NC - 0.3 eV): 1064 d36 0.4588 (d14 0.4524, d25 0.4478), /0.39 = 1.176; 1550 d36 0.4408 (d14 0.4348, d25 0.4303), /0.39 = 1.130; static d36 0.4257 (d14 0.4200, d25 0.4156), /0.39 = 1.091
+      factor-2 window 0.195-0.78 at 1064 nm: PASS; literature range 0.38-0.41: outside; Delta n 1064 0.03921, 532 0.04001 (-4.7 % vs 0.042: PASS +-30 %), static 0.03895
+  KDP_a_Fdd2 (NC scissor (production)): 1064 d36 0.4008 (d14 0.3904, d25 0.3904), /0.39 = 1.028; 1550 d36 0.3863 (d14 0.3764, d25 0.3764), /0.39 = 0.990; static d36 0.3740 (d14 0.3645, d25 0.3645), /0.39 = 0.959
+      factor-2 window 0.195-0.78 at 1064 nm: PASS; literature range 0.38-0.41: inside; Delta n 1064 0.05126, 532 0.05257 (+25.2 % vs 0.042: PASS +-30 %), static 0.05084
+  KDP_a_Fdd2_plus300meV (NC + 0.3 eV): 1064 d36 0.3670 (d14 0.3572, d25 0.3572), /0.39 = 0.941; 1550 d36 0.3544 (d14 0.3449, d25 0.3449), /0.39 = 0.909; static d36 0.3438 (d14 0.3345, d25 0.3345), /0.39 = 0.881
+      factor-2 window 0.195-0.78 at 1064 nm: PASS; literature range 0.38-0.41: outside; Delta n 1064 0.05022, 532 0.05144 (+22.5 % vs 0.042: PASS +-30 %), static 0.04982
+  KDP_a_Fdd2_minus300meV (NC - 0.3 eV): 1064 d36 0.4391 (d14 0.4278, d25 0.4278), /0.39 = 1.126; 1550 d36 0.4224 (d14 0.4116, d25 0.4116), /0.39 = 1.083; static d36 0.4083 (d14 0.3979, d25 0.3979), /0.39 = 1.047
+      factor-2 window 0.195-0.78 at 1064 nm: PASS; literature range 0.38-0.41: outside; Delta n 1064 0.05235, 532 0.05376 (+28.0 % vs 0.042: PASS +-30 %), static 0.05190
+  KDP_b / KDP_a d36 (NC each): 1064 1.0446, 1550 1.0435, static 1.0425
+
+2. max|d| (modulus of complex d) / Re d36_t(KDP), same protocol (10.8.3 (R+AR)/2); rule >= 0.3 x KDP
+  SA_NO3 / KDP_b_ice [like-for-like]: 1064 0.9578 (d11) / 0.4186 = 2.288; 1550 0.8923 (d11) / 0.4031 = 2.214; static 0.8408 (d11) / 0.3900 = 2.156; >= 0.3: PASS
+  SA_NO3 / KDP_a_Fdd2 [like-for-like]: 1064 0.9578 (d11) / 0.4008 = 2.390; 1550 0.8923 (d11) / 0.3863 = 2.310; static 0.8408 (d11) / 0.3740 = 2.248; >= 0.3: PASS
+  SA_NO3_plus300meV / KDP_b_ice_plus300meV [like-for-like (both shifted)]: 1064 0.8446 (d11) / 0.3828 = 2.206; 1550 0.7920 (d11) / 0.3693 = 2.145; static 0.7501 (d11) / 0.3579 = 2.096; >= 0.3: PASS
+  SA_NO3_plus300meV / KDP_b_ice [SAMPLE-ONLY (sample shifted, KDP at NC)]: 1064 0.8446 (d11) / 0.4186 = 2.018; 1550 0.7920 (d11) / 0.4031 = 1.965; static 0.7501 (d11) / 0.3900 = 1.924; >= 0.3: PASS
+  SA_NO3_plus300meV / KDP_a_Fdd2_plus300meV [like-for-like (both shifted)]: 1064 0.8446 (d11) / 0.3670 = 2.301; 1550 0.7920 (d11) / 0.3544 = 2.235; static 0.7501 (d11) / 0.3438 = 2.182; >= 0.3: PASS
+  SA_NO3_plus300meV / KDP_a_Fdd2 [SAMPLE-ONLY (sample shifted, KDP at NC)]: 1064 0.8446 (d11) / 0.4008 = 2.108; 1550 0.7920 (d11) / 0.3863 = 2.050; static 0.7501 (d11) / 0.3740 = 2.005; >= 0.3: PASS
+  SA_NO3_minus300meV / KDP_b_ice_minus300meV [like-for-like (both shifted)]: 1064 1.0902 (d11) / 0.4588 = 2.376; 1550 1.0078 (d11) / 0.4408 = 2.286; static 0.9438 (d11) / 0.4257 = 2.217; >= 0.3: PASS
+  SA_NO3_minus300meV / KDP_b_ice [SAMPLE-ONLY (sample shifted, KDP at NC)]: 1064 1.0902 (d11) / 0.4186 = 2.604; 1550 1.0078 (d11) / 0.4031 = 2.500; static 0.9438 (d11) / 0.3900 = 2.420; >= 0.3: PASS
+  SA_NO3_minus300meV / KDP_a_Fdd2_minus300meV [like-for-like (both shifted)]: 1064 1.0902 (d11) / 0.4391 = 2.483; 1550 1.0078 (d11) / 0.4224 = 2.386; static 0.9438 (d11) / 0.4083 = 2.311; >= 0.3: PASS
+  SA_NO3_minus300meV / KDP_a_Fdd2 [SAMPLE-ONLY (sample shifted, KDP at NC)]: 1064 1.0902 (d11) / 0.4008 = 2.720; 1550 1.0078 (d11) / 0.3863 = 2.609; static 0.9438 (d11) / 0.3740 = 2.523; >= 0.3: PASS
+  SA_H2PO4 / KDP_b_ice [like-for-like]: 1064 0.8522 (d11) / 0.4186 = 2.036; 1550 0.8141 (d11) / 0.4031 = 2.020; static 0.7821 (d11) / 0.3900 = 2.006; >= 0.3: PASS
+  SA_H2PO4 / KDP_a_Fdd2 [like-for-like]: 1064 0.8522 (d11) / 0.4008 = 2.126; 1550 0.8141 (d11) / 0.3863 = 2.107; static 0.7821 (d11) / 0.3740 = 2.091; >= 0.3: PASS
+  SA_H2PO4_plus300meV / KDP_b_ice_plus300meV [like-for-like (both shifted)]: 1064 0.7717 (d11) / 0.3828 = 2.016; 1550 0.7390 (d11) / 0.3693 = 2.001; static 0.7116 (d11) / 0.3579 = 1.988; >= 0.3: PASS
+  SA_H2PO4_plus300meV / KDP_b_ice [SAMPLE-ONLY (sample shifted, KDP at NC)]: 1064 0.7717 (d11) / 0.4186 = 1.843; 1550 0.7390 (d11) / 0.4031 = 1.833; static 0.7116 (d11) / 0.3900 = 1.825; >= 0.3: PASS
+  SA_H2PO4_plus300meV / KDP_a_Fdd2_plus300meV [like-for-like (both shifted)]: 1064 0.7717 (d11) / 0.3670 = 2.102; 1550 0.7390 (d11) / 0.3544 = 2.085; static 0.7116 (d11) / 0.3438 = 2.070; >= 0.3: PASS
+  SA_H2PO4_plus300meV / KDP_a_Fdd2 [SAMPLE-ONLY (sample shifted, KDP at NC)]: 1064 0.7717 (d11) / 0.4008 = 1.925; 1550 0.7390 (d11) / 0.3863 = 1.913; static 0.7116 (d11) / 0.3740 = 1.902; >= 0.3: PASS
+  SA_H2PO4_minus300meV / KDP_b_ice_minus300meV [like-for-like (both shifted)]: 1064 0.9474 (d11) / 0.4588 = 2.065; 1550 0.9025 (d11) / 0.4408 = 2.047; static 0.8649 (d11) / 0.4257 = 2.032; >= 0.3: PASS
+  SA_H2PO4_minus300meV / KDP_b_ice [SAMPLE-ONLY (sample shifted, KDP at NC)]: 1064 0.9474 (d11) / 0.4186 = 2.263; 1550 0.9025 (d11) / 0.4031 = 2.239; static 0.8649 (d11) / 0.3900 = 2.218; >= 0.3: PASS
+  SA_H2PO4_minus300meV / KDP_a_Fdd2_minus300meV [like-for-like (both shifted)]: 1064 0.9474 (d11) / 0.4391 = 2.157; 1550 0.9025 (d11) / 0.4224 = 2.136; static 0.8649 (d11) / 0.4083 = 2.118; >= 0.3: PASS
+  SA_H2PO4_minus300meV / KDP_a_Fdd2 [SAMPLE-ONLY (sample shifted, KDP at NC)]: 1064 0.9474 (d11) / 0.4008 = 2.364; 1550 0.9025 (d11) / 0.3863 = 2.336; static 0.8649 (d11) / 0.3740 = 2.312; >= 0.3: PASS
+
+3. powder <d_par^2> ratio (Re d; scripts/optics_tools.py powder(), as s18/san_powder_benchmark.py); SAN measured 2.5 x KDP (Chem. Sci. 2026 Fig. 5c), window 1.25-5.0
+  SA_NO3 / KDP_b_ice [like-for-like]: 1064 6.381; 1550 5.772; static 5.326 (1064 nm: with Im 6.383, perp 5.156; <d_par^2> 0.37325 / 0.05850); SAN window at 1064 nm: OUTSIDE (x2.55 of 2.5)
+  SA_NO3 / KDP_a_Fdd2 [like-for-like]: 1064 5.999; 1550 5.436; static 5.022 (1064 nm: with Im 6.001, perp 5.537; <d_par^2> 0.37325 / 0.06221); SAN window at 1064 nm: OUTSIDE (x2.40 of 2.5)
+  SA_NO3_plus300meV / KDP_b_ice_plus300meV [like-for-like (both shifted)]: 1064 5.755; 1550 5.278; static 4.922 (1064 nm: with Im 5.756, perp 4.667; <d_par^2> 0.28117 / 0.04886); SAN window at 1064 nm: OUTSIDE (x2.30 of 2.5)
+  SA_NO3_plus300meV / KDP_b_ice [SAMPLE-ONLY (sample shifted, KDP at NC)]: 1064 4.807; 1550 4.426; static 4.141 (1064 nm: with Im 4.808, perp 3.899; <d_par^2> 0.28117 / 0.05850); SAN window at 1064 nm: inside (x1.92 of 2.5)
+  SA_NO3_plus300meV / KDP_a_Fdd2_plus300meV [like-for-like (both shifted)]: 1064 5.420; 1550 4.979; static 4.649 (1064 nm: with Im 5.422, perp 5.003; <d_par^2> 0.28117 / 0.05188); SAN window at 1064 nm: OUTSIDE (x2.17 of 2.5)
+  SA_NO3_plus300meV / KDP_a_Fdd2 [SAMPLE-ONLY (sample shifted, KDP at NC)]: 1064 4.519; 1550 4.168; static 3.905 (1064 nm: with Im 4.521, perp 4.187; <d_par^2> 0.28117 / 0.06221); SAN window at 1064 nm: inside (x1.81 of 2.5)
+  SA_NO3_minus300meV / KDP_b_ice_minus300meV [like-for-like (both shifted)]: 1064 7.167; 1550 6.377; static 5.811 (1064 nm: with Im 7.170, perp 5.782; <d_par^2> 0.50423 / 0.07035); SAN window at 1064 nm: OUTSIDE (x2.87 of 2.5)
+  SA_NO3_minus300meV / KDP_b_ice [SAMPLE-ONLY (sample shifted, KDP at NC)]: 1064 8.620; 1550 7.638; static 6.935 (1064 nm: with Im 8.624, perp 6.953; <d_par^2> 0.50423 / 0.05850); SAN window at 1064 nm: OUTSIDE (x3.45 of 2.5)
+  SA_NO3_minus300meV / KDP_a_Fdd2_minus300meV [like-for-like (both shifted)]: 1064 6.716; 1550 5.986; static 5.463 (1064 nm: with Im 6.719, perp 6.212; <d_par^2> 0.50423 / 0.07508); SAN window at 1064 nm: OUTSIDE (x2.69 of 2.5)
+  SA_NO3_minus300meV / KDP_a_Fdd2 [SAMPLE-ONLY (sample shifted, KDP at NC)]: 1064 8.105; 1550 7.193; static 6.541 (1064 nm: with Im 8.108, perp 7.468; <d_par^2> 0.50423 / 0.06221); SAN window at 1064 nm: OUTSIDE (x3.24 of 2.5)
+  SA_H2PO4 / KDP_b_ice [like-for-like]: 1064 2.490; 1550 2.430; static 2.390 (1064 nm: with Im 2.490, perp 2.016; <d_par^2> 0.14564 / 0.05850); >= 0.3: PASS
+  SA_H2PO4 / KDP_a_Fdd2 [like-for-like]: 1064 2.341; 1550 2.289; static 2.254 (1064 nm: with Im 2.341, perp 2.165; <d_par^2> 0.14564 / 0.06221); >= 0.3: PASS
+  SA_H2PO4_plus300meV / KDP_b_ice_plus300meV [like-for-like (both shifted)]: 1064 2.423; 1550 2.379; static 2.349 (1064 nm: with Im 2.423, perp 1.941; <d_par^2> 0.11837 / 0.04886); >= 0.3: PASS
+  SA_H2PO4_plus300meV / KDP_b_ice [SAMPLE-ONLY (sample shifted, KDP at NC)]: 1064 2.024; 1550 1.995; static 1.976 (1064 nm: with Im 2.024, perp 1.621; <d_par^2> 0.11837 / 0.05850); >= 0.3: PASS
+  SA_H2PO4_plus300meV / KDP_a_Fdd2_plus300meV [like-for-like (both shifted)]: 1064 2.282; 1550 2.244; static 2.218 (1064 nm: with Im 2.282, perp 2.080; <d_par^2> 0.11837 / 0.05188); >= 0.3: PASS
+  SA_H2PO4_plus300meV / KDP_a_Fdd2 [SAMPLE-ONLY (sample shifted, KDP at NC)]: 1064 1.903; 1550 1.879; static 1.863 (1064 nm: with Im 1.903, perp 1.741; <d_par^2> 0.11837 / 0.06221); >= 0.3: PASS
+  SA_H2PO4_minus300meV / KDP_b_ice_minus300meV [like-for-like (both shifted)]: 1064 2.579; 1550 2.495; static 2.441 (1064 nm: with Im 2.580, perp 2.117; <d_par^2> 0.18147 / 0.07035); >= 0.3: PASS
+  SA_H2PO4_minus300meV / KDP_b_ice [SAMPLE-ONLY (sample shifted, KDP at NC)]: 1064 3.102; 1550 2.989; static 2.913 (1064 nm: with Im 3.103, perp 2.546; <d_par^2> 0.18147 / 0.05850); >= 0.3: PASS
+  SA_H2PO4_minus300meV / KDP_a_Fdd2_minus300meV [like-for-like (both shifted)]: 1064 2.417; 1550 2.342; static 2.295 (1064 nm: with Im 2.418, perp 2.274; <d_par^2> 0.18147 / 0.07508); >= 0.3: PASS
+  SA_H2PO4_minus300meV / KDP_a_Fdd2 [SAMPLE-ONLY (sample shifted, KDP at NC)]: 1064 2.917; 1550 2.815; static 2.748 (1064 nm: with Im 2.917, perp 2.734; <d_par^2> 0.18147 / 0.06221); >= 0.3: PASS
+  KDP <d_par^2> (pm/V)^2: KDP_b_ice 1064 0.05850, 1550 0.05424, static 0.05078; KDP_b_ice_plus300meV 1064 0.04886, 1550 0.04548, static 0.04271; KDP_b_ice_minus300meV 1064 0.07035, 1550 0.06496, static 0.06060; KDP_a_Fdd2 1064 0.06221, 1550 0.05759, static 0.05384; KDP_a_Fdd2_plus300meV 1064 0.05188, 1550 0.04821, static 0.04523; KDP_a_Fdd2_minus300meV 1064 0.07508, 1550 0.06920, static 0.06446

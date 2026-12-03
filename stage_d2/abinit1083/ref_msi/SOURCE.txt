@@ -1,0 +1,19 @@
+Reference files of the ABINIT 10.8.3 build of record (msi, 16 Nov 2026; validation/optic1083/RESULT.md "Build"), read
+on 24 Nov 2026 ~10:57 UTC over read-only ssh (cat) from msi:/data/build/abinit1083/abinit-10.8.3/build/:
+  config.h                      <- build/config.h                                            md5 7ff7f7d5 (= md5 on msi)
+  m_build_info.F90              <- build/shared/common/src/14_hidewrite/m_build_info.F90     md5 0148a778 (= msi)
+  m_cppopts_dumper.F90          <- build/shared/common/src/14_hidewrite/m_cppopts_dumper.F90 md5 0392085b (= msi; the copy
+                                   compiled; the source-tree copy e9545c8c differs only in its generation-time comment)
+  m_optim_dumper.F90            <- build/shared/common/src/14_hidewrite/m_optim_dumper.F90
+  abinit.dir_{flags.make,link.txt}, optic.dir_{flags.make,link.txt} <- build/src/98_main/CMakeFiles/<target>.dir/
+  CMakeCache.txt                <- build/CMakeCache.txt (information: cmake 4.4.3 from the env, Release, -O2,
+                                   CMAKE_PREFIX_PATH=/data/miniforge3/envs/abinit1083 and
+                                   CMAKE_INSTALL_PREFIX=/data/build/abinit1083/install given on the command line,
+                                   ABINIT_ENABLE_GW_DPC OFF)
+Same session, md5 on msi (nice 19, ionice idle): abinit-10.8.3-github.tar.gz d4181832857ca095a41c503f560a1981
+(176,120,689 B); build/src/98_main/optic c038e3cdad60fb1fe4c3d62fb62951ec. The msi tree has no 98_main/abinit binary
+(only the optic target was built; its make log ends "Built target 95_drive ... Built target optic").
+The optic binary embeds m_build_info's version_build "20261116" and cpu_info "2 core 11th Gen Intel(R) Core(TM)
+i3-1115G4 @ 3.00GHz" (strings of the Pi copy /var/tmp/kdpb_expedge_s5_stage/optic, md5 c038e3cd): a rebuild elsewhere
+can equal c038e3cd only with msi's m_build_info.F90, which stage_d2/vm/build_abinit1083.sh installs after checking that
+nothing else in it differs.

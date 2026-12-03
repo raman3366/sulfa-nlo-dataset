@@ -1,0 +1,29 @@
+{
+  "upload_type": "dataset",
+  "title": "Dataset for: Linear and nonlinear optics of 4-sulfamoylanilinium salts from first principles: local fields and the reliability of second-harmonic ratios to KDP",
+  "creators": [
+    {
+      "name": "Lakshmipathi, Anantha Raman",
+      "affiliation": "Centre of Excellence in Computational Discovery, Department of Mechanical Engineering, Rajalakshmi Institute of Technology, Chennai 600124, Tamil Nadu, India",
+      "orcid": "0000-0003-3465-286X"
+    }
+  ],
+  "description": "<p>Dataset for the article <em>Linear and nonlinear optics of 4-sulfamoylanilinium salts from first principles: local fields and the reliability of second-harmonic ratios to KDP</em> (A. R. Lakshmipathi, D. Saravanakkumar, C. Muthuselvi; submitted to the Journal of Physics and Chemistry of Solids, 4 December 2026).</p><p>It contains the relaxed structures, the input files of the calculations, the analysis and figure scripts, and the summary table from which every number in the article is taken (results/summary.csv: one row per number, with its level of theory and the md5 of its source file), together with the text outputs needed to re-derive the numbers and the validation records behind the methods. The systems are five 4-sulfamoylanilinium salts (chloride, sulfate, nitrate, dihydrogen phosphate, perchlorate) and KDP, the reference of the second-harmonic ratios, as two proton-ordered models (KDP-a, Fdd2; KDP-b, nonpolar ice-rule arrangement), with a mid-H model (KDP-c) as a check of the optics chain. Calculations: Quantum ESPRESSO 7.5 (PBE-D3(BJ) relaxations, bands, HSE06, phonons), ABINIT 10.0.3 and 10.8.3 (optic, DFPT with and without local fields) and PySCF 2.14.0 (cluster hyperpolarisabilities).</p><p>The experimental crystal structures are not the author's; each calculation starts from the published structure cited in README.md and structures/expected_cells.csv. Wavefunctions and other large binary files (about 100 GB) are not included; the inputs regenerate them. README.md describes the layout, the provenance rule and how to reproduce the numbers and figures.</p>",
+  "keywords": [
+    "nonlinear optics",
+    "second-harmonic generation",
+    "birefringence",
+    "local-field effects",
+    "density functional theory",
+    "density functional perturbation theory",
+    "KDP",
+    "4-sulfamoylanilinium salts",
+    "ABINIT",
+    "Quantum ESPRESSO"
+  ],
+  "license": "cc-by-4.0",
+  "version": "1.0.0",
+  "access_right": "open",
+  "related_identifiers": [],
+  "notes": "Data and documentation: CC BY 4.0. Code (*.py, *.sh): MIT (LICENSE-CODE). Optic spectrum tables and anaddb netCDF files are shipped xz-compressed; tools/restore.sh restores them and checks their md5 values (XZ_ORIGINAL_MD5SUMS). The article is under review; its DOI will be added as a related identifier when it is assigned."
+}

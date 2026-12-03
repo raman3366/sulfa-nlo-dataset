@@ -1,0 +1,51 @@
+# KDP_a_Fdd2, LDA (PseudoDojo NC-SR LDA v0.4 ed48f67): dataset 1 (SCF, IBZ, k 3^3) of step1_k3.abi alone, for the
+# piserver ARM check (libxc LDA on aarch64 vs the s2 x86 dry run); made by ipa_piserver_20261124/make_ipa_piserver.py
+# from validation/lf_chi2_pilot/inputs_step1/step1_k3.abi (md5 c58f5737): ndtset and DS2-DS8 removed, the DS1
+# suffix dropped, the overridden global prtwf/prtden lines removed; every other line unchanged; ABINIT 10.0.3
+#DS1 SCF (IBZ), as a single dataset
+    prtden    1
+     prtwf    1
+    kptopt    1
+    tolvrs    1.0d-18     # tutorial: toldfe 1e-12; tighter SCF density for the 3rd-order step
+
+# structure (calculation cell; rprim rows are the lattice vectors in the conventional Cartesian frame)
+acell 3*1.0 angstrom
+rprim
+       0.0000000000     5.2200028137     3.4499971489
+       5.2649973900     0.0000000000     3.4499971489
+       5.2649973900     5.2200028137     0.0000000000
+natom 16
+ntypat 4
+znucl 1 8 15 19
+typat
+   3 3 2 2 2 2 2 2 2 2 1 1 1 1 4 4
+xred
+     0.9969336443   0.9969336443   0.0030663557
+     0.7469336443   0.7469336443   0.7530663557
+     0.0541218406   0.2157313037   0.0164280918
+     0.2157313037   0.0541218406   0.7137187640
+     0.0362812360   0.7335719082   0.5342686963
+     0.7335719082   0.0362812360   0.6958781594
+     0.0318972915   0.7241588793   0.2060130360
+     0.7241588793   0.0318972915   0.0379307932
+     0.7120692068   0.5439869640   0.0258411207
+     0.5439869640   0.7120692068   0.7181027085
+     0.9074574165   0.3556168575   0.0199268155
+     0.3556168575   0.9074574165   0.7169989105
+     0.0330010895   0.7300731845   0.3943831425
+     0.7300731845   0.0330010895   0.8425425835
+     0.5120827667   0.5120827667   0.4879172333
+     0.2620827667   0.2620827667   0.2379172333
+pp_dirpath "/data/runs/validation/lf_chi2_pilot/psp/ONCVPSP-LDA-PDv0.4_ed48f67"
+pseudos "H.psp8, O.psp8, P.psp8, K-sp.psp8"
+ixc -1012              # LDA PW92 (libxc Slater + PW92), as the LDA v0.4 psp8 files (pspxc -1012); PLAN 6.5
+nband 40   # = nocc (80 valence electrons: H 1, O 6, P 5, K 9 with LDA v0.4), required by optdriver 5
+nbdbuf 0
+ecut 42   # Ha (production value; O 'normal' hint of LDA v0.4)
+ngfft 96 96 96   # as T2/A1 and the IPA side (commensurate with the Fdd2 tnons)
+ngkpt 3 3 3   # Gamma-centred; kptopt 2 datasets: 14 half-BZ k
+nshiftk 1
+shiftk 0 0 0
+nstep 100
+paral_atom 0   # nonlinear driver: no parallelisation over atoms
+prteig 0

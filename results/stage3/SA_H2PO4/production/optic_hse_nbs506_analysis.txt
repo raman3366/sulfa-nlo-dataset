@@ -1,0 +1,37 @@
+== SA_H2PO4  optic_hse_nbs506  (/data/work/R012_sulfa-nlo/results/stage3/SA_H2PO4/production)
+Frame: Cartesian frame of the conventional cell as read from the input: x || a, y in the a-b plane (y || b for orthorhombic and b-unique monoclinic cells), z = x cross y. Every QE CELL_PARAMETERS and ABINIT rprim (calculation cell) is written in this frame, so tensors from optic/DFPT/ph.x are in this frame.
+  conventional lattice vectors in this frame (A): 4.8041 0.0000 0.0000; 0.0000 10.8564 0.0000; -1.9937 0.0000 10.1931
+  (frame source: systems/SA_H2PO4/system_info.json)
+Settings: ecut 42.0 Ha, k [7, 3, 3], nband 1116 (converged 1012), nband_sum 506, broadening 0.002 Ha, scissor 0.044896 Ha
+Symmetry: point group m (Pc) from systems/SA_H2PO4/03_abinit_optics/gs.abi
+Units: column 3 of ChiTotRe/ChiTotIm = chi(2)(-2w;w,w) in 1e-12 m/V = pm/V: file header '# eV *10^-7 esu *10^-12 m/V SI units' and ABINIT 10.0.3 (f77dbb1) src/67_common/m_optic_tools.F90 nlinopt: write(fout2,'(f15.6,2es15.6)') ene,totre,totre*4._dp*pi*(1._dp/30000._dp)*(1._dp/1.d-5) with totre = Re chi_esu/1.d-7 (chi_SI = 4 pi/3e4 chi_esu); column 1 = hbar omega (fundamental) in eV; column3/column2 = 4 pi/0.3 checked in every file
+chi(2): computed 18 components (xxx xyy xzz xyz xxz xxy yxx yyy yzz yyz yxz yxy zxx zyy zzz zyz zxz zxy); Im read: True
+  1064 nm (hbar w = 1.16527 eV), d_il = chi_ijk/2 in pm/V, calculation frame:
+    d11= -1.0643 -2.0e-02i   d12=  0.5787 +1.4e-02i   d13=  0.6350 +1.3e-02i   d14=  0.0000   d15=  0.8188 +1.6e-02i   d16=  0.0000 
+    d21=  0.0000   d22=  0.0000   d23=  0.0000   d24= -0.2037 +3.0e-03i   d25=  0.0000   d26=  0.3421 +8.4e-03i 
+    d31=  0.4562 +1.3e-02i   d32= -0.5213 +2.7e-03i   d33= -0.3257 -1.9e-02i   d34=  0.0000   d35=  0.4208 +1.3e-02i   d36=  0.0000 
+    max |d| = 1.0645 pm/V (d11; modulus of the complex d)
+    symmetry: 10 independent; forbidden components computed: max 0.0e+00 of max |chi|; inferred from symmetry: none; missing: none
+  1550 nm (hbar w = 0.79990 eV), d_il = chi_ijk/2 in pm/V, calculation frame:
+    d11= -0.9445 -1.6e-02i   d12=  0.4996 +1.0e-02i   d13=  0.5547 +1.1e-02i   d14=  0.0000   d15=  0.7209 +1.3e-02i   d16=  0.0000 
+    d21=  0.0000   d22=  0.0000   d23=  0.0000   d24= -0.2111 -2.0e-04i   d25=  0.0000   d26=  0.2934 +6.2e-03i 
+    d31=  0.3849 +9.0e-03i   d32= -0.5180 -2.6e-03i   d33= -0.2257 -1.2e-02i   d34=  0.0000   d35=  0.3481 +9.2e-03i   d36=  0.0000 
+    max |d| = 0.9447 pm/V (d11; modulus of the complex d)
+    symmetry: 10 independent; forbidden components computed: max 0.0e+00 of max |chi|; inferred from symmetry: none; missing: none
+  Kleinman sets at the lowest omega (0.008163 eV, Re chi):
+    xxy/yxx      zero (forbidden)
+    xxz/zxx      (d15/d31): Re chi = 1.1399e+00, 5.7162e-01 pm/V; ratios 1.000, 0.501; spread 49.9 % (size 0.76 of max)
+    xyy/yxy      (d12/d26): Re chi = 7.7084e-01, 4.4684e-01 pm/V; ratios 1.000, 0.580; spread 42.0 % (size 0.51 of max)
+    yyz/zyy      (d24/d32): Re chi = -3.8325e-01, -9.1505e-01 pm/V; ratios 1.000, 2.388; spread 58.1 % (size 0.61 of max)
+    xzz/zxz      (d13/d35): Re chi = 8.6363e-01, 4.9753e-01 pm/V; ratios 1.000, 0.576; spread 42.4 % (size 0.57 of max)
+    yzz/zyz      zero (forbidden)
+    xyz/yxz/zxy  zero (forbidden)
+Linear eps: computed xx yy zz yz xz xy (calculation frame)
+  1064 nm (1.16527 eV): Re eps xx=2.75508 yy=2.87515 zz=2.85295 yz=0.00000 xz=0.23560 xy=0.00000; max Im eps_ii 3.1e-03
+    principal n = 1.60106 1.69563 1.74489; Delta n = 0.14384
+  532 nm (2.33053 eV): Re eps xx=2.83199 yy=2.98512 zz=2.95051 yz=0.00000 xz=0.26009 xy=0.00000; max Im eps_ii 7.6e-03
+    principal n = 1.62003 1.72775 1.77708; Delta n = 0.15705
+  546 nm (2.27077 eV): Re eps xx=2.82637 yy=2.97693 zz=2.94331 yz=0.00000 xz=0.25824 xy=0.00000; max Im eps_ii 7.3e-03
+    principal n = 1.61866 1.72538 1.77472; Delta n = 0.15606
+  lowest omega (eps_inf) (0.00816 eV): Re eps xx=2.73209 yy=2.84309 zz=2.82420 yz=0.00000 xz=0.22864 xy=0.00000; max Im eps_ii 2.0e-05
+    principal n = 1.59528 1.68615 1.73533; Delta n = 0.14005

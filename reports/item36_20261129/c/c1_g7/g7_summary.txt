@@ -1,0 +1,20 @@
+G7 per-run checks (item 3.6 O1-O3), results/stage3/SA_NO3/optb88_ar1083; frame: calculation frame x || a, y || b, z = x cross y (Cc, point group m, mirror normal to y)
+O1 optic_hse: G7 PASS
+  rc: end 2026-11-30T10:38:32Z rc 0; Calculation completed True; queue done last_rc 0 (5965.5 s): ok
+  plan §3 (check_rerun.py): static |(R+AR)-2R| at omega = 0 worst 0.0137 % (111) of max|2R| (limit 0.4 %); at E1 0.241 % (111); ChiTot text vs OPTIC.nc 4.0e-07; consistency OK: ok
+  forbidden SHG: nonlin_comp = allowed set True; point group m (Cc) from conv/optb88/SA_NO3/03_abinit_optics/gs.abi; forbidden computed max 0.0e+00; missing none True; |forbidden d| max 1064 0.0e+00, 1550 0.0e+00, static 0.0e+00: ok
+  forbidden linear (eps_xy, eps_yz over the grid / max|Re eps_ii| 8.4443): 12 Re 0.0e+00 Im 0.0e+00, 23 Re 0.0e+00 Im 0.0e+00; worst 0.0e+00 (limit 1e-06; allowed eps_xz 0.321 for scale): ok
+  NaN: optic_nan_check PASS 77 files (text 76, OPTIC.nc 1, unchecked 0); analysis nan_gate PASS: ok
+O2 optic_hse_prodsc: G7 PASS
+  rc: end 2026-11-30T10:38:24Z rc 0; Calculation completed True; queue done last_rc 0 (5965.6 s): ok
+  plan §3 (check_rerun.py): static |(R+AR)-2R| at omega = 0 worst 0.0137 % (111) of max|2R| (limit 0.4 %); at E1 0.241 % (111); ChiTot text vs OPTIC.nc 4.5e-07; consistency OK: ok
+  forbidden SHG: nonlin_comp = allowed set True; point group m (Cc) from conv/optb88/SA_NO3/03_abinit_optics/gs.abi; forbidden computed max 0.0e+00; missing none True; |forbidden d| max 1064 0.0e+00, 1550 0.0e+00, static 0.0e+00: ok
+  forbidden linear (eps_xy, eps_yz over the grid / max|Re eps_ii| 8.4468): 12 Re 0.0e+00 Im 0.0e+00, 23 Re 0.0e+00 Im 0.0e+00; worst 0.0e+00 (limit 1e-06; allowed eps_xz 0.321 for scale): ok
+  NaN: optic_nan_check PASS 77 files (text 76, OPTIC.nc 1, unchecked 0); analysis nan_gate PASS: ok
+O3 optic_hse_nbs462: G7 PASS
+  rc: end 2026-11-30T09:36:26Z rc 0; Calculation completed True; queue done last_rc 0 (2246.5 s): ok
+  plan §3 (check_rerun.py): static |(R+AR)-2R| at omega = 0 worst 0.0133 % (113) of max|2R| (limit 0.4 %); at E1 0.227 % (111); ChiTot text vs OPTIC.nc 4.1e-07; consistency OK: ok
+  forbidden SHG: nonlin_comp = allowed set True; point group m (Cc) from conv/optb88/SA_NO3/03_abinit_optics/gs.abi; forbidden computed max 0.0e+00; missing none True; |forbidden d| max 1064 0.0e+00, 1550 0.0e+00, static 0.0e+00: ok
+  forbidden linear (eps_xy, eps_yz over the grid / max|Re eps_ii| 8.4325): 12 Re 0.0e+00 Im 0.0e+00, 23 Re 0.0e+00 Im 0.0e+00; worst 0.0e+00 (limit 1e-06; allowed eps_xz 0.321 for scale): ok
+  NaN: optic_nan_check PASS 77 files (text 76, OPTIC.nc 1, unchecked 0); analysis nan_gate PASS: ok
+G7 (O1-O3): PASS

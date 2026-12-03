@@ -1,0 +1,55 @@
+{
+ "system": "SA_Cl",
+ "protocol": "NC (reports/PLAN_2026-11-16_decisions.md \u00a71, D1 option b)",
+ "nocc": 272,
+ "gap_pbe_eV": 3.7667,
+ "gap_hse_eV": 5.1618,
+ "delta_hse_eV": 1.3951,
+ "gap_qe_kopt_eV": 3.7667,
+ "gap_abinit_kopt_eV": 3.766797,
+ "abinit_kpoints": 1,
+ "qe_minus_abinit_eV": -9.7e-05,
+ "plan_6_3_check": "pass (<= 0.05 eV)",
+ "delta_nc_kset": {
+  "kset": "gamma",
+  "qe_k_reduced": [
+   [
+    0.0,
+    0.0,
+    0.0
+   ]
+  ],
+  "abinit_k_reduced": [
+   [
+    0.0,
+    0.0,
+    0.0
+   ]
+  ],
+  "qe_direct_gaps_eV": [
+   3.7667
+  ],
+  "abinit_direct_gaps_eV": [
+   3.766797
+  ],
+  "definition": "band-edge gap over the k-set (max HOMO, min LUMO), each code's own IBZ representatives"
+ },
+ "delta_nc_raw_eV": -9.7e-05,
+ "delta_nc_rule": "|delta_NC| < 0.0005 eV counts as 0; otherwise used as measured, rounded to 1e-4 eV (QE prints eigenvalues to 1e-4 eV; 0.0005 eV moves d by <= 0.02 %)",
+ "delta_nc_eV": 0.0,
+ "scissor_eV": 1.3951,
+ "scissor_Ha": 0.051269,
+ "scissor_plus300meV_Ha": 0.0622938,
+ "scissor_minus300meV_Ha": 0.0402442,
+ "formula": "scissor_NC = Delta_HSE^NC + delta_NC; Delta_HSE^NC = E_g(HSE06) - E_g(PBE) of one QE NC run (PBE = its first SCF); delta_NC = E_g(PBE, QE NC) - E_g(PBE, ABINIT psp8) on the k-set",
+ "sources": {
+  "qe_hse_nc": "validation/hse_nc_crosscheck/SA_Cl/hse_nc_e90.seg0-3.out",
+  "qe_hse_nc_md5": "48cf85b47eb291f9217c127b367d5cc3",
+  "pbe_from_hse": true,
+  "delta_qe": "validation/hse_nc_crosscheck/SA_Cl/hse_nc_e90.seg0-3.out",
+  "delta_qe_md5": "48cf85b47eb291f9217c127b367d5cc3",
+  "delta_abinit": "validation/hse_nc_crosscheck/delta_nc/SA_Cl/gamma_pbeo_GSR_eigenvalues.txt",
+  "delta_abinit_md5": "0e30b78f8e1e22fc52aa355a1867324e"
+ },
+ "note": "Gamma-only density on both sides. QE NC PBE 90 Ry = the first SCF of the NC HSE06 run (s1 c2d-highmem-8, QE 7.5, 4 ranks, 16 Nov 03:10-06:00 UTC; validation/hse_nc_crosscheck/SA_Cl/RESULT.md); qe_hse_nc = seg0-seg3 concatenated in order (hse_nc_e90.seg0-3.out; seg4, the crashed restart after convergence, excluded); HSE gap = seg3 (EXX self-consistency reached). ABINIT 10.0.3 psp8 42 Ha Gamma-only PBE SCF = M8 (P4 recipe, make_m8.py; 1 rank, s5 t2d-standard-4 gcp-skdt-2, 17 Nov 16:21-19:57 UTC after one Spot preemption; 29 SCF steps, vres2 2.02e-19, final residm 1.329e-05 (P4: 7.05e-06 / 8.71e-06); validation/hse_nc_crosscheck/delta_nc/SA_Cl from s5:/data/runs/stage2_nc/delta_nc/SA_Cl, md5-checked; full-precision GSR eigenvalues; the _EIG text (1e-5 Ha) gives -0.000172 eV). residm check (delta_nc/SA_Cl/residm_check: same input continued 3 SCF steps from the converged WFK, final residm 6.68e-06): bands 1-273 move <= 1.78e-06 Ha, HOMO unchanged, gap -4.85e-05 eV, so delta_NC stays below the 0.0005 eV rule; the larger residm sits in the empty buffer bands 274-280. s5 build validation: validation/t2d-standard-4_s5_20261117 PASS."
+}

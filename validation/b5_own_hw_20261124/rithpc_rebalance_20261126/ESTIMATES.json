@@ -1,0 +1,174 @@
+{
+ "method": "rit-hpc SA_ClO4 measured (c01 1 lane, c02/c03 2 lanes) x the s7-sizing per-mode ratio of the system (T_E based); lo = 2 lanes busy, hi = 6 lanes busy (factor 1.55 on the 2-lane rate, measured 26 Nov 08:39 UTC: 1.34-1.53)",
+ "measured": {
+  "rit_ClO4": {
+   "setup_1lane": 1078.73,
+   "setup_2lane": 1653.545,
+   "mode_1lane": 869.0,
+   "mode_2lane": 1011.0,
+   "efield_1lane": 4195.370000000001,
+   "source": "/root/sulfa-nlo-archive/rit-hpc/runs/SA_ClO4/04_phonons_b5/c0[1-3]"
+  },
+  "msi_NO3": {
+   "mode": 2689.0,
+   "source": "msi c01+c02 (2 ranks)"
+  },
+  "s7_H2PO4": {
+   "mode": 1386.0,
+   "source": "s7 c02-c05 (4 ranks)"
+  }
+ },
+ "systems": {
+  "SA_NO3": {
+   "per_mode_s": [
+    617,
+    957
+   ],
+   "setup_s": [
+    1090,
+    1690
+   ],
+   "s7_ratio_vs_ClO4": 0.611,
+   "chunks": [
+    {
+     "tag": "c04",
+     "irr": [
+      60,
+      80
+     ],
+     "modes": 21,
+     "lo_h": 3.9,
+     "hi_h": 6.05
+    },
+    {
+     "tag": "c05",
+     "irr": [
+      81,
+      101
+     ],
+     "modes": 21,
+     "lo_h": 3.9,
+     "hi_h": 6.05
+    },
+    {
+     "tag": "c06",
+     "irr": [
+      102,
+      123
+     ],
+     "modes": 22,
+     "lo_h": 4.08,
+     "hi_h": 6.32
+    },
+    {
+     "tag": "c07",
+     "irr": [
+      124,
+      144
+     ],
+     "modes": 21,
+     "lo_h": 3.9,
+     "hi_h": 6.05
+    }
+   ],
+   "xcheck": {
+    "lo_h": 0.47,
+    "hi_h": 0.74
+   }
+  },
+  "SA_H2PO4": {
+   "per_mode_s": [
+    763,
+    1183
+   ],
+   "setup_s": [
+    1896,
+    2939
+   ],
+   "s7_ratio_vs_ClO4": 0.755,
+   "chunks": [
+    {
+     "tag": "c09",
+     "irr": [
+      91,
+      102
+     ],
+     "modes": 12,
+     "lo_h": 3.07,
+     "hi_h": 4.76
+    },
+    {
+     "tag": "c10",
+     "irr": [
+      103,
+      114
+     ],
+     "modes": 12,
+     "lo_h": 3.07,
+     "hi_h": 4.76
+    },
+    {
+     "tag": "c11",
+     "irr": [
+      115,
+      126
+     ],
+     "modes": 12,
+     "lo_h": 3.07,
+     "hi_h": 4.76
+    },
+    {
+     "tag": "c12",
+     "irr": [
+      127,
+      137
+     ],
+     "modes": 12,
+     "lo_h": 3.07,
+     "hi_h": 4.76
+    },
+    {
+     "tag": "c13",
+     "irr": [
+      138,
+      149
+     ],
+     "modes": 12,
+     "lo_h": 3.07,
+     "hi_h": 4.76
+    },
+    {
+     "tag": "c14",
+     "irr": [
+      150,
+      161
+     ],
+     "modes": 12,
+     "lo_h": 3.07,
+     "hi_h": 4.76
+    }
+   ],
+   "xcheck": {
+    "lo_h": 0.74,
+    "hi_h": 1.15
+   }
+  }
+ },
+ "cross_checks_1lane_s_per_mode": {
+  "pw_electrons_s_per_iteration": {
+   "s7_ClO4": 29.926666666666666,
+   "rit_ClO4": 13.384545454545453,
+   "s7_NO3": 16.848,
+   "msi_NO3": 38.8052,
+   "sources": "refs_s7/SA_ClO4|SA_NO3/scf_ph.seg0.out; archive rit-hpc SA_ClO4 and msi SA_NO3 04_phonons/scf_ph.seg1.out"
+  },
+  "SA_NO3": {
+   "via_T_E": 531,
+   "via_msi_ph_and_pw": 522
+  },
+  "SA_H2PO4": {
+   "via_T_E": 656,
+   "via_s7_ph_and_pw": 620
+  }
+ }
+}

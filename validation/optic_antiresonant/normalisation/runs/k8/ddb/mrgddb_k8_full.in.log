@@ -1,0 +1,81 @@
+
+.Version 10.0.3 of MRGDDB, released Apr 2024.
+.(MPI version, prepared for a x86_64_linux_gnu13.3 computer) 
+
+.Copyright (C) 1998-2024 ABINIT group . 
+ MRGDDB comes with ABSOLUTELY NO WARRANTY.
+ It is free software, and you are welcome to redistribute it
+ under certain conditions (GNU General Public License,
+ see ~abinit/COPYING or http://www.gnu.org/copyleft/gpl.txt).
+
+ ABINIT is a project of the Universite Catholique de Louvain,
+ Corning Inc. and other collaborators, see ~abinit/doc/developers/contributors.txt .
+ Please read https://docs.abinit.org/theory/acknowledgments for suggested
+ acknowledgments of the ABINIT effort.
+ For more information, see https://www.abinit.org .
+
+.Starting date : Sun 15 Nov 2026.
+- ( at 23h34 )
+  
+- The starting date is more than 2 years after the initial release
+- of this version of ABINIT, namely Apr 2024.
+- Note that the use beyond 3 years after the release will not be supported.
+- Action: please, switch to a more recent version of ABINIT.
+
+  Give name for output derivative database : 
+ dfpt_k8_full.ddb
+  Give short description of the derivative database :
+ AlP k8 2nd-order (DS4 E-field) + 3rd-order (full) DDB
+  Give number of input ddbs
+           2
+  Give name for derivative database number           1  : 
+ ../dfpt/dfpt_k8o_DS4_DDB
+  Give name for derivative database number           2  : 
+ ../dfpt/dfpt_k8o_DS7_DDB
+
+  merge_ddb: Reading all headers.
+ Opening DDB file: ../dfpt/dfpt_k8o_DS4_DDB
+ Opening DDB file: ../dfpt/dfpt_k8o_DS7_DDB
+ Opening DDB file: ../dfpt/dfpt_k8o_DS4_DDB
+
+ read the input derivative database number     1
+ Opening DDB file: ../dfpt/dfpt_k8o_DS4_DDB
+ compare the current and input DDB information
+
+  ==== Info on the Cryst% object ====
+ Real(R)+Recip(G) space primitive vectors, cartesian coordinates (Bohr,Bohr^-1):
+ R(1)=  0.0000000  5.0481150  5.0481150  G(1)= -0.0990469  0.0990469  0.0990469
+ R(2)=  5.0481150  0.0000000  5.0481150  G(2)=  0.0990469 -0.0990469  0.0990469
+ R(3)=  5.0481150  5.0481150  0.0000000  G(3)=  0.0990469  0.0990469 -0.0990469
+ Unit cell volume ucvol=  2.5728693E+02 bohr^3
+ Angles (23,13,12)=  6.00000000E+01  6.00000000E+01  6.00000000E+01 degrees
+ Time-reversal symmetry is present
+ Reduced atomic positions [iatom, xred, symbol]:
+    1)    0.2500000  0.2500000  0.2500000   P
+    2)    0.0000000  0.0000000  0.0000000  Al
+
+ DDB file with 1 blocks has been read.
+ add block #    1 from file ../dfpt/dfpt_k8o_DS4_DDB
+
+ read the input derivative database number     2
+ Opening DDB file: ../dfpt/dfpt_k8o_DS7_DDB
+ compare the current and input DDB information
+
+  ==== Info on the Cryst% object ====
+ Real(R)+Recip(G) space primitive vectors, cartesian coordinates (Bohr,Bohr^-1):
+ R(1)=  0.0000000  5.0481150  5.0481150  G(1)= -0.0990469  0.0990469  0.0990469
+ R(2)=  5.0481150  0.0000000  5.0481150  G(2)=  0.0990469 -0.0990469  0.0990469
+ R(3)=  5.0481150  5.0481150  0.0000000  G(3)=  0.0990469  0.0990469 -0.0990469
+ Unit cell volume ucvol=  2.5728693E+02 bohr^3
+ Angles (23,13,12)=  6.00000000E+01  6.00000000E+01  6.00000000E+01 degrees
+ Time-reversal symmetry is present
+ Reduced atomic positions [iatom, xred, symbol]:
+    1)    0.2500000  0.2500000  0.2500000   P
+    2)    0.0000000  0.0000000  0.0000000  Al
+
+ DDB file with 1 blocks has been read.
+ add block #    1 from file ../dfpt/dfpt_k8o_DS7_DDB
+ Final DDB has      2 blocks.
+-
+- Proc.   0 individual time (sec): cpu=          0.0  wall=          0.0
++mrgddb : the run completed successfully

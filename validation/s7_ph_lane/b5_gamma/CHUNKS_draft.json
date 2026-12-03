@@ -1,0 +1,160 @@
+{
+ "made_by": "validation/s7_ph_lane/b5_gamma/make_b5_jobs.py",
+ "target_h": 8.0,
+ "after": [
+  "SA_NO3-ph_eps_lnoloc"
+ ],
+ "draft": true,
+ "tools": {
+  "stage_rescue.sh": "35a946d707a9be7fec19d9b325d3d491",
+  "check_fresh.py": "a3b6df5d4137e41f62ebfea7775698d5",
+  "assemble_collect.py": "1bced6f99ef4188a96253125fb747bf1",
+  "check_irr0.py": "ee371d3eb1e6ec274ce96260d70b6d6f"
+ },
+ "runner_config": {
+  "file": "s7_sulfa-runner.json",
+  "md5": "feb2a71f69671bd487d83f6563e05d94"
+ },
+ "systems": {
+  "SA_NO3": {
+   "nirr": 144,
+   "modes": 144,
+   "multi_mode_irreps": [],
+   "patterns": null,
+   "patterns_md5": null,
+   "patterns_assumed": true,
+   "sizing_method": "scaled (no SA_NO3 ph.x run yet)",
+   "chunks": [
+    {
+     "job": "SA_NO3-b5_c01",
+     "tag": "c01",
+     "irr": [
+      1,
+      13
+     ],
+     "epsil": true,
+     "modes": 13,
+     "lo_h": 7.36,
+     "hi_h": 8.03,
+     "max_h": 12.3,
+     "timeout_h": 19.0
+    },
+    {
+     "job": "SA_NO3-b5_c02",
+     "tag": "c02",
+     "irr": [
+      14,
+      31
+     ],
+     "epsil": false,
+     "modes": 18,
+     "lo_h": 6.68,
+     "hi_h": 7.61,
+     "max_h": 13.52,
+     "timeout_h": 21.0
+    },
+    {
+     "job": "SA_NO3-b5_c03",
+     "tag": "c03",
+     "irr": [
+      32,
+      50
+     ],
+     "epsil": false,
+     "modes": 19,
+     "lo_h": 7.03,
+     "hi_h": 8.01,
+     "max_h": 14.25,
+     "timeout_h": 22.0
+    },
+    {
+     "job": "SA_NO3-b5_c04",
+     "tag": "c04",
+     "irr": [
+      51,
+      69
+     ],
+     "epsil": false,
+     "modes": 19,
+     "lo_h": 7.03,
+     "hi_h": 8.01,
+     "max_h": 14.25,
+     "timeout_h": 22.0
+    },
+    {
+     "job": "SA_NO3-b5_c05",
+     "tag": "c05",
+     "irr": [
+      70,
+      88
+     ],
+     "epsil": false,
+     "modes": 19,
+     "lo_h": 7.03,
+     "hi_h": 8.01,
+     "max_h": 14.25,
+     "timeout_h": 22.0
+    },
+    {
+     "job": "SA_NO3-b5_c06",
+     "tag": "c06",
+     "irr": [
+      89,
+      106
+     ],
+     "epsil": false,
+     "modes": 18,
+     "lo_h": 6.68,
+     "hi_h": 7.61,
+     "max_h": 13.52,
+     "timeout_h": 21.0
+    },
+    {
+     "job": "SA_NO3-b5_c07",
+     "tag": "c07",
+     "irr": [
+      107,
+      125
+     ],
+     "epsil": false,
+     "modes": 19,
+     "lo_h": 7.03,
+     "hi_h": 8.01,
+     "max_h": 14.25,
+     "timeout_h": 22.0
+    },
+    {
+     "job": "SA_NO3-b5_c08",
+     "tag": "c08",
+     "irr": [
+      126,
+      144
+     ],
+     "epsil": false,
+     "modes": 19,
+     "lo_h": 7.03,
+     "hi_h": 8.01,
+     "max_h": 14.25,
+     "timeout_h": 22.0
+    }
+   ],
+   "total_h": {
+    "lo_h": 55.9,
+    "hi_h": 63.3,
+    "max_h": 110.6
+   },
+   "inputs": {
+    "ph_rescue_c01.in": "0bb41ee4263061513aa8a0e9e4d0c020",
+    "ph_rescue_c02.in": "62e8c8bbc978302dc10f3d40e733089b",
+    "ph_rescue_c03.in": "a51a8e26ec70579aa68a5b3017e4af05",
+    "ph_rescue_c04.in": "4894f9f9163915127aa3d02c351ce5e1",
+    "ph_rescue_c05.in": "1671a319e8d82ea4066762f2005c1dbb",
+    "ph_rescue_c06.in": "168d319d415dcd29318c3638f84d832d",
+    "ph_rescue_c07.in": "6c7c2986a4a86968784fd2669e2e5d51",
+    "ph_rescue_c08.in": "abfb76018deb29b3c6a93fe431bac4a9",
+    "ph_collect.in": "1138738552e99a8267dba6fb7b0ee9f5"
+   },
+   "input_of_record_md5": "aedbe3406d5e7fb4e9f8bb56b1e0c710"
+  }
+ }
+}

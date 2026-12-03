@@ -1,0 +1,14 @@
+SA_ClO4 eps_inf at RPA (DV_xc = 0) - RECOVER after a max_seconds stop or an interruption
+&inputph
+  prefix = 'SA_ClO4_ph'
+  outdir = './tmp'
+  fildyn = 'SA_ClO4_ph_lrpa.dynG'
+  tr2_ph = 1.0d-16
+  epsil = .true.
+  trans = .false.
+  lrpa = .true.
+  dftd3_hess = 'SA_ClO4_ph.hess'
+  max_seconds = 28000
+  recover = .true.
+/
+0.0 0.0 0.0

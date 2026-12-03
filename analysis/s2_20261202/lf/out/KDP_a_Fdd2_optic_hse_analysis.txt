@@ -1,0 +1,54 @@
+== KDP_a_Fdd2  optic_hse  (/data/work/s2_20261202/lf/repo/results/stage3/KDP_a_Fdd2/production_ar1083)
+Frame: Cartesian frame of the conventional cell as read from the input: x || a, y in the a-b plane (y || b for orthorhombic and b-unique monoclinic cells), z = x cross y. Every QE CELL_PARAMETERS and ABINIT rprim (calculation cell) is written in this frame, so tensors from optic/DFPT/ph.x are in this frame.
+  model frame: Cartesian x||a_o, y||b_o, z||c of the Fdd2 cell (a_o, b_o along the tetragonal [110], [-110])
+  conventional lattice vectors in this frame (A): 10.5300 0.0000 0.0000; 0.0000 10.4400 0.0000; 0.0000 0.0000 6.9000
+  (frame source: systems/KDP_a_Fdd2/system_info.json)
+Settings: ecut 42.0 Ha, k [6, 6, 6], nband 484 (converged 440), nband_sum 440, broadening 0.002 Ha, scissor 0.0665493 Ha
+Symmetry: point group mm2 (Fdd2) from systems/KDP_a_Fdd2/03_abinit_optics/gs.abi
+Units: column 3 of ChiTotRe/ChiTotIm = chi(2)(-2w;w,w) in 1e-12 m/V = pm/V: file header '# eV *10^-7 esu *10^-12 m/V SI units' and ABINIT 10.0.3 (f77dbb1) src/67_common/m_optic_tools.F90 nlinopt: write(fout2,'(f15.6,2es15.6)') ene,totre,totre*4._dp*pi*(1._dp/30000._dp)*(1._dp/1.d-5) with totre = Re chi_esu/1.d-7 (chi_SI = 4 pi/3e4 chi_esu); column 1 = hbar omega (fundamental) in eV; column3/column2 = 4 pi/0.3 checked in every file
+SHG route: (R+AR)/2 (chi_scale 0.5; optic 10.8.3; do_antiresonant .FALSE. in results/stage3/KDP_a_Fdd2/production_ar1083/optic_hse.in)
+chi(2): computed 5 components (xxz yyz zxx zyy zzz); Im read: True
+  1064 nm (hbar w = 1.16527 eV), d_il = chi_ijk/2 in pm/V, calculation frame:
+    d11=  0.0000*  d12=  0.0000*  d13=  0.0000*  d14=  0.0000*  d15=  0.3120 +3.1e-03i   d16=  0.0000*
+    d21=  0.0000*  d22=  0.0000*  d23=  0.0000*  d24= -0.4688 -5.0e-03i   d25=  0.0000*  d26=  0.0000*
+    d31=  0.3350 +3.3e-03i   d32= -0.4665 -5.1e-03i   d33= -0.1223 -1.7e-03i   d34=  0.0000*  d35=  0.0000*  d36=  0.0000*
+    (* = not computed: fixed by the point group from the computed components)
+    max |d| = 0.4689 pm/V (d24; modulus of the complex d)
+    symmetry: 5 independent; forbidden components computed: max 0.0e+00 of max |chi|; inferred from symmetry: xxx xyy xzz xyz xxy yxx yyy yzz yxz yxy zyz zxz zxy; missing: none
+    KDP tetragonal frame x_t || a_t, y_t || b_t, z || c = R x calculation frame (R rows: x_t, y_t, z_t in the calculation frame): d36 =     0.4008 +4.2e-03i pm/V, d14 =     0.3904 +4.1e-03i pm/V, d25 =     0.3904 +4.1e-03i pm/V; |d36|/0.39 pm/V = 1.028; R = [[0.707107, -0.707107, 0.0], [0.707107, 0.707107, 0.0], [0.0, 0.0, 1.0]] (kdp_models.json match: True)
+    README relations: (d31-d32)/2 =     0.4008 +4.2e-03i, (d15-d24)/2 =     0.3904 +4.1e-03i
+  1550 nm (hbar w = 0.79990 eV), d_il = chi_ijk/2 in pm/V, calculation frame:
+    d11=  0.0000*  d12=  0.0000*  d13=  0.0000*  d14=  0.0000*  d15=  0.3013 +2.6e-03i   d16=  0.0000*
+    d21=  0.0000*  d22=  0.0000*  d23=  0.0000*  d24= -0.4514 -4.1e-03i   d25=  0.0000*  d26=  0.0000*
+    d31=  0.3239 +2.7e-03i   d32= -0.4486 -4.2e-03i   d33= -0.1159 -1.4e-03i   d34=  0.0000*  d35=  0.0000*  d36=  0.0000*
+    (* = not computed: fixed by the point group from the computed components)
+    max |d| = 0.4514 pm/V (d24; modulus of the complex d)
+    symmetry: 5 independent; forbidden components computed: max 0.0e+00 of max |chi|; inferred from symmetry: xxx xyy xzz xyz xxy yxx yyy yzz yxz yxy zyz zxz zxy; missing: none
+    KDP tetragonal frame x_t || a_t, y_t || b_t, z || c = R x calculation frame (R rows: x_t, y_t, z_t in the calculation frame): d36 =     0.3863 +3.5e-03i pm/V, d14 =     0.3764 +3.4e-03i pm/V, d25 =     0.3764 +3.4e-03i pm/V; |d36|/0.39 pm/V = 0.991; R = [[0.707107, -0.707107, 0.0], [0.707107, 0.707107, 0.0], [0.0, 0.0, 1.0]] (kdp_models.json match: True)
+    README relations: (d31-d32)/2 =     0.3863 +3.5e-03i, (d15-d24)/2 =     0.3764 +3.4e-03i
+  lowest omega (near-static) (hbar w = 0.00816 eV), d_il = chi_ijk/2 in pm/V, calculation frame:
+    d11=  0.0000*  d12=  0.0000*  d13=  0.0000*  d14=  0.0000*  d15=  0.2922 +1.9e-03i   d16=  0.0000*
+    d21=  0.0000*  d22=  0.0000*  d23=  0.0000*  d24= -0.4367 -2.9e-03i   d25=  0.0000*  d26=  0.0000*
+    d31=  0.3145 +1.9e-03i   d32= -0.4336 -2.9e-03i   d33= -0.1106 -8.8e-04i   d34=  0.0000*  d35=  0.0000*  d36=  0.0000*
+    (* = not computed: fixed by the point group from the computed components)
+    max |d| = 0.4367 pm/V (d24; modulus of the complex d)
+    symmetry: 5 independent; forbidden components computed: max 0.0e+00 of max |chi|; inferred from symmetry: xxx xyy xzz xyz xxy yxx yyy yzz yxz yxy zyz zxz zxy; missing: none
+    KDP tetragonal frame x_t || a_t, y_t || b_t, z || c = R x calculation frame (R rows: x_t, y_t, z_t in the calculation frame): d36 =     0.3740 +2.4e-03i pm/V, d14 =     0.3645 +2.4e-03i pm/V, d25 =     0.3645 +2.4e-03i pm/V; |d36|/0.39 pm/V = 0.959; R = [[0.707107, -0.707107, 0.0], [0.707107, 0.707107, 0.0], [0.0, 0.0, 1.0]] (kdp_models.json match: True)
+    README relations: (d31-d32)/2 =     0.3740 +2.4e-03i, (d15-d24)/2 =     0.3645 +2.4e-03i
+  Kleinman sets at the lowest omega (0.008163 eV, Re chi):
+    xxy/yxx      zero by point-group symmetry
+    xxz/zxx      (d15/d31): Re chi = 5.8443e-01, 6.2909e-01 pm/V; ratios 1.000, 1.076; spread 7.1 % (size 0.72 of max)
+    xyy/yxy      zero by point-group symmetry
+    yyz/zyy      (d24/d32): Re chi = -8.7342e-01, -8.6710e-01 pm/V; ratios 1.000, 0.993; spread 0.7 % (size 1.00 of max)
+    xzz/zxz      zero by point-group symmetry
+    yzz/zyz      zero by point-group symmetry
+    xyz/yxz/zxy  zero by point-group symmetry
+Linear eps: computed xx yy zz yz xz xy (calculation frame)
+  1064 nm (1.16527 eV): Re eps xx=2.40439 yy=2.46009 zz=2.30191 yz=0.00000 xz=0.00000 xy=0.00000; max Im eps_ii 9.2e-04
+    principal n = 1.51720 1.55061 1.56847; Delta n = 0.05126
+  532 nm (2.33053 eV): Re eps xx=2.43194 yy=2.49041 zz=2.32725 yz=0.00000 xz=0.00000 xy=0.00000; max Im eps_ii 1.9e-03
+    principal n = 1.52553 1.55947 1.57810; Delta n = 0.05257
+  546 nm (2.27077 eV): Re eps xx=2.43004 yy=2.48831 zz=2.32550 yz=0.00000 xz=0.00000 xy=0.00000; max Im eps_ii 1.9e-03
+    principal n = 1.52496 1.55886 1.57744; Delta n = 0.05248
+  lowest omega (eps_inf) (0.00816 eV): Re eps xx=2.39553 yy=2.45034 zz=2.29376 yz=0.00000 xz=0.00000 xy=0.00000; max Im eps_ii 6.3e-06
+    principal n = 1.51452 1.54775 1.56536; Delta n = 0.05084

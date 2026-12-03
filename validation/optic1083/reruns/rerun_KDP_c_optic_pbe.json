@@ -1,0 +1,207 @@
+{
+ "label": "KDP_c optic_pbe (piserver ARM64, scissor 0 unchanged)",
+ "run_dir": "/data/runs/validation/optic1083/reruns/data/piserver_KDP_c_midH_production_ar1083",
+ "stem": "optic_pbe",
+ "input_log": {
+  "do_antiresonant": "FALSE",
+  "nonlin_comp": [
+   123,
+   213,
+   312
+  ],
+  "scissor_Ha": 0.0,
+  "optic_version": "10.8.3",
+  "ar_line": true,
+  "completed": true,
+  "nc_version": "10.8.3",
+  "nc_do_antiresonant": 0,
+  "nc_components": [
+   123,
+   213,
+   312
+  ],
+  "ok": true
+ },
+ "static_RAR_minus_2R": {
+  "E_eV": 0.0081634158737943,
+  "max_abs_2R": 7.259108744760248e-09,
+  "components": {
+   "123": {
+    "R_plus_AR": 7.076514303484975e-09,
+    "two_R": 7.0921683497655834e-09,
+    "diff_of_max_2R": 0.0021564694552768464,
+    "ratio": 1.995585540131425
+   },
+   "213": {
+    "R_plus_AR": 7.076514303484975e-09,
+    "two_R": 7.0921683497655834e-09,
+    "diff_of_max_2R": 0.0021564694552768464,
+    "ratio": 1.995585540131425
+   },
+   "312": {
+    "R_plus_AR": 7.243055353993209e-09,
+    "two_R": 7.259108744760248e-09,
+    "diff_of_max_2R": 0.0022114823363993544,
+    "ratio": 1.9955770353272013
+   }
+  },
+  "worst": 0.0022114823363993544,
+  "worst_component": "312",
+  "limit": 0.004,
+  "ok_at_E1": true,
+  "omega0_diff_of_max_2R": {
+   "123": 0.00010348457485268112,
+   "213": 0.00010348457485268112,
+   "312": 0.00010711816587664909
+  },
+  "omega0_worst": 0.00010711816587664909,
+  "omega0_worst_component": "312",
+  "ok": true
+ },
+ "static_omega_trend_info": {
+  "E_eV": [
+   0.0081634158737943,
+   0.0163268317475886,
+   0.0244902476213829
+  ],
+  "components": {
+   "123": {
+    "signed_at_E1_E2_E3": [
+     -0.0021564694552768464,
+     -0.004416473503056719,
+     -0.006676582258853862
+    ],
+    "extrapolated_omega0": 0.00010360439784787119
+   },
+   "213": {
+    "signed_at_E1_E2_E3": [
+     -0.0021564694552768464,
+     -0.004416473503056719,
+     -0.006676582258853862
+    ],
+    "extrapolated_omega0": 0.00010360439784787119
+   },
+   "312": {
+    "signed_at_E1_E2_E3": [
+     -0.0022114823363993544,
+     -0.004530135114220666,
+     -0.006848897373915977
+    ],
+    "extrapolated_omega0": 0.00010724342933795457
+   }
+  },
+  "worst_abs_extrapolated_omega0": 0.00010724342933795457
+ },
+ "chitot_text_vs_nc_full": {
+  "max_rel_to_file_max": {
+   "123 Re": 5.1474897821628166e-08,
+   "123 Im": 5.351910701320304e-08,
+   "213 Re": 5.1474897821628166e-08,
+   "213 Im": 5.351910701320304e-08,
+   "312 Re": 6.734818659209865e-08,
+   "312 Im": 5.2731933272181935e-08
+  },
+  "worst": 6.734818659209865e-08,
+  "text_rows": [
+   1332
+  ],
+  "first_text_E_eV": 0.008163,
+  "static_index_matches": true,
+  "ok": true
+ },
+ "R_vs_archive_10.0.3": {
+  "archive_dir": "/data/runs/validation/optic1083/reruns/ref/KDP_c_midH_v1_final",
+  "archive_stem": "optic_pbe",
+  "n_files": 6,
+  "max_rel_to_file_max": {
+   "123 Re": 5.1919280063409297e-08,
+   "123 Im": 5.351131521333885e-08,
+   "213 Re": 5.1919280063409297e-08,
+   "213 Im": 5.351131521333885e-08,
+   "312 Re": 6.825035595601616e-08,
+   "312 Im": 5.2711759578373725e-08
+  },
+  "worst": 6.825035595601616e-08,
+  "worst_file": "312 Re",
+  "limit": 1e-06,
+  "ok": true
+ },
+ "linopt_vs_archive": {
+  "files": [
+   {
+    "a": "optic_pbe_0001_0001-linopt.out",
+    "b": "/data/runs/validation/optic1083/reruns/ref/KDP_c_midH_v1_final/optic_pbe_0001_0001-linopt.out",
+    "rows": 9324,
+    "identical_rows": 5043,
+    "identical_value_rows": 9299,
+    "energy_max_abs_eV": 1.000000000139778e-05,
+    "energy_max_rel": 9.92688846679357e-07,
+    "max_rel_to_file_max": 1.0690011374358251e-07,
+    "ok": false
+   },
+   {
+    "a": "optic_pbe_0001_0002-linopt.out",
+    "b": "/data/runs/validation/optic1083/reruns/ref/KDP_c_midH_v1_final/optic_pbe_0001_0002-linopt.out",
+    "rows": 9324,
+    "identical_rows": 1444,
+    "identical_value_rows": 2664,
+    "energy_max_abs_eV": 1.000000000139778e-05,
+    "energy_max_rel": 9.92688846679357e-07,
+    "max_rel_to_file_max": 1.177897e-12,
+    "ok": false
+   },
+   {
+    "a": "optic_pbe_0001_0003-linopt.out",
+    "b": "/data/runs/validation/optic1083/reruns/ref/KDP_c_midH_v1_final/optic_pbe_0001_0003-linopt.out",
+    "rows": 9324,
+    "identical_rows": 1444,
+    "identical_value_rows": 2664,
+    "energy_max_abs_eV": 1.000000000139778e-05,
+    "energy_max_rel": 9.92688846679357e-07,
+    "max_rel_to_file_max": 1.050103e-12,
+    "ok": false
+   },
+   {
+    "a": "optic_pbe_0002_0002-linopt.out",
+    "b": "/data/runs/validation/optic1083/reruns/ref/KDP_c_midH_v1_final/optic_pbe_0002_0002-linopt.out",
+    "rows": 9324,
+    "identical_rows": 5043,
+    "identical_value_rows": 9299,
+    "energy_max_abs_eV": 1.000000000139778e-05,
+    "energy_max_rel": 9.92688846679357e-07,
+    "max_rel_to_file_max": 1.0690011374358251e-07,
+    "ok": false
+   },
+   {
+    "a": "optic_pbe_0002_0003-linopt.out",
+    "b": "/data/runs/validation/optic1083/reruns/ref/KDP_c_midH_v1_final/optic_pbe_0002_0003-linopt.out",
+    "rows": 9324,
+    "identical_rows": 1444,
+    "identical_value_rows": 2664,
+    "energy_max_abs_eV": 1.000000000139778e-05,
+    "energy_max_rel": 9.92688846679357e-07,
+    "max_rel_to_file_max": 1.050103e-12,
+    "ok": false
+   },
+   {
+    "a": "optic_pbe_0003_0003-linopt.out",
+    "b": "/data/runs/validation/optic1083/reruns/ref/KDP_c_midH_v1_final/optic_pbe_0003_0003-linopt.out",
+    "rows": 9324,
+    "identical_rows": 5041,
+    "identical_value_rows": 9299,
+    "energy_max_abs_eV": 1.000000000139778e-05,
+    "energy_max_rel": 9.92688846679357e-07,
+    "max_rel_to_file_max": 1.3039407702083615e-07,
+    "ok": false
+   }
+  ],
+  "n_files": 6,
+  "worst_value_rel": 1.3039407702083615e-07,
+  "worst_energy_abs_eV": 1.000000000139778e-05,
+  "worst_energy_rel": 9.92688846679357e-07,
+  "values_ok": true,
+  "identical_value_rows": false
+ },
+ "ok_plan_checks": true,
+ "ok_consistency": true
+}

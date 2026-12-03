@@ -1,0 +1,354 @@
+{
+ "made_by": "validation/b5_own_hw_20261124/make_b5_ownhw.py",
+ "machine": "msi",
+ "target_h": 24.0,
+ "draft": false,
+ "speed": {
+  "lo": 1.93,
+  "hi": 2.23,
+  "max": 2.6,
+  "basis": "measured, KDP_b scf_ph.in (md5 a48c0fe6) pw.x msi 2 ranks (probe 18 Nov) vs s7 4 ranks: electrons per SCF iteration 20.88/10.84 s = 1.93, h_psi per call 0.3073/0.1378 s = 2.23; max = 2.23 x 1.165 (sustained-load margin for the laptop, not measured)"
+ },
+ "tools": {
+  "stage_rescue.sh": "35a946d707a9be7fec19d9b325d3d491",
+  "check_fresh.py": "a3b6df5d4137e41f62ebfea7775698d5",
+  "assemble_collect.py": "1bced6f99ef4188a96253125fb747bf1",
+  "check_irr0.py": "ee371d3eb1e6ec274ce96260d70b6d6f",
+  "check_head_parity.py": "44e29e8d6d24f07629e453064b359ab8"
+ },
+ "runner_config": {
+  "file": "msi_sulfa-runner.json",
+  "md5": "193dbb6693d454fe1574d6af5fa03d19"
+ },
+ "systems": {
+  "SA_NO3": {
+   "nirr": 144,
+   "modes": 144,
+   "multi_mode_irreps": [],
+   "patterns": "refs/msi/SA_NO3_patterns.1.xml",
+   "patterns_md5": "800f4e40df06eccb5c94a4e90201836d",
+   "patterns_assumed": false,
+   "s7_patterns_md5": "66ea75e2cf295effe97a61cc6dc1af45",
+   "same_as_s7": false,
+   "chunks": [
+    {
+     "job": "SA_NO3-b5_c01",
+     "tag": "c01",
+     "irr": [
+      1,
+      16
+     ],
+     "epsil": true,
+     "modes": 16,
+     "lo_h": 18.3,
+     "hi_h": 23.32,
+     "max_h": 37.39,
+     "timeout_h": 57.0
+    },
+    {
+     "job": "SA_NO3-b5_c02",
+     "tag": "c02",
+     "irr": [
+      17,
+      37
+     ],
+     "epsil": false,
+     "modes": 21,
+     "lo_h": 17.45,
+     "hi_h": 23.02,
+     "max_h": 40.24,
+     "timeout_h": 61.0
+    },
+    {
+     "job": "SA_NO3-b5_c03",
+     "tag": "c03",
+     "irr": [
+      38,
+      59
+     ],
+     "epsil": false,
+     "modes": 22,
+     "lo_h": 18.26,
+     "hi_h": 24.08,
+     "max_h": 42.11,
+     "timeout_h": 64.0
+    },
+    {
+     "job": "SA_NO3-b5_c04",
+     "tag": "c04",
+     "irr": [
+      60,
+      80
+     ],
+     "epsil": false,
+     "modes": 21,
+     "lo_h": 17.45,
+     "hi_h": 23.02,
+     "max_h": 40.24,
+     "timeout_h": 61.0
+    },
+    {
+     "job": "SA_NO3-b5_c05",
+     "tag": "c05",
+     "irr": [
+      81,
+      101
+     ],
+     "epsil": false,
+     "modes": 21,
+     "lo_h": 17.45,
+     "hi_h": 23.02,
+     "max_h": 40.24,
+     "timeout_h": 61.0
+    },
+    {
+     "job": "SA_NO3-b5_c06",
+     "tag": "c06",
+     "irr": [
+      102,
+      123
+     ],
+     "epsil": false,
+     "modes": 22,
+     "lo_h": 18.26,
+     "hi_h": 24.08,
+     "max_h": 42.11,
+     "timeout_h": 64.0
+    },
+    {
+     "job": "SA_NO3-b5_c07",
+     "tag": "c07",
+     "irr": [
+      124,
+      144
+     ],
+     "epsil": false,
+     "modes": 21,
+     "lo_h": 17.45,
+     "hi_h": 23.02,
+     "max_h": 40.24,
+     "timeout_h": 61.0
+    }
+   ],
+   "total_h": {
+    "lo_h": 124.6,
+    "hi_h": 163.6,
+    "max_h": 282.6
+   },
+   "inputs": {
+    "ph_rescue_c01.in": "100aedb30f170c4da6ccd149faaa3006",
+    "ph_rescue_c02.in": "9b702b37c9af0b598d874319e75c832f",
+    "ph_rescue_c03.in": "dfd56fb5eaa766784f955f49aacc3392",
+    "ph_rescue_c04.in": "720b7761426a8cd446bcb4aebb054b38",
+    "ph_rescue_c05.in": "4984b6e0bf7d974569912f55f4f80a42",
+    "ph_rescue_c06.in": "6671f9311f14d7476cc0784c1e0e19ad",
+    "ph_rescue_c07.in": "cb00fc75488c51e01120a0b857e9b9af",
+    "ph_collect.in": "1138738552e99a8267dba6fb7b0ee9f5"
+   },
+   "input_of_record_md5": "aedbe3406d5e7fb4e9f8bb56b1e0c710"
+  },
+  "SA_ClO4": {
+   "nirr": 149,
+   "modes": 150,
+   "multi_mode_irreps": [
+    57
+   ],
+   "patterns": "refs/msi/SA_ClO4_patterns.1.xml",
+   "patterns_md5": "8814b84de079629b0615c5db92702f75",
+   "patterns_assumed": false,
+   "s7_patterns_md5": "d187860e7a8d0ed51338d3cf4cb57330",
+   "same_as_s7": false,
+   "chunks": [
+    {
+     "job": "SA_ClO4-b5_c01",
+     "tag": "c01",
+     "irr": [
+      1,
+      7
+     ],
+     "epsil": true,
+     "modes": 7,
+     "lo_h": 18.94,
+     "hi_h": 23.44,
+     "max_h": 34.64,
+     "timeout_h": 52.0
+    },
+    {
+     "job": "SA_ClO4-b5_c02",
+     "tag": "c02",
+     "irr": [
+      8,
+      20
+     ],
+     "epsil": false,
+     "modes": 13,
+     "lo_h": 18.0,
+     "hi_h": 23.69,
+     "max_h": 41.21,
+     "timeout_h": 62.0
+    },
+    {
+     "job": "SA_ClO4-b5_c03",
+     "tag": "c03",
+     "irr": [
+      21,
+      33
+     ],
+     "epsil": false,
+     "modes": 13,
+     "lo_h": 18.0,
+     "hi_h": 23.69,
+     "max_h": 41.21,
+     "timeout_h": 62.0
+    },
+    {
+     "job": "SA_ClO4-b5_c04",
+     "tag": "c04",
+     "irr": [
+      34,
+      46
+     ],
+     "epsil": false,
+     "modes": 13,
+     "lo_h": 18.0,
+     "hi_h": 23.69,
+     "max_h": 41.21,
+     "timeout_h": 62.0
+    },
+    {
+     "job": "SA_ClO4-b5_c05",
+     "tag": "c05",
+     "irr": [
+      47,
+      58
+     ],
+     "epsil": false,
+     "modes": 13,
+     "lo_h": 18.0,
+     "hi_h": 23.69,
+     "max_h": 41.21,
+     "timeout_h": 62.0
+    },
+    {
+     "job": "SA_ClO4-b5_c06",
+     "tag": "c06",
+     "irr": [
+      59,
+      71
+     ],
+     "epsil": false,
+     "modes": 13,
+     "lo_h": 18.0,
+     "hi_h": 23.69,
+     "max_h": 41.21,
+     "timeout_h": 62.0
+    },
+    {
+     "job": "SA_ClO4-b5_c07",
+     "tag": "c07",
+     "irr": [
+      72,
+      84
+     ],
+     "epsil": false,
+     "modes": 13,
+     "lo_h": 18.0,
+     "hi_h": 23.69,
+     "max_h": 41.21,
+     "timeout_h": 62.0
+    },
+    {
+     "job": "SA_ClO4-b5_c08",
+     "tag": "c08",
+     "irr": [
+      85,
+      97
+     ],
+     "epsil": false,
+     "modes": 13,
+     "lo_h": 18.0,
+     "hi_h": 23.69,
+     "max_h": 41.21,
+     "timeout_h": 62.0
+    },
+    {
+     "job": "SA_ClO4-b5_c09",
+     "tag": "c09",
+     "irr": [
+      98,
+      110
+     ],
+     "epsil": false,
+     "modes": 13,
+     "lo_h": 18.0,
+     "hi_h": 23.69,
+     "max_h": 41.21,
+     "timeout_h": 62.0
+    },
+    {
+     "job": "SA_ClO4-b5_c10",
+     "tag": "c10",
+     "irr": [
+      111,
+      123
+     ],
+     "epsil": false,
+     "modes": 13,
+     "lo_h": 18.0,
+     "hi_h": 23.69,
+     "max_h": 41.21,
+     "timeout_h": 62.0
+    },
+    {
+     "job": "SA_ClO4-b5_c11",
+     "tag": "c11",
+     "irr": [
+      124,
+      136
+     ],
+     "epsil": false,
+     "modes": 13,
+     "lo_h": 18.0,
+     "hi_h": 23.69,
+     "max_h": 41.21,
+     "timeout_h": 62.0
+    },
+    {
+     "job": "SA_ClO4-b5_c12",
+     "tag": "c12",
+     "irr": [
+      137,
+      149
+     ],
+     "epsil": false,
+     "modes": 13,
+     "lo_h": 18.0,
+     "hi_h": 23.69,
+     "max_h": 41.21,
+     "timeout_h": 62.0
+    }
+   ],
+   "total_h": {
+    "lo_h": 216.9,
+    "hi_h": 284.0,
+    "max_h": 487.9
+   },
+   "inputs": {
+    "ph_rescue_c01.in": "e37cc3eac2edbb0126b28ead7a11d5bd",
+    "ph_rescue_c02.in": "1b12764c5d468e77b12f2736537a29a9",
+    "ph_rescue_c03.in": "6443538b6cd646739eecbf3c5de1c57b",
+    "ph_rescue_c04.in": "ec8ecbaa224831fecf74a5b56d9b82aa",
+    "ph_rescue_c05.in": "e5601d7ff687527ea964185dcf47f3cd",
+    "ph_rescue_c06.in": "b474e9d149f104d58287219f8790d2b6",
+    "ph_rescue_c07.in": "8362faf0c5a6ff41c97f7b0a919fddc4",
+    "ph_rescue_c08.in": "0d250d88b9b74925946f9a72733cc8b8",
+    "ph_rescue_c09.in": "9e2abef082d3f36eb389a296de8a76aa",
+    "ph_rescue_c10.in": "a0167754e005d4bdae3d3928f4340ceb",
+    "ph_rescue_c11.in": "4abd5b4f4bad7eae922da9101902c76f",
+    "ph_rescue_c12.in": "42b75bd94fd72bdb1a3ef1bc75cf001a",
+    "ph_collect.in": "41b207b92ea7a80a1ee9a4f357caca1d"
+   },
+   "input_of_record_md5": "17706955cc2de9defc25ce406ca167d6"
+  }
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "job_id": "SA_Cl-dfpt_eigcheck",
+ "env": "py",
+ "timeout_h": 1.0,
+ "workdir": "/data/runs/q2_SA_Cl/SA_Cl/05_abinit_dfpt_eps",
+ "depends_on": [
+  "SA_Cl-dfpt_nscf_half"
+ ],
+ "cores": 1,
+ "ranks": 0,
+ "threads": 1,
+ "commands": [
+  "python -I /data/runs/q2_SA_Cl/_q2/eig_check.py /data/runs/q2_SA_Cl/_q2/ref_s6/nscf_halfo_EIG.nc nscf_halfo_EIG.nc --nconv 272 --tol 1e-06 --json eig_check_vs_s6.json > eig_check_vs_s6.seg$SULFA_SEGMENT.log 2>&1; rc=$?; cp -f eig_check_vs_s6.seg$SULFA_SEGMENT.log eig_check_vs_s6.log; exit $rc"
+ ],
+ "rerun_on_interrupt": true,
+ "success_if": "grep -q '\"verdict\": \"PASS\"' eig_check_vs_s6.json",
+ "note": "SA_Cl dfpt_eigcheck on rit-hpc: stage_v2/eig_check.py, rit-hpc nscf_halfo_EIG.nc vs s6's (19 Nov 2026, same input and ground state), bands 1-272, tol 1e-06 Ha; the DDKs wait for it; validation/q2_SA_Cl_rithpc_20261126/make_q2_rithpc.py"
+}

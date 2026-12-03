@@ -1,0 +1,19 @@
+{
+ "job_id": "AR1083-KDP_c-optic_hse",
+ "commands": [
+  "bash /data/runs/ar1083/tools/optic1083_job.sh /data/runs/ar1083/KDP_c_midH/production_ar1083 optic_hse /data/runs/validation/optic1083/KDP_c_nb160"
+ ],
+ "cores": 1,
+ "ranks": 1,
+ "threads": 1,
+ "depends_on": [
+  "AR1083-KDP_c-conv_nb11-optic_pbe_nbs320"
+ ],
+ "env": "abinit",
+ "note": "M3 KDP_c optic_hse at the NC scissor (results/stage2/KDP_c_midH/scissor_nc.json). ABINIT 10.8.3 optic (msi build, md5 c038e3cd..., validated: validation/optic1083/RESULT.md), do_antiresonant .FALSE. = route (R+AR)/2 (scripts/optic_analysis.py chi_scale 0.5); input results/stage3/KDP_c_midH/production_ar1083/optic_hse.in (scripts/make_ar1083_inputs.py m3; md5 and diff in results/stage3/KDP_c_midH/production_ar1083/INPUTS_*.txt); EVK/GSR /data/runs/validation/optic1083/KDP_c_nb160 (md5 checked). One job at a time on msi (chained).",
+ "rerun_on_interrupt": true,
+ "restartable": false,
+ "timeout_h": 24.0,
+ "workdir": "/data/runs/ar1083/KDP_c_midH/production_ar1083",
+ "success_if": "grep -q 'Calculation completed' optic_hse.log"
+}

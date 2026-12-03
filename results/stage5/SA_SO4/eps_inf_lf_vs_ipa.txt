@@ -1,0 +1,18 @@
+== SA_SO4: DFPT eps_inf with local fields (static) vs IPA optic at its lowest frequency, same scissor
+Frame: calculation frame x||a, y||b, z||c (a 9.6543, b 9.7591, c 18.579 A, the CIF's Pbcn setting of space group 60, spglib standard symbol Pbcn; point group mmm: eps diagonal, principal axes = a, b, c)
+DFPT: ABINIT 10.0.3 DFPT (PBE), k 4x4x2 Gamma-centred half (kptopt 2, 20 k), nband nocc (304), ecut 42 Ha, tolvrs 1e-12 (E-field; DDK and NSCF tolwfr 1e-22); PBE+D3(BJ) fixed-cell geometry at the X-ray cell (= the V4 optics input); GS = s6's V4 gso (gso_DEN 25ad4ac1, gso_WFK cdd21aaa), NSCF half (10 ranks) rerun on rit-hpc (eigenvalues = s6's V4 IBZ NSCF to 2.2e-13 Ha), DDK x/y/z on rit-hpc (20 ranks), 29-30 Nov 2026; rit-hpc (own hardware), ABINIT 10.0.3 be6b0e90 (mrgddb 9f1212fb, anaddb c5e8dae4) = msi's ABINIT env of record
+
+-- sciss0: dfpt_sciss 0.0000000 Ha 
+   DFPT eps_inf (calc frame): xx 2.60284 yy 2.49477 zz 2.97234 xz 0.00000 xy -0.0e+00 yz -0.0e+00 (asym 0.0e+00; DDB check 5.8e-15)
+   DFPT principal eps 2.49477 2.60284 2.97234; n 1.57948 1.61333 1.72405; Delta n 0.14456; xz-plane axes at [0.0, -90.0] deg from x (y principal |e_y| 1.000000)
+   IPA (ABINIT 10.8.3 optic PBE (md5 c038e3cd), scissor 1e-10 Ha guard (0 of record; owner's NaN rule 26 Nov), nband_sum 1824 (6 x nocc); V4 A3 route on the s6 production IBZ WFK; msi rerun, archive /root/sulfa-nlo-archive/msi/v4_reruns/SA_SO4/run/optic_pbe; scissor 1e-10 Ha, nband_sum 1824, E 0.00816 eV): xx 3.16288 yy 2.91969 zz 3.52555 xz 0.00000
+   IPA principal eps 2.91969 3.16288 3.52555; n 1.70871 1.77845 1.87764; Delta n 0.16893; xz-plane axes at [0.0, -90.0] deg
+   local fields: Delta n -14.4 %; principal eps -14.55, -17.71, -15.69 %; principal n -7.56, -9.28, -8.18 %; mean eps -16.01 % (eps-1 -23.28 %)
+
+-- hse: dfpt_sciss 0.0512653 Ha (NC HSE scissor, results/stage2/SA_SO4/scissor_nc.json)
+   DFPT eps_inf (calc frame): xx 2.43885 yy 2.34321 zz 2.73839 xz -0.00000 xy -0.0e+00 yz -0.0e+00 (asym 0.0e+00; DDB check 5.3e-15)
+   DFPT principal eps 2.34321 2.43885 2.73839; n 1.53076 1.56168 1.65481; Delta n 0.12405; xz-plane axes at [0.0, -90.0] deg from x (y principal |e_y| 1.000000)
+   IPA (ABINIT 10.8.3 optic (md5 c038e3cd), NC scissor 0.0512653 Ha, nband_sum 1824 (6 x nocc); V4 A3 route on the s6 production IBZ WFK; msi rerun, archive /root/sulfa-nlo-archive/msi/v4_reruns/SA_SO4/run/optic_hse; scissor 0.0512653 Ha, nband_sum 1824, E 0.00816 eV): xx 2.87606 yy 2.68388 zz 3.13895 xz 0.00000
+   IPA principal eps 2.68388 2.87606 3.13895; n 1.63826 1.69590 1.77171; Delta n 0.13345; xz-plane axes at [0.0, -90.0] deg
+   local fields: Delta n -7.0 %; principal eps -12.69, -15.20, -12.76 %; principal n -6.56, -7.91, -6.60 %; mean eps -13.55 % (eps-1 -20.68 %)
+

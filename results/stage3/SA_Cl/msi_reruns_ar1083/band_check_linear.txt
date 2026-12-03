@@ -1,0 +1,90 @@
+SA_Cl V4 linear optics, msi ABINIT optic 10.8.3 (A3 production EVK; k 5x4x1; ecut 42 Ha; broadening 0.002 Ha)
+Frame: Cartesian frame of the conventional cell as read from the input: x || a, y in the a-b plane (y || b for orthorhombic and b-unique monoclinic cells), z = x cross y. Every QE CELL_PARAMETERS and ABINIT rprim (calculation cell) is written in this frame, so tensors from optic/DFPT/ph.x are in this frame. (source stage_v4/nb6/SA_Cl/system_info.json); point group mmm (Pccn): eps diagonal, principal axes = x || a, y || b, z || c
+script band_check_linear.py md5 1612842100e556cd47ecb8da3bb4cbbd; inputs: optic_analysis.py f0726aba JSONs + lin_lambda.py 1550 nm
+
+Values (principal n ascending, axis of each; Delta n = n_max - n_min):
+  optic_hse_nbs656         nband_sum   656 scissor 0.051269 Ha optic 10.8.3
+             1064 (1.16527 eV): n 1.54296 1.72956 1.76459 along y/z/x; Delta n 0.22163; forbidden eps max 1.2e-28 of max
+              532 (2.33053 eV): n 1.55988 1.76723 1.80318 along y/z/x; Delta n 0.24330; forbidden eps max 1.4e-28 of max
+             1550 (0.79990 eV): n 1.54016 1.72360 1.75845 along y/z/x; Delta n 0.21829; forbidden eps max 1.2e-28 of max
+     lowest_omega (0.00816 eV): n 1.53771 1.71843 1.75313 along y/z/x; Delta n 0.21542; forbidden eps max 1.2e-28 of max
+  optic_hse_nbs816         nband_sum   816 scissor 0.051269 Ha optic 10.8.3
+             1064 (1.16527 eV): n 1.56097 1.74234 1.77641 along y/z/x; Delta n 0.21543; forbidden eps max 1.2e-28 of max
+              532 (2.33053 eV): n 1.57782 1.77982 1.81482 along y/z/x; Delta n 0.23701; forbidden eps max 1.3e-28 of max
+             1550 (0.79990 eV): n 1.55819 1.73641 1.77030 along y/z/x; Delta n 0.21211; forbidden eps max 1.2e-28 of max
+     lowest_omega (0.00816 eV): n 1.55575 1.73127 1.76501 along y/z/x; Delta n 0.20925; forbidden eps max 1.2e-28 of max
+  optic_hse_nbs1224        nband_sum  1224 scissor 0.051269 Ha optic 10.8.3
+             1064 (1.16527 eV): n 1.57508 1.75102 1.78358 along y/z/x; Delta n 0.20851; forbidden eps max 1.2e-28 of max
+              532 (2.33053 eV): n 1.59182 1.78835 1.82187 along y/z/x; Delta n 0.23005; forbidden eps max 1.3e-28 of max
+             1550 (0.79990 eV): n 1.57231 1.74511 1.77750 along y/z/x; Delta n 0.20519; forbidden eps max 1.2e-28 of max
+     lowest_omega (0.00816 eV): n 1.56988 1.73999 1.77222 along y/z/x; Delta n 0.20234; forbidden eps max 1.1e-28 of max
+  optic_hse                nband_sum  1632 scissor 0.051269 Ha optic 10.8.3
+             1064 (1.16527 eV): n 1.57898 1.75360 1.78589 along y/z/x; Delta n 0.20690; forbidden eps max 1.2e-28 of max
+              532 (2.33053 eV): n 1.59570 1.79089 1.82413 along y/z/x; Delta n 0.22843; forbidden eps max 1.3e-28 of max
+             1550 (0.79990 eV): n 1.57622 1.74770 1.77981 along y/z/x; Delta n 0.20359; forbidden eps max 1.2e-28 of max
+     lowest_omega (0.00816 eV): n 1.57380 1.74259 1.77454 along y/z/x; Delta n 0.20073; forbidden eps max 1.2e-28 of max
+  optic_hse_plus300meV     nband_sum  1632 scissor 0.0622938 Ha optic 10.8.3
+             1064 (1.16527 eV): n 1.56713 1.73437 1.76592 along y/z/x; Delta n 0.19879; forbidden eps max 1.1e-28 of max
+              532 (2.33053 eV): n 1.58227 1.76703 1.79951 along y/z/x; Delta n 0.21724; forbidden eps max 1.3e-28 of max
+             1550 (0.79990 eV): n 1.56461 1.72914 1.76052 along y/z/x; Delta n 0.19591; forbidden eps max 1.1e-28 of max
+     lowest_omega (0.00816 eV): n 1.56240 1.72459 1.75582 along y/z/x; Delta n 0.19343; forbidden eps max 1.1e-28 of max
+  optic_hse_minus300meV    nband_sum  1632 scissor 0.0402442 Ha optic 10.8.3
+             1064 (1.16527 eV): n 1.59150 1.77430 1.80735 along y/z/x; Delta n 0.21585; forbidden eps max 1.2e-28 of max
+              532 (2.33053 eV): n 1.61007 1.81732 1.85134 along y/z/x; Delta n 0.24127; forbidden eps max 1.4e-28 of max
+             1550 (0.79990 eV): n 1.58846 1.76760 1.80046 along y/z/x; Delta n 0.21200; forbidden eps max 1.2e-28 of max
+     lowest_omega (0.00816 eV): n 1.58580 1.76181 1.79451 along y/z/x; Delta n 0.20871; forbidden eps max 1.2e-28 of max
+  optic_pbe                nband_sum  1632 scissor 1e-10 Ha optic 10.8.3
+             1064 (1.16527 eV): n 1.64416 1.86676 1.90285 along y/z/x; Delta n 0.25869; forbidden eps max 1.5e-28 of max
+              532 (2.33053 eV): n 1.67368 1.94898 1.98549 along y/z/x; Delta n 0.31182; forbidden eps max 1.8e-28 of max
+             1550 (0.79990 eV): n 1.63958 1.85512 1.89103 along y/z/x; Delta n 0.25145; forbidden eps max 1.4e-28 of max
+     lowest_omega (0.00816 eV): n 1.63563 1.84529 1.88102 along y/z/x; Delta n 0.24540; forbidden eps max 1.4e-28 of max
+  optic_A3prod_gsr         nband_sum   408 scissor 1e-10 Ha optic 10.8.3
+             1064 (1.16527 eV): n 1.47769 1.71470 1.75583 along y/z/x; Delta n 0.27814; forbidden eps max 1.9e-28 of max
+              532 (2.33053 eV): n 1.50763 1.80140 1.84271 along y/z/x; Delta n 0.33508; forbidden eps max 2.2e-28 of max
+             1550 (0.79990 eV): n 1.47310 1.70248 1.74345 along y/z/x; Delta n 0.27035; forbidden eps max 1.9e-28 of max
+     lowest_omega (0.00816 eV): n 1.46915 1.69215 1.73297 along y/z/x; Delta n 0.26383; forbidden eps max 1.8e-28 of max
+  vm_optic_A3prod_gsr      nband_sum   408 scissor 1e-10 Ha optic 10.0.3
+             1064 (1.16527 eV): n 1.47769 1.71470 1.75583 along y/z/x; Delta n 0.27814; forbidden eps max 1.9e-28 of max
+              532 (2.33053 eV): n 1.50763 1.80140 1.84271 along y/z/x; Delta n 0.33508; forbidden eps max 2.2e-28 of max
+             1550 (0.79990 eV): n 1.47310 1.70248 1.74345 along y/z/x; Delta n 0.27035; forbidden eps max 1.9e-28 of max
+     lowest_omega (0.00816 eV): n 1.46915 1.69215 1.73297 along y/z/x; Delta n 0.26383; forbidden eps max 1.8e-28 of max
+  vm_optic_A3prod_wfk      nband_sum   408 scissor 1e-10 Ha optic 10.0.3
+             1064 (1.16527 eV): n 1.47769 1.71470 1.75583 along y/z/x; Delta n 0.27814; forbidden eps max 1.9e-28 of max
+              532 (2.33053 eV): n 1.50763 1.80140 1.84271 along y/z/x; Delta n 0.33508; forbidden eps max 2.2e-28 of max
+             1550 (0.79990 eV): n 1.47310 1.70248 1.74345 along y/z/x; Delta n 0.27035; forbidden eps max 1.9e-28 of max
+     lowest_omega (0.00816 eV): n 1.46915 1.69215 1.73297 along y/z/x; Delta n 0.26383; forbidden eps max 1.8e-28 of max
+  vm_optic_R               nband_sum   408 scissor 1e-10 Ha optic 10.0.3
+             1064 (1.16527 eV): n 1.47769 1.71470 1.75583 along y/z/x; Delta n 0.27814; forbidden eps max 3.5e-32 of max
+              532 (2.33053 eV): n 1.50763 1.80140 1.84271 along y/z/x; Delta n 0.33508; forbidden eps max 2.0e-32 of max
+             1550 (0.79990 eV): n 1.47310 1.70248 1.74345 along y/z/x; Delta n 0.27035; forbidden eps max 4.3e-32 of max
+     lowest_omega (0.00816 eV): n 1.46915 1.69215 1.73297 along y/z/x; Delta n 0.26383; forbidden eps max 4.9e-32 of max
+  vm_optic_A3ref           nband_sum   408 scissor 1e-10 Ha optic 10.0.3
+             1064 (1.16527 eV): n 1.47769 1.71470 1.75583 along y/z/x; Delta n 0.27814; forbidden eps max 3.3e-28 of max
+              532 (2.33053 eV): n 1.50763 1.80140 1.84271 along y/z/x; Delta n 0.33508; forbidden eps max 3.8e-28 of max
+             1550 (0.79990 eV): n 1.47310 1.70248 1.74345 along y/z/x; Delta n 0.27035; forbidden eps max 3.3e-28 of max
+     lowest_omega (0.00816 eV): n 1.46915 1.69215 1.73297 along y/z/x; Delta n 0.26383; forbidden eps max 3.2e-28 of max
+  vm_optic_A1ref           nband_sum   408 scissor 1e-10 Ha optic 10.0.3
+             1064 (1.16527 eV): n 1.47769 1.71470 1.75583 along y/z/x; Delta n 0.27814; forbidden eps max 2.8e-28 of max
+              532 (2.33053 eV): n 1.50763 1.80140 1.84271 along y/z/x; Delta n 0.33508; forbidden eps max 3.3e-28 of max
+             1550 (0.79990 eV): n 1.47310 1.70248 1.74345 along y/z/x; Delta n 0.27035; forbidden eps max 2.8e-28 of max
+     lowest_omega (0.00816 eV): n 1.46915 1.69215 1.73297 along y/z/x; Delta n 0.26383; forbidden eps max 2.7e-28 of max
+
+Band check (criterion of record, last doubling 816 -> 1632 = 3 x -> 6 x nocc):
+  FAIL          1064 |Delta(Delta n)|: 0.00853 (limit 0.002)
+  FAIL          1064 max |Delta n_i|: 0.01801 (limit 0.003)
+  FAIL           532 |Delta(Delta n)|: 0.00857 (limit 0.002)
+  FAIL           532 max |Delta n_i|: 0.01788 (limit 0.003)
+  FAIL  lowest_omega |Delta(Delta n)|: 0.00852 (limit 0.002)
+  FAIL  lowest_omega max |Delta n_i|: 0.01805 (limit 0.003)
+  FAIL  lowest_omega max |rel. change of principal eps_inf|: 0.02334 (limit 0.005)
+  BAND VERDICT: FAIL
+Steps (information), Delta(Delta n) and max |Delta n_i|, at 1064 / 532 / 1550 nm / static, and eps_inf rel.:
+   816->1632: 1064 -0.00853 / 0.01801; 532 -0.00857 / 0.01788; 1550 -0.00853 / 0.01803; lowest_omega -0.00852 / 0.01805; eps_inf 2.33 %
+  1224->1632: 1064 -0.00160 / 0.00391; 532 -0.00162 / 0.00388; 1550 -0.00160 / 0.00391; lowest_omega -0.00160 / 0.00392; eps_inf 0.50 %
+   656->1632: 1064 -0.01473 / 0.03603; 532 -0.01487 / 0.03582; 1550 -0.01471 / 0.03606; lowest_omega -0.01469 / 0.03609; eps_inf 4.75 %
+    656->816: 1064 -0.00620 / 0.01802; 532 -0.00630 / 0.01794; 1550 -0.00618 / 0.01803; lowest_omega -0.00617 / 0.01804; eps_inf 2.36 %
+   816->1224: 1064 -0.00693 / 0.01410; 532 -0.00696 / 0.01401; 1550 -0.00692 / 0.01412; lowest_omega -0.00692 / 0.01413; eps_inf 1.82 %
+
+Rerun (i) msi 10.8.3 vs VM 10.0.3 (408 bands, guard): worst |Delta n| or |Delta(Delta n)| 9.60e-08 (V4-C limit 1e-5)
+VM routes vs R (408 bands, guard), worst n / Delta n difference: vm_optic_A3prod_gsr 0.00e+00, vm_optic_A3prod_wfk 0.00e+00, vm_optic_A3ref 4.44e-16, vm_optic_A1ref 4.44e-16
+PBE (guard) 408 -> 1632 (information; 1.5 x -> 6 x nocc): 1064 dDn -0.01945, max|dn_i| 0.16646; 532 dDn -0.02326, max|dn_i| 0.16605; 1550 dDn -0.01890, max|dn_i| 0.16648; lowest_omega dDn -0.01843, max|dn_i| 0.16648

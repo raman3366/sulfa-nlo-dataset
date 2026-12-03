@@ -1,0 +1,172 @@
+{
+ "script": "verify_lf.py",
+ "lf_archive": "/data/runs/s7_ph_lane_SA_ClO4_lf_20261120/archive_lf",
+ "full_archive": "/data/runs/s7_ph_lane_SA_ClO4_lf_20261120/archive_full",
+ "archive_lf": {
+  "files": 26,
+  "bad": [],
+  "md5sums_equal_vm": true,
+  "md5_of_MD5SUMS": "3b3e9be0fc880223bc4f8919bf718554"
+ },
+ "archive_full": {
+  "files": 48,
+  "bad": [],
+  "md5sums_equal_vm": true,
+  "md5_of_MD5SUMS": "ca878126d7c8a15a30cee6e0579ca9d3"
+ },
+ "inputs": {
+  "lrpa": {
+   "keys_differing_from_full": [
+    "fildyn",
+    "lrpa"
+   ],
+   "value": ".true.",
+   "recover": null,
+   "max_seconds": "28000",
+   "tr2_ph": "1.0d-16",
+   "title": "SA_ClO4 eps_inf at RPA (DV_xc = 0)",
+   "md5": "942a0daff49db617801d6bda43266370",
+   "equals_full_archive_copy": true
+  },
+  "lnoloc": {
+   "keys_differing_from_full": [
+    "fildyn",
+    "lnoloc"
+   ],
+   "value": ".true.",
+   "recover": null,
+   "max_seconds": "28000",
+   "tr2_ph": "1.0d-16",
+   "title": "SA_ClO4 eps_inf without local fields",
+   "md5": "cd7a6c6b2d255fb5c40614a2649e9354",
+   "equals_full_archive_copy": true
+  }
+ },
+ "scf_ph_in_md5": "abef2d7d0124732047594ef08ceef600",
+ "lrpa": {
+  "out_md5": "7c596babde328b730df3aca4d5a30750",
+  "pre_efield_lines": {
+   "full": 579,
+   "variant": 578,
+   "full_kept": 573,
+   "variant_kept": 573,
+   "dropped_full": 6,
+   "dropped_variant": 5
+  },
+  "pre_efield_nonvolatile_diff": [],
+  "efield_iterations": 14,
+  "last_ddv_scf2": 1.927e-17,
+  "tr2_ph": 1e-16,
+  "no_convergence": false,
+  "heading_printed": true,
+  "queue": {
+   "state": "done",
+   "message": "done",
+   "last_rc": 0,
+   "segment": 0,
+   "restarts": 0,
+   "started_at": "2026-11-20T00:18:07Z",
+   "ended_at": "2026-11-20T02:50:38Z",
+   "elapsed_s": 9151.0,
+   "events": [
+    [
+     "submitted",
+     null
+    ],
+    [
+     "started",
+     null
+    ],
+    [
+     "ended",
+     0
+    ]
+   ],
+   "restartable": false,
+   "rerun_on_interrupt": true,
+   "restart_command": false,
+   "continue_if": false,
+   "note_input_md5": "942a0daff49db617801d6bda43266370",
+   "success_if": "grep -q 'RPA dielectric constant in cartesian axis' ph_eps_lrpa.seg$SULFA_SEGMENT.out && grep -q 'JOB DONE.' ph_eps_lrpa.seg$SULFA_SEGMENT.out",
+   "log_exit_code_0": true,
+   "rc_file": "0"
+  },
+  "time": {
+   "wall_s": 9149.0,
+   "max_rss_kB": 916096,
+   "exit_status": 0
+  },
+  "check_fresh": {
+   "file": "check_SA_ClO4_lrpa.recheck_20261120.json",
+   "md5": "a9fcf92cb80e8274e345f2ae3acd9980",
+   "verdict": "PASS",
+   "out": "/data/runs/s7_ph_lane_SA_ClO4_lf_20261120/archive_lf/ph_eps_lrpa.out"
+  }
+ },
+ "lnoloc": {
+  "out_md5": "2686a747e69541c4b470a575d8fbe281",
+  "pre_efield_lines": {
+   "full": 579,
+   "variant": 578,
+   "full_kept": 573,
+   "variant_kept": 573,
+   "dropped_full": 6,
+   "dropped_variant": 5
+  },
+  "pre_efield_nonvolatile_diff": [],
+  "efield_iterations": 5,
+  "last_ddv_scf2": 1.72e-19,
+  "tr2_ph": 1e-16,
+  "no_convergence": false,
+  "heading_printed": true,
+  "queue": {
+   "state": "done",
+   "message": "done",
+   "last_rc": 0,
+   "segment": 0,
+   "restarts": 0,
+   "started_at": "2026-11-20T02:50:38Z",
+   "ended_at": "2026-11-20T04:12:58Z",
+   "elapsed_s": 4940.3,
+   "events": [
+    [
+     "submitted",
+     null
+    ],
+    [
+     "started",
+     null
+    ],
+    [
+     "ended",
+     0
+    ]
+   ],
+   "restartable": false,
+   "rerun_on_interrupt": true,
+   "restart_command": false,
+   "continue_if": false,
+   "note_input_md5": "cd7a6c6b2d255fb5c40614a2649e9354",
+   "success_if": "grep -q 'Dielectric constant in cartesian axis' ph_eps_lnoloc.seg$SULFA_SEGMENT.out && grep -q 'JOB DONE.' ph_eps_lnoloc.seg$SULFA_SEGMENT.out",
+   "log_exit_code_0": true,
+   "rc_file": "0"
+  },
+  "time": {
+   "wall_s": 4936.0,
+   "max_rss_kB": 916184,
+   "exit_status": 0
+  },
+  "check_fresh": {
+   "file": "check_SA_ClO4_lnoloc.recheck_20261120.json",
+   "md5": "502f6e4d3469395b0af4c0abc150ed74",
+   "verdict": "PASS",
+   "out": "/data/runs/s7_ph_lane_SA_ClO4_lf_20261120/archive_lf/ph_eps_lnoloc.out"
+  }
+ },
+ "phsave_control_after_lnoloc": {
+  "ELECTRIC_FIELD": "true",
+  "PHONON_RUN": "false"
+ },
+ "verdict": "PASS",
+ "fails": []
+}

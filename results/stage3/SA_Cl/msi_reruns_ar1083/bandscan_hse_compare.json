@@ -1,0 +1,1604 @@
+{
+ "results": [
+  {
+   "dir": "/data/runs/v4_reruns/SA_Cl_ana_20261127/data/msi/run/optic_hse_nbs656",
+   "root": "optic_hse_nbs656",
+   "optic_input": "data/msi/run/optic_hse_nbs656/optic_hse_nbs656.in",
+   "units": "column 3 of ChiTotRe/ChiTotIm = chi(2)(-2w;w,w) in 1e-12 m/V = pm/V: file header '# eV *10^-7 esu *10^-12 m/V SI units' and ABINIT 10.0.3 (f77dbb1) src/67_common/m_optic_tools.F90 nlinopt: write(fout2,'(f15.6,2es15.6)') ene,totre,totre*4._dp*pi*(1._dp/30000._dp)*(1._dp/1.d-5) with totre = Re chi_esu/1.d-7 (chi_SI = 4 pi/3e4 chi_esu); column 1 = hbar omega (fundamental) in eV; column3/column2 = 4 pi/0.3 checked in every file",
+   "nan_gate": {
+    "tool": "tools/optic_nan_check.py",
+    "tool_md5": "e0d17c332e464418cdc17dec2a05d9d4",
+    "status": "PASS",
+    "n_checked": 7,
+    "n_text": 6,
+    "n_nc": 1,
+    "nc_not_checked": []
+   },
+   "optic_parameters": {
+    "broadening": 0.002,
+    "scissor": 0.051269,
+    "nband_sum": 656,
+    "domega": 0.0003,
+    "maxomega": 0.4,
+    "tolerance": 0.002,
+    "do_antiresonant": null,
+    "num_nonlin_comp": 0,
+    "num_nonlin2_comp": 0
+   },
+   "shg_normalisation": {
+    "do_antiresonant_input": "absent (ABINIT default .TRUE.) in data/msi/run/optic_hse_nbs656/optic_hse_nbs656.in",
+    "optic_version": "10.8.3",
+    "logs": [
+     "/data/runs/v4_reruns/SA_Cl_ana_20261127/data/msi/run/optic_hse_nbs656/optic_hse_nbs656.log"
+    ],
+    "optic_nc": "/data/runs/v4_reruns/SA_Cl_ana_20261127/data/msi/run/optic_hse_nbs656/optic_hse_nbs656_OPTIC.nc",
+    "evidence": [
+     "do_antiresonant absent (ABINIT default .TRUE.) in data/msi/run/optic_hse_nbs656/optic_hse_nbs656.in",
+     "optic_hse_nbs656.log: 'Will use the antiresonant approximation'",
+     "optic_hse_nbs656_OPTIC.nc: do_antiresonant 1, abinit_version 10.8.3",
+     "optic_hse_nbs656.log: .Version 10.8.3 of OPTIC"
+    ],
+    "route": "R",
+    "chi_scale": 1.0,
+    "note": "resonant-only nlinopt (do_antiresonant .TRUE./absent): chi(2) as written (10.0.3 production route)"
+   },
+   "system_info": "stage_v4/nb6/SA_Cl/system_info.json",
+   "frame": {
+    "definition": "Cartesian frame of the conventional cell as read from the input: x || a, y in the a-b plane (y || b for orthorhombic and b-unique monoclinic cells), z = x cross y. Every QE CELL_PARAMETERS and ABINIT rprim (calculation cell) is written in this frame, so tensors from optic/DFPT/ph.x are in this frame.",
+    "model_frame": null,
+    "conventional_lattice_A": [
+     [
+      7.4608,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      7.7278,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      31.694
+     ]
+    ],
+    "source": "stage_v4/nb6/SA_Cl/system_info.json"
+   },
+   "system": {
+    "name": "SA_Cl",
+    "centrosymmetric": true,
+    "ecut_Ha": 42.0,
+    "k_optics": [
+     5,
+     4,
+     1
+    ],
+    "nocc": 272,
+    "nband_optics": 1796,
+    "nband_converged": 1632
+   },
+   "symmetry": {
+    "structure": "stage_v4/nb6/SA_Cl/03_abinit_optics/gs.abi",
+    "pointgroup": "mmm",
+    "spacegroup": "Pccn",
+    "n_rotations": 8,
+    "symprec_A": 0.001
+   },
+   "chi2": null,
+   "linear": {
+    "computed": [
+     "xx",
+     "yy",
+     "zz",
+     "yz",
+     "xz",
+     "xy"
+    ],
+    "at": {
+     "1064": {
+      "E_eV": 1.1652650187969924,
+      "in_range": true,
+      "re_eps": {
+       "xx": 3.113761320705752,
+       "yy": 2.380712488955299,
+       "zz": 2.9913755341657158,
+       "yz": 0.0,
+       "xz": 3.8059031177290894e-28,
+       "xy": 0.0
+      },
+      "im_eps_diag_max": 0.0038801281151795326,
+      "symmetry": {
+       "n_allowed": 3,
+       "forbidden": [
+        "yz",
+        "xz",
+        "xy"
+       ],
+       "computed": [
+        "xx",
+        "yy",
+        "zz",
+        "yz",
+        "xz",
+        "xy"
+       ],
+       "inferred_from_symmetry": [],
+       "missing": [],
+       "forbidden_computed_max_rel": 1.2222847950550236e-28,
+       "symmetric_fit_residual_rel": 1.2222847950550236e-28
+      },
+      "principal_eps": [
+       2.380712488955298,
+       2.9913755341657158,
+       3.113761320705752
+      ],
+      "n_principal": [
+       1.542955763771372,
+       1.7295593468180603,
+       1.7645853112575067
+      ],
+      "delta_n": 0.22162954748613473,
+      "principal_axes_columns": [
+       [
+        -0.0,
+        0.0,
+        1.0
+       ],
+       [
+        0.9999999999999999,
+        -7.771561172376096e-16,
+        0.0
+       ],
+       [
+        6.661338147750939e-16,
+        1.0,
+        0.0
+       ]
+      ]
+     },
+     "532": {
+      "E_eV": 2.330530037593985,
+      "in_range": true,
+      "re_eps": {
+       "xx": 3.2514555982569435,
+       "yy": 2.4332174616760573,
+       "zz": 3.1231134896963098,
+       "yz": 0.0,
+       "xz": 4.438169545951427e-28,
+       "xy": 0.0
+      },
+      "im_eps_diag_max": 0.009500620305546114,
+      "symmetry": {
+       "n_allowed": 3,
+       "forbidden": [
+        "yz",
+        "xz",
+        "xy"
+       ],
+       "computed": [
+        "xx",
+        "yy",
+        "zz",
+        "yz",
+        "xz",
+        "xy"
+       ],
+       "inferred_from_symmetry": [],
+       "missing": [],
+       "forbidden_computed_max_rel": 1.3649792875322249e-28,
+       "symmetric_fit_residual_rel": 1.3649792875322249e-28
+      },
+      "principal_eps": [
+       2.433217461676057,
+       3.1231134896963093,
+       3.2514555982569435
+      ],
+      "n_principal": [
+       1.5598773867442457,
+       1.767233286721453,
+       1.8031793028584107
+      ],
+      "delta_n": 0.24330191611416496,
+      "principal_axes_columns": [
+       [
+        -0.0,
+        0.0,
+        1.0
+       ],
+       [
+        1.0,
+        -6.661338147750939e-16,
+        0.0
+       ],
+       [
+        6.661338147750939e-16,
+        1.0,
+        0.0
+       ]
+      ]
+     },
+     "546": {
+      "E_eV": 2.270772857142857,
+      "in_range": true,
+      "re_eps": {
+       "xx": 3.241236536829947,
+       "yy": 2.429459075199944,
+       "zz": 3.1133063245305475,
+       "yz": 0.0,
+       "xz": 4.390414340701073e-28,
+       "xy": 0.0
+      },
+      "im_eps_diag_max": 0.009121541815649009,
+      "symmetry": {
+       "n_allowed": 3,
+       "forbidden": [
+        "yz",
+        "xz",
+        "xy"
+       ],
+       "computed": [
+        "xx",
+        "yy",
+        "zz",
+        "yz",
+        "xz",
+        "xy"
+       ],
+       "inferred_from_symmetry": [],
+       "missing": [],
+       "forbidden_computed_max_rel": 1.354549194670953e-28,
+       "symmetric_fit_residual_rel": 1.354549194670953e-28
+      },
+      "principal_eps": [
+       2.429459075199944,
+       3.1133063245305475,
+       3.241236536829947
+      ],
+      "n_principal": [
+       1.55867221544491,
+       1.7644563821558603,
+       1.8003434496867388
+      ],
+      "delta_n": 0.2416712342418288,
+      "principal_axes_columns": [
+       [
+        0.0,
+        0.0,
+        1.0
+       ],
+       [
+        -1.0,
+        0.0,
+        0.0
+       ],
+       [
+        0.0,
+        -1.0,
+        0.0
+       ]
+      ]
+     },
+     "lowest_omega": {
+      "E_eV": 0.008163416,
+      "in_range": true,
+      "re_eps": {
+       "xx": 3.073481,
+       "yy": 2.364563,
+       "zz": 2.953,
+       "yz": 0.0,
+       "xz": 3.62636e-28,
+       "xy": 0.0
+      },
+      "im_eps_diag_max": 2.558115e-05,
+      "symmetry": {
+       "n_allowed": 3,
+       "forbidden": [
+        "yz",
+        "xz",
+        "xy"
+       ],
+       "computed": [
+        "xx",
+        "yy",
+        "zz",
+        "yz",
+        "xz",
+        "xy"
+       ],
+       "inferred_from_symmetry": [],
+       "missing": [],
+       "forbidden_computed_max_rel": 1.1798869099890318e-28,
+       "symmetric_fit_residual_rel": 1.1798869099890318e-28
+      },
+      "principal_eps": [
+       2.364562999999999,
+       2.952999999999999,
+       3.073481
+      ],
+      "n_principal": [
+       1.5377135624036093,
+       1.718429515575195,
+       1.7531346211857206
+      ],
+      "delta_n": 0.21542105878211126,
+      "principal_axes_columns": [
+       [
+        -0.0,
+        0.0,
+        1.0
+       ],
+       [
+        0.9999999999999998,
+        -1.3322676295501878e-15,
+        0.0
+       ],
+       [
+        9.992007221626407e-16,
+        0.9999999999999999,
+        0.0
+       ]
+      ]
+     }
+    }
+   }
+  },
+  {
+   "dir": "/data/runs/v4_reruns/SA_Cl_ana_20261127/data/msi/run/optic_hse_nbs816",
+   "root": "optic_hse_nbs816",
+   "optic_input": "data/msi/run/optic_hse_nbs816/optic_hse_nbs816.in",
+   "units": "column 3 of ChiTotRe/ChiTotIm = chi(2)(-2w;w,w) in 1e-12 m/V = pm/V: file header '# eV *10^-7 esu *10^-12 m/V SI units' and ABINIT 10.0.3 (f77dbb1) src/67_common/m_optic_tools.F90 nlinopt: write(fout2,'(f15.6,2es15.6)') ene,totre,totre*4._dp*pi*(1._dp/30000._dp)*(1._dp/1.d-5) with totre = Re chi_esu/1.d-7 (chi_SI = 4 pi/3e4 chi_esu); column 1 = hbar omega (fundamental) in eV; column3/column2 = 4 pi/0.3 checked in every file",
+   "nan_gate": {
+    "tool": "tools/optic_nan_check.py",
+    "tool_md5": "e0d17c332e464418cdc17dec2a05d9d4",
+    "status": "PASS",
+    "n_checked": 7,
+    "n_text": 6,
+    "n_nc": 1,
+    "nc_not_checked": []
+   },
+   "optic_parameters": {
+    "broadening": 0.002,
+    "scissor": 0.051269,
+    "nband_sum": 816,
+    "domega": 0.0003,
+    "maxomega": 0.4,
+    "tolerance": 0.002,
+    "do_antiresonant": null,
+    "num_nonlin_comp": 0,
+    "num_nonlin2_comp": 0
+   },
+   "shg_normalisation": {
+    "do_antiresonant_input": "absent (ABINIT default .TRUE.) in data/msi/run/optic_hse_nbs816/optic_hse_nbs816.in",
+    "optic_version": "10.8.3",
+    "logs": [
+     "/data/runs/v4_reruns/SA_Cl_ana_20261127/data/msi/run/optic_hse_nbs816/optic_hse_nbs816.log"
+    ],
+    "optic_nc": "/data/runs/v4_reruns/SA_Cl_ana_20261127/data/msi/run/optic_hse_nbs816/optic_hse_nbs816_OPTIC.nc",
+    "evidence": [
+     "do_antiresonant absent (ABINIT default .TRUE.) in data/msi/run/optic_hse_nbs816/optic_hse_nbs816.in",
+     "optic_hse_nbs816.log: 'Will use the antiresonant approximation'",
+     "optic_hse_nbs816_OPTIC.nc: do_antiresonant 1, abinit_version 10.8.3",
+     "optic_hse_nbs816.log: .Version 10.8.3 of OPTIC"
+    ],
+    "route": "R",
+    "chi_scale": 1.0,
+    "note": "resonant-only nlinopt (do_antiresonant .TRUE./absent): chi(2) as written (10.0.3 production route)"
+   },
+   "system_info": "stage_v4/nb6/SA_Cl/system_info.json",
+   "frame": {
+    "definition": "Cartesian frame of the conventional cell as read from the input: x || a, y in the a-b plane (y || b for orthorhombic and b-unique monoclinic cells), z = x cross y. Every QE CELL_PARAMETERS and ABINIT rprim (calculation cell) is written in this frame, so tensors from optic/DFPT/ph.x are in this frame.",
+    "model_frame": null,
+    "conventional_lattice_A": [
+     [
+      7.4608,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      7.7278,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      31.694
+     ]
+    ],
+    "source": "stage_v4/nb6/SA_Cl/system_info.json"
+   },
+   "system": {
+    "name": "SA_Cl",
+    "centrosymmetric": true,
+    "ecut_Ha": 42.0,
+    "k_optics": [
+     5,
+     4,
+     1
+    ],
+    "nocc": 272,
+    "nband_optics": 1796,
+    "nband_converged": 1632
+   },
+   "symmetry": {
+    "structure": "stage_v4/nb6/SA_Cl/03_abinit_optics/gs.abi",
+    "pointgroup": "mmm",
+    "spacegroup": "Pccn",
+    "n_rotations": 8,
+    "symprec_A": 0.001
+   },
+   "chi2": null,
+   "linear": {
+    "computed": [
+     "xx",
+     "yy",
+     "zz",
+     "yz",
+     "xz",
+     "xy"
+    ],
+    "at": {
+     "1064": {
+      "E_eV": 1.1652650187969924,
+      "in_range": true,
+      "re_eps": {
+       "xx": 3.155616063082182,
+       "yy": 2.436634231331729,
+       "zz": 3.0357520189185756,
+       "yz": 0.0,
+       "xz": 3.7777883753526597e-28,
+       "xy": 0.0
+      },
+      "im_eps_diag_max": 0.0038883541730124647,
+      "symmetry": {
+       "n_allowed": 3,
+       "forbidden": [
+        "yz",
+        "xz",
+        "xy"
+       ],
+       "computed": [
+        "xx",
+        "yy",
+        "zz",
+        "yz",
+        "xz",
+        "xy"
+       ],
+       "inferred_from_symmetry": [],
+       "missing": [],
+       "forbidden_computed_max_rel": 1.1971635014630975e-28,
+       "symmetric_fit_residual_rel": 1.1971635014630975e-28
+      },
+      "principal_eps": [
+       2.436634231331728,
+       3.0357520189185756,
+       3.155616063082182
+      ],
+      "n_principal": [
+       1.5609722070977843,
+       1.7423409594331918,
+       1.7764053769008306
+      ],
+      "delta_n": 0.21543316980304628,
+      "principal_axes_columns": [
+       [
+        -0.0,
+        0.0,
+        1.0
+       ],
+       [
+        0.9999999999999999,
+        -7.771561172376096e-16,
+        0.0
+       ],
+       [
+        6.661338147750939e-16,
+        1.0,
+        0.0
+       ]
+      ]
+     },
+     "532": {
+      "E_eV": 2.330530037593985,
+      "in_range": true,
+      "re_eps": {
+       "xx": 3.293575567517655,
+       "yy": 2.4895009155671244,
+       "zz": 3.167772943587377,
+       "yz": 0.0,
+       "xz": 4.409851061321072e-28,
+       "xy": 0.0
+      },
+      "im_eps_diag_max": 0.009517296383367457,
+      "symmetry": {
+       "n_allowed": 3,
+       "forbidden": [
+        "yz",
+        "xz",
+        "xy"
+       ],
+       "computed": [
+        "xx",
+        "yy",
+        "zz",
+        "yz",
+        "xz",
+        "xy"
+       ],
+       "inferred_from_symmetry": [],
+       "missing": [],
+       "forbidden_computed_max_rel": 1.3389251198036867e-28,
+       "symmetric_fit_residual_rel": 1.3389251198036867e-28
+      },
+      "principal_eps": [
+       2.4895009155671244,
+       3.167772943587377,
+       3.293575567517655
+      ],
+      "n_principal": [
+       1.5778152349268035,
+       1.779823851842473,
+       1.8148210841616468
+      ],
+      "delta_n": 0.23700584923484325,
+      "principal_axes_columns": [
+       [
+        0.0,
+        0.0,
+        1.0
+       ],
+       [
+        -1.0,
+        0.0,
+        0.0
+       ],
+       [
+        0.0,
+        -1.0,
+        0.0
+       ]
+      ]
+     },
+     "546": {
+      "E_eV": 2.270772857142857,
+      "in_range": true,
+      "re_eps": {
+       "xx": 3.283339701335293,
+       "yy": 2.485718568715983,
+       "zz": 3.1579468180465864,
+       "yz": 0.0,
+       "xz": 4.36211001169038e-28,
+       "xy": 0.0
+      },
+      "im_eps_diag_max": 0.009137775521464449,
+      "symmetry": {
+       "n_allowed": 3,
+       "forbidden": [
+        "yz",
+        "xz",
+        "xy"
+       ],
+       "computed": [
+        "xx",
+        "yy",
+        "zz",
+        "yz",
+        "xz",
+        "xy"
+       ],
+       "inferred_from_symmetry": [],
+       "missing": [],
+       "forbidden_computed_max_rel": 1.3285588481497557e-28,
+       "symmetric_fit_residual_rel": 1.3285588481497557e-28
+      },
+      "principal_eps": [
+       2.4857185687159826,
+       3.157946818046586,
+       3.283339701335293
+      ],
+      "n_principal": [
+       1.576616176726594,
+       1.777061287082296,
+       1.8119988138338539
+      ],
+      "delta_n": 0.23538263710725982,
+      "principal_axes_columns": [
+       [
+        -0.0,
+        0.0,
+        1.0
+       ],
+       [
+        1.0,
+        -6.661338147750939e-16,
+        0.0
+       ],
+       [
+        6.661338147750939e-16,
+        1.0,
+        0.0
+       ]
+      ]
+     },
+     "lowest_omega": {
+      "E_eV": 0.008163416,
+      "in_range": true,
+      "re_eps": {
+       "xx": 3.115248,
+       "yy": 2.420365,
+       "zz": 2.997282,
+       "yz": 0.0,
+       "xz": 3.598312e-28,
+       "xy": 0.0
+      },
+      "im_eps_diag_max": 2.563852e-05,
+      "symmetry": {
+       "n_allowed": 3,
+       "forbidden": [
+        "yz",
+        "xz",
+        "xy"
+       ],
+       "computed": [
+        "xx",
+        "yy",
+        "zz",
+        "yz",
+        "xz",
+        "xy"
+       ],
+       "inferred_from_symmetry": [],
+       "missing": [],
+       "forbidden_computed_max_rel": 1.1550643801071376e-28,
+       "symmetric_fit_residual_rel": 1.1550643801071376e-28
+      },
+      "principal_eps": [
+       2.420365,
+       2.997282,
+       3.115248
+      ],
+      "n_principal": [
+       1.5557522296304125,
+       1.7312660107562905,
+       1.7650065155687102
+      ],
+      "delta_n": 0.20925428593829776,
+      "principal_axes_columns": [
+       [
+        0.0,
+        0.0,
+        1.0
+       ],
+       [
+        -1.0,
+        0.0,
+        0.0
+       ],
+       [
+        0.0,
+        -1.0,
+        0.0
+       ]
+      ]
+     }
+    }
+   }
+  },
+  {
+   "dir": "/data/runs/v4_reruns/SA_Cl_ana_20261127/data/msi/run/optic_hse_nbs1224",
+   "root": "optic_hse_nbs1224",
+   "optic_input": "data/msi/run/optic_hse_nbs1224/optic_hse_nbs1224.in",
+   "units": "column 3 of ChiTotRe/ChiTotIm = chi(2)(-2w;w,w) in 1e-12 m/V = pm/V: file header '# eV *10^-7 esu *10^-12 m/V SI units' and ABINIT 10.0.3 (f77dbb1) src/67_common/m_optic_tools.F90 nlinopt: write(fout2,'(f15.6,2es15.6)') ene,totre,totre*4._dp*pi*(1._dp/30000._dp)*(1._dp/1.d-5) with totre = Re chi_esu/1.d-7 (chi_SI = 4 pi/3e4 chi_esu); column 1 = hbar omega (fundamental) in eV; column3/column2 = 4 pi/0.3 checked in every file",
+   "nan_gate": {
+    "tool": "tools/optic_nan_check.py",
+    "tool_md5": "e0d17c332e464418cdc17dec2a05d9d4",
+    "status": "PASS",
+    "n_checked": 7,
+    "n_text": 6,
+    "n_nc": 1,
+    "nc_not_checked": []
+   },
+   "optic_parameters": {
+    "broadening": 0.002,
+    "scissor": 0.051269,
+    "nband_sum": 1224,
+    "domega": 0.0003,
+    "maxomega": 0.4,
+    "tolerance": 0.002,
+    "do_antiresonant": null,
+    "num_nonlin_comp": 0,
+    "num_nonlin2_comp": 0
+   },
+   "shg_normalisation": {
+    "do_antiresonant_input": "absent (ABINIT default .TRUE.) in data/msi/run/optic_hse_nbs1224/optic_hse_nbs1224.in",
+    "optic_version": "10.8.3",
+    "logs": [
+     "/data/runs/v4_reruns/SA_Cl_ana_20261127/data/msi/run/optic_hse_nbs1224/optic_hse_nbs1224.log"
+    ],
+    "optic_nc": "/data/runs/v4_reruns/SA_Cl_ana_20261127/data/msi/run/optic_hse_nbs1224/optic_hse_nbs1224_OPTIC.nc",
+    "evidence": [
+     "do_antiresonant absent (ABINIT default .TRUE.) in data/msi/run/optic_hse_nbs1224/optic_hse_nbs1224.in",
+     "optic_hse_nbs1224.log: 'Will use the antiresonant approximation'",
+     "optic_hse_nbs1224_OPTIC.nc: do_antiresonant 1, abinit_version 10.8.3",
+     "optic_hse_nbs1224.log: .Version 10.8.3 of OPTIC"
+    ],
+    "route": "R",
+    "chi_scale": 1.0,
+    "note": "resonant-only nlinopt (do_antiresonant .TRUE./absent): chi(2) as written (10.0.3 production route)"
+   },
+   "system_info": "stage_v4/nb6/SA_Cl/system_info.json",
+   "frame": {
+    "definition": "Cartesian frame of the conventional cell as read from the input: x || a, y in the a-b plane (y || b for orthorhombic and b-unique monoclinic cells), z = x cross y. Every QE CELL_PARAMETERS and ABINIT rprim (calculation cell) is written in this frame, so tensors from optic/DFPT/ph.x are in this frame.",
+    "model_frame": null,
+    "conventional_lattice_A": [
+     [
+      7.4608,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      7.7278,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      31.694
+     ]
+    ],
+    "source": "stage_v4/nb6/SA_Cl/system_info.json"
+   },
+   "system": {
+    "name": "SA_Cl",
+    "centrosymmetric": true,
+    "ecut_Ha": 42.0,
+    "k_optics": [
+     5,
+     4,
+     1
+    ],
+    "nocc": 272,
+    "nband_optics": 1796,
+    "nband_converged": 1632
+   },
+   "symmetry": {
+    "structure": "stage_v4/nb6/SA_Cl/03_abinit_optics/gs.abi",
+    "pointgroup": "mmm",
+    "spacegroup": "Pccn",
+    "n_rotations": 8,
+    "symprec_A": 0.001
+   },
+   "chi2": null,
+   "linear": {
+    "computed": [
+     "xx",
+     "yy",
+     "zz",
+     "yz",
+     "xz",
+     "xy"
+    ],
+    "at": {
+     "1064": {
+      "E_eV": 1.1652650187969924,
+      "in_range": true,
+      "re_eps": {
+       "xx": 3.181163063082182,
+       "yy": 2.4808619737081585,
+       "zz": 3.066069761295005,
+       "yz": 0.0,
+       "xz": 3.7778221177290894e-28,
+       "xy": 0.0
+      },
+      "im_eps_diag_max": 0.003891338505293922,
+      "symmetry": {
+       "n_allowed": 3,
+       "forbidden": [
+        "yz",
+        "xz",
+        "xy"
+       ],
+       "computed": [
+        "xx",
+        "yy",
+        "zz",
+        "yz",
+        "xz",
+        "xy"
+       ],
+       "inferred_from_symmetry": [],
+       "missing": [],
+       "forbidden_computed_max_rel": 1.1875600347467926e-28,
+       "symmetric_fit_residual_rel": 1.1875600347467926e-28
+      },
+      "principal_eps": [
+       2.480861973708158,
+       3.0660697612950045,
+       3.181163063082182
+      ],
+      "n_principal": [
+       1.575075227952036,
+       1.751019634754278,
+       1.7835815268953035
+      ],
+      "delta_n": 0.20850629894326755,
+      "principal_axes_columns": [
+       [
+        -0.0,
+        0.0,
+        1.0
+       ],
+       [
+        0.9999999999999999,
+        -7.771561172376096e-16,
+        0.0
+       ],
+       [
+        6.661338147750939e-16,
+        1.0,
+        0.0
+       ]
+      ]
+     },
+     "532": {
+      "E_eV": 2.330530037593985,
+      "in_range": true,
+      "re_eps": {
+       "xx": 3.3192190521480107,
+       "yy": 2.533900884827836,
+       "zz": 3.1982064282177327,
+       "yz": 0.0,
+       "xz": 4.40985848447285e-28,
+       "xy": 0.0
+      },
+      "im_eps_diag_max": 0.009523313560604929,
+      "symmetry": {
+       "n_allowed": 3,
+       "forbidden": [
+        "yz",
+        "xz",
+        "xy"
+       ],
+       "computed": [
+        "xx",
+        "yy",
+        "zz",
+        "yz",
+        "xz",
+        "xy"
+       ],
+       "inferred_from_symmetry": [],
+       "missing": [],
+       "forbidden_computed_max_rel": 1.3285831441642995e-28,
+       "symmetric_fit_residual_rel": 1.3285831441642995e-28
+      },
+      "principal_eps": [
+       2.5339008848278364,
+       3.198206428217733,
+       3.3192190521480107
+      ],
+      "n_principal": [
+       1.591823132395002,
+       1.7883529931805222,
+       1.8218724028175
+      ],
+      "delta_n": 0.2300492704224979,
+      "principal_axes_columns": [
+       [
+        0.0,
+        -0.0,
+        1.0
+       ],
+       [
+        1.0,
+        6.661338147750939e-16,
+        0.0
+       ],
+       [
+        -6.661338147750939e-16,
+        1.0,
+        0.0
+       ]
+      ]
+     },
+     "546": {
+      "E_eV": 2.270772857142857,
+      "in_range": true,
+      "re_eps": {
+       "xx": 3.308976030345986,
+       "yy": 2.5301058977266764,
+       "zz": 3.1883728180465867,
+       "yz": 0.0,
+       "xz": 4.362119176195726e-28,
+       "xy": 0.0
+      },
+      "im_eps_diag_max": 0.009143634305087417,
+      "symmetry": {
+       "n_allowed": 3,
+       "forbidden": [
+        "yz",
+        "xz",
+        "xy"
+       ],
+       "computed": [
+        "xx",
+        "yy",
+        "zz",
+        "yz",
+        "xz",
+        "xy"
+       ],
+       "inferred_from_symmetry": [],
+       "missing": [],
+       "forbidden_computed_max_rel": 1.3182685931211244e-28,
+       "symmetric_fit_residual_rel": 1.3182685931211244e-28
+      },
+      "principal_eps": [
+       2.5301058977266764,
+       3.1883728180465867,
+       3.308976030345986
+      ],
+      "n_principal": [
+       1.5906306603755243,
+       1.7856015283502047,
+       1.8190591057868313
+      ],
+      "delta_n": 0.22842844541130702,
+      "principal_axes_columns": [
+       [
+        0.0,
+        0.0,
+        1.0
+       ],
+       [
+        -1.0,
+        0.0,
+        0.0
+       ],
+       [
+        0.0,
+        -1.0,
+        0.0
+       ]
+      ]
+     },
+     "lowest_omega": {
+      "E_eV": 0.008163416,
+      "in_range": true,
+      "re_eps": {
+       "xx": 3.140763,
+       "yy": 2.464536,
+       "zz": 3.027561,
+       "yz": 0.0,
+       "xz": 3.598356e-28,
+       "xy": 0.0
+      },
+      "im_eps_diag_max": 2.565936e-05,
+      "symmetry": {
+       "n_allowed": 3,
+       "forbidden": [
+        "yz",
+        "xz",
+        "xy"
+       ],
+       "computed": [
+        "xx",
+        "yy",
+        "zz",
+        "yz",
+        "xz",
+        "xy"
+       ],
+       "inferred_from_symmetry": [],
+       "missing": [],
+       "forbidden_computed_max_rel": 1.1456948518560616e-28,
+       "symmetric_fit_residual_rel": 1.1456948518560616e-28
+      },
+      "principal_eps": [
+       2.4645359999999994,
+       3.0275609999999995,
+       3.140763
+      ],
+      "n_principal": [
+       1.5698840721531,
+       1.7399887930673574,
+       1.7722197944950282
+      ],
+      "delta_n": 0.2023357223419282,
+      "principal_axes_columns": [
+       [
+        -0.0,
+        0.0,
+        1.0
+       ],
+       [
+        0.9999999999999999,
+        -5.551115123125783e-16,
+        0.0
+       ],
+       [
+        3.330669073875469e-16,
+        0.9999999999999999,
+        0.0
+       ]
+      ]
+     }
+    }
+   }
+  },
+  {
+   "dir": "/data/runs/v4_reruns/SA_Cl_ana_20261127/data/msi/run/optic_hse",
+   "root": "optic_hse",
+   "optic_input": "data/msi/run/optic_hse/optic_hse.in",
+   "units": "column 3 of ChiTotRe/ChiTotIm = chi(2)(-2w;w,w) in 1e-12 m/V = pm/V: file header '# eV *10^-7 esu *10^-12 m/V SI units' and ABINIT 10.0.3 (f77dbb1) src/67_common/m_optic_tools.F90 nlinopt: write(fout2,'(f15.6,2es15.6)') ene,totre,totre*4._dp*pi*(1._dp/30000._dp)*(1._dp/1.d-5) with totre = Re chi_esu/1.d-7 (chi_SI = 4 pi/3e4 chi_esu); column 1 = hbar omega (fundamental) in eV; column3/column2 = 4 pi/0.3 checked in every file",
+   "nan_gate": {
+    "tool": "tools/optic_nan_check.py",
+    "tool_md5": "e0d17c332e464418cdc17dec2a05d9d4",
+    "status": "PASS",
+    "n_checked": 7,
+    "n_text": 6,
+    "n_nc": 1,
+    "nc_not_checked": []
+   },
+   "optic_parameters": {
+    "broadening": 0.002,
+    "scissor": 0.051269,
+    "nband_sum": 1632,
+    "domega": 0.0003,
+    "maxomega": 0.4,
+    "tolerance": 0.002,
+    "do_antiresonant": null,
+    "num_nonlin_comp": 0,
+    "num_nonlin2_comp": 0
+   },
+   "shg_normalisation": {
+    "do_antiresonant_input": "absent (ABINIT default .TRUE.) in data/msi/run/optic_hse/optic_hse.in",
+    "optic_version": "10.8.3",
+    "logs": [
+     "/data/runs/v4_reruns/SA_Cl_ana_20261127/data/msi/run/optic_hse/optic_hse.log"
+    ],
+    "optic_nc": "/data/runs/v4_reruns/SA_Cl_ana_20261127/data/msi/run/optic_hse/optic_hse_OPTIC.nc",
+    "evidence": [
+     "do_antiresonant absent (ABINIT default .TRUE.) in data/msi/run/optic_hse/optic_hse.in",
+     "optic_hse.log: 'Will use the antiresonant approximation'",
+     "optic_hse_OPTIC.nc: do_antiresonant 1, abinit_version 10.8.3",
+     "optic_hse.log: .Version 10.8.3 of OPTIC"
+    ],
+    "route": "R",
+    "chi_scale": 1.0,
+    "note": "resonant-only nlinopt (do_antiresonant .TRUE./absent): chi(2) as written (10.0.3 production route)"
+   },
+   "system_info": "stage_v4/nb6/SA_Cl/system_info.json",
+   "frame": {
+    "definition": "Cartesian frame of the conventional cell as read from the input: x || a, y in the a-b plane (y || b for orthorhombic and b-unique monoclinic cells), z = x cross y. Every QE CELL_PARAMETERS and ABINIT rprim (calculation cell) is written in this frame, so tensors from optic/DFPT/ph.x are in this frame.",
+    "model_frame": null,
+    "conventional_lattice_A": [
+     [
+      7.4608,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      7.7278,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      31.694
+     ]
+    ],
+    "source": "stage_v4/nb6/SA_Cl/system_info.json"
+   },
+   "system": {
+    "name": "SA_Cl",
+    "centrosymmetric": true,
+    "ecut_Ha": 42.0,
+    "k_optics": [
+     5,
+     4,
+     1
+    ],
+    "nocc": 272,
+    "nband_optics": 1796,
+    "nband_converged": 1632
+   },
+   "symmetry": {
+    "structure": "stage_v4/nb6/SA_Cl/03_abinit_optics/gs.abi",
+    "pointgroup": "mmm",
+    "spacegroup": "Pccn",
+    "n_rotations": 8,
+    "symprec_A": 0.001
+   },
+   "chi2": null,
+   "linear": {
+    "computed": [
+     "xx",
+     "yy",
+     "zz",
+     "yz",
+     "xz",
+     "xy"
+    ],
+    "at": {
+     "1064": {
+      "E_eV": 1.1652650187969924,
+      "in_range": true,
+      "re_eps": {
+       "xx": 3.1893900630821816,
+       "yy": 2.4931929737081586,
+       "zz": 3.0751237612950053,
+       "yz": 0.0,
+       "xz": 3.8064198601055195e-28,
+       "xy": 0.0
+      },
+      "im_eps_diag_max": 0.0038918537324232113,
+      "symmetry": {
+       "n_allowed": 3,
+       "forbidden": [
+        "yz",
+        "xz",
+        "xy"
+       ],
+       "computed": [
+        "xx",
+        "yy",
+        "zz",
+        "yz",
+        "xz",
+        "xy"
+       ],
+       "inferred_from_symmetry": [],
+       "missing": [],
+       "forbidden_computed_max_rel": 1.1934632593753832e-28,
+       "symmetric_fit_residual_rel": 1.1934632593753832e-28
+      },
+      "principal_eps": [
+       2.4931929737081577,
+       3.0751237612950053,
+       3.1893900630821816
+      ],
+      "n_principal": [
+       1.578984792107941,
+       1.7536030797460995,
+       1.7858863522302257
+      ],
+      "delta_n": 0.20690156012228478,
+      "principal_axes_columns": [
+       [
+        -0.0,
+        0.0,
+        1.0
+       ],
+       [
+        0.9999999999999999,
+        -7.771561172376096e-16,
+        0.0
+       ],
+       [
+        6.661338147750939e-16,
+        1.0,
+        0.0
+       ]
+      ]
+     },
+     "532": {
+      "E_eV": 2.330530037593985,
+      "in_range": true,
+      "re_eps": {
+       "xx": 3.3274630521480106,
+       "yy": 2.546256884827836,
+       "zz": 3.2072789128480887,
+       "yz": 0.0,
+       "xz": 4.438497969103206e-28,
+       "xy": 0.0
+      },
+      "im_eps_diag_max": 0.009524349014495998,
+      "symmetry": {
+       "n_allowed": 3,
+       "forbidden": [
+        "yz",
+        "xz",
+        "xy"
+       ],
+       "computed": [
+        "xx",
+        "yy",
+        "zz",
+        "yz",
+        "xz",
+        "xy"
+       ],
+       "inferred_from_symmetry": [],
+       "missing": [],
+       "forbidden_computed_max_rel": 1.3338984985086395e-28,
+       "symmetric_fit_residual_rel": 1.3338984985086395e-28
+      },
+      "principal_eps": [
+       2.546256884827836,
+       3.2072789128480887,
+       3.3274630521480106
+      ],
+      "n_principal": [
+       1.595699497031893,
+       1.7908877443458282,
+       1.8241335072159632
+      ],
+      "delta_n": 0.22843401018407028,
+      "principal_axes_columns": [
+       [
+        0.0,
+        0.0,
+        1.0
+       ],
+       [
+        -1.0,
+        0.0,
+        0.0
+       ],
+       [
+        0.0,
+        -1.0,
+        0.0
+       ]
+      ]
+     },
+     "546": {
+      "E_eV": 2.270772857142857,
+      "in_range": true,
+      "re_eps": {
+       "xx": 3.31721886584064,
+       "yy": 2.5424608977266763,
+       "zz": 3.1974438180465863,
+       "yz": 0.0,
+       "xz": 4.390753669711766e-28,
+       "xy": 0.0
+      },
+      "im_eps_diag_max": 0.009144643798603457,
+      "symmetry": {
+       "n_allowed": 3,
+       "forbidden": [
+        "yz",
+        "xz",
+        "xy"
+       ],
+       "computed": [
+        "xx",
+        "yy",
+        "zz",
+        "yz",
+        "xz",
+        "xy"
+       ],
+       "inferred_from_symmetry": [],
+       "missing": [],
+       "forbidden_computed_max_rel": 1.3236249543031203e-28,
+       "symmetric_fit_residual_rel": 1.3236249543031203e-28
+      },
+      "principal_eps": [
+       2.542460897726676,
+       3.197443818046586,
+       3.31721886584064
+      ],
+      "n_principal": [
+       1.5945096104215477,
+       1.7881397646846808,
+       1.8213233831037914
+      ],
+      "delta_n": 0.22681377268224368,
+      "principal_axes_columns": [
+       [
+        -0.0,
+        0.0,
+        1.0
+       ],
+       [
+        1.0,
+        -6.661338147750939e-16,
+        0.0
+       ],
+       [
+        6.661338147750939e-16,
+        1.0,
+        0.0
+       ]
+      ]
+     },
+     "lowest_omega": {
+      "E_eV": 0.008163416,
+      "in_range": true,
+      "re_eps": {
+       "xx": 3.148984,
+       "yy": 2.476858,
+       "zz": 3.036609,
+       "yz": 0.0,
+       "xz": 3.626937e-28,
+       "xy": 0.0
+      },
+      "im_eps_diag_max": 2.566297e-05,
+      "symmetry": {
+       "n_allowed": 3,
+       "forbidden": [
+        "yz",
+        "xz",
+        "xy"
+       ],
+       "computed": [
+        "xx",
+        "yy",
+        "zz",
+        "yz",
+        "xz",
+        "xy"
+       ],
+       "inferred_from_symmetry": [],
+       "missing": [],
+       "forbidden_computed_max_rel": 1.1517800662054808e-28,
+       "symmetric_fit_residual_rel": 1.1517800662054808e-28
+      },
+      "principal_eps": [
+       2.4768580000000004,
+       3.0366090000000003,
+       3.148984
+      ],
+      "n_principal": [
+       1.5738036726351863,
+       1.7425868701444989,
+       1.7745376862721174
+      ],
+      "delta_n": 0.2007340136369311,
+      "principal_axes_columns": [
+       [
+        0.0,
+        -0.0,
+        1.0
+       ],
+       [
+        1.0,
+        8.881784197001252e-16,
+        0.0
+       ],
+       [
+        -7.771561172376096e-16,
+        1.0,
+        0.0
+       ]
+      ]
+     }
+    }
+   }
+  }
+ ],
+ "compare": {
+  "series": "bands",
+  "other_varied": [],
+  "rows": [
+   {
+    "entry": "/data/runs/v4_reruns/SA_Cl_ana_20261127/data/msi/run/optic_hse_nbs656/optic_hse_nbs656",
+    "value": 656,
+    "kmesh": [
+     5,
+     4,
+     1
+    ],
+    "metrics": {
+     "n_1064": [
+      1.542955763771372,
+      1.7295593468180603,
+      1.7645853112575067
+     ],
+     "dn_1064": 0.22162954748613473,
+     "eps_1064": [
+      2.380712488955298,
+      2.9913755341657158,
+      3.113761320705752
+     ],
+     "n_532": [
+      1.5598773867442457,
+      1.767233286721453,
+      1.8031793028584107
+     ],
+     "dn_532": 0.24330191611416496,
+     "eps_532": [
+      2.433217461676057,
+      3.1231134896963093,
+      3.2514555982569435
+     ],
+     "n_lowest_omega": [
+      1.5377135624036093,
+      1.718429515575195,
+      1.7531346211857206
+     ],
+     "dn_lowest_omega": 0.21542105878211126,
+     "eps_lowest_omega": [
+      2.364562999999999,
+      2.952999999999999,
+      3.073481
+     ]
+    }
+   },
+   {
+    "entry": "/data/runs/v4_reruns/SA_Cl_ana_20261127/data/msi/run/optic_hse_nbs816/optic_hse_nbs816",
+    "value": 816,
+    "kmesh": [
+     5,
+     4,
+     1
+    ],
+    "metrics": {
+     "n_1064": [
+      1.5609722070977843,
+      1.7423409594331918,
+      1.7764053769008306
+     ],
+     "dn_1064": 0.21543316980304628,
+     "eps_1064": [
+      2.436634231331728,
+      3.0357520189185756,
+      3.155616063082182
+     ],
+     "n_532": [
+      1.5778152349268035,
+      1.779823851842473,
+      1.8148210841616468
+     ],
+     "dn_532": 0.23700584923484325,
+     "eps_532": [
+      2.4895009155671244,
+      3.167772943587377,
+      3.293575567517655
+     ],
+     "n_lowest_omega": [
+      1.5557522296304125,
+      1.7312660107562905,
+      1.7650065155687102
+     ],
+     "dn_lowest_omega": 0.20925428593829776,
+     "eps_lowest_omega": [
+      2.420365,
+      2.997282,
+      3.115248
+     ]
+    },
+    "vs_previous": {
+     "n_1064_abs": 0.01801644332641228,
+     "n_1064_rel": 0.01167657800012073,
+     "dn_1064_abs": 0.00619637768308845,
+     "dn_1064_rel": 0.027958265282638357,
+     "n_532_abs": 0.017937848182557836,
+     "n_532_rel": 0.011499524472239104,
+     "dn_532_abs": 0.006296066879321716,
+     "dn_532_rel": 0.025877588552847244,
+     "eps_inf_rel": 0.0235992866335136
+    }
+   },
+   {
+    "entry": "/data/runs/v4_reruns/SA_Cl_ana_20261127/data/msi/run/optic_hse_nbs1224/optic_hse_nbs1224",
+    "value": 1224,
+    "kmesh": [
+     5,
+     4,
+     1
+    ],
+    "metrics": {
+     "n_1064": [
+      1.575075227952036,
+      1.751019634754278,
+      1.7835815268953035
+     ],
+     "dn_1064": 0.20850629894326755,
+     "eps_1064": [
+      2.480861973708158,
+      3.0660697612950045,
+      3.181163063082182
+     ],
+     "n_532": [
+      1.591823132395002,
+      1.7883529931805222,
+      1.8218724028175
+     ],
+     "dn_532": 0.2300492704224979,
+     "eps_532": [
+      2.5339008848278364,
+      3.198206428217733,
+      3.3192190521480107
+     ],
+     "n_lowest_omega": [
+      1.5698840721531,
+      1.7399887930673574,
+      1.7722197944950282
+     ],
+     "dn_lowest_omega": 0.2023357223419282,
+     "eps_lowest_omega": [
+      2.4645359999999994,
+      3.0275609999999995,
+      3.140763
+     ]
+    },
+    "vs_previous": {
+     "n_1064_abs": 0.014103020854251636,
+     "n_1064_rel": 0.009034767428993807,
+     "dn_1064_abs": 0.006926870859778722,
+     "dn_1064_rel": 0.0321532235082992,
+     "n_532_abs": 0.014007897468198527,
+     "n_532_rel": 0.00887803410571604,
+     "dn_532_abs": 0.006956578812345349,
+     "dn_532_rel": 0.02935192880177504,
+     "eps_inf_rel": 0.018249726797404324
+    }
+   },
+   {
+    "entry": "/data/runs/v4_reruns/SA_Cl_ana_20261127/data/msi/run/optic_hse/optic_hse",
+    "value": 1632,
+    "kmesh": [
+     5,
+     4,
+     1
+    ],
+    "metrics": {
+     "n_1064": [
+      1.578984792107941,
+      1.7536030797460995,
+      1.7858863522302257
+     ],
+     "dn_1064": 0.20690156012228478,
+     "eps_1064": [
+      2.4931929737081577,
+      3.0751237612950053,
+      3.1893900630821816
+     ],
+     "n_532": [
+      1.595699497031893,
+      1.7908877443458282,
+      1.8241335072159632
+     ],
+     "dn_532": 0.22843401018407028,
+     "eps_532": [
+      2.546256884827836,
+      3.2072789128480887,
+      3.3274630521480106
+     ],
+     "n_lowest_omega": [
+      1.5738036726351863,
+      1.7425868701444989,
+      1.7745376862721174
+     ],
+     "dn_lowest_omega": 0.2007340136369311,
+     "eps_lowest_omega": [
+      2.4768580000000004,
+      3.0366090000000003,
+      3.148984
+     ]
+    },
+    "vs_previous": {
+     "n_1064_abs": 0.003909564155905043,
+     "n_1064_rel": 0.0024821443995334657,
+     "dn_1064_abs": 0.0016047388209827762,
+     "dn_1064_rel": 0.007696356556688051,
+     "n_532_abs": 0.0038763646368908944,
+     "n_532_rel": 0.0024351729523233215,
+     "dn_532_abs": 0.0016152602384276182,
+     "dn_532_rel": 0.007021366490148418,
+     "eps_inf_rel": 0.004999724085994709
+    }
+   }
+  ],
+  "verdicts": [
+   {
+    "criterion": "max|d| at 1064 nm, nband_sum 816 -> 1632 (last doubling, rel)",
+    "value": null,
+    "limit": 0.05,
+    "verdict": "n/a"
+   },
+   {
+    "criterion": "Kleinman",
+    "verdict": "n/a (no chi(2))"
+   }
+  ],
+  "shg_route": null
+ }
+}

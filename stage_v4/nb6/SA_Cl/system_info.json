@@ -1,0 +1,2265 @@
+{
+ "name": "SA_Cl",
+ "csv_id": "SA_Cl",
+ "role": "study",
+ "cod_id": "2226098",
+ "structure_reference": "Zaouali Zgolli, Boughzala & Driss, Acta Cryst. E66 (2010) o1488, doi:10.1107/S1600536810019471",
+ "model_source": null,
+ "generator": {
+  "script": "scripts/make_inputs.py",
+  "git_head": "5e2085f748ebef30f98b0f14c3a37f2b56cf19d4",
+  "script_modified_vs_head": false,
+  "script_md5": "a2401bd8a89db98578d9523e8e76304f",
+  "date": "2026-11-17",
+  "command": "python3 scripts/make_inputs.py results/stage1/SA_Cl/relax_fixedcell.out --name SA_Cl --from-relaxed --hse-kmesh 1 1 1 --hse-gamma --hse-max-seconds 1800 --pseudo-dir /root/sulfa-nlo-archive/pseudo/sssp --nc-dir /root/sulfa-nlo-archive/pseudo/dojo_nc_pbe_standard --nband-factor 6 --nscf-nstep 3 --optic-nband-sum-scan 656,816,1224 --root stage_v4/nb6",
+  "versions": {
+   "python": "3.12.3",
+   "ase": "3.29.0",
+   "spglib": "2.8.0",
+   "numpy": "2.5.4"
+  },
+  "note": "the inputs were written by the script with md5 script_md5, identical to scripts/make_inputs.py at git_head"
+ },
+ "source_structure": {
+  "path": "structures/raw/2226098.cif",
+  "md5": "58eb262f06f7d28a016dc980f10542cc",
+  "kind": "cif"
+ },
+ "h_normalisation": {
+  "applied": true,
+  "lengths_A": {
+   "C": 1.083,
+   "N": 1.009,
+   "O": 0.983
+  },
+  "n_H": 72,
+  "max_shift_A": 0.1667,
+  "mean_shift_A": 0.1444
+ },
+ "conventional_cell": {
+  "natoms": 168,
+  "formula": "C48H72Cl8N16O16S8",
+  "cellpar": [
+   7.4608,
+   7.7278,
+   31.694,
+   90.0,
+   90.0,
+   90.0
+  ],
+  "volume_A3": 1827.3356,
+  "spacegroup": "Pccn",
+  "sg_number": 56,
+  "pointgroup": "mmm",
+  "hall": "-P 2ab 2ac",
+  "n_operations": 8,
+  "centrosymmetric": true,
+  "setting": {
+   "note": "'spacegroup' and 'hall' are spglib's symbols for the ITA standard setting of the group, not the setting of this cell (e.g. the published Pbnb of SA_Cl is Pccn in the standard setting). Tensor components refer to the Cartesian frame of this cell (system_info 'frame'), never to the standard-setting axes.",
+   "spglib_transformation_matrix": [
+    [
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ],
+    [
+     0.0,
+     -1.0,
+     0.0
+    ]
+   ],
+   "spglib_origin_shift": [
+    -0.0,
+    0.0,
+    0.0
+   ],
+   "relation": "spglib: (a_s b_s c_s) = (a b c) P^-1, with P = spglib_transformation_matrix",
+   "published_symbol": "Pbnb",
+   "published_symbol_source": "structures/expected_cells.csv row SA_Cl"
+  }
+ },
+ "csv_check": {
+  "csv_row": "SA_Cl",
+  "csv_centrosymmetric": "yes",
+  "centrosymmetric_spglib": true,
+  "centrosymmetry_ok": true,
+  "csv_space_group": "Pbnb",
+  "csv_sg_number": 56,
+  "spglib_sg_number": 56,
+  "space_group_ok": true,
+  "atoms_ok": true,
+  "cell_dev_pct": {
+   "a": 0.0,
+   "b": 0.0,
+   "c": 0.0,
+   "beta": 0.0
+  },
+  "cell_ok": true
+ },
+ "frame": {
+  "definition": "Cartesian frame of the conventional cell as read from the input: x || a, y in the a-b plane (y || b for orthorhombic and b-unique monoclinic cells), z = x cross y. Every QE CELL_PARAMETERS and ABINIT rprim (calculation cell) is written in this frame, so tensors from optic/DFPT/ph.x are in this frame.",
+  "conventional_lattice_A": [
+   [
+    7.4608,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    7.7278,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    31.694
+   ]
+  ],
+  "calc_lattice_A": [
+   [
+    7.4608,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    7.7278,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    31.694
+   ]
+  ],
+  "centring": "P",
+  "n_centring": 1,
+  "P_rows_in_conventional_basis": [
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "P_inverse": [
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "relations": "calculation cell = conventional cell"
+ },
+ "history": [
+  {
+   "date": "2026-11-17",
+   "mode": "initial",
+   "command": "python3 scripts/make_inputs.py structures/raw/2226098.cif --name SA_Cl --pseudo-dir /root/sulfa-nlo-archive/pseudo/sssp --nc-dir /root/sulfa-nlo-archive/pseudo/dojo_nc_pbe_standard --root stage_v4/nb6",
+   "source": {
+    "path": "structures/raw/2226098.cif",
+    "md5": "58eb262f06f7d28a016dc980f10542cc",
+    "kind": "cif"
+   }
+  },
+  {
+   "date": "2026-11-17",
+   "mode": "from_relaxed",
+   "command": "python3 scripts/make_inputs.py results/stage1/SA_Cl/relax_fixedcell.out --name SA_Cl --from-relaxed --hse-kmesh 1 1 1 --hse-gamma --hse-max-seconds 1800 --pseudo-dir /root/sulfa-nlo-archive/pseudo/sssp --nc-dir /root/sulfa-nlo-archive/pseudo/dojo_nc_pbe_standard --nband-factor 6 --nscf-nstep 3 --optic-nband-sum-scan 656,816,1224 --root stage_v4/nb6",
+   "source": {
+    "path": "results/stage1/SA_Cl/relax_fixedcell.out",
+    "md5": "ba8fe6ad0b46280a4be52fb716b7e845",
+    "kind": "other (ASE-readable)",
+    "max_displacement_from_00_structure_A": 0.2329
+   },
+   "cell_changed": false
+  }
+ ],
+ "calculation_cell": {
+  "kind": "conventional (lattice not centred)",
+  "natoms": 168,
+  "formula": "C48H72Cl8N16O16S8",
+  "cellpar": [
+   7.4608,
+   7.7278,
+   31.694,
+   90.0,
+   90.0,
+   90.0
+  ],
+  "volume_A3": 1827.3356,
+  "spacegroup": "Pccn",
+  "sg_number": 56,
+  "pointgroup": "mmm",
+  "hall": "-P 2ab 2ac",
+  "n_operations": 8,
+  "centrosymmetric": true,
+  "setting": {
+   "note": "'spacegroup' and 'hall' are spglib's symbols for the ITA standard setting of the group, not the setting of this cell (e.g. the published Pbnb of SA_Cl is Pccn in the standard setting). Tensor components refer to the Cartesian frame of this cell (system_info 'frame'), never to the standard-setting axes.",
+   "spglib_transformation_matrix": [
+    [
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ],
+    [
+     0.0,
+     -1.0,
+     0.0
+    ]
+   ],
+   "spglib_origin_shift": [
+    -0.0,
+    0.0,
+    0.0
+   ],
+   "relation": "spglib: (a_s b_s c_s) = (a b c) P^-1, with P = spglib_transformation_matrix"
+  },
+  "conventional_index_of_each_calc_atom": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35,
+   36,
+   37,
+   38,
+   39,
+   40,
+   41,
+   42,
+   43,
+   44,
+   45,
+   46,
+   47,
+   48,
+   49,
+   50,
+   51,
+   52,
+   53,
+   54,
+   55,
+   56,
+   57,
+   58,
+   59,
+   60,
+   61,
+   62,
+   63,
+   64,
+   65,
+   66,
+   67,
+   68,
+   69,
+   70,
+   71,
+   72,
+   73,
+   74,
+   75,
+   76,
+   77,
+   78,
+   79,
+   80,
+   81,
+   82,
+   83,
+   84,
+   85,
+   86,
+   87,
+   88,
+   89,
+   90,
+   91,
+   92,
+   93,
+   94,
+   95,
+   96,
+   97,
+   98,
+   99,
+   100,
+   101,
+   102,
+   103,
+   104,
+   105,
+   106,
+   107,
+   108,
+   109,
+   110,
+   111,
+   112,
+   113,
+   114,
+   115,
+   116,
+   117,
+   118,
+   119,
+   120,
+   121,
+   122,
+   123,
+   124,
+   125,
+   126,
+   127,
+   128,
+   129,
+   130,
+   131,
+   132,
+   133,
+   134,
+   135,
+   136,
+   137,
+   138,
+   139,
+   140,
+   141,
+   142,
+   143,
+   144,
+   145,
+   146,
+   147,
+   148,
+   149,
+   150,
+   151,
+   152,
+   153,
+   154,
+   155,
+   156,
+   157,
+   158,
+   159,
+   160,
+   161,
+   162,
+   163,
+   164,
+   165,
+   166,
+   167
+  ],
+  "max_translational_deviation_A": 0.0
+ },
+ "files": {
+  "01_qe_relax/relax_fixedcell.in": "89bf845acc8ebb9046047c91b57e51a2",
+  "01_qe_relax/relax_fixedcell.restart.in": "e23c2d9d1293c59bd321b0d888a2101b",
+  "00_structure/SA_Cl_Hnorm.cif": "a3d084ef9a2353e0c72af9f1e35130c0",
+  "00_structure/SA_Cl_Hnorm_cell.xyz": "05bd79d2f0bd500769659c04e225d62f",
+  "00_structure/SA_Cl_conventional.cif": "a3d084ef9a2353e0c72af9f1e35130c0",
+  "00_structure/SA_Cl_conventional.extxyz": "05bd79d2f0bd500769659c04e225d62f",
+  "02_qe_electronic/scf.in": "bb66984d7415c258e3d0854554dcf6f8",
+  "02_qe_electronic/scf.restart.in": "713506bf84267dcd1b52406da7783a92",
+  "02_qe_electronic/nscf_dos.in": "591e2ab88ad7fa0be810540f746cee50",
+  "02_qe_electronic/projwfc.in": "0a78da450c43ef5a2d2ffcd8be5e905f",
+  "02_qe_electronic/bands.in": "ae2e63a931d65586253ce506cbe31804",
+  "02_qe_electronic/bands_pp.in": "b524b050615d0a281977c493de74dd90",
+  "02_qe_electronic/nscf_kopt.in": "c343e7cec7b3d5fbae2fcebd12e68651",
+  "02_qe_electronic/hse_gap.in": "af321c45ffb274cd79ae5bcb045cdab8",
+  "02_qe_electronic/hse_gap.restart.in": "8829254ecd142546ce722a2a7606046f",
+  "03_abinit_optics/gs.abi": "1a455a19b71f979f3fcf6d6ec4995910",
+  "03_abinit_optics/gs_restart.abi": "c984110be6cf01cd95b09580fc257d69",
+  "03_abinit_optics/nscf_ibz.abi": "ec13b3ffe23edbd17f6b7499b78c7dca",
+  "03_abinit_optics/nscf_ibz_restart.abi": "c7472061cfd6d6c26a1b2071d0ed2f53",
+  "03_abinit_optics/nscf_fullbz.abi": "bcb63139d6a8a346ae4c76d035c779ca",
+  "03_abinit_optics/nscf_fullbz_restart.abi": "d25833a602a6bec68acd889b2d00c872",
+  "03_abinit_optics/ddk_x.abi": "e9bfa5271e324db74aeac1d49ac7b3b8",
+  "03_abinit_optics/ddk_y.abi": "a040f5fa6b30ec3cfb48a171766a2e96",
+  "03_abinit_optics/ddk_z.abi": "49c1ef22b8deb609cf0f3e7a5cb50c9f",
+  "03_abinit_optics/optic_pbe.in": "8859ab08cb0766bac75122cc4e049a71",
+  "03_abinit_optics/optic_hse.in": "b3e0b17ca2a7024f804da61545f86eca",
+  "03_abinit_optics/optic_hse_plus300meV.in": "2d0c48213573b26352aeaa1209a04f7f",
+  "03_abinit_optics/optic_hse_minus300meV.in": "f44c1c2613f91fc4b69d24d910001883",
+  "03_abinit_optics/optic_expedge.in": "082cf721ec37e569fb8361764eee3cfc",
+  "04_phonons/scf_ph.in": "e101eb453a25f03e1e7d2ed17291e058",
+  "04_phonons/scf_ph.restart.in": "ac2e90698c476160b120733e2697d20f",
+  "04_phonons/d3hess.in": "3fa39452f21191735990a1ff9e304fc8",
+  "04_phonons/ph_gamma.in": "0726c792c8eb8a1f2581348a066f2ef5",
+  "04_phonons/ph_gamma_recover.in": "2920ad5bb1c35354be44d9e5a2cb491d",
+  "04_phonons/ph_eps_lrpa.in": "d1c2c000d887d82d067804ea36006bdf",
+  "04_phonons/ph_eps_lrpa_recover.in": "531c45a742267c5027760848825bfb3f",
+  "04_phonons/ph_eps_lnoloc.in": "dcec6211900ce00bd193e728b086e4f4",
+  "04_phonons/ph_eps_lnoloc_recover.in": "5a24a438011b5d20eba6cfee15d550a5",
+  "04_phonons/dynmat.in": "ea57d39ea983044607e48efb035be46c",
+  "05_abinit_dfpt_eps/nscf_half.abi": "5096cbd96e3903891656991e0cfdc139",
+  "05_abinit_dfpt_eps/nscf_half_restart.abi": "a1ec5000b646fbf36504a445e099acd1",
+  "05_abinit_dfpt_eps/ddk_x.abi": "76e5d0921d5d8f4ae060402bf3107129",
+  "05_abinit_dfpt_eps/ddk_x_restart.abi": "5cb2991573d4623a462e102711daba8a",
+  "05_abinit_dfpt_eps/ddk_y.abi": "ab341d04e893d8bdc483e9546e6fc6d1",
+  "05_abinit_dfpt_eps/ddk_y_restart.abi": "9b05e73cdd6d9bf8cbf20f79858adb0a",
+  "05_abinit_dfpt_eps/ddk_z.abi": "fb7e2e115596be30b6ea794d9071eb0c",
+  "05_abinit_dfpt_eps/ddk_z_restart.abi": "8fe67f6d0b826b97d84d63ad181c3b60",
+  "05_abinit_dfpt_eps/link_ddk.sh": "ef938844b2541015634b07ef5724908f",
+  "05_abinit_dfpt_eps/efield_x_sciss0.abi": "66adc18dea0b81b0d8641222509df9ec",
+  "05_abinit_dfpt_eps/efield_x_sciss0_restart.abi": "d6fbc1e3060624eb63be1ec5a852c3b0",
+  "05_abinit_dfpt_eps/efield_y_sciss0.abi": "fe9cd2cf8174e3d809c04900e1fbd0a3",
+  "05_abinit_dfpt_eps/efield_y_sciss0_restart.abi": "6c37b43d5eb27887b5af3ee47446ede4",
+  "05_abinit_dfpt_eps/efield_z_sciss0.abi": "5fd26b8d1c190b3d8710240ba455ea61",
+  "05_abinit_dfpt_eps/efield_z_sciss0_restart.abi": "1a921cb5b08bd2be75419cd72ce78d9e",
+  "05_abinit_dfpt_eps/mrgddb_sciss0.in": "b6f42d2079d7d6362928e192081f1fe2",
+  "05_abinit_dfpt_eps/anaddb_eps_sciss0.abi": "238bfc2e42f14ab56dc1942c2b2b4a4e",
+  "05_abinit_dfpt_eps/efield_x_hse.abi": "797ffafbb492e1cff177ca4c4db21887",
+  "05_abinit_dfpt_eps/efield_x_hse_restart.abi": "ba091c657df0bc039621399f60f3db0e",
+  "05_abinit_dfpt_eps/efield_y_hse.abi": "e0a73bb18b9ea2d5620ff00001cb5928",
+  "05_abinit_dfpt_eps/efield_y_hse_restart.abi": "811dc4b2cf0facf4c897a1845732184d",
+  "05_abinit_dfpt_eps/efield_z_hse.abi": "3eaaabedc290e5aa4d91d917267c8bd9",
+  "05_abinit_dfpt_eps/efield_z_hse_restart.abi": "88382d2f08481a4ffa3cb9e19323963c",
+  "05_abinit_dfpt_eps/mrgddb_hse.in": "4eea170ce10a9cc14283485c0415fc7d",
+  "05_abinit_dfpt_eps/anaddb_eps_hse.abi": "f80f65efea336f109c98ae74eb74e710",
+  "abinit_restart.py": "b966ded6f048be1cd3f7c73c08551107",
+  "03_abinit_optics/optic_pbe_nbs656.in": "f6f0faeb70d60b8d0b6be8d1d09de987",
+  "03_abinit_optics/optic_pbe_nbs816.in": "1156a9b00a87df69df3ebb600cfdb2a2",
+  "03_abinit_optics/optic_pbe_nbs1224.in": "4b103d6d8b33dc7c8d37bfec2bdadc4b",
+  "03_abinit_optics/optic_hse_nbs656.in": "e6b5ef31c612aaf91efe0c9721169718",
+  "03_abinit_optics/optic_hse_nbs816.in": "f271802f6dcc45e5c2bf4f16400777ac",
+  "03_abinit_optics/optic_hse_nbs1224.in": "65e757b21dba78f1d7649bff2dfeea70",
+  "03_abinit_optics/optic_hse_plus300meV_nbs656.in": "369eaf5b571ed05820b7c6e2cb74323b",
+  "03_abinit_optics/optic_hse_plus300meV_nbs816.in": "fa6eb7243b6fe36778471ae15ad90a9e",
+  "03_abinit_optics/optic_hse_plus300meV_nbs1224.in": "dfb8c9b9de9444f1932a0ed9d40ae170",
+  "03_abinit_optics/optic_hse_minus300meV_nbs656.in": "eda2b9ad9584f0b6753e10c0f588090e",
+  "03_abinit_optics/optic_hse_minus300meV_nbs816.in": "58c3ea4e8802a7410345e6d2331ac436",
+  "03_abinit_optics/optic_hse_minus300meV_nbs1224.in": "daa45089c6fb2ec7a989c4e1209d8eac",
+  "03_abinit_optics/optic_expedge_nbs656.in": "ac43366209b16337dfd0cc77212c9e24",
+  "03_abinit_optics/optic_expedge_nbs816.in": "98416e86f19f8f3842912e27a981d265",
+  "03_abinit_optics/optic_expedge_nbs1224.in": "32fb6365d3c692feaedadc14a196635a"
+ },
+ "geometry_per_stage": {
+  "01_qe_relax/relax_fixedcell.in": "structures/raw/2226098.cif (md5 58eb262f06f7d28a016dc980f10542cc), H-normalised",
+  "02_qe_electronic": "results/stage1/SA_Cl/relax_fixedcell.out (md5 ba8fe6ad0b46280a4be52fb716b7e845)",
+  "04_phonons": "results/stage1/SA_Cl/relax_fixedcell.out (md5 ba8fe6ad0b46280a4be52fb716b7e845)",
+  "03_abinit_optics": "results/stage1/SA_Cl/relax_fixedcell.out (md5 ba8fe6ad0b46280a4be52fb716b7e845)",
+  "05_abinit_dfpt_eps": "results/stage1/SA_Cl/relax_fixedcell.out (md5 ba8fe6ad0b46280a4be52fb716b7e845)"
+ },
+ "qe": {
+  "version": "pw.x 7.5 (conda-forge qe 7.5 h19104ac_2, envs/locks/qe.lock.txt)",
+  "pseudo_dir": "not set in the inputs: pw.x reads $ESPRESSO_PSEUDO (VM runner job_env, vm/setup.sh)",
+  "version_note": "planned build; the version that ran is read from each output header",
+  "restart": "SCF-type pw.x inputs (scf, relax, vc-relax, the HSE scf) have restart_mode='from_scratch' and max_seconds, and a twin <stem>.restart.in written here, identical except restart_mode='restart' (steps[].restart). After a clean stop (max_seconds or <prefix>.EXIT; the output says 'Maximum CPU time exceeded' or 'Program stopped by user request') the next segment runs the twin with the same ranks, threads and -nk (INPUT_PW restart_mode). No job edits inputs. After an unclean stop (hard kill, power loss) the VM runner restores its last snapshot of the prefix's files in outdir before the twin, or reruns <stem>.in from scratch if it has none (vm/README.md 3.3, vm/submit_system.py). nscf and bands inputs have no max_seconds and no twin: INPUT_PW forbids restart_mode='restart' for non-scf runs, so an interrupted one reruns from scratch (steps[].restart = 'rerun')",
+  "max_seconds": 28000,
+  "max_seconds_in": "SCF-type pw.x inputs (scf, relax, vc-relax, HSE) only",
+  "conv_thr_Ry": 1.68e-08,
+  "etot_conv_thr_Ry": 0.00016800000000000002,
+  "forc_conv_thr_Ry_bohr": 0.0001,
+  "relax": {
+   "ecutwfc": 70,
+   "ecutrho": 560,
+   "nstep": 150,
+   "d3": "two-body D3(BJ): dftd3_version=4, dftd3_threebody=.false.",
+   "extrapolation": "second_order (pot and wfc)",
+   "tstress": false
+  },
+  "vc_relax": {
+   "ecutwfc": 80,
+   "ecutrho": 640,
+   "nstep": 200,
+   "press_conv_thr_kbar": 0.5,
+   "cell_dofree": "all",
+   "k_mesh": [
+    3,
+    3,
+    1
+   ],
+   "written": "not yet: written only by --vc-start from the accepted fixed-cell geometry (PLAN.md 6.2), so an X-ray-geometry vc-relax cannot be run by mistake"
+  },
+  "electronic": {
+   "ecutwfc": 70,
+   "ecutrho": 560,
+   "k_scf": [
+    3,
+    3,
+    1
+   ],
+   "k_dos": [
+    6,
+    6,
+    2
+   ],
+   "k_opt": [
+    5,
+    4,
+    1
+   ],
+   "nbnd_scf": 288,
+   "nbnd_nscf_dos": 408,
+   "nbnd_bands": 340,
+   "nbnd_nscf_kopt": 280,
+   "nscf_dos": "occupations='tetrahedra', nbnd = int(1.5 nocc), diago_full_acc",
+   "nscf_kopt": "PBE on the ABINIT k_opt grid (nbnd = nocc + 8) for the ABINIT-vs-QE gap",
+   "band_path": {
+    "path": "GXSYGZURTZ,YT,UX,SR",
+    "source": "orthorhombic P path of Setyawan & Curtarolo, Comput. Mater. Sci. 49, 299 (2010), doi:10.1016/j.commatsci.2010.05.010, taken from the crystal symmetry (not the lattice metric)",
+    "labels_note": "'label' is the name in the source convention; ASE names each lattice in its own standard cell, so a name need not match the crystal axes. Here the X/Y/Z names do match a*/2, b*/2, c*/2. Label figures with label_crystal_frame (units of the conventional a*, b*, c* of the frame in system_info) or k_conventional. k_crystal is in units of the calculation-cell reciprocal vectors (the QE input).",
+    "points": [
+     {
+      "label": "G",
+      "k_crystal": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "k_conventional": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "label_crystal_frame": "Gamma",
+      "n_to_next": 14
+     },
+     {
+      "label": "X",
+      "k_crystal": [
+       0.5,
+       0.0,
+       0.0
+      ],
+      "k_conventional": [
+       0.5,
+       0.0,
+       0.0
+      ],
+      "label_crystal_frame": "a*/2",
+      "n_to_next": 13
+     },
+     {
+      "label": "S",
+      "k_crystal": [
+       0.5,
+       0.5,
+       0.0
+      ],
+      "k_conventional": [
+       0.5,
+       0.5,
+       0.0
+      ],
+      "label_crystal_frame": "a*/2 + b*/2",
+      "n_to_next": 14
+     },
+     {
+      "label": "Y",
+      "k_crystal": [
+       0.0,
+       0.5,
+       0.0
+      ],
+      "k_conventional": [
+       0.0,
+       0.5,
+       0.0
+      ],
+      "label_crystal_frame": "b*/2",
+      "n_to_next": 13
+     },
+     {
+      "label": "G",
+      "k_crystal": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "k_conventional": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "label_crystal_frame": "Gamma",
+      "n_to_next": 3
+     },
+     {
+      "label": "Z",
+      "k_crystal": [
+       0.0,
+       0.0,
+       0.5
+      ],
+      "k_conventional": [
+       0.0,
+       0.0,
+       0.5
+      ],
+      "label_crystal_frame": "c*/2",
+      "n_to_next": 14
+     },
+     {
+      "label": "U",
+      "k_crystal": [
+       0.5,
+       0.0,
+       0.5
+      ],
+      "k_conventional": [
+       0.5,
+       0.0,
+       0.5
+      ],
+      "label_crystal_frame": "a*/2 + c*/2",
+      "n_to_next": 13
+     },
+     {
+      "label": "R",
+      "k_crystal": [
+       0.5,
+       0.5,
+       0.5
+      ],
+      "k_conventional": [
+       0.5,
+       0.5,
+       0.5
+      ],
+      "label_crystal_frame": "a*/2 + b*/2 + c*/2",
+      "n_to_next": 14
+     },
+     {
+      "label": "T",
+      "k_crystal": [
+       0.0,
+       0.5,
+       0.5
+      ],
+      "k_conventional": [
+       0.0,
+       0.5,
+       0.5
+      ],
+      "label_crystal_frame": "b*/2 + c*/2",
+      "n_to_next": 13
+     },
+     {
+      "label": "Z",
+      "k_crystal": [
+       0.0,
+       0.0,
+       0.5
+      ],
+      "k_conventional": [
+       0.0,
+       0.0,
+       0.5
+      ],
+      "label_crystal_frame": "c*/2",
+      "n_to_next": 1
+     },
+     {
+      "label": "Y",
+      "k_crystal": [
+       0.0,
+       0.5,
+       0.0
+      ],
+      "k_conventional": [
+       0.0,
+       0.5,
+       0.0
+      ],
+      "label_crystal_frame": "b*/2",
+      "n_to_next": 3
+     },
+     {
+      "label": "T",
+      "k_crystal": [
+       0.0,
+       0.5,
+       0.5
+      ],
+      "k_conventional": [
+       0.0,
+       0.5,
+       0.5
+      ],
+      "label_crystal_frame": "b*/2 + c*/2",
+      "n_to_next": 1
+     },
+     {
+      "label": "U",
+      "k_crystal": [
+       0.5,
+       0.0,
+       0.5
+      ],
+      "k_conventional": [
+       0.5,
+       0.0,
+       0.5
+      ],
+      "label_crystal_frame": "a*/2 + c*/2",
+      "n_to_next": 3
+     },
+     {
+      "label": "X",
+      "k_crystal": [
+       0.5,
+       0.0,
+       0.0
+      ],
+      "k_conventional": [
+       0.5,
+       0.0,
+       0.0
+      ],
+      "label_crystal_frame": "a*/2",
+      "n_to_next": 1
+     },
+     {
+      "label": "S",
+      "k_crystal": [
+       0.5,
+       0.5,
+       0.0
+      ],
+      "k_conventional": [
+       0.5,
+       0.5,
+       0.0
+      ],
+      "label_crystal_frame": "a*/2 + b*/2",
+      "n_to_next": 3
+     },
+     {
+      "label": "R",
+      "k_crystal": [
+       0.5,
+       0.5,
+       0.5
+      ],
+      "k_conventional": [
+       0.5,
+       0.5,
+       0.5
+      ],
+      "label_crystal_frame": "a*/2 + b*/2 + c*/2",
+      "n_to_next": 1
+     }
+    ],
+    "special_points": {
+     "G": {
+      "k_crystal": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "label_crystal_frame": "Gamma"
+     },
+     "X": {
+      "k_crystal": [
+       0.5,
+       0.0,
+       0.0
+      ],
+      "label_crystal_frame": "a*/2"
+     },
+     "S": {
+      "k_crystal": [
+       0.5,
+       0.5,
+       0.0
+      ],
+      "label_crystal_frame": "a*/2 + b*/2"
+     },
+     "Y": {
+      "k_crystal": [
+       0.0,
+       0.5,
+       0.0
+      ],
+      "label_crystal_frame": "b*/2"
+     },
+     "Z": {
+      "k_crystal": [
+       0.0,
+       0.0,
+       0.5
+      ],
+      "label_crystal_frame": "c*/2"
+     },
+     "U": {
+      "k_crystal": [
+       0.5,
+       0.0,
+       0.5
+      ],
+      "label_crystal_frame": "a*/2 + c*/2"
+     },
+     "R": {
+      "k_crystal": [
+       0.5,
+       0.5,
+       0.5
+      ],
+      "label_crystal_frame": "a*/2 + b*/2 + c*/2"
+     },
+     "T": {
+      "k_crystal": [
+       0.0,
+       0.5,
+       0.5
+      ],
+      "label_crystal_frame": "b*/2 + c*/2"
+     }
+    }
+   },
+   "special_points_on_grids": {
+    "scf": [
+     "G = Gamma"
+    ],
+    "dos": [
+     "G = Gamma",
+     "X = a*/2",
+     "S = a*/2 + b*/2",
+     "Y = b*/2",
+     "Z = c*/2",
+     "U = a*/2 + c*/2",
+     "R = a*/2 + b*/2 + c*/2",
+     "T = b*/2 + c*/2"
+    ],
+    "optics": [
+     "G = Gamma",
+     "Y = b*/2"
+    ]
+   },
+   "order": "scf -> nscf_dos -> projwfc -> bands -> bands_pp -> nscf_kopt (each nscf/bands run overwrites the wavefunctions of the prefix, so each reader runs right after its writer); the HSE inputs have their own prefixes and are independent of this chain"
+  },
+  "hse": {
+   "input_dft": "hse",
+   "nbnd": 288,
+   "q_mesh": [
+    1,
+    1,
+    1
+   ],
+   "k_mesh": [
+    1,
+    1,
+    1
+   ],
+   "k_mesh_note": "D5 route (Anantha, 29 Oct 2026): Delta_HSE at this reduced mesh; the PBE partner is the PBE SCF printed first by the same HSE run (same k, same nbnd): scripts/scissor.py --pbe-from-hse. KDP test of the reduced mesh: Delta_HSE 1.8948 (1x1x1), 1.9299 (2x2x2), 1.8499 eV (4x4x4), PROGRESS.md 29 Oct",
+   "k_points_card": "gamma: QE Gamma-point algorithms (real wavefunctions); same result as automatic 1 1 1, validated on SA_H2PO4 13 Nov 2026 (validation/hse_gamma_tricks/SA_H2PO4)",
+   "ecutfock": "not set: QE default min(ecutrho, 4 ecutwfc) = 280 Ry at 70/560",
+   "exxdiv_treatment": "gygi-baldereschi",
+   "vdw": "none (D3 does not change eigenvalues)",
+   "nosym": false,
+   "nosym_reason": null,
+   "tstress": false,
+   "tprnfor": false,
+   "conv_thr_Ry": 1.68e-08,
+   "commensurate_q_meshes": [
+    [
+     1,
+     1,
+     1
+    ],
+    [
+     1,
+     3,
+     1
+    ],
+    [
+     3,
+     1,
+     1
+    ],
+    [
+     3,
+     3,
+     1
+    ]
+   ],
+   "inputs": {
+    "hse_gap.in": {
+     "prefix": "SA_Cl_hse",
+     "q_mesh": [
+      1,
+      1,
+      1
+     ],
+     "pbe_partner": "scf.in",
+     "ecutfock_Ry": "not set: code default min(ecutrho, 4 ecutwfc) = 280 Ry",
+     "purpose": "production HSE06 gap"
+    }
+   },
+   "nc_check": null,
+   "gap_recipe": {
+    "delta_hse": "Delta_HSE = [e_c - e_v]^HSE - [e_c - e_v]^PBE from hse_gap.out and scf.out: same k_scf points and same nbnd, so only the functional differs. Take e_v and e_c at the k_scf points nearest the PBE VBM and CBM found below",
+    "reported_gap": "E_g(HSE) = E_g^PBE at the true band extrema (bands.out path and the k_dos grid of nscf_dos.out) + Delta_HSE. The gap read off k_scf alone overestimates E_g when an extremum is off the grid, and k_scf cannot decide direct vs indirect; decide that from the PBE bands",
+    "abinit_vs_qe": "PLAN 6.3 check (<= 0.03-0.05 eV) at identical k: nscf_kopt.out (QE on k_opt) against the ABINIT gs/nscf_ibz run on the same k_opt; at least at Gamma, which lies on every Gamma-centred grid",
+    "optic_scissor": "optic scissor = dfpt_sciss = Delta_HSE + (E_g^QE - E_g^ABINIT at the same k), converted to Ha (--scissor-ha)",
+    "rule": "never subtract gaps taken on different k-point sets: the k-sampling difference alone can exceed the 0.03 eV tolerance",
+    "special_points_on_grids": {
+     "scf": [
+      "G = Gamma"
+     ],
+     "dos": [
+      "G = Gamma",
+      "X = a*/2",
+      "S = a*/2 + b*/2",
+      "Y = b*/2",
+      "Z = c*/2",
+      "U = a*/2 + c*/2",
+      "R = a*/2 + b*/2 + c*/2",
+      "T = b*/2 + c*/2"
+     ],
+     "optics": [
+      "G = Gamma",
+      "Y = b*/2"
+     ]
+    }
+   },
+   "note": "conv_thr is 1e-10 x nat, as for the PBE SCF; QE silently falls back to 1x1x1 for a non-commensurate q-mesh, so the generator refuses one"
+  },
+  "nocc": 272,
+  "nelec": 544,
+  "hse_max_seconds": 1800,
+  "hse_max_seconds_note": "HSE inputs only (--hse-max-seconds): below one ACE build, so each segment ends with a checkpoint right after a build"
+ },
+ "structure_files": {
+  "00_structure/SA_Cl_Hnorm_cell.xyz": "calculation cell, extxyz, frame preserved, same atom order as every input",
+  "00_structure/SA_Cl_Hnorm.cif": "calculation cell as CIF (compare_to_xrd.py reference); a CIF keeps only cell parameters, so a reader may reorient a non-orthogonal primitive cell",
+  "00_structure/SA_Cl_conventional.extxyz": "conventional cell after H normalisation, frame preserved",
+  "00_structure/SA_Cl_conventional.cif": "conventional cell after H normalisation"
+ },
+ "abinit": {
+  "version": "ABINIT 10.0.3 + optic (conda-forge h56c00c8_2, envs/locks/abinit.lock.txt)",
+  "version_note": "planned build; the version that ran is read from each .abo header",
+  "ecut_Ha": 42.0,
+  "ixc": 11,
+  "k_optics": [
+   5,
+   4,
+   1
+  ],
+  "kdens_optics_A": 30.0,
+  "nocc": 272,
+  "nelec": 544,
+  "nband_gs": 280,
+  "nband_optics": 1796,
+  "nband_converged": 1632,
+  "nband_factor": 6.0,
+  "nbdbuf_optics": 164,
+  "optic_nband_sum": 1632,
+  "nband_rule": "nband = round_up4(6 x nocc) + nbdbuf = 1632 + 164: the 1632 bands the plan specifies are all converged to tolwfr; the nbdbuf buffer bands on top are not (ABINIT nbdbuf doc: raise nband by the buffer). The NSCF/DDK carry 164 more bands than before (10 %), at a cost that grows at least linearly with nband",
+  "optic_nband_sum_rule": "nband_sum = the converged bands (default)",
+  "kptopt_fullbz": 2,
+  "optic_lin_components": [
+   "11",
+   "22",
+   "33",
+   "23",
+   "13",
+   "12"
+  ],
+  "optic_nonlin_components": [],
+  "optic_parameters": {
+   "broadening_Ha": 0.002,
+   "domega_Ha": 0.0003,
+   "maxomega_Ha": 0.4,
+   "tolerance": 0.002
+  },
+  "optic_variants": {
+   "optic_pbe": {
+    "file": "03_abinit_optics/optic_pbe.in",
+    "scissor_Ha": 0.0,
+    "broadening_Ha": 0.002,
+    "status": "ready",
+    "what": "PBE, no scissor"
+   },
+   "optic_hse": {
+    "file": "03_abinit_optics/optic_hse.in",
+    "scissor_Ha": null,
+    "broadening_Ha": 0.002,
+    "status": "template (__SCISSOR_HSE_HA__)",
+    "what": "HSE scissor (pending Stage 2)"
+   },
+   "optic_hse_plus300meV": {
+    "file": "03_abinit_optics/optic_hse_plus300meV.in",
+    "scissor_Ha": null,
+    "broadening_Ha": 0.002,
+    "status": "template (__SCISSOR_HSE_PLUS_0.3EV_HA__)",
+    "what": "HSE scissor + 0.3 eV (pending)"
+   },
+   "optic_hse_minus300meV": {
+    "file": "03_abinit_optics/optic_hse_minus300meV.in",
+    "scissor_Ha": null,
+    "broadening_Ha": 0.002,
+    "status": "template (__SCISSOR_HSE_MINUS_0.3EV_HA__)",
+    "what": "HSE scissor - 0.3 eV (pending)"
+   },
+   "optic_expedge": {
+    "file": "03_abinit_optics/optic_expedge.in",
+    "scissor_Ha": null,
+    "broadening_Ha": 0.002,
+    "status": "template (__SCISSOR_EXP_EDGE_HA__)",
+    "what": "scissor to the experimental edge (pending; only where a measured edge exists)"
+   }
+  },
+  "optic_files": {
+   "wfk": "nscf_fullbzo_WFK",
+   "ddk": [
+    "ddk_xo_1WF505",
+    "ddk_yo_1WF506",
+    "ddk_zo_1WF507"
+   ]
+  },
+  "ddk_for_optic": "nstep 1, nline 0, prtwf 3 (validated on toptic_1/2, validation/abinit_toptic/RESULT.md)",
+  "nscf_nstep": 3,
+  "kptopt3_check": null,
+  "ha_eV": 27.211386245988,
+  "kchunks": {
+   "n_chunks": 1,
+   "plan": "PLAN.md 4.4 wants the long full-BZ NSCF steps cut into 8-12 h segments. Until the toptic chunk test passes, the full-BZ NSCF is cut by time instead (abinit.exit + nscf_fullbz_restart.abi); once it passes, regenerate SA_Cl and SA_SO4 with --kchunks N chosen from the calibration timing"
+  },
+  "restart": {
+   "helper": "abinit_restart.py STEP_ID [--apply | --clean-stop] (in the system directory; standard library only)",
+   "contract": "A step that shares its directory with other ABINIT steps runs after them ('after' edges in 'steps'), because abinit.exit is per directory and would stop every ABINIT run there. An interrupted step resumes as follows. The interrupted output (<step>o_WFK, or the first-order <step>o_1WF<p>) is renamed to the _prev name only when (1) the newest .abo of the step ends with 'Calculation completed.' (ABINIT writes it after closing its files; a chkexit stop still ends this way) while the step is not converged, (2) the file has an intact Fortran record structure and (3) for a WFK, its number of k-blocks equals nkpt in that .abo. Then the *_restart input runs. After a hard kill (no completion line) the output is never used: the last good _prev file is kept and the restart input reuses it, or, if there is none (or it is older than the step's input, i.e. written for earlier inputs), the original input reruns from scratch. The rename is done by 'abinit_restart.py STEP --apply', which the job calls before every ABINIT run (the command that vm/submit_system.py writes for each step); the runner never renames files. On the VM a segment counts as a clean stop when ABINIT exited 0 and 'abinit_restart.py STEP --clean-stop' passes. A full-BZ WFK of tens of GB cannot be written inside the 75 s preemption grace, so the planned checkpoint is a timed stop, not the preemption: the VM command creates abinit.exit after --abinit-segment-h hours (default 8, PLAN.md 4.4) and ABINIT (chkexit 2) stops cleanly at the end of its current SCF/NSCF iteration.",
+   "status": "UNVALIDATED: test once in calibration (abinit.exit stop and kill -9, on gs, a NSCF and a DFPT step)",
+   "steps": {
+    "ab_gs": {
+     "dir": "03_abinit_optics",
+     "input": "gs.abi",
+     "restart_input": "gs_restart.abi",
+     "output": "gso_WFK",
+     "prev": "gs_prev_WFK",
+     "kind": "WFK",
+     "done_if": "converged",
+     "links": {}
+    },
+    "ab_nscf_ibz": {
+     "dir": "03_abinit_optics",
+     "input": "nscf_ibz.abi",
+     "restart_input": "nscf_ibz_restart.abi",
+     "output": "nscf_ibzo_WFK",
+     "prev": "nscf_ibz_prev_WFK",
+     "kind": "WFK",
+     "done_if": "converged",
+     "links": {}
+    },
+    "ab_nscf_fullbz": {
+     "dir": "03_abinit_optics",
+     "input": "nscf_fullbz.abi",
+     "restart_input": "nscf_fullbz_restart.abi",
+     "output": "nscf_fullbzo_WFK",
+     "prev": "nscf_fullbz_prev_WFK",
+     "kind": "WFK",
+     "done_if": "converged",
+     "links": {}
+    },
+    "ab_ddk_x": {
+     "dir": "03_abinit_optics",
+     "input": "ddk_x.abi",
+     "restart_input": null,
+     "output": "ddk_xo_1WF505",
+     "prev": null,
+     "kind": "1WF-prtwf3",
+     "done_if": "completed",
+     "links": {}
+    },
+    "ab_ddk_y": {
+     "dir": "03_abinit_optics",
+     "input": "ddk_y.abi",
+     "restart_input": null,
+     "output": "ddk_yo_1WF506",
+     "prev": null,
+     "kind": "1WF-prtwf3",
+     "done_if": "completed",
+     "links": {}
+    },
+    "ab_ddk_z": {
+     "dir": "03_abinit_optics",
+     "input": "ddk_z.abi",
+     "restart_input": null,
+     "output": "ddk_zo_1WF507",
+     "prev": null,
+     "kind": "1WF-prtwf3",
+     "done_if": "completed",
+     "links": {}
+    },
+    "dfpt_nscf_half": {
+     "dir": "05_abinit_dfpt_eps",
+     "input": "nscf_half.abi",
+     "restart_input": "nscf_half_restart.abi",
+     "output": "nscf_halfo_WFK",
+     "prev": "nscf_half_prev_WFK",
+     "kind": "WFK",
+     "done_if": "converged",
+     "links": {}
+    },
+    "dfpt_ddk_x": {
+     "dir": "05_abinit_dfpt_eps",
+     "input": "ddk_x.abi",
+     "restart_input": "ddk_x_restart.abi",
+     "output": "ddk_xo_1WF505",
+     "prev": "ddk_x_prev_1WF505",
+     "kind": "1WF",
+     "done_if": "converged",
+     "links": {
+      "ddk_x_rs_1WF505": "ddk_x_prev_1WF505"
+     }
+    },
+    "dfpt_ddk_y": {
+     "dir": "05_abinit_dfpt_eps",
+     "input": "ddk_y.abi",
+     "restart_input": "ddk_y_restart.abi",
+     "output": "ddk_yo_1WF506",
+     "prev": "ddk_y_prev_1WF506",
+     "kind": "1WF",
+     "done_if": "converged",
+     "links": {
+      "ddk_y_rs_1WF506": "ddk_y_prev_1WF506"
+     }
+    },
+    "dfpt_ddk_z": {
+     "dir": "05_abinit_dfpt_eps",
+     "input": "ddk_z.abi",
+     "restart_input": "ddk_z_restart.abi",
+     "output": "ddk_zo_1WF507",
+     "prev": "ddk_z_prev_1WF507",
+     "kind": "1WF",
+     "done_if": "converged",
+     "links": {
+      "ddk_z_rs_1WF507": "ddk_z_prev_1WF507"
+     }
+    },
+    "dfpt_efield_x_sciss0": {
+     "dir": "05_abinit_dfpt_eps",
+     "input": "efield_x_sciss0.abi",
+     "restart_input": "efield_x_sciss0_restart.abi",
+     "output": "efield_x_sciss0o_1WF508",
+     "prev": "efield_x_sciss0_prev_1WF508",
+     "kind": "1WF",
+     "done_if": "converged",
+     "links": {
+      "efield_x_sciss0_rs_1WF505": "ddk_xo_1WF505",
+      "efield_x_sciss0_rs_1WF506": "ddk_yo_1WF506",
+      "efield_x_sciss0_rs_1WF507": "ddk_zo_1WF507",
+      "efield_x_sciss0_rs_1WF508": "efield_x_sciss0_prev_1WF508"
+     }
+    },
+    "dfpt_efield_y_sciss0": {
+     "dir": "05_abinit_dfpt_eps",
+     "input": "efield_y_sciss0.abi",
+     "restart_input": "efield_y_sciss0_restart.abi",
+     "output": "efield_y_sciss0o_1WF509",
+     "prev": "efield_y_sciss0_prev_1WF509",
+     "kind": "1WF",
+     "done_if": "converged",
+     "links": {
+      "efield_y_sciss0_rs_1WF505": "ddk_xo_1WF505",
+      "efield_y_sciss0_rs_1WF506": "ddk_yo_1WF506",
+      "efield_y_sciss0_rs_1WF507": "ddk_zo_1WF507",
+      "efield_y_sciss0_rs_1WF509": "efield_y_sciss0_prev_1WF509"
+     }
+    },
+    "dfpt_efield_z_sciss0": {
+     "dir": "05_abinit_dfpt_eps",
+     "input": "efield_z_sciss0.abi",
+     "restart_input": "efield_z_sciss0_restart.abi",
+     "output": "efield_z_sciss0o_1WF510",
+     "prev": "efield_z_sciss0_prev_1WF510",
+     "kind": "1WF",
+     "done_if": "converged",
+     "links": {
+      "efield_z_sciss0_rs_1WF505": "ddk_xo_1WF505",
+      "efield_z_sciss0_rs_1WF506": "ddk_yo_1WF506",
+      "efield_z_sciss0_rs_1WF507": "ddk_zo_1WF507",
+      "efield_z_sciss0_rs_1WF510": "efield_z_sciss0_prev_1WF510"
+     }
+    },
+    "dfpt_efield_x_hse": {
+     "dir": "05_abinit_dfpt_eps",
+     "input": "efield_x_hse.abi",
+     "restart_input": "efield_x_hse_restart.abi",
+     "output": "efield_x_hseo_1WF508",
+     "prev": "efield_x_hse_prev_1WF508",
+     "kind": "1WF",
+     "done_if": "converged",
+     "links": {
+      "efield_x_hse_rs_1WF505": "ddk_xo_1WF505",
+      "efield_x_hse_rs_1WF506": "ddk_yo_1WF506",
+      "efield_x_hse_rs_1WF507": "ddk_zo_1WF507",
+      "efield_x_hse_rs_1WF508": "efield_x_hse_prev_1WF508"
+     }
+    },
+    "dfpt_efield_y_hse": {
+     "dir": "05_abinit_dfpt_eps",
+     "input": "efield_y_hse.abi",
+     "restart_input": "efield_y_hse_restart.abi",
+     "output": "efield_y_hseo_1WF509",
+     "prev": "efield_y_hse_prev_1WF509",
+     "kind": "1WF",
+     "done_if": "converged",
+     "links": {
+      "efield_y_hse_rs_1WF505": "ddk_xo_1WF505",
+      "efield_y_hse_rs_1WF506": "ddk_yo_1WF506",
+      "efield_y_hse_rs_1WF507": "ddk_zo_1WF507",
+      "efield_y_hse_rs_1WF509": "efield_y_hse_prev_1WF509"
+     }
+    },
+    "dfpt_efield_z_hse": {
+     "dir": "05_abinit_dfpt_eps",
+     "input": "efield_z_hse.abi",
+     "restart_input": "efield_z_hse_restart.abi",
+     "output": "efield_z_hseo_1WF510",
+     "prev": "efield_z_hse_prev_1WF510",
+     "kind": "1WF",
+     "done_if": "converged",
+     "links": {
+      "efield_z_hse_rs_1WF505": "ddk_xo_1WF505",
+      "efield_z_hse_rs_1WF506": "ddk_yo_1WF506",
+      "efield_z_hse_rs_1WF507": "ddk_zo_1WF507",
+      "efield_z_hse_rs_1WF510": "efield_z_hse_prev_1WF510"
+     }
+    }
+   }
+  },
+  "optic_nband_sum_scan": {
+   "values": [
+    656,
+    816,
+    1224
+   ],
+   "base_nband_sum": 1632,
+   "nband_converged": 1632,
+   "rule": "optic_<variant>_nbs<N>.in = optic_<variant>.in with nband_sum = N (same WFK, DDK, scissor and broadening): the PLAN 6.3 nband_sum scan on this NSCF. Optional steps (steps[].optional): vm/submit_system.py submits them only when named in --steps or with --with-scan",
+   "inputs": {
+    "optic_pbe_nbs656": {
+     "file": "03_abinit_optics/optic_pbe_nbs656.in",
+     "base_variant": "optic_pbe",
+     "nband_sum": 656,
+     "status": "ready"
+    },
+    "optic_pbe_nbs816": {
+     "file": "03_abinit_optics/optic_pbe_nbs816.in",
+     "base_variant": "optic_pbe",
+     "nband_sum": 816,
+     "status": "ready"
+    },
+    "optic_pbe_nbs1224": {
+     "file": "03_abinit_optics/optic_pbe_nbs1224.in",
+     "base_variant": "optic_pbe",
+     "nband_sum": 1224,
+     "status": "ready"
+    },
+    "optic_hse_nbs656": {
+     "file": "03_abinit_optics/optic_hse_nbs656.in",
+     "base_variant": "optic_hse",
+     "nband_sum": 656,
+     "status": "template (__SCISSOR_HSE_HA__)"
+    },
+    "optic_hse_nbs816": {
+     "file": "03_abinit_optics/optic_hse_nbs816.in",
+     "base_variant": "optic_hse",
+     "nband_sum": 816,
+     "status": "template (__SCISSOR_HSE_HA__)"
+    },
+    "optic_hse_nbs1224": {
+     "file": "03_abinit_optics/optic_hse_nbs1224.in",
+     "base_variant": "optic_hse",
+     "nband_sum": 1224,
+     "status": "template (__SCISSOR_HSE_HA__)"
+    },
+    "optic_hse_plus300meV_nbs656": {
+     "file": "03_abinit_optics/optic_hse_plus300meV_nbs656.in",
+     "base_variant": "optic_hse_plus300meV",
+     "nband_sum": 656,
+     "status": "template (__SCISSOR_HSE_PLUS_0.3EV_HA__)"
+    },
+    "optic_hse_plus300meV_nbs816": {
+     "file": "03_abinit_optics/optic_hse_plus300meV_nbs816.in",
+     "base_variant": "optic_hse_plus300meV",
+     "nband_sum": 816,
+     "status": "template (__SCISSOR_HSE_PLUS_0.3EV_HA__)"
+    },
+    "optic_hse_plus300meV_nbs1224": {
+     "file": "03_abinit_optics/optic_hse_plus300meV_nbs1224.in",
+     "base_variant": "optic_hse_plus300meV",
+     "nband_sum": 1224,
+     "status": "template (__SCISSOR_HSE_PLUS_0.3EV_HA__)"
+    },
+    "optic_hse_minus300meV_nbs656": {
+     "file": "03_abinit_optics/optic_hse_minus300meV_nbs656.in",
+     "base_variant": "optic_hse_minus300meV",
+     "nband_sum": 656,
+     "status": "template (__SCISSOR_HSE_MINUS_0.3EV_HA__)"
+    },
+    "optic_hse_minus300meV_nbs816": {
+     "file": "03_abinit_optics/optic_hse_minus300meV_nbs816.in",
+     "base_variant": "optic_hse_minus300meV",
+     "nband_sum": 816,
+     "status": "template (__SCISSOR_HSE_MINUS_0.3EV_HA__)"
+    },
+    "optic_hse_minus300meV_nbs1224": {
+     "file": "03_abinit_optics/optic_hse_minus300meV_nbs1224.in",
+     "base_variant": "optic_hse_minus300meV",
+     "nband_sum": 1224,
+     "status": "template (__SCISSOR_HSE_MINUS_0.3EV_HA__)"
+    },
+    "optic_expedge_nbs656": {
+     "file": "03_abinit_optics/optic_expedge_nbs656.in",
+     "base_variant": "optic_expedge",
+     "nband_sum": 656,
+     "status": "template (__SCISSOR_EXP_EDGE_HA__)"
+    },
+    "optic_expedge_nbs816": {
+     "file": "03_abinit_optics/optic_expedge_nbs816.in",
+     "base_variant": "optic_expedge",
+     "nband_sum": 816,
+     "status": "template (__SCISSOR_EXP_EDGE_HA__)"
+    },
+    "optic_expedge_nbs1224": {
+     "file": "03_abinit_optics/optic_expedge_nbs1224.in",
+     "base_variant": "optic_expedge",
+     "nband_sum": 1224,
+     "status": "template (__SCISSOR_EXP_EDGE_HA__)"
+    }
+   }
+  }
+ },
+ "phonons": {
+  "code": "QE ph.x 7.5 at q = 0; D3(BJ) two-body through d3hess.x (vm/validate/qe_ph_d3hess.sh)",
+  "scf_conv_thr_Ry": 3.36e-12,
+  "tr2_ph": 1e-16,
+  "max_seconds": 28000,
+  "order": "scf_ph -> d3hess -> ph_gamma -> dynmat -> ph_eps_lrpa -> ph_eps_lnoloc: the ph.x runs share prefix and outdir (./tmp/_ph0/<prefix>.phsave), so they run one after another",
+  "restart": "every ph.x input has max_seconds. After a clean stop (max_seconds or <prefix>.EXIT: 'Maximum CPU time exceeded' / 'Program stopped by user request' in the output) the next segment runs <name>_recover.in (recover = .true.) in the same directory with the same ranks, threads and -nk. After an unclean stop the VM runner reruns <name>.in from scratch (no snapshot of tmp/_ph0; vm/submit_system.py). UNVALIDATED: test once in calibration",
+  "note": "lrpa/lnoloc need trans=.false. (phq_readin.f90); planned for KDP and the polar salts"
+ },
+ "dfpt_eps": {
+  "nband": 272,
+  "nbdbuf": 0,
+  "kptopt": 2,
+  "k_mesh": [
+   5,
+   4,
+   1
+  ],
+  "tolwfr": 1e-22,
+  "tolvrs": 1e-12,
+  "dfpt_sciss_Ha": {
+   "sciss0": 0.0,
+   "hse": null
+  },
+  "status": {
+   "sciss0": "ready",
+   "hse": "template (__DFPT_SCISS_HSE_HA__)"
+  },
+  "order": "(03 gs) -> nscf_half -> ddk_x -> ddk_y -> ddk_z -> link_ddk.sh -> efield_{x,y,z}_sciss0 -> efield_{x,y,z}_hse, one after another (one directory, one abinit.exit) -> mrgddb < mrgddb_<tag>.in -> anaddb anaddb_eps_<tag>.abi (dieflag 2)",
+  "restart": "nscf_half_restart.abi reads nscf_half_prev_WFK; ddk_<c>_restart.abi and efield_<c>_<tag>_restart.abi read the interrupted first-order WF with ird1wf 1 under their own indata_prefix (<step>_rs), linked by abinit_restart.py; UNVALIDATED: test once in calibration",
+  "scissor_recipe": "dfpt_sciss for the 'hse' runs = the optic scissor (qe.hse.gap_recipe)",
+  "note": "PLAN.md 6.4: dfpt_sciss = HSE scissor for all six, 0 for the small cells; dfpt_sciss does not act on the ddk (ABINIT doc), so the DDK runs are shared"
+ },
+ "atoms": {
+  "natoms_calc": 168,
+  "natoms_conventional": 168,
+  "formula_calc": "C48H72Cl8N16O16S8",
+  "species_order": [
+   "H",
+   "C",
+   "N",
+   "O",
+   "S",
+   "Cl"
+  ],
+  "counts": {
+   "H": 72,
+   "C": 48,
+   "N": 16,
+   "O": 16,
+   "S": 8,
+   "Cl": 8
+  }
+ },
+ "electrons": {
+  "qe": {
+   "zval": {
+    "H": 1,
+    "C": 4,
+    "N": 5,
+    "O": 6,
+    "S": 6,
+    "Cl": 7
+   },
+   "nelec": 544,
+   "nocc": 272
+  },
+  "abinit": {
+   "zval": {
+    "H": 1,
+    "C": 4,
+    "N": 5,
+    "O": 6,
+    "S": 6,
+    "Cl": 7
+   },
+   "nelec": 544,
+   "nocc": 272
+  },
+  "even": true,
+  "spin": "unpolarised (closed shell)"
+ },
+ "centrosymmetric": true,
+ "kmesh": {
+  "rule": "n_i = ceil(L |b_i|) on the calculation cell, b_i = reciprocal vectors without 2 pi (|b_i| = 1/d_i, d_i = spacing of the lattice planes normal to b_i); Gamma-centred. The k spacing |b_i|/n_i (dk_per_A) is then at most 1/L in every direction for every cell shape, so all systems, including the slanted primitive cells, are sampled at the same minimum density per 1/A. Raised, never lowered, where the point group needs it",
+  "scf": {
+   "L_A": 20.0,
+   "target_dk_per_A": 0.05,
+   "rule_mesh": [
+    3,
+    3,
+    1
+   ],
+   "mesh": [
+    3,
+    3,
+    1
+   ],
+   "raised_for_symmetry": false,
+   "dk_per_A": [
+    0.04468,
+    0.04313,
+    0.03155
+   ],
+   "dk_max_per_A": 0.04468,
+   "Nk_times_volume_A3": 16446,
+   "n_full": 9,
+   "n_time_reversal": 5,
+   "n_ibz_spglib": 4
+  },
+  "dos": {
+   "L_A": 40.0,
+   "target_dk_per_A": 0.025,
+   "rule_mesh": [
+    6,
+    6,
+    2
+   ],
+   "mesh": [
+    6,
+    6,
+    2
+   ],
+   "raised_for_symmetry": false,
+   "dk_per_A": [
+    0.02234,
+    0.02157,
+    0.01578
+   ],
+   "dk_max_per_A": 0.02234,
+   "Nk_times_volume_A3": 131568,
+   "n_full": 72,
+   "n_time_reversal": 40,
+   "n_ibz_spglib": 32
+  },
+  "optics": {
+   "L_A": 30.0,
+   "target_dk_per_A": 0.03333,
+   "rule_mesh": [
+    5,
+    4,
+    1
+   ],
+   "mesh": [
+    5,
+    4,
+    1
+   ],
+   "raised_for_symmetry": false,
+   "dk_per_A": [
+    0.02681,
+    0.03235,
+    0.03155
+   ],
+   "dk_max_per_A": 0.03235,
+   "Nk_times_volume_A3": 36547,
+   "n_full": 20,
+   "n_time_reversal": 11,
+   "n_ibz_spglib": 9
+  }
+ },
+ "pseudopotentials": {
+  "check": {
+   "qe": "names, z_valence and md5 read from the files in --pseudo-dir",
+   "abinit": "names, zion, pspxc and md5 read from the files in --nc-dir",
+   "dir_note": "the files are identified by their md5 (and the published md5 where one is on record); qe_dir_given/abinit_dir_given are only the folders this run read them from, which may be temporary copies. pw.x reads $ESPRESSO_PSEUDO and ABINIT $ABI_PSPDIR at run time; check the md5s there against these records (vm/README.md 2.3)"
+  },
+  "qe": {
+   "H": {
+    "file": "H.pbe-rrkjus_psl.1.0.0.UPF",
+    "md5": "f52b6d4d1c606e5624b1dc7b2218f220",
+    "zval": 1,
+    "pseudo_type": "USPP",
+    "published_md5": "f52b6d4d1c606e5624b1dc7b2218f220",
+    "md5_matches_published": true
+   },
+   "C": {
+    "file": "C.pbe-n-kjpaw_psl.1.0.0.UPF",
+    "md5": "5d2aebdfa2cae82b50a7e79e9516da0f",
+    "zval": 4,
+    "pseudo_type": "PAW",
+    "published_md5": "5d2aebdfa2cae82b50a7e79e9516da0f",
+    "md5_matches_published": true
+   },
+   "N": {
+    "file": "N.pbe-n-radius_5.UPF",
+    "md5": "16739722b17309cd8fe442a2ace49922",
+    "zval": 5,
+    "pseudo_type": "USPP",
+    "published_md5": "16739722b17309cd8fe442a2ace49922",
+    "md5_matches_published": true
+   },
+   "O": {
+    "file": "O.pbe-n-kjpaw_psl.0.1.UPF",
+    "md5": "0234752ac141de4415c5fc33072bef88",
+    "zval": 6,
+    "pseudo_type": "PAW",
+    "published_md5": "0234752ac141de4415c5fc33072bef88",
+    "md5_matches_published": true
+   },
+   "S": {
+    "file": "s_pbe_v1.4.uspp.F.UPF",
+    "md5": "88d86576ff6df21479756cfb9bdac1df",
+    "zval": 6,
+    "pseudo_type": null,
+    "published_md5": "88d86576ff6df21479756cfb9bdac1df",
+    "md5_matches_published": true
+   },
+   "Cl": {
+    "file": "cl_pbe_v1.4.uspp.F.UPF",
+    "md5": "fc6f6913ecf08c9257cb748ef0700058",
+    "zval": 7,
+    "pseudo_type": null,
+    "published_md5": "fc6f6913ecf08c9257cb748ef0700058",
+    "md5_matches_published": true
+   }
+  },
+  "abinit": {
+   "H": {
+    "file": "H.psp8",
+    "md5": "20698c48a21fe3532638b4d685fd1c8b",
+    "zval": 1,
+    "pspcod": 8,
+    "pspxc": 11,
+    "published_md5": "20698c48a21fe3532638b4d685fd1c8b",
+    "md5_matches_published": true
+   },
+   "C": {
+    "file": "C.psp8",
+    "md5": "8af239e6261c16367070328997070877",
+    "zval": 4,
+    "pspcod": 8,
+    "pspxc": 11,
+    "published_md5": "8af239e6261c16367070328997070877",
+    "md5_matches_published": true
+   },
+   "N": {
+    "file": "N.psp8",
+    "md5": "01bdf84d59ae6bc236a02b05a98ec0f5",
+    "zval": 5,
+    "pspcod": 8,
+    "pspxc": 11,
+    "published_md5": "01bdf84d59ae6bc236a02b05a98ec0f5",
+    "md5_matches_published": true
+   },
+   "O": {
+    "file": "O.psp8",
+    "md5": "abbcf0645b4a6d69360cd16bcad3e730",
+    "zval": 6,
+    "pspcod": 8,
+    "pspxc": 11,
+    "published_md5": "abbcf0645b4a6d69360cd16bcad3e730",
+    "md5_matches_published": true
+   },
+   "S": {
+    "file": "S.psp8",
+    "md5": "bfa270bf1631b0df1a1d98e9ab044d60",
+    "zval": 6,
+    "pspcod": 8,
+    "pspxc": 11,
+    "published_md5": "bfa270bf1631b0df1a1d98e9ab044d60",
+    "md5_matches_published": true
+   },
+   "Cl": {
+    "file": "Cl.psp8",
+    "md5": "a99ff832005f996c014846e25d8c3f0d",
+    "zval": 7,
+    "pspcod": 8,
+    "pspxc": 11,
+    "published_md5": "a99ff832005f996c014846e25d8c3f0d",
+    "md5_matches_published": true
+   }
+  },
+  "qe_dir_given": "/root/sulfa-nlo-archive/pseudo/sssp",
+  "abinit_dir_given": "/root/sulfa-nlo-archive/pseudo/dojo_nc_pbe_standard",
+  "hse_nc": null
+ },
+ "nband": {
+  "qe_scf": 288,
+  "qe_nscf_dos": 408,
+  "qe_bands": 340,
+  "qe_nscf_kopt": 280,
+  "qe_hse": 288,
+  "abinit_gs": 280,
+  "abinit_optics": 1796,
+  "abinit_optics_converged": 1632,
+  "abinit_nbdbuf": 164,
+  "abinit_optic_nband_sum": 1632,
+  "abinit_dfpt": 272
+ },
+ "formula": "C48H72Cl8N16O16S8",
+ "natoms": 168,
+ "spacegroup": "Pccn",
+ "pointgroup": "mmm",
+ "nelec_qe": 544,
+ "nelec_abinit": 544,
+ "kmesh_scf": [
+  3,
+  3,
+  1
+ ],
+ "kmesh_dos": [
+  6,
+  6,
+  2
+ ],
+ "kmesh_optics": [
+  5,
+  4,
+  1
+ ],
+ "abinit_nband_gs": 280,
+ "abinit_nband_optics": 1796,
+ "optic_nonlin_components": [],
+ "steps": [
+  {
+   "id": "qe_relax",
+   "input": "01_qe_relax/relax_fixedcell.in",
+   "code": "pw.x",
+   "after": [],
+   "prefix": "SA_Cl",
+   "restart": "01_qe_relax/relax_fixedcell.restart.in"
+  },
+  {
+   "id": "qe_vc_relax",
+   "input": "01_qe_relax/vc_relax.in",
+   "code": "pw.x",
+   "after": [
+    "qe_relax accepted",
+    "make_inputs.py --vc-start"
+   ],
+   "prefix": "SA_Cl_vc",
+   "restart": "01_qe_relax/vc_relax.restart.in",
+   "status": "not written yet: make_inputs.py --vc-start from the accepted fixed-cell geometry (PLAN 6.2)"
+  },
+  {
+   "id": "qe_scf",
+   "input": "02_qe_electronic/scf.in",
+   "code": "pw.x",
+   "after": [
+    "--from-relaxed"
+   ],
+   "prefix": "SA_Cl",
+   "restart": "02_qe_electronic/scf.restart.in"
+  },
+  {
+   "id": "qe_nscf_dos",
+   "input": "02_qe_electronic/nscf_dos.in",
+   "code": "pw.x",
+   "after": [
+    "qe_scf"
+   ],
+   "prefix": "SA_Cl",
+   "restart": "rerun"
+  },
+  {
+   "id": "qe_projwfc",
+   "input": "02_qe_electronic/projwfc.in",
+   "code": "projwfc.x",
+   "after": [
+    "qe_nscf_dos"
+   ]
+  },
+  {
+   "id": "qe_bands",
+   "input": "02_qe_electronic/bands.in",
+   "code": "pw.x",
+   "after": [
+    "qe_projwfc"
+   ],
+   "prefix": "SA_Cl",
+   "restart": "rerun"
+  },
+  {
+   "id": "qe_bands_pp",
+   "input": "02_qe_electronic/bands_pp.in",
+   "code": "bands.x",
+   "after": [
+    "qe_bands"
+   ]
+  },
+  {
+   "id": "qe_nscf_kopt",
+   "input": "02_qe_electronic/nscf_kopt.in",
+   "code": "pw.x",
+   "after": [
+    "qe_bands_pp"
+   ],
+   "prefix": "SA_Cl",
+   "restart": "rerun"
+  },
+  {
+   "id": "qe_hse",
+   "input": "02_qe_electronic/hse_gap.in",
+   "code": "pw.x",
+   "after": [
+    "--from-relaxed"
+   ],
+   "prefix": "SA_Cl_hse",
+   "restart": "02_qe_electronic/hse_gap.restart.in",
+   "pbe_partner": "02_qe_electronic/scf.in"
+  },
+  {
+   "id": "ab_gs",
+   "input": "03_abinit_optics/gs.abi",
+   "code": "abinit",
+   "after": [
+    "--from-relaxed"
+   ],
+   "restart": "abinit_restart.py ab_gs"
+  },
+  {
+   "id": "ab_nscf_ibz",
+   "input": "03_abinit_optics/nscf_ibz.abi",
+   "code": "abinit",
+   "after": [
+    "ab_gs"
+   ],
+   "restart": "abinit_restart.py ab_nscf_ibz"
+  },
+  {
+   "id": "ab_nscf_fullbz",
+   "input": "03_abinit_optics/nscf_fullbz.abi",
+   "code": "abinit",
+   "after": [
+    "ab_nscf_ibz"
+   ],
+   "restart": "abinit_restart.py ab_nscf_fullbz"
+  },
+  {
+   "id": "ab_ddk_x",
+   "input": "03_abinit_optics/ddk_x.abi",
+   "code": "abinit",
+   "after": [
+    "ab_nscf_fullbz"
+   ],
+   "restart": "rerun (abinit_restart.py says)"
+  },
+  {
+   "id": "ab_ddk_y",
+   "input": "03_abinit_optics/ddk_y.abi",
+   "code": "abinit",
+   "after": [
+    "ab_ddk_x"
+   ],
+   "restart": "rerun (abinit_restart.py says)"
+  },
+  {
+   "id": "ab_ddk_z",
+   "input": "03_abinit_optics/ddk_z.abi",
+   "code": "abinit",
+   "after": [
+    "ab_ddk_y"
+   ],
+   "restart": "rerun (abinit_restart.py says)"
+  },
+  {
+   "id": "ab_optic_pbe",
+   "input": "03_abinit_optics/optic_pbe.in",
+   "code": "optic",
+   "after": [
+    "ab_ddk_z"
+   ],
+   "status": "ready"
+  },
+  {
+   "id": "ab_optic_hse",
+   "input": "03_abinit_optics/optic_hse.in",
+   "code": "optic",
+   "after": [
+    "ab_ddk_z"
+   ],
+   "status": "template (__SCISSOR_HSE_HA__)"
+  },
+  {
+   "id": "ab_optic_hse_plus300meV",
+   "input": "03_abinit_optics/optic_hse_plus300meV.in",
+   "code": "optic",
+   "after": [
+    "ab_ddk_z"
+   ],
+   "status": "template (__SCISSOR_HSE_PLUS_0.3EV_HA__)"
+  },
+  {
+   "id": "ab_optic_hse_minus300meV",
+   "input": "03_abinit_optics/optic_hse_minus300meV.in",
+   "code": "optic",
+   "after": [
+    "ab_ddk_z"
+   ],
+   "status": "template (__SCISSOR_HSE_MINUS_0.3EV_HA__)"
+  },
+  {
+   "id": "ab_optic_expedge",
+   "input": "03_abinit_optics/optic_expedge.in",
+   "code": "optic",
+   "after": [
+    "ab_ddk_z"
+   ],
+   "status": "template (__SCISSOR_EXP_EDGE_HA__)"
+  },
+  {
+   "id": "ab_optic_pbe_nbs656",
+   "input": "03_abinit_optics/optic_pbe_nbs656.in",
+   "code": "optic",
+   "after": [
+    "ab_ddk_z"
+   ],
+   "status": "ready",
+   "optional": "nband_sum scan (PLAN 6.3): submitted only when named in --steps or with --with-scan"
+  },
+  {
+   "id": "ab_optic_pbe_nbs816",
+   "input": "03_abinit_optics/optic_pbe_nbs816.in",
+   "code": "optic",
+   "after": [
+    "ab_ddk_z"
+   ],
+   "status": "ready",
+   "optional": "nband_sum scan (PLAN 6.3): submitted only when named in --steps or with --with-scan"
+  },
+  {
+   "id": "ab_optic_pbe_nbs1224",
+   "input": "03_abinit_optics/optic_pbe_nbs1224.in",
+   "code": "optic",
+   "after": [
+    "ab_ddk_z"
+   ],
+   "status": "ready",
+   "optional": "nband_sum scan (PLAN 6.3): submitted only when named in --steps or with --with-scan"
+  },
+  {
+   "id": "ab_optic_hse_nbs656",
+   "input": "03_abinit_optics/optic_hse_nbs656.in",
+   "code": "optic",
+   "after": [
+    "ab_ddk_z"
+   ],
+   "status": "template (__SCISSOR_HSE_HA__)",
+   "optional": "nband_sum scan (PLAN 6.3): submitted only when named in --steps or with --with-scan"
+  },
+  {
+   "id": "ab_optic_hse_nbs816",
+   "input": "03_abinit_optics/optic_hse_nbs816.in",
+   "code": "optic",
+   "after": [
+    "ab_ddk_z"
+   ],
+   "status": "template (__SCISSOR_HSE_HA__)",
+   "optional": "nband_sum scan (PLAN 6.3): submitted only when named in --steps or with --with-scan"
+  },
+  {
+   "id": "ab_optic_hse_nbs1224",
+   "input": "03_abinit_optics/optic_hse_nbs1224.in",
+   "code": "optic",
+   "after": [
+    "ab_ddk_z"
+   ],
+   "status": "template (__SCISSOR_HSE_HA__)",
+   "optional": "nband_sum scan (PLAN 6.3): submitted only when named in --steps or with --with-scan"
+  },
+  {
+   "id": "ab_optic_hse_plus300meV_nbs656",
+   "input": "03_abinit_optics/optic_hse_plus300meV_nbs656.in",
+   "code": "optic",
+   "after": [
+    "ab_ddk_z"
+   ],
+   "status": "template (__SCISSOR_HSE_PLUS_0.3EV_HA__)",
+   "optional": "nband_sum scan (PLAN 6.3): submitted only when named in --steps or with --with-scan"
+  },
+  {
+   "id": "ab_optic_hse_plus300meV_nbs816",
+   "input": "03_abinit_optics/optic_hse_plus300meV_nbs816.in",
+   "code": "optic",
+   "after": [
+    "ab_ddk_z"
+   ],
+   "status": "template (__SCISSOR_HSE_PLUS_0.3EV_HA__)",
+   "optional": "nband_sum scan (PLAN 6.3): submitted only when named in --steps or with --with-scan"
+  },
+  {
+   "id": "ab_optic_hse_plus300meV_nbs1224",
+   "input": "03_abinit_optics/optic_hse_plus300meV_nbs1224.in",
+   "code": "optic",
+   "after": [
+    "ab_ddk_z"
+   ],
+   "status": "template (__SCISSOR_HSE_PLUS_0.3EV_HA__)",
+   "optional": "nband_sum scan (PLAN 6.3): submitted only when named in --steps or with --with-scan"
+  },
+  {
+   "id": "ab_optic_hse_minus300meV_nbs656",
+   "input": "03_abinit_optics/optic_hse_minus300meV_nbs656.in",
+   "code": "optic",
+   "after": [
+    "ab_ddk_z"
+   ],
+   "status": "template (__SCISSOR_HSE_MINUS_0.3EV_HA__)",
+   "optional": "nband_sum scan (PLAN 6.3): submitted only when named in --steps or with --with-scan"
+  },
+  {
+   "id": "ab_optic_hse_minus300meV_nbs816",
+   "input": "03_abinit_optics/optic_hse_minus300meV_nbs816.in",
+   "code": "optic",
+   "after": [
+    "ab_ddk_z"
+   ],
+   "status": "template (__SCISSOR_HSE_MINUS_0.3EV_HA__)",
+   "optional": "nband_sum scan (PLAN 6.3): submitted only when named in --steps or with --with-scan"
+  },
+  {
+   "id": "ab_optic_hse_minus300meV_nbs1224",
+   "input": "03_abinit_optics/optic_hse_minus300meV_nbs1224.in",
+   "code": "optic",
+   "after": [
+    "ab_ddk_z"
+   ],
+   "status": "template (__SCISSOR_HSE_MINUS_0.3EV_HA__)",
+   "optional": "nband_sum scan (PLAN 6.3): submitted only when named in --steps or with --with-scan"
+  },
+  {
+   "id": "ab_optic_expedge_nbs656",
+   "input": "03_abinit_optics/optic_expedge_nbs656.in",
+   "code": "optic",
+   "after": [
+    "ab_ddk_z"
+   ],
+   "status": "template (__SCISSOR_EXP_EDGE_HA__)",
+   "optional": "nband_sum scan (PLAN 6.3): submitted only when named in --steps or with --with-scan"
+  },
+  {
+   "id": "ab_optic_expedge_nbs816",
+   "input": "03_abinit_optics/optic_expedge_nbs816.in",
+   "code": "optic",
+   "after": [
+    "ab_ddk_z"
+   ],
+   "status": "template (__SCISSOR_EXP_EDGE_HA__)",
+   "optional": "nband_sum scan (PLAN 6.3): submitted only when named in --steps or with --with-scan"
+  },
+  {
+   "id": "ab_optic_expedge_nbs1224",
+   "input": "03_abinit_optics/optic_expedge_nbs1224.in",
+   "code": "optic",
+   "after": [
+    "ab_ddk_z"
+   ],
+   "status": "template (__SCISSOR_EXP_EDGE_HA__)",
+   "optional": "nband_sum scan (PLAN 6.3): submitted only when named in --steps or with --with-scan"
+  },
+  {
+   "id": "ph_scf",
+   "input": "04_phonons/scf_ph.in",
+   "code": "pw.x",
+   "after": [
+    "--from-relaxed"
+   ],
+   "prefix": "SA_Cl_ph",
+   "restart": "04_phonons/scf_ph.restart.in"
+  },
+  {
+   "id": "ph_d3hess",
+   "input": "04_phonons/d3hess.in",
+   "code": "d3hess.x",
+   "after": [
+    "ph_scf"
+   ]
+  },
+  {
+   "id": "ph_gamma",
+   "input": "04_phonons/ph_gamma.in",
+   "code": "ph.x",
+   "after": [
+    "ph_d3hess"
+   ],
+   "restart": "04_phonons/ph_gamma_recover.in"
+  },
+  {
+   "id": "ph_dynmat",
+   "input": "04_phonons/dynmat.in",
+   "code": "dynmat.x",
+   "after": [
+    "ph_gamma"
+   ]
+  },
+  {
+   "id": "ph_eps_lrpa",
+   "input": "04_phonons/ph_eps_lrpa.in",
+   "code": "ph.x",
+   "after": [
+    "ph_dynmat"
+   ],
+   "restart": "04_phonons/ph_eps_lrpa_recover.in"
+  },
+  {
+   "id": "ph_eps_lnoloc",
+   "input": "04_phonons/ph_eps_lnoloc.in",
+   "code": "ph.x",
+   "after": [
+    "ph_eps_lrpa"
+   ],
+   "restart": "04_phonons/ph_eps_lnoloc_recover.in"
+  },
+  {
+   "id": "dfpt_nscf_half",
+   "input": "05_abinit_dfpt_eps/nscf_half.abi",
+   "code": "abinit",
+   "after": [
+    "ab_gs"
+   ],
+   "restart": "abinit_restart.py dfpt_nscf_half"
+  },
+  {
+   "id": "dfpt_ddk_x",
+   "input": "05_abinit_dfpt_eps/ddk_x.abi",
+   "code": "abinit",
+   "after": [
+    "dfpt_nscf_half"
+   ],
+   "restart": "abinit_restart.py dfpt_ddk_x"
+  },
+  {
+   "id": "dfpt_ddk_y",
+   "input": "05_abinit_dfpt_eps/ddk_y.abi",
+   "code": "abinit",
+   "after": [
+    "dfpt_ddk_x"
+   ],
+   "restart": "abinit_restart.py dfpt_ddk_y"
+  },
+  {
+   "id": "dfpt_ddk_z",
+   "input": "05_abinit_dfpt_eps/ddk_z.abi",
+   "code": "abinit",
+   "after": [
+    "dfpt_ddk_y"
+   ],
+   "restart": "abinit_restart.py dfpt_ddk_z"
+  },
+  {
+   "id": "dfpt_link_ddk",
+   "input": "05_abinit_dfpt_eps/link_ddk.sh",
+   "code": "bash",
+   "after": [
+    "dfpt_ddk_z"
+   ]
+  },
+  {
+   "id": "dfpt_efield_x_sciss0",
+   "input": "05_abinit_dfpt_eps/efield_x_sciss0.abi",
+   "code": "abinit",
+   "after": [
+    "dfpt_link_ddk"
+   ],
+   "restart": "abinit_restart.py dfpt_efield_x_sciss0",
+   "status": "ready"
+  },
+  {
+   "id": "dfpt_efield_y_sciss0",
+   "input": "05_abinit_dfpt_eps/efield_y_sciss0.abi",
+   "code": "abinit",
+   "after": [
+    "dfpt_efield_x_sciss0"
+   ],
+   "restart": "abinit_restart.py dfpt_efield_y_sciss0",
+   "status": "ready"
+  },
+  {
+   "id": "dfpt_efield_z_sciss0",
+   "input": "05_abinit_dfpt_eps/efield_z_sciss0.abi",
+   "code": "abinit",
+   "after": [
+    "dfpt_efield_y_sciss0"
+   ],
+   "restart": "abinit_restart.py dfpt_efield_z_sciss0",
+   "status": "ready"
+  },
+  {
+   "id": "dfpt_efield_x_hse",
+   "input": "05_abinit_dfpt_eps/efield_x_hse.abi",
+   "code": "abinit",
+   "after": [
+    "dfpt_efield_z_sciss0"
+   ],
+   "restart": "abinit_restart.py dfpt_efield_x_hse",
+   "status": "template (__DFPT_SCISS_HSE_HA__)"
+  },
+  {
+   "id": "dfpt_efield_y_hse",
+   "input": "05_abinit_dfpt_eps/efield_y_hse.abi",
+   "code": "abinit",
+   "after": [
+    "dfpt_efield_x_hse"
+   ],
+   "restart": "abinit_restart.py dfpt_efield_y_hse",
+   "status": "template (__DFPT_SCISS_HSE_HA__)"
+  },
+  {
+   "id": "dfpt_efield_z_hse",
+   "input": "05_abinit_dfpt_eps/efield_z_hse.abi",
+   "code": "abinit",
+   "after": [
+    "dfpt_efield_y_hse"
+   ],
+   "restart": "abinit_restart.py dfpt_efield_z_hse",
+   "status": "template (__DFPT_SCISS_HSE_HA__)"
+  },
+  {
+   "id": "dfpt_mrgddb_sciss0",
+   "input": "05_abinit_dfpt_eps/mrgddb_sciss0.in",
+   "code": "mrgddb (stdin)",
+   "after": [
+    "dfpt_efield_x_sciss0",
+    "dfpt_efield_y_sciss0",
+    "dfpt_efield_z_sciss0"
+   ]
+  },
+  {
+   "id": "dfpt_anaddb_sciss0",
+   "input": "05_abinit_dfpt_eps/anaddb_eps_sciss0.abi",
+   "code": "anaddb",
+   "after": [
+    "dfpt_mrgddb_sciss0"
+   ]
+  },
+  {
+   "id": "dfpt_mrgddb_hse",
+   "input": "05_abinit_dfpt_eps/mrgddb_hse.in",
+   "code": "mrgddb (stdin)",
+   "after": [
+    "dfpt_efield_x_hse",
+    "dfpt_efield_y_hse",
+    "dfpt_efield_z_hse"
+   ]
+  },
+  {
+   "id": "dfpt_anaddb_hse",
+   "input": "05_abinit_dfpt_eps/anaddb_eps_hse.abi",
+   "code": "anaddb",
+   "after": [
+    "dfpt_mrgddb_hse"
+   ]
+  }
+ ],
+ "steps_note": "'after' lists the steps (or actions) that must be done first. ABINIT steps that share a directory are chained because abinit.exit is per directory; ph.x runs are chained because they share ./tmp/_ph0. 'restart' = what may continue an interrupted step: a <stem>.restart.in = the pw.x restart_mode='restart' twin, only after a clean max_seconds/EXIT stop and with the same ranks, threads and -nk (qe.restart); 'rerun' = not restartable (pw.x nscf/bands): run the input again from scratch; a *_recover.in = ph.x recover input, only after a clean stop (phonons.restart); 'abinit_restart.py STEP' or 'rerun (abinit_restart.py says)' = the job asks the helper before every run (abinit.restart). Steps without 'restart' are short post-processing runs that are simply run again. vm/submit_system.py turns these steps into runner jobs (vm/README.md 3.5). Steps with 'optional' (the optic nband_sum scan) are submitted only when named in --steps or with --with-scan.",
+ "calculation_cell_current": {
+  "cellpar": [
+   7.4608,
+   7.7278,
+   31.694001,
+   90.0,
+   90.0,
+   90.0
+  ],
+  "lattice_A": [
+   [
+    7.4608001384,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    7.7277997929,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    31.6940012438
+   ]
+  ],
+  "volume_A3": 1827.3357
+ }
+}

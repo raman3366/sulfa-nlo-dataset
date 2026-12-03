@@ -1,0 +1,62 @@
+# production = validation/v4/SA_SO4/balanced_k/jobs/SA_SO4@nb6-ab_nscf_ibz.json (md5 3961afce734e53c79df9c7388da8ade9) commands[0] (= restart_command)
+===== V4_0aR-U3: production command -> test command (unified diff)
+--- production
++++ V4_0aR-U3
+@@ -1,2 +1 @@
+-trap 'rm -f kpt_distrb kpt_distrb.tmp' EXIT
+-r=$(/usr/bin/python3 -I /data/runs/conv/nb6/SA_SO4/abinit_restart.py ab_nscf_ibz --apply) || { echo 'ab_nscf_ibz: abinit_restart.py failed' >&2; exit 90; }
++r=$(/usr/bin/python3 -I /data/runs/validation/v4_0a_restart_20261124/U3/abinit_restart.py ab_nscf_ibz --apply) || { echo 'ab_nscf_ibz: abinit_restart.py failed' >&2; exit 90; }
+@@ -8,2 +6,0 @@
+-[ "$NP" = 14 ] || { echo "ab_nscf_ibz: the kpt_distrb map is for 14 ranks, NP=$NP" >&2; exit 93; }
+-printf '%s\n' '10 0 10 1 2 3 11 4 11 12 5 12 6 7 8 13 9 13' > kpt_distrb.tmp && mv -f kpt_distrb.tmp kpt_distrb || { echo 'ab_nscf_ibz: cannot write kpt_distrb' >&2; exit 94; }
+@@ -11 +7,0 @@
+-rm -f kpt_distrb
+@@ -14 +10 @@
+-/usr/bin/python3 -I /data/runs/conv/nb6/SA_SO4/abinit_restart.py ab_nscf_ibz --clean-stop && exit 75
++/usr/bin/python3 -I /data/runs/validation/v4_0a_restart_20261124/U3/abinit_restart.py ab_nscf_ibz --clean-stop && exit 75
+
+===== V4_0aR-M3: production command -> test command (unified diff)
+--- production
++++ V4_0aR-M3
+@@ -2 +2 @@
+-r=$(/usr/bin/python3 -I /data/runs/conv/nb6/SA_SO4/abinit_restart.py ab_nscf_ibz --apply) || { echo 'ab_nscf_ibz: abinit_restart.py failed' >&2; exit 90; }
++r=$(/usr/bin/python3 -I /data/runs/validation/v4_0a_restart_20261124/M3/abinit_restart.py ab_nscf_ibz --apply) || { echo 'ab_nscf_ibz: abinit_restart.py failed' >&2; exit 90; }
+@@ -8,2 +8,2 @@
+-[ "$NP" = 14 ] || { echo "ab_nscf_ibz: the kpt_distrb map is for 14 ranks, NP=$NP" >&2; exit 93; }
+-printf '%s\n' '10 0 10 1 2 3 11 4 11 12 5 12 6 7 8 13 9 13' > kpt_distrb.tmp && mv -f kpt_distrb.tmp kpt_distrb || { echo 'ab_nscf_ibz: cannot write kpt_distrb' >&2; exit 94; }
++[ "$NP" = 2 ] || { echo "ab_nscf_ibz: the kpt_distrb map is for 2 ranks, NP=$NP" >&2; exit 93; }
++printf '%s\n' '1 0 1 1 0 1 1 0' > kpt_distrb.tmp && mv -f kpt_distrb.tmp kpt_distrb || { echo 'ab_nscf_ibz: cannot write kpt_distrb' >&2; exit 94; }
+@@ -14 +14 @@
+-/usr/bin/python3 -I /data/runs/conv/nb6/SA_SO4/abinit_restart.py ab_nscf_ibz --clean-stop && exit 75
++/usr/bin/python3 -I /data/runs/validation/v4_0a_restart_20261124/M3/abinit_restart.py ab_nscf_ibz --clean-stop && exit 75
+
+===== V4_0aR-U31: production command -> test command (unified diff)
+--- production
++++ V4_0aR-U31
+@@ -1,2 +1 @@
+-trap 'rm -f kpt_distrb kpt_distrb.tmp' EXIT
+-r=$(/usr/bin/python3 -I /data/runs/conv/nb6/SA_SO4/abinit_restart.py ab_nscf_ibz --apply) || { echo 'ab_nscf_ibz: abinit_restart.py failed' >&2; exit 90; }
++r=$(/usr/bin/python3 -I /data/runs/validation/v4_0a_restart_20261124/U31/abinit_restart.py ab_nscf_ibz --apply) || { echo 'ab_nscf_ibz: abinit_restart.py failed' >&2; exit 90; }
+@@ -8,2 +6,0 @@
+-[ "$NP" = 14 ] || { echo "ab_nscf_ibz: the kpt_distrb map is for 14 ranks, NP=$NP" >&2; exit 93; }
+-printf '%s\n' '10 0 10 1 2 3 11 4 11 12 5 12 6 7 8 13 9 13' > kpt_distrb.tmp && mv -f kpt_distrb.tmp kpt_distrb || { echo 'ab_nscf_ibz: cannot write kpt_distrb' >&2; exit 94; }
+@@ -11 +7,0 @@
+-rm -f kpt_distrb
+@@ -14 +10 @@
+-/usr/bin/python3 -I /data/runs/conv/nb6/SA_SO4/abinit_restart.py ab_nscf_ibz --clean-stop && exit 75
++/usr/bin/python3 -I /data/runs/validation/v4_0a_restart_20261124/U31/abinit_restart.py ab_nscf_ibz --clean-stop && exit 75
+
+===== V4_0aR-M31: production command -> test command (unified diff)
+--- production
++++ V4_0aR-M31
+@@ -2 +2 @@
+-r=$(/usr/bin/python3 -I /data/runs/conv/nb6/SA_SO4/abinit_restart.py ab_nscf_ibz --apply) || { echo 'ab_nscf_ibz: abinit_restart.py failed' >&2; exit 90; }
++r=$(/usr/bin/python3 -I /data/runs/validation/v4_0a_restart_20261124/M31/abinit_restart.py ab_nscf_ibz --apply) || { echo 'ab_nscf_ibz: abinit_restart.py failed' >&2; exit 90; }
+@@ -8,2 +8,2 @@
+-[ "$NP" = 14 ] || { echo "ab_nscf_ibz: the kpt_distrb map is for 14 ranks, NP=$NP" >&2; exit 93; }
+-printf '%s\n' '10 0 10 1 2 3 11 4 11 12 5 12 6 7 8 13 9 13' > kpt_distrb.tmp && mv -f kpt_distrb.tmp kpt_distrb || { echo 'ab_nscf_ibz: cannot write kpt_distrb' >&2; exit 94; }
++[ "$NP" = 2 ] || { echo "ab_nscf_ibz: the kpt_distrb map is for 2 ranks, NP=$NP" >&2; exit 93; }
++printf '%s\n' '1 0 1 1 0 1 1 0' > kpt_distrb.tmp && mv -f kpt_distrb.tmp kpt_distrb || { echo 'ab_nscf_ibz: cannot write kpt_distrb' >&2; exit 94; }
+@@ -14 +14 @@
+-/usr/bin/python3 -I /data/runs/conv/nb6/SA_SO4/abinit_restart.py ab_nscf_ibz --clean-stop && exit 75
++/usr/bin/python3 -I /data/runs/validation/v4_0a_restart_20261124/M31/abinit_restart.py ab_nscf_ibz --clean-stop && exit 75

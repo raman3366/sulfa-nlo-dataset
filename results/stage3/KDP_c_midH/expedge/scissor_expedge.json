@@ -1,0 +1,19 @@
+{
+ "system": "KDP_c_midH",
+ "E_exp_eV": 7.12,
+ "phase": "paraelectric tetragonal (I-42d)",
+ "E_exp_source": "Dmitriev, Gurzadyan and Nikogosyan, Handbook of Nonlinear Optical Crystals (Springer 1999), doi:10.1007/978-3-540-46793-9, as cited by Jia et al., RSC Adv. 10, 26479 (2020), doi:10.1039/d0ra03136d (7.12 eV for P-KDP)",
+ "E_exp_source_status": "secondary note reference/plan_research_2026-10-28/plan_literature_result.json (kdp_experiment); not yet in the verified reference list: read the primary source before the paper",
+ "plan": "PLAN.md 6.4 item 3: model (c) against the measured 7.12 eV (tetragonal); restart plan D5",
+ "recipe": "scissor_expedge = scissor_HSE + (E_exp - E_g^HSE06 estimate): the HSE scissor puts the optic gap at E_g^HSE06 estimate (PBE band-edge gap + Delta_HSE, with the QE-ABINIT same-k correction), so this shift puts it at E_exp",
+ "scissor_HSE_eV": 1.8211,
+ "scissor_HSE_Ha": 0.0669227,
+ "E_g_HSE06_estimate_eV": 7.5941,
+ "scissor_eV": 1.347,
+ "scissor_Ha": 0.0495013,
+ "Ha_eV": 27.211386245988,
+ "sources": {
+  "scissor_HSE": "results/stage2/KDP_c_midH/scissor.json",
+  "E_g_HSE06_estimate": "results/summary.csv (KDP_c_midH, E_gap_HSE06_estimate)"
+ }
+}

@@ -1,0 +1,14 @@
+KDP_b_ice eps_inf without local fields - RECOVER after a max_seconds stop or an interruption
+&inputph
+  prefix = 'KDP_b_ice_ph'
+  outdir = './tmp'
+  fildyn = 'KDP_b_ice_ph_lnoloc.dynG'
+  tr2_ph = 1.0d-16
+  epsil = .true.
+  trans = .false.
+  lnoloc = .true.
+  dftd3_hess = 'KDP_b_ice_ph.hess'
+  max_seconds = 28000
+  recover = .true.
+/
+0.0 0.0 0.0

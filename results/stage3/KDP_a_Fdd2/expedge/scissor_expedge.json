@@ -1,0 +1,19 @@
+{
+ "system": "KDP_a_Fdd2",
+ "E_exp_eV": 8.0,
+ "phase": "ferroelectric (orthorhombic Fdd2)",
+ "E_exp_source": "Ogorodnikov et al., Opt. Spectrosc. 91, 224-231 (2001), doi:10.1134/1.1397843 ('about 8.0 eV'); the value 8.0 eV used for F-KDP by Jia et al., RSC Adv. 10, 26479 (2020), doi:10.1039/d0ra03136d",
+ "E_exp_source_status": "secondary note reference/plan_research_2026-10-28/plan_literature_result.json (kdp_experiment); not yet in the verified reference list: read the primary source before the paper",
+ "plan": "PLAN.md 6.4 item 3: model (a) against ~8.0 eV (ferroelectric); restart plan D5",
+ "recipe": "scissor_expedge = scissor_HSE + (E_exp - E_g^HSE06 estimate): the HSE scissor puts the optic gap at E_g^HSE06 estimate (PBE band-edge gap + Delta_HSE, with the QE-ABINIT same-k correction), so this shift puts it at E_exp",
+ "scissor_HSE_eV": 1.8524,
+ "scissor_HSE_Ha": 0.0680757,
+ "E_g_HSE06_estimate_eV": 7.6139,
+ "scissor_eV": 2.2385,
+ "scissor_Ha": 0.0822634,
+ "Ha_eV": 27.211386245988,
+ "sources": {
+  "scissor_HSE": "results/stage2/KDP_a_Fdd2/scissor.json",
+  "E_g_HSE06_estimate": "results/summary.csv (KDP_a_Fdd2, E_gap_HSE06_estimate)"
+ }
+}

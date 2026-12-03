@@ -1,0 +1,98 @@
+{
+ "p1_dir": "piserver:/tmp/d2a2_p1dry/run (pulled to the Pi scratch)",
+ "dry": true,
+ "limit_GiB": 520.0,
+ "sa_clo4": {
+  "nband": 2228,
+  "nkpt": 84,
+  "mpw": 44451,
+  "array_GiB": 18.640219688415527,
+  "wfd_GiB": 61.98207700252533
+ },
+ "np2": {
+  "dir": "piserver:/tmp/d2a2_p1dry/run (pulled to the Pi scratch)/ddk_np2",
+  "log_completed": true,
+  "abo_completed": true,
+  "rc": 0,
+  "mpi_nproc_log": 2,
+  "time_maxrss_kB": 141260,
+  "wall": "0:30.40",
+  "uG_MiB": 18.3,
+  "sampled_peak_rss_kB_per_pid": {
+   "27868": 130176,
+   "27869": 114748
+  },
+  "samples": 15,
+  "min_memavailable_kB": 13552924,
+  "peak_rank_kB": 141260,
+  "error_lines": [
+   "  Debug level        : basic",
+   "    Still, in order to avoid this symmetrization (e.g. for specific debugging/development), decrease tolsym to 1.0e-8 or lower,",
+   "    FFT mesh is not compatible with symmetries. Wavefunction symmetrization might be affected by large errors!"
+  ],
+  "coefficient": 9.970768229166667
+ },
+ "np1": {
+  "dir": "piserver:/tmp/d2a2_p1dry/run (pulled to the Pi scratch)/ddk_np1",
+  "log_completed": true,
+  "abo_completed": true,
+  "rc": 0,
+  "mpi_nproc_log": 1,
+  "time_maxrss_kB": 145400,
+  "wall": "0:09.64",
+  "uG_MiB": 36.7,
+  "sampled_peak_rss_kB_per_pid": {
+   "27925": 134336
+  },
+  "samples": 5,
+  "min_memavailable_kB": 13655180,
+  "peak_rank_kB": 145400,
+  "error_lines": [
+   "  Debug level        : basic",
+   "    Still, in order to avoid this symmetrization (e.g. for specific debugging/development), decrease tolsym to 1.0e-8 or lower,",
+   "    FFT mesh is not compatible with symmetries. Wavefunction symmetrization might be affected by large errors!"
+  ],
+  "coefficient": 8.774348958333333
+ },
+ "evk_np2_vs_np1": {
+  "mode": "exact",
+  "ref": [
+   "piserver:/tmp/d2a2_p1dry/run (pulled to the Pi scratch)/ddk_np1/p1o_1_EVK.nc",
+   "piserver:/tmp/d2a2_p1dry/run (pulled to the Pi scratch)/ddk_np1/p1o_2_EVK.nc",
+   "piserver:/tmp/d2a2_p1dry/run (pulled to the Pi scratch)/ddk_np1/p1o_3_EVK.nc"
+  ],
+  "test": [
+   "piserver:/tmp/d2a2_p1dry/run (pulled to the Pi scratch)/ddk_np2/p1o_1_EVK.nc",
+   "piserver:/tmp/d2a2_p1dry/run (pulled to the Pi scratch)/ddk_np2/p1o_2_EVK.nc",
+   "piserver:/tmp/d2a2_p1dry/run (pulled to the Pi scratch)/ddk_np2/p1o_3_EVK.nc"
+  ],
+  "nband_ref": 64,
+  "nband_test": 64,
+  "nk_ref": 64,
+  "nk_test": 64,
+  "tol": 1e-12,
+  "definitions": "cmp_routes.py evk default mode: same states, element by element; h1_rel = max|dh1| / max|h1_ref| (complex modulus), eig_rel = max|de| / max|e_ref|",
+  "nbs": 64,
+  "max_dk": 0.0,
+  "h1_rel_per_dir": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "h1_rel": 0.0,
+  "h1_max_abs": 1.385350343933186,
+  "h1_max_abs_diff": 0.0,
+  "eig_max_abs_diff": 0.0,
+  "eig_rel": 0.0,
+  "identical": true,
+  "seconds": 0.0,
+  "problems": [],
+  "verdict": "PASS"
+ },
+ "dipoles_elements": 1572864,
+ "dipoles_over_int32": 0.0007324218753410605,
+ "array_GiB": 0.01171875,
+ "fails": [],
+ "verdict": "PASS",
+ "ranks": "dry"
+}

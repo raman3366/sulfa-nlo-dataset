@@ -1,0 +1,26 @@
+SAN powder SHG benchmark (PLAN 6.6; HANDOVER Stage 3)
+formula: scripts/optics_tools.py powder(): <d_par^2> over 40,000 Fibonacci-sphere field directions of the full Re d tensor (pm/V)^2; ratio = <d_par^2>(SA_NO3)/<d_par^2>(KDP_a) (self-test KDP-type 0.34286 vs 0.34286, d33-only 0.14286 vs 0.14286: PASS)
+SA_NO3: results/stage3/SA_NO3/expedge_ar1083/optic_expedge_analysis.json (scissor 0.0330156 Ha, nband_sum 924)
+KDP   : results/stage3/KDP_a_Fdd2/expedge_ar1083/optic_expedge_analysis.json (KDP_a_Fdd2, scissor 0.0822634 Ha, nband_sum 440)
+measured: 2.5 x KDP (Chem. Sci. 2026 Fig. 5c); window x/2: 1.25-5.0
+
+1064 nm (SA_NO3 1.16527 eV, KDP 1.16527 eV):
+  SA_NO3 <d_par^2> 0.80929 (pm/V)^2 (d_eff rms 0.8996 pm/V); <d_perp^2> 0.43247; Im part 5.84e-04
+  KDP_a  <d_par^2> 0.04802 (pm/V)^2 (d_eff rms 0.2191 pm/V); <d_perp^2> 0.02819; Im part 5.08e-06; d36_t 0.3537 pm/V
+  powder ratio <d_par^2>(SA_NO3)/<d_par^2>(KDP_a) = 16.852  (with Im: 16.862; perp: 15.342)
+  vs measured 2.5: x6.741; within a factor of 2: NO
+  max|d| 1.3458 (d33) / d36(KDP_a) 0.3537 = 3.805
+
+1550 nm (SA_NO3 0.79990 eV, KDP 0.79990 eV):
+  SA_NO3 <d_par^2> 0.64121 (pm/V)^2 (d_eff rms 0.8008 pm/V); <d_perp^2> 0.34514; Im part 2.56e-04
+  KDP_a  <d_par^2> 0.04471 (pm/V)^2 (d_eff rms 0.2114 pm/V); <d_perp^2> 0.02631; Im part 3.52e-06; d36_t 0.3418 pm/V
+  powder ratio <d_par^2>(SA_NO3)/<d_par^2>(KDP_a) = 14.343  (with Im: 14.348; perp: 13.121)
+  vs measured 2.5: x5.737; within a factor of 2: NO
+  max|d| 1.2182 (d33) / d36(KDP_a) 0.3418 = 3.564
+
+lowest omega 0.008163 eV (SA_NO3 0.00816 eV, KDP 0.00816 eV):
+  SA_NO3 <d_par^2> 0.53011 (pm/V)^2 (d_eff rms 0.7281 pm/V); <d_perp^2> 0.28679; Im part 6.43e-05
+  KDP_a  <d_par^2> 0.04199 (pm/V)^2 (d_eff rms 0.2049 pm/V); <d_perp^2> 0.02476; Im part 1.74e-06; d36_t 0.3317 pm/V
+  powder ratio <d_par^2>(SA_NO3)/<d_par^2>(KDP_a) = 12.624  (with Im: 12.625; perp: 11.583)
+  vs measured 2.5: x5.050; within a factor of 2: NO
+  max|d| 1.1291 (d11) / d36(KDP_a) 0.3317 = 3.404

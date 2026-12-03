@@ -1,0 +1,42 @@
+{
+ "what": "SA_SO4 US (SSSP) Gamma-only PBE SCF for the band-edge gap recipe (plan 2026-11-16 \u00a71, S1-5)",
+ "date": "2026-11-16",
+ "command": "sed -e \"/^[[:space:]]*\\(input_dft\\|exxdiv_treatment\\|nqx[123]\\)[[:space:]]*=/d\" -e \"s/^\\([[:space:]]*prefix = \\)'SA_SO4_hse'$/\\1'SA_SO4_uspbeg'/\" systems/SA_SO4/02_qe_electronic/hse_gap$V.in > stage2_nc/SA_SO4/scf_us_pbe_gamma$V.in  (V = '' and '.restart')",
+ "rule": "the US Gamma-tricks HSE input with the HSE keys removed (the same keys make_nc_input.py --pbe removes) and its own prefix; structure, K_POINTS gamma, nbnd, cutoffs, conv_thr, mixing, max_seconds unchanged",
+ "files": {
+  "scf_us_pbe_gamma.in": {
+   "md5": "dfe5256502f3b163352e976ee808b512",
+   "ref": "systems/SA_SO4/02_qe_electronic/hse_gap.in",
+   "ref_md5": "99ea5d4825d60c653d9453384bd3697c",
+   "diff": [
+    "3c3",
+    "<   prefix = 'SA_SO4_hse'",
+    "---",
+    ">   prefix = 'SA_SO4_uspbeg'",
+    "19,23d18",
+    "<   input_dft = 'hse'",
+    "<   exxdiv_treatment = 'gygi-baldereschi'",
+    "<   nqx1 = 1",
+    "<   nqx2 = 1",
+    "<   nqx3 = 1"
+   ]
+  },
+  "scf_us_pbe_gamma.restart.in": {
+   "md5": "211374e47789b6d1609f551afcd18267",
+   "ref": "systems/SA_SO4/02_qe_electronic/hse_gap.restart.in",
+   "ref_md5": "6c5a81a4883d1ab58ff048c833b27545",
+   "diff": [
+    "3c3",
+    "<   prefix = 'SA_SO4_hse'",
+    "---",
+    ">   prefix = 'SA_SO4_uspbeg'",
+    "19,23d18",
+    "<   input_dft = 'hse'",
+    "<   exxdiv_treatment = 'gygi-baldereschi'",
+    "<   nqx1 = 1",
+    "<   nqx2 = 1",
+    "<   nqx3 = 1"
+   ]
+  }
+ }
+}

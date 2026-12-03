@@ -1,0 +1,18 @@
+{
+ "job_id": "SA_Cl-dfpt_anaddb_hse",
+ "env": "abinit",
+ "timeout_h": 1.0,
+ "workdir": "/data/runs/q2_SA_Cl/SA_Cl/05_abinit_dfpt_eps",
+ "depends_on": [
+  "SA_Cl-dfpt_mrgddb_hse"
+ ],
+ "cores": 1,
+ "ranks": 0,
+ "threads": 1,
+ "commands": [
+  "[ \"$(md5sum < \"$(command -v anaddb)\" | cut -c1-32)\" = c5e8dae47ba293a2949f3a71a61cf875 ] || { echo 'dfpt_anaddb_hse: anaddb is not the build validated on rit-hpc (md5 c5e8dae4); not started' >&2; exit 94; }\nanaddb anaddb_eps_hse.abi > anaddb_eps_hse.seg$SULFA_SEGMENT.log 2>&1; rc=$?; cp -f anaddb_eps_hse.seg$SULFA_SEGMENT.log anaddb_eps_hse.log; exit $rc"
+ ],
+ "rerun_on_interrupt": true,
+ "success_if": "test -s anaddb_eps_hse.abo",
+ "note": "SA_Cl dfpt_anaddb_hse: anaddb 05_abinit_dfpt_eps/anaddb_eps_hse.abi (md5 f80f65efea336f109c98ae74eb74e710); stage 5; restart: rerun; vm/submit_system.py; validation/q2_SA_Cl_rithpc_20261126/make_q2_rithpc.py: anaddb md5 gate (94)"
+}

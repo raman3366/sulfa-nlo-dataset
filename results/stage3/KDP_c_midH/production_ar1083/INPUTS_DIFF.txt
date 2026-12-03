@@ -1,0 +1,138 @@
+### [m2] optic_pbe.in md5 17ea76b7b0a3b3b447abd2af6708831a (source results/stage3/KDP_c_midH/production/optic_pbe.in md5 8bb4515f7780fdbec1e7400d7767a127; nonlin_comp = point-group-allowed subset)
+--- results/stage3/KDP_c_midH/production/optic_pbe.in
++++ results/stage3/KDP_c_midH/production_ar1083/optic_pbe.in
+@@ -1,8 +1,8 @@
+ &FILES
+- ddkfile_1 = 'ddk_xo_1WF49',
+- ddkfile_2 = 'ddk_yo_1WF50',
+- ddkfile_3 = 'ddk_zo_1WF51',
+- wfkfile   = 'nscf_fullbzo_WFK'
++ ddkfile_1 = 'ddk_xo_EVK.nc',
++ ddkfile_2 = 'ddk_yo_EVK.nc',
++ ddkfile_3 = 'ddk_zo_EVK.nc',
++ wfkfile   = 'nscf_fullbzo_GSR.nc'
+ /
+ &PARAMETERS
+  broadening = 0.002,
+@@ -11,12 +11,13 @@
+  scissor    = 0.0000000000,
+  tolerance  = 0.002,
+  nband_sum  = 440
++ do_antiresonant = .FALSE.,
+ /
+ &COMPUTATIONS
+  num_lin_comp = 6,
+  lin_comp = 11,22,33,23,13,12,
+- num_nonlin_comp = 18,
+- nonlin_comp = 111,122,133,123,113,112,211,222,233,223,213,212,311,322,333,323,313,312,
++ num_nonlin_comp = 3,
++ nonlin_comp = 123,213,312,
+  num_linel_comp = 0,
+  num_nonlin2_comp = 0,
+ /
+
+### [m3] optic_hse.in md5 32975cf599ed409167b8bb7b05820aab (source results/stage3/KDP_c_midH/production/optic_hse.in md5 e505ebf75f47353bbe8eb32e69c13666; scissor results/stage2/KDP_c_midH/scissor_nc.json:scissor_Ha = 0.065344; nonlin_comp = point-group-allowed subset)
+--- results/stage3/KDP_c_midH/production/optic_hse.in
++++ results/stage3/KDP_c_midH/production_ar1083/optic_hse.in
+@@ -1,22 +1,23 @@
+ &FILES
+- ddkfile_1 = 'ddk_xo_1WF49',
+- ddkfile_2 = 'ddk_yo_1WF50',
+- ddkfile_3 = 'ddk_zo_1WF51',
+- wfkfile   = 'nscf_fullbzo_WFK'
++ ddkfile_1 = 'ddk_xo_EVK.nc',
++ ddkfile_2 = 'ddk_yo_EVK.nc',
++ ddkfile_3 = 'ddk_zo_EVK.nc',
++ wfkfile   = 'nscf_fullbzo_GSR.nc'
+ /
+ &PARAMETERS
+  broadening = 0.002,
+  domega     = 0.0003,
+  maxomega   = 0.40,
+- scissor    = 0.0669227000,
++ scissor    = 0.0653440000,
+  tolerance  = 0.002,
+  nband_sum  = 440
++ do_antiresonant = .FALSE.,
+ /
+ &COMPUTATIONS
+  num_lin_comp = 6,
+  lin_comp = 11,22,33,23,13,12,
+- num_nonlin_comp = 18,
+- nonlin_comp = 111,122,133,123,113,112,211,222,233,223,213,212,311,322,333,323,313,312,
++ num_nonlin_comp = 3,
++ nonlin_comp = 123,213,312,
+  num_linel_comp = 0,
+  num_nonlin2_comp = 0,
+ /
+
+### [m3] optic_hse_plus300meV.in md5 6ea12018ec2a49187825588da2f3a89e (source results/stage3/KDP_c_midH/production/optic_hse_plus300meV.in md5 3577c632411402ab387aed45dde5ad89; scissor results/stage2/KDP_c_midH/scissor_nc.json:scissor_plus300meV_Ha = 0.0763688; nonlin_comp = point-group-allowed subset)
+--- results/stage3/KDP_c_midH/production/optic_hse_plus300meV.in
++++ results/stage3/KDP_c_midH/production_ar1083/optic_hse_plus300meV.in
+@@ -1,22 +1,23 @@
+ &FILES
+- ddkfile_1 = 'ddk_xo_1WF49',
+- ddkfile_2 = 'ddk_yo_1WF50',
+- ddkfile_3 = 'ddk_zo_1WF51',
+- wfkfile   = 'nscf_fullbzo_WFK'
++ ddkfile_1 = 'ddk_xo_EVK.nc',
++ ddkfile_2 = 'ddk_yo_EVK.nc',
++ ddkfile_3 = 'ddk_zo_EVK.nc',
++ wfkfile   = 'nscf_fullbzo_GSR.nc'
+ /
+ &PARAMETERS
+  broadening = 0.002,
+  domega     = 0.0003,
+  maxomega   = 0.40,
+- scissor    = 0.0779474967,
++ scissor    = 0.0763688000,
+  tolerance  = 0.002,
+  nband_sum  = 440
++ do_antiresonant = .FALSE.,
+ /
+ &COMPUTATIONS
+  num_lin_comp = 6,
+  lin_comp = 11,22,33,23,13,12,
+- num_nonlin_comp = 18,
+- nonlin_comp = 111,122,133,123,113,112,211,222,233,223,213,212,311,322,333,323,313,312,
++ num_nonlin_comp = 3,
++ nonlin_comp = 123,213,312,
+  num_linel_comp = 0,
+  num_nonlin2_comp = 0,
+ /
+
+### [m3] optic_hse_minus300meV.in md5 65cf830185efaa4e78c9f7d05520ddc7 (source results/stage3/KDP_c_midH/production/optic_hse_minus300meV.in md5 1962ac40d80ebbda20f15091cb82bba2; scissor results/stage2/KDP_c_midH/scissor_nc.json:scissor_minus300meV_Ha = 0.0543192; nonlin_comp = point-group-allowed subset)
+--- results/stage3/KDP_c_midH/production/optic_hse_minus300meV.in
++++ results/stage3/KDP_c_midH/production_ar1083/optic_hse_minus300meV.in
+@@ -1,22 +1,23 @@
+ &FILES
+- ddkfile_1 = 'ddk_xo_1WF49',
+- ddkfile_2 = 'ddk_yo_1WF50',
+- ddkfile_3 = 'ddk_zo_1WF51',
+- wfkfile   = 'nscf_fullbzo_WFK'
++ ddkfile_1 = 'ddk_xo_EVK.nc',
++ ddkfile_2 = 'ddk_yo_EVK.nc',
++ ddkfile_3 = 'ddk_zo_EVK.nc',
++ wfkfile   = 'nscf_fullbzo_GSR.nc'
+ /
+ &PARAMETERS
+  broadening = 0.002,
+  domega     = 0.0003,
+  maxomega   = 0.40,
+- scissor    = 0.0558979033,
++ scissor    = 0.0543192000,
+  tolerance  = 0.002,
+  nband_sum  = 440
++ do_antiresonant = .FALSE.,
+ /
+ &COMPUTATIONS
+  num_lin_comp = 6,
+  lin_comp = 11,22,33,23,13,12,
+- num_nonlin_comp = 18,
+- nonlin_comp = 111,122,133,123,113,112,211,222,233,223,213,212,311,322,333,323,313,312,
++ num_nonlin_comp = 3,
++ nonlin_comp = 123,213,312,
+  num_linel_comp = 0,
+  num_nonlin2_comp = 0,
+ /
+

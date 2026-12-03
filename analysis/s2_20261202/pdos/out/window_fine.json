@@ -1,0 +1,1207 @@
+{
+ "script": "analysis/s2_20261202/pdos/pdos_window_fine.py",
+ "script_md5": "00f468c858ac9bff636c88341de26731",
+ "main_json": "analysis/s2_20261202/pdos/out/pdos_fragments.json",
+ "main_json_md5": "d9045e0b4c651d58110176e89f660be9",
+ "pdos_fragments_py_md5": "d99eb68843cde25385147ed22821a0ea",
+ "env": {
+  "python": "3.12.3",
+  "numpy": "2.5.4",
+  "machine": "aarch64",
+  "host": "piserver"
+ },
+ "windows_fine_eV": [
+  0.48,
+  0.5,
+  0.52
+ ],
+ "self_check_windows_eV": [
+  0.2,
+  0.5,
+  1.0
+ ],
+ "self_check_tol": 1e-12,
+ "K_upf": {
+  "file": "K.pbe-spn-kjpaw_psl.1.0.0.UPF",
+  "md5": "7d58810084cac21f60fbe77ea2b688fd",
+  "pp_chi": [
+   {
+    "index": 1,
+    "label": "3S",
+    "l": 0,
+    "occupation": 2.0
+   },
+   {
+    "index": 2,
+    "label": "4S",
+    "l": 0,
+    "occupation": 1.0
+   },
+   {
+    "index": 3,
+    "label": "3P",
+    "l": 1,
+    "occupation": 6.0
+   },
+   {
+    "index": 4,
+    "label": "4P",
+    "l": 1,
+    "occupation": 0.0
+   }
+  ]
+ },
+ "systems": {
+  "KDP_a_Fdd2": {
+   "fine": {
+    "0.48": {
+     "VB": {
+      "window_eV": [
+       1.7762000000000002,
+       5.1254
+      ],
+      "fraction": {
+       "cation": 0.007193421671578435,
+       "anion": 0.9928065783284216,
+       "K": 0.007193421671578435,
+       "H2PO4": 0.9928065783284216
+      },
+      "K_orbital_fraction": {
+       "wfc1": 9.686241270871548e-05,
+       "wfc2": 0.001195256092319358,
+       "wfc3": 0.001389922304775347,
+       "wfc4": 0.004511380861775015
+      }
+     },
+     "CB": {
+      "window_eV": [
+       5.1254,
+       8.4746
+      ],
+      "fraction": {
+       "cation": 0.5850260899903675,
+       "anion": 0.41497391000963246,
+       "K": 0.5850260899903675,
+       "H2PO4": 0.41497391000963246
+      },
+      "K_orbital_fraction": {
+       "wfc1": 0.009189000395958817,
+       "wfc2": 0.488560646622626,
+       "wfc3": 0.0007553822839621978,
+       "wfc4": 0.08652106068782038
+      }
+     }
+    },
+    "0.50": {
+     "VB": {
+      "window_eV": [
+       1.7562000000000002,
+       5.1254
+      ],
+      "fraction": {
+       "cation": 0.007401957075054662,
+       "anion": 0.9925980429249454,
+       "K": 0.007401957075054662,
+       "H2PO4": 0.9925980429249454
+      },
+      "K_orbital_fraction": {
+       "wfc1": 0.00010077014783903179,
+       "wfc2": 0.001236701065973986,
+       "wfc3": 0.0014109899763015401,
+       "wfc4": 0.0046534958849401035
+      }
+     },
+     "CB": {
+      "window_eV": [
+       5.1254,
+       8.4946
+      ],
+      "fraction": {
+       "cation": 0.5845984894567099,
+       "anion": 0.4154015105432901,
+       "K": 0.5845984894567099,
+       "H2PO4": 0.4154015105432901
+      },
+      "K_orbital_fraction": {
+       "wfc1": 0.00916408346203594,
+       "wfc2": 0.4831773752445209,
+       "wfc3": 0.0008040014502682752,
+       "wfc4": 0.0914530292998848
+      }
+     }
+    },
+    "0.52": {
+     "VB": {
+      "window_eV": [
+       1.7362000000000002,
+       5.1254
+      ],
+      "fraction": {
+       "cation": 0.00759388850248121,
+       "anion": 0.9924061114975188,
+       "K": 0.00759388850248121,
+       "H2PO4": 0.9924061114975188
+      },
+      "K_orbital_fraction": {
+       "wfc1": 0.00010338566634565097,
+       "wfc2": 0.0012662054855606642,
+       "wfc3": 0.0014310260673119234,
+       "wfc4": 0.004793271283262972
+      }
+     },
+     "CB": {
+      "window_eV": [
+       5.1254,
+       8.5146
+      ],
+      "fraction": {
+       "cation": 0.5843072726039757,
+       "anion": 0.41569272739602436,
+       "K": 0.5843072726039757,
+       "H2PO4": 0.41569272739602436
+      },
+      "K_orbital_fraction": {
+       "wfc1": 0.009143994323840793,
+       "wfc2": 0.47923805792046775,
+       "wfc3": 0.0008397772640733016,
+       "wfc4": 0.09508544309559386
+      }
+     }
+    }
+   },
+   "self_check": {
+    "max_abs_diff_vs_pdos_fragments_json_W_0.2_0.5_1.0": 0.0,
+    "max_abs_diff_fine_0.50_vs_json_0.5": 0.0,
+    "PASS": true,
+    "K_orbitals_sum_minus_cation_max": 1.1102230246251565e-16
+   },
+   "K_orbitals": {
+    "wfc1": {
+     "label": "3S",
+     "l": 0,
+     "occupation": 2.0,
+     "pdos_atm_l": "s"
+    },
+    "wfc2": {
+     "label": "4S",
+     "l": 0,
+     "occupation": 1.0,
+     "pdos_atm_l": "s"
+    },
+    "wfc3": {
+     "label": "3P",
+     "l": 1,
+     "occupation": 6.0,
+     "pdos_atm_l": "p"
+    },
+    "wfc4": {
+     "label": "4P",
+     "l": 1,
+     "occupation": 0.0,
+     "pdos_atm_l": "p"
+    }
+   },
+   "K_scf_out_md5_check": {
+    "scf_out": "results/stage2/KDP_a_Fdd2/scf.out",
+    "pseudo_file": "K.pbe-spn-kjpaw_psl.1.0.0.UPF",
+    "printed_md5": "7d58810084cac21f60fbe77ea2b688fd"
+   },
+   "K_orbital_fraction_W_0.2_1.0": {
+    "0.2": {
+     "VB": {
+      "wfc1": 3.190600083609558e-05,
+      "wfc2": 0.0005080395511775721,
+      "wfc3": 0.0011209574195755459,
+      "wfc4": 0.0027339743523805498
+     },
+     "CB": {
+      "wfc1": 0.009336609892127486,
+      "wfc2": 0.5330025332194186,
+      "wfc3": 0.00038918604531921433,
+      "wfc4": 0.04580332311927367
+     }
+    },
+    "1.0": {
+     "VB": {
+      "wfc1": 0.0001239651990869126,
+      "wfc2": 0.0013978859645657029,
+      "wfc3": 0.0015275462958603124,
+      "wfc4": 0.006295761915886923
+     },
+     "CB": {
+      "wfc1": 0.008803509716643114,
+      "wfc2": 0.41264958276514396,
+      "wfc3": 0.0013880490290767403,
+      "wfc4": 0.15547429752385272
+     }
+    }
+   },
+   "inputs_md5": {
+    "results/stage2/KDP_a_Fdd2/pdos_projwfc.tar.gz": "b50e419ace8290a29a39bf06637eb140",
+    "results/stage2/KDP_a_Fdd2/scf.out": "e8ae4a0db610fa87417c5dd017f841f4"
+   }
+  },
+  "KDP_b_ice": {
+   "fine": {
+    "0.48": {
+     "VB": {
+      "window_eV": [
+       1.6145,
+       4.92035
+      ],
+      "fraction": {
+       "cation": 0.006594800502131919,
+       "anion": 0.9934051994978681,
+       "K": 0.006594800502131919,
+       "H2PO4": 0.9934051994978681
+      },
+      "K_orbital_fraction": {
+       "wfc1": 0.00010454930145204558,
+       "wfc2": 0.001246107174556539,
+       "wfc3": 0.0013585514317014365,
+       "wfc4": 0.0038855925944218986
+      }
+     },
+     "CB": {
+      "window_eV": [
+       4.92035,
+       8.2262
+      ],
+      "fraction": {
+       "cation": 0.5983458898560675,
+       "anion": 0.4016541101439325,
+       "K": 0.5983458898560675,
+       "H2PO4": 0.4016541101439325
+      },
+      "K_orbital_fraction": {
+       "wfc1": 0.00890382094972214,
+       "wfc2": 0.5076243170243869,
+       "wfc3": 0.0006767458182503017,
+       "wfc4": 0.08114100606370825
+      }
+     }
+    },
+    "0.50": {
+     "VB": {
+      "window_eV": [
+       1.5945,
+       4.92035
+      ],
+      "fraction": {
+       "cation": 0.0066095302009183095,
+       "anion": 0.9933904697990816,
+       "K": 0.0066095302009183095,
+       "H2PO4": 0.9933904697990816
+      },
+      "K_orbital_fraction": {
+       "wfc1": 0.00010466937134965351,
+       "wfc2": 0.0012472756335787547,
+       "wfc3": 0.0013606530214509665,
+       "wfc4": 0.0038969321745389355
+      }
+     },
+     "CB": {
+      "window_eV": [
+       4.92035,
+       8.2462
+      ],
+      "fraction": {
+       "cation": 0.5982086746737475,
+       "anion": 0.4017913253262525,
+       "K": 0.5982086746737475,
+       "H2PO4": 0.4017913253262525
+      },
+      "K_orbital_fraction": {
+       "wfc1": 0.00889942332410402,
+       "wfc2": 0.5056810674603551,
+       "wfc3": 0.0006914497653346734,
+       "wfc4": 0.08293673412395368
+      }
+     }
+    },
+    "0.52": {
+     "VB": {
+      "window_eV": [
+       1.5745,
+       4.92035
+      ],
+      "fraction": {
+       "cation": 0.006617052383487115,
+       "anion": 0.9933829476165129,
+       "K": 0.006617052383487115,
+       "H2PO4": 0.9933829476165129
+      },
+      "K_orbital_fraction": {
+       "wfc1": 0.00010471382247962482,
+       "wfc2": 0.00124763859754468,
+       "wfc3": 0.001361747808473517,
+       "wfc4": 0.0039029521549892934
+      }
+     },
+     "CB": {
+      "window_eV": [
+       4.92035,
+       8.2662
+      ],
+      "fraction": {
+       "cation": 0.5980609308535355,
+       "anion": 0.40193906914646454,
+       "K": 0.5980609308535355,
+       "H2PO4": 0.40193906914646454
+      },
+      "K_orbital_fraction": {
+       "wfc1": 0.008896242183783631,
+       "wfc2": 0.5036024966640765,
+       "wfc3": 0.0007058130793394189,
+       "wfc4": 0.08485637892633598
+      }
+     }
+    }
+   },
+   "self_check": {
+    "max_abs_diff_vs_pdos_fragments_json_W_0.2_0.5_1.0": 0.0,
+    "max_abs_diff_fine_0.50_vs_json_0.5": 0.0,
+    "PASS": true,
+    "K_orbitals_sum_minus_cation_max": 1.1102230246251565e-16
+   },
+   "K_orbitals": {
+    "wfc1": {
+     "label": "3S",
+     "l": 0,
+     "occupation": 2.0,
+     "pdos_atm_l": "s"
+    },
+    "wfc2": {
+     "label": "4S",
+     "l": 0,
+     "occupation": 1.0,
+     "pdos_atm_l": "s"
+    },
+    "wfc3": {
+     "label": "3P",
+     "l": 1,
+     "occupation": 6.0,
+     "pdos_atm_l": "p"
+    },
+    "wfc4": {
+     "label": "4P",
+     "l": 1,
+     "occupation": 0.0,
+     "pdos_atm_l": "p"
+    }
+   },
+   "K_scf_out_md5_check": {
+    "scf_out": "results/stage2/KDP_b_ice/scf.out",
+    "pseudo_file": "K.pbe-spn-kjpaw_psl.1.0.0.UPF",
+    "printed_md5": "7d58810084cac21f60fbe77ea2b688fd"
+   },
+   "K_orbital_fraction_W_0.2_1.0": {
+    "0.2": {
+     "VB": {
+      "wfc1": 7.956650279665983e-05,
+      "wfc2": 0.0008522840591421858,
+      "wfc3": 0.0013319683413913843,
+      "wfc4": 0.003145315007578645
+     },
+     "CB": {
+      "wfc1": 0.0090529508521594,
+      "wfc2": 0.5514127876609181,
+      "wfc3": 0.0003133198489564004,
+      "wfc4": 0.04080669947666401
+     }
+    },
+    "1.0": {
+     "VB": {
+      "wfc1": 0.0001535430652636248,
+      "wfc2": 0.0016649766224957451,
+      "wfc3": 0.001507892617882725,
+      "wfc4": 0.007153465306122203
+     },
+     "CB": {
+      "wfc1": 0.00859211443099434,
+      "wfc2": 0.42976127979153866,
+      "wfc3": 0.0012757480816793126,
+      "wfc4": 0.1520379386785145
+     }
+    }
+   },
+   "inputs_md5": {
+    "analysis/s2_20261202/pdos/inputs/KDP_b_ice/KDP_b_ice.pdos.pdos_atm#1(K)_wfc#1(s)": "88573a665391aa759287ba74ef8f42f4",
+    "analysis/s2_20261202/pdos/inputs/KDP_b_ice/KDP_b_ice.pdos.pdos_atm#1(K)_wfc#2(s)": "2d6ea7db0d29f9ad92835c800f5e4f4b",
+    "analysis/s2_20261202/pdos/inputs/KDP_b_ice/KDP_b_ice.pdos.pdos_atm#1(K)_wfc#3(p)": "67a8b56d2a83e8edc1467020b766c9dc",
+    "analysis/s2_20261202/pdos/inputs/KDP_b_ice/KDP_b_ice.pdos.pdos_atm#1(K)_wfc#4(p)": "85966c771e21eac126dd6d8284bc7b4c",
+    "analysis/s2_20261202/pdos/inputs/KDP_b_ice/KDP_b_ice.pdos.pdos_atm#10(O)_wfc#1(s)": "e2f376c53b979972ff6a826bdfb28b1b",
+    "analysis/s2_20261202/pdos/inputs/KDP_b_ice/KDP_b_ice.pdos.pdos_atm#10(O)_wfc#2(p)": "59b0d0fa752ed931235027de9a9709ac",
+    "analysis/s2_20261202/pdos/inputs/KDP_b_ice/KDP_b_ice.pdos.pdos_atm#11(O)_wfc#1(s)": "696ba1d76c7a4fc9846872029a81cee8",
+    "analysis/s2_20261202/pdos/inputs/KDP_b_ice/KDP_b_ice.pdos.pdos_atm#11(O)_wfc#2(p)": "13b95fa21cc62baf74de0ba4e6a13cab",
+    "analysis/s2_20261202/pdos/inputs/KDP_b_ice/KDP_b_ice.pdos.pdos_atm#12(O)_wfc#1(s)": "fcecb03758139aec3fe449237e40e3d7",
+    "analysis/s2_20261202/pdos/inputs/KDP_b_ice/KDP_b_ice.pdos.pdos_atm#12(O)_wfc#2(p)": "19f38cb18bb549b3f26c89e781867b25",
+    "analysis/s2_20261202/pdos/inputs/KDP_b_ice/KDP_b_ice.pdos.pdos_atm#13(O)_wfc#1(s)": "fcecb03758139aec3fe449237e40e3d7",
+    "analysis/s2_20261202/pdos/inputs/KDP_b_ice/KDP_b_ice.pdos.pdos_atm#13(O)_wfc#2(p)": "19f38cb18bb549b3f26c89e781867b25",
+    "analysis/s2_20261202/pdos/inputs/KDP_b_ice/KDP_b_ice.pdos.pdos_atm#14(O)_wfc#1(s)": "696ba1d76c7a4fc9846872029a81cee8",
+    "analysis/s2_20261202/pdos/inputs/KDP_b_ice/KDP_b_ice.pdos.pdos_atm#14(O)_wfc#2(p)": "13b95fa21cc62baf74de0ba4e6a13cab",
+    "analysis/s2_20261202/pdos/inputs/KDP_b_ice/KDP_b_ice.pdos.pdos_atm#15(O)_wfc#1(s)": "104293f0e35615311a5b15e392b1ec28",
+    "analysis/s2_20261202/pdos/inputs/KDP_b_ice/KDP_b_ice.pdos.pdos_atm#15(O)_wfc#2(p)": "ab84dfd3b6c35c59c70be4696749db7b",
+    "analysis/s2_20261202/pdos/inputs/KDP_b_ice/KDP_b_ice.pdos.pdos_atm#16(O)_wfc#1(s)": "e2f376c53b979972ff6a826bdfb28b1b",
+    "analysis/s2_20261202/pdos/inputs/KDP_b_ice/KDP_b_ice.pdos.pdos_atm#16(O)_wfc#2(p)": "59b0d0fa752ed931235027de9a9709ac",
+    "analysis/s2_20261202/pdos/inputs/KDP_b_ice/KDP_b_ice.pdos.pdos_atm#17(O)_wfc#1(s)": "e2f376c53b979972ff6a826bdfb28b1b",
+    "analysis/s2_20261202/pdos/inputs/KDP_b_ice/KDP_b_ice.pdos.pdos_atm#17(O)_wfc#2(p)": "59b0d0fa752ed931235027de9a9709ac",
+    "analysis/s2_20261202/pdos/inputs/KDP_b_ice/KDP_b_ice.pdos.pdos_atm#18(O)_wfc#1(s)": "104293f0e35615311a5b15e392b1ec28",
+    "analysis/s2_20261202/pdos/inputs/KDP_b_ice/KDP_b_ice.pdos.pdos_atm#18(O)_wfc#2(p)": "ab84dfd3b6c35c59c70be4696749db7b",
+    "analysis/s2_20261202/pdos/inputs/KDP_b_ice/KDP_b_ice.pdos.pdos_atm#19(O)_wfc#1(s)": "fcecb03758139aec3fe449237e40e3d7",
+    "analysis/s2_20261202/pdos/inputs/KDP_b_ice/KDP_b_ice.pdos.pdos_atm#19(O)_wfc#2(p)": "19f38cb18bb549b3f26c89e781867b25",
+    "analysis/s2_20261202/pdos/inputs/KDP_b_ice/KDP_b_ice.pdos.pdos_atm#2(K)_wfc#1(s)": "88573a665391aa759287ba74ef8f42f4",
+    "analysis/s2_20261202/pdos/inputs/KDP_b_ice/KDP_b_ice.pdos.pdos_atm#2(K)_wfc#2(s)": "2d6ea7db0d29f9ad92835c800f5e4f4b",
+    "analysis/s2_20261202/pdos/inputs/KDP_b_ice/KDP_b_ice.pdos.pdos_atm#2(K)_wfc#3(p)": "67a8b56d2a83e8edc1467020b766c9dc",
+    "analysis/s2_20261202/pdos/inputs/KDP_b_ice/KDP_b_ice.pdos.pdos_atm#2(K)_wfc#4(p)": "85966c771e21eac126dd6d8284bc7b4c",
+    "analysis/s2_20261202/pdos/inputs/KDP_b_ice/KDP_b_ice.pdos.pdos_atm#20(O)_wfc#1(s)": "696ba1d76c7a4fc9846872029a81cee8",
+    "analysis/s2_20261202/pdos/inputs/KDP_b_ice/KDP_b_ice.pdos.pdos_atm#20(O)_wfc#2(p)": "13b95fa21cc62baf74de0ba4e6a13cab",
+    "analysis/s2_20261202/pdos/inputs/KDP_b_ice/KDP_b_ice.pdos.pdos_atm#21(O)_wfc#1(s)": "696ba1d76c7a4fc9846872029a81cee8",
+    "analysis/s2_20261202/pdos/inputs/KDP_b_ice/KDP_b_ice.pdos.pdos_atm#21(O)_wfc#2(p)": "13b95fa21cc62baf74de0ba4e6a13cab",
+    "analysis/s2_20261202/pdos/inputs/KDP_b_ice/KDP_b_ice.pdos.pdos_atm#22(O)_wfc#1(s)": "fcecb03758139aec3fe449237e40e3d7",
+    "analysis/s2_20261202/pdos/inputs/KDP_b_ice/KDP_b_ice.pdos.pdos_atm#22(O)_wfc#2(p)": "19f38cb18bb549b3f26c89e781867b25",
+    "analysis/s2_20261202/pdos/inputs/KDP_b_ice/KDP_b_ice.pdos.pdos_atm#23(O)_wfc#1(s)": "e2f376c53b979972ff6a826bdfb28b1b",
+    "analysis/s2_20261202/pdos/inputs/KDP_b_ice/KDP_b_ice.pdos.pdos_atm#23(O)_wfc#2(p)": "59b0d0fa752ed931235027de9a9709ac",
+    "analysis/s2_20261202/pdos/inputs/KDP_b_ice/KDP_b_ice.pdos.pdos_atm#24(O)_wfc#1(s)": "104293f0e35615311a5b15e392b1ec28",
+    "analysis/s2_20261202/pdos/inputs/KDP_b_ice/KDP_b_ice.pdos.pdos_atm#24(O)_wfc#2(p)": "ab84dfd3b6c35c59c70be4696749db7b",
+    "analysis/s2_20261202/pdos/inputs/KDP_b_ice/KDP_b_ice.pdos.pdos_atm#25(H)_wfc#1(s)": "c1ec2f465f79e3aa998a3ebf4722c6ff",
+    "analysis/s2_20261202/pdos/inputs/KDP_b_ice/KDP_b_ice.pdos.pdos_atm#26(H)_wfc#1(s)": "c1ec2f465f79e3aa998a3ebf4722c6ff",
+    "analysis/s2_20261202/pdos/inputs/KDP_b_ice/KDP_b_ice.pdos.pdos_atm#27(H)_wfc#1(s)": "c5265c29be3c174db446ec4cf123d5ab",
+    "analysis/s2_20261202/pdos/inputs/KDP_b_ice/KDP_b_ice.pdos.pdos_atm#28(H)_wfc#1(s)": "c5265c29be3c174db446ec4cf123d5ab",
+    "analysis/s2_20261202/pdos/inputs/KDP_b_ice/KDP_b_ice.pdos.pdos_atm#29(H)_wfc#1(s)": "c1ec2f465f79e3aa998a3ebf4722c6ff",
+    "analysis/s2_20261202/pdos/inputs/KDP_b_ice/KDP_b_ice.pdos.pdos_atm#3(K)_wfc#1(s)": "88573a665391aa759287ba74ef8f42f4",
+    "analysis/s2_20261202/pdos/inputs/KDP_b_ice/KDP_b_ice.pdos.pdos_atm#3(K)_wfc#2(s)": "2d6ea7db0d29f9ad92835c800f5e4f4b",
+    "analysis/s2_20261202/pdos/inputs/KDP_b_ice/KDP_b_ice.pdos.pdos_atm#3(K)_wfc#3(p)": "67a8b56d2a83e8edc1467020b766c9dc",
+    "analysis/s2_20261202/pdos/inputs/KDP_b_ice/KDP_b_ice.pdos.pdos_atm#3(K)_wfc#4(p)": "85966c771e21eac126dd6d8284bc7b4c",
+    "analysis/s2_20261202/pdos/inputs/KDP_b_ice/KDP_b_ice.pdos.pdos_atm#30(H)_wfc#1(s)": "c1ec2f465f79e3aa998a3ebf4722c6ff",
+    "analysis/s2_20261202/pdos/inputs/KDP_b_ice/KDP_b_ice.pdos.pdos_atm#31(H)_wfc#1(s)": "c5265c29be3c174db446ec4cf123d5ab",
+    "analysis/s2_20261202/pdos/inputs/KDP_b_ice/KDP_b_ice.pdos.pdos_atm#32(H)_wfc#1(s)": "c5265c29be3c174db446ec4cf123d5ab",
+    "analysis/s2_20261202/pdos/inputs/KDP_b_ice/KDP_b_ice.pdos.pdos_atm#4(K)_wfc#1(s)": "88573a665391aa759287ba74ef8f42f4",
+    "analysis/s2_20261202/pdos/inputs/KDP_b_ice/KDP_b_ice.pdos.pdos_atm#4(K)_wfc#2(s)": "2d6ea7db0d29f9ad92835c800f5e4f4b",
+    "analysis/s2_20261202/pdos/inputs/KDP_b_ice/KDP_b_ice.pdos.pdos_atm#4(K)_wfc#3(p)": "67a8b56d2a83e8edc1467020b766c9dc",
+    "analysis/s2_20261202/pdos/inputs/KDP_b_ice/KDP_b_ice.pdos.pdos_atm#4(K)_wfc#4(p)": "85966c771e21eac126dd6d8284bc7b4c",
+    "analysis/s2_20261202/pdos/inputs/KDP_b_ice/KDP_b_ice.pdos.pdos_atm#5(P)_wfc#1(s)": "1b966d47a11668d8d7279beaa6e1778d",
+    "analysis/s2_20261202/pdos/inputs/KDP_b_ice/KDP_b_ice.pdos.pdos_atm#5(P)_wfc#2(p)": "64695be98c6b611baacb6772b6895f3d",
+    "analysis/s2_20261202/pdos/inputs/KDP_b_ice/KDP_b_ice.pdos.pdos_atm#6(P)_wfc#1(s)": "1b966d47a11668d8d7279beaa6e1778d",
+    "analysis/s2_20261202/pdos/inputs/KDP_b_ice/KDP_b_ice.pdos.pdos_atm#6(P)_wfc#2(p)": "64695be98c6b611baacb6772b6895f3d",
+    "analysis/s2_20261202/pdos/inputs/KDP_b_ice/KDP_b_ice.pdos.pdos_atm#7(P)_wfc#1(s)": "1b966d47a11668d8d7279beaa6e1778d",
+    "analysis/s2_20261202/pdos/inputs/KDP_b_ice/KDP_b_ice.pdos.pdos_atm#7(P)_wfc#2(p)": "64695be98c6b611baacb6772b6895f3d",
+    "analysis/s2_20261202/pdos/inputs/KDP_b_ice/KDP_b_ice.pdos.pdos_atm#8(P)_wfc#1(s)": "1b966d47a11668d8d7279beaa6e1778d",
+    "analysis/s2_20261202/pdos/inputs/KDP_b_ice/KDP_b_ice.pdos.pdos_atm#8(P)_wfc#2(p)": "64695be98c6b611baacb6772b6895f3d",
+    "analysis/s2_20261202/pdos/inputs/KDP_b_ice/KDP_b_ice.pdos.pdos_atm#9(O)_wfc#1(s)": "104293f0e35615311a5b15e392b1ec28",
+    "analysis/s2_20261202/pdos/inputs/KDP_b_ice/KDP_b_ice.pdos.pdos_atm#9(O)_wfc#2(p)": "ab84dfd3b6c35c59c70be4696749db7b",
+    "analysis/s2_20261202/pdos/inputs/KDP_b_ice/KDP_b_ice.pdos.pdos_tot": "29edd946f5ae8302bb5f14446277bd7a",
+    "analysis/s2_20261202/pdos/inputs/MD5SUMS": "2959e7b6f28e0aac7a13d4c3e39ff48a",
+    "results/stage2/KDP_b_ice/scf.out": "588e6c84627b461cee5c8f5d4bf2cd4a"
+   }
+  },
+  "KDP_c_midH": {
+   "fine": {
+    "0.48": {
+     "VB": {
+      "window_eV": [
+       1.5625,
+       4.91475
+      ],
+      "fraction": {
+       "cation": 0.007217648110549833,
+       "anion": 0.9927823518894502,
+       "K": 0.007217648110549833,
+       "H2PO4": 0.9927823518894502
+      },
+      "K_orbital_fraction": {
+       "wfc1": 8.110921292315045e-05,
+       "wfc2": 0.0014496723580174127,
+       "wfc3": 0.001166161861637944,
+       "wfc4": 0.004520704677971326
+      }
+     },
+     "CB": {
+      "window_eV": [
+       4.91475,
+       8.267
+      ],
+      "fraction": {
+       "cation": 0.6115859370921403,
+       "anion": 0.38841406290785974,
+       "K": 0.6115859370921403,
+       "H2PO4": 0.38841406290785974
+      },
+      "K_orbital_fraction": {
+       "wfc1": 0.008879935985819815,
+       "wfc2": 0.5153256959132915,
+       "wfc3": 0.000699231707627458,
+       "wfc4": 0.08668107348540155
+      }
+     }
+    },
+    "0.50": {
+     "VB": {
+      "window_eV": [
+       1.5425,
+       4.91475
+      ],
+      "fraction": {
+       "cation": 0.0074680437013278055,
+       "anion": 0.9925319562986722,
+       "K": 0.0074680437013278055,
+       "H2PO4": 0.9925319562986722
+      },
+      "K_orbital_fraction": {
+       "wfc1": 8.280928598424197e-05,
+       "wfc2": 0.0014614840893963307,
+       "wfc3": 0.0011832329841741027,
+       "wfc4": 0.004740517341773129
+      }
+     },
+     "CB": {
+      "window_eV": [
+       4.91475,
+       8.286999999999999
+      ],
+      "fraction": {
+       "cation": 0.6112388915400789,
+       "anion": 0.38876110845992096,
+       "K": 0.6112388915400789,
+       "H2PO4": 0.38876110845992096
+      },
+      "K_orbital_fraction": {
+       "wfc1": 0.008859986611356984,
+       "wfc2": 0.5104933817330267,
+       "wfc3": 0.0007394052945122131,
+       "wfc4": 0.09114611790118306
+      }
+     }
+    },
+    "0.52": {
+     "VB": {
+      "window_eV": [
+       1.5225,
+       4.91475
+      ],
+      "fraction": {
+       "cation": 0.007727510085402749,
+       "anion": 0.9922724899145973,
+       "K": 0.007727510085402749,
+       "H2PO4": 0.9922724899145973
+      },
+      "K_orbital_fraction": {
+       "wfc1": 8.485564015551482e-05,
+       "wfc2": 0.0014718984549619571,
+       "wfc3": 0.0012003872725753692,
+       "wfc4": 0.004970368717709909
+      }
+     },
+     "CB": {
+      "window_eV": [
+       4.91475,
+       8.307
+      ],
+      "fraction": {
+       "cation": 0.6109789772602542,
+       "anion": 0.38902102273974576,
+       "K": 0.6109789772602542,
+       "H2PO4": 0.38902102273974576
+      },
+      "K_orbital_fraction": {
+       "wfc1": 0.008846622141295057,
+       "wfc2": 0.5069983150002777,
+       "wfc3": 0.0007683862057154623,
+       "wfc4": 0.09436565391296592
+      }
+     }
+    }
+   },
+   "self_check": {
+    "max_abs_diff_vs_pdos_fragments_json_W_0.2_0.5_1.0": 0.0,
+    "max_abs_diff_fine_0.50_vs_json_0.5": 0.0,
+    "PASS": true,
+    "K_orbitals_sum_minus_cation_max": 8.673617379884035e-19
+   },
+   "K_orbitals": {
+    "wfc1": {
+     "label": "3S",
+     "l": 0,
+     "occupation": 2.0,
+     "pdos_atm_l": "s"
+    },
+    "wfc2": {
+     "label": "4S",
+     "l": 0,
+     "occupation": 1.0,
+     "pdos_atm_l": "s"
+    },
+    "wfc3": {
+     "label": "3P",
+     "l": 1,
+     "occupation": 6.0,
+     "pdos_atm_l": "p"
+    },
+    "wfc4": {
+     "label": "4P",
+     "l": 1,
+     "occupation": 0.0,
+     "pdos_atm_l": "p"
+    }
+   },
+   "K_scf_out_md5_check": {
+    "scf_out": "results/stage2/KDP_c_midH/scf.out",
+    "pseudo_file": "K.pbe-spn-kjpaw_psl.1.0.0.UPF",
+    "printed_md5": "7d58810084cac21f60fbe77ea2b688fd"
+   },
+   "K_orbital_fraction_W_0.2_1.0": {
+    "0.2": {
+     "VB": {
+      "wfc1": 3.661326963101151e-05,
+      "wfc2": 0.0006647603387195215,
+      "wfc3": 0.0010297246629437891,
+      "wfc4": 0.002624119283913179
+     },
+     "CB": {
+      "wfc1": 0.00900836248953333,
+      "wfc2": 0.5607131369906759,
+      "wfc3": 0.00035155024748519895,
+      "wfc4": 0.04499287321499722
+     }
+    },
+    "1.0": {
+     "VB": {
+      "wfc1": 0.00014804402693522592,
+      "wfc2": 0.001914360578685635,
+      "wfc3": 0.0012825189337051447,
+      "wfc4": 0.00836638174245168
+     },
+     "CB": {
+      "wfc1": 0.008560999676860487,
+      "wfc2": 0.4403158834141331,
+      "wfc3": 0.001281291975471987,
+      "wfc4": 0.15574003833972527
+     }
+    }
+   },
+   "inputs_md5": {
+    "analysis/s2_20261202/pdos/inputs/KDP_c_midH/KDP_c_midH.pdos.pdos_atm#1(K)_wfc#1(s)": "7bed875c55ebba809fcc9407bdce8b29",
+    "analysis/s2_20261202/pdos/inputs/KDP_c_midH/KDP_c_midH.pdos.pdos_atm#1(K)_wfc#2(s)": "e9f6e1e91a9916d01a1670c6d59dd7e7",
+    "analysis/s2_20261202/pdos/inputs/KDP_c_midH/KDP_c_midH.pdos.pdos_atm#1(K)_wfc#3(p)": "7eb90a16aa0e0749f196bbab6fc05ce5",
+    "analysis/s2_20261202/pdos/inputs/KDP_c_midH/KDP_c_midH.pdos.pdos_atm#1(K)_wfc#4(p)": "4cea0371a43b9106e944805397b97fdf",
+    "analysis/s2_20261202/pdos/inputs/KDP_c_midH/KDP_c_midH.pdos.pdos_atm#10(O)_wfc#1(s)": "f9e9bf20440e7b9685dcf9d1e655dcbc",
+    "analysis/s2_20261202/pdos/inputs/KDP_c_midH/KDP_c_midH.pdos.pdos_atm#10(O)_wfc#2(p)": "df48b4c16ba0d7012a2b3c118a2714c9",
+    "analysis/s2_20261202/pdos/inputs/KDP_c_midH/KDP_c_midH.pdos.pdos_atm#11(O)_wfc#1(s)": "f9e9bf20440e7b9685dcf9d1e655dcbc",
+    "analysis/s2_20261202/pdos/inputs/KDP_c_midH/KDP_c_midH.pdos.pdos_atm#11(O)_wfc#2(p)": "df48b4c16ba0d7012a2b3c118a2714c9",
+    "analysis/s2_20261202/pdos/inputs/KDP_c_midH/KDP_c_midH.pdos.pdos_atm#12(O)_wfc#1(s)": "f9e9bf20440e7b9685dcf9d1e655dcbc",
+    "analysis/s2_20261202/pdos/inputs/KDP_c_midH/KDP_c_midH.pdos.pdos_atm#12(O)_wfc#2(p)": "aa37ee36dbcc4df2a7b2c44c2b3ed084",
+    "analysis/s2_20261202/pdos/inputs/KDP_c_midH/KDP_c_midH.pdos.pdos_atm#13(H)_wfc#1(s)": "d819432bda7e22070ffceaec221f10bc",
+    "analysis/s2_20261202/pdos/inputs/KDP_c_midH/KDP_c_midH.pdos.pdos_atm#14(H)_wfc#1(s)": "d819432bda7e22070ffceaec221f10bc",
+    "analysis/s2_20261202/pdos/inputs/KDP_c_midH/KDP_c_midH.pdos.pdos_atm#15(H)_wfc#1(s)": "d819432bda7e22070ffceaec221f10bc",
+    "analysis/s2_20261202/pdos/inputs/KDP_c_midH/KDP_c_midH.pdos.pdos_atm#16(H)_wfc#1(s)": "d819432bda7e22070ffceaec221f10bc",
+    "analysis/s2_20261202/pdos/inputs/KDP_c_midH/KDP_c_midH.pdos.pdos_atm#2(K)_wfc#1(s)": "7bed875c55ebba809fcc9407bdce8b29",
+    "analysis/s2_20261202/pdos/inputs/KDP_c_midH/KDP_c_midH.pdos.pdos_atm#2(K)_wfc#2(s)": "e9f6e1e91a9916d01a1670c6d59dd7e7",
+    "analysis/s2_20261202/pdos/inputs/KDP_c_midH/KDP_c_midH.pdos.pdos_atm#2(K)_wfc#3(p)": "7eb90a16aa0e0749f196bbab6fc05ce5",
+    "analysis/s2_20261202/pdos/inputs/KDP_c_midH/KDP_c_midH.pdos.pdos_atm#2(K)_wfc#4(p)": "4cea0371a43b9106e944805397b97fdf",
+    "analysis/s2_20261202/pdos/inputs/KDP_c_midH/KDP_c_midH.pdos.pdos_atm#3(P)_wfc#1(s)": "f0255e13b0d2e3b43199dc63e997b691",
+    "analysis/s2_20261202/pdos/inputs/KDP_c_midH/KDP_c_midH.pdos.pdos_atm#3(P)_wfc#2(p)": "6431eb3d303fe6098ccea79fd2eb9b8e",
+    "analysis/s2_20261202/pdos/inputs/KDP_c_midH/KDP_c_midH.pdos.pdos_atm#4(P)_wfc#1(s)": "f0255e13b0d2e3b43199dc63e997b691",
+    "analysis/s2_20261202/pdos/inputs/KDP_c_midH/KDP_c_midH.pdos.pdos_atm#4(P)_wfc#2(p)": "6431eb3d303fe6098ccea79fd2eb9b8e",
+    "analysis/s2_20261202/pdos/inputs/KDP_c_midH/KDP_c_midH.pdos.pdos_atm#5(O)_wfc#1(s)": "f9e9bf20440e7b9685dcf9d1e655dcbc",
+    "analysis/s2_20261202/pdos/inputs/KDP_c_midH/KDP_c_midH.pdos.pdos_atm#5(O)_wfc#2(p)": "aa37ee36dbcc4df2a7b2c44c2b3ed084",
+    "analysis/s2_20261202/pdos/inputs/KDP_c_midH/KDP_c_midH.pdos.pdos_atm#6(O)_wfc#1(s)": "f9e9bf20440e7b9685dcf9d1e655dcbc",
+    "analysis/s2_20261202/pdos/inputs/KDP_c_midH/KDP_c_midH.pdos.pdos_atm#6(O)_wfc#2(p)": "df48b4c16ba0d7012a2b3c118a2714c9",
+    "analysis/s2_20261202/pdos/inputs/KDP_c_midH/KDP_c_midH.pdos.pdos_atm#7(O)_wfc#1(s)": "f9e9bf20440e7b9685dcf9d1e655dcbc",
+    "analysis/s2_20261202/pdos/inputs/KDP_c_midH/KDP_c_midH.pdos.pdos_atm#7(O)_wfc#2(p)": "df48b4c16ba0d7012a2b3c118a2714c9",
+    "analysis/s2_20261202/pdos/inputs/KDP_c_midH/KDP_c_midH.pdos.pdos_atm#8(O)_wfc#1(s)": "f9e9bf20440e7b9685dcf9d1e655dcbc",
+    "analysis/s2_20261202/pdos/inputs/KDP_c_midH/KDP_c_midH.pdos.pdos_atm#8(O)_wfc#2(p)": "aa37ee36dbcc4df2a7b2c44c2b3ed084",
+    "analysis/s2_20261202/pdos/inputs/KDP_c_midH/KDP_c_midH.pdos.pdos_atm#9(O)_wfc#1(s)": "f9e9bf20440e7b9685dcf9d1e655dcbc",
+    "analysis/s2_20261202/pdos/inputs/KDP_c_midH/KDP_c_midH.pdos.pdos_atm#9(O)_wfc#2(p)": "aa37ee36dbcc4df2a7b2c44c2b3ed084",
+    "analysis/s2_20261202/pdos/inputs/KDP_c_midH/KDP_c_midH.pdos.pdos_tot": "8562e3c3194f448c3c1e9631e8b0c2ed",
+    "analysis/s2_20261202/pdos/inputs/MD5SUMS": "2959e7b6f28e0aac7a13d4c3e39ff48a",
+    "results/stage2/KDP_c_midH/scf.out": "df1c303b09b840f7273c84ffc5e9c3a0"
+   }
+  },
+  "SA_NO3": {
+   "fine": {
+    "0.48": {
+     "VB": {
+      "window_eV": [
+       0.4901,
+       2.8042499999999997
+      ],
+      "fraction": {
+       "cation": 0.28414092656555057,
+       "anion": 0.7158590734344494,
+       "ring_C6H4": 0.18639963168958665,
+       "NH3": 0.02046132823486272,
+       "SO2NH2": 0.07727996664110123
+      }
+     },
+     "CB": {
+      "window_eV": [
+       2.8042499999999997,
+       5.118399999999999
+      ],
+      "fraction": {
+       "cation": 0.5358558613192168,
+       "anion": 0.46414413868078297,
+       "ring_C6H4": 0.47330885890266994,
+       "NH3": 0.010566600580734536,
+       "SO2NH2": 0.05198040183581252
+      }
+     }
+    },
+    "0.50": {
+     "VB": {
+      "window_eV": [
+       0.47009999999999996,
+       2.8042499999999997
+      ],
+      "fraction": {
+       "cation": 0.34107278410933967,
+       "anion": 0.6589272158906603,
+       "ring_C6H4": 0.22632536274352194,
+       "NH3": 0.02033530649574226,
+       "SO2NH2": 0.09441211487007549
+      }
+     },
+     "CB": {
+      "window_eV": [
+       2.8042499999999997,
+       5.1384
+      ],
+      "fraction": {
+       "cation": 0.5448599637351695,
+       "anion": 0.45514003626483035,
+       "ring_C6H4": 0.4830343270757198,
+       "NH3": 0.010499017560945411,
+       "SO2NH2": 0.051326619098504375
+      }
+     }
+    },
+    "0.52": {
+     "VB": {
+      "window_eV": [
+       0.45009999999999994,
+       2.8042499999999997
+      ],
+      "fraction": {
+       "cation": 0.391204392638412,
+       "anion": 0.6087956073615881,
+       "ring_C6H4": 0.2615977945579504,
+       "NH3": 0.020212267838600875,
+       "SO2NH2": 0.10939433024186065
+      }
+     },
+     "CB": {
+      "window_eV": [
+       2.8042499999999997,
+       5.1584
+      ],
+      "fraction": {
+       "cation": 0.5535202700936411,
+       "anion": 0.44647972990635876,
+       "ring_C6H4": 0.4925255569042482,
+       "NH3": 0.010416675641787138,
+       "SO2NH2": 0.05057803754760588
+      }
+     }
+    }
+   },
+   "self_check": {
+    "max_abs_diff_vs_pdos_fragments_json_W_0.2_0.5_1.0": 0.0,
+    "max_abs_diff_fine_0.50_vs_json_0.5": 0.0,
+    "PASS": true,
+    "subgroups_sum_minus_cation_max": 2.220446049250313e-16
+   },
+   "inputs_md5": {
+    "results/stage2/SA_NO3/pdos_projwfc.tar.gz": "7ad0b2fa386da2417e71c2ca74e1c524"
+   }
+  },
+  "SA_H2PO4": {
+   "fine": {
+    "0.48": {
+     "VB": {
+      "window_eV": [
+       0.43500000000000005,
+       2.96765
+      ],
+      "fraction": {
+       "cation": 0.6949981114310776,
+       "anion": 0.3050018885689224,
+       "ring_C6H4": 0.5283008527933207,
+       "NH3": 0.01689372089171843,
+       "SO2NH2": 0.14980353774603847
+      }
+     },
+     "CB": {
+      "window_eV": [
+       2.96765,
+       5.500299999999999
+      ],
+      "fraction": {
+       "cation": 0.9935016398901344,
+       "anion": 0.0064983601098656425,
+       "ring_C6H4": 0.8991290173176467,
+       "NH3": 0.014680016580690593,
+       "SO2NH2": 0.07969260599179709
+      }
+     }
+    },
+    "0.50": {
+     "VB": {
+      "window_eV": [
+       0.41500000000000004,
+       2.96765
+      ],
+      "fraction": {
+       "cation": 0.6708363269580556,
+       "anion": 0.3291636730419445,
+       "ring_C6H4": 0.511053130705281,
+       "NH3": 0.016392204664999906,
+       "SO2NH2": 0.1433909915877746
+      }
+     },
+     "CB": {
+      "window_eV": [
+       2.96765,
+       5.5203
+      ],
+      "fraction": {
+       "cation": 0.9934998484266616,
+       "anion": 0.006500151573338336,
+       "ring_C6H4": 0.9011605661545558,
+       "NH3": 0.014437824802151946,
+       "SO2NH2": 0.07790145746995387
+      }
+     }
+    },
+    "0.52": {
+     "VB": {
+      "window_eV": [
+       0.395,
+       2.96765
+      ],
+      "fraction": {
+       "cation": 0.6513826374749815,
+       "anion": 0.3486173625250185,
+       "ring_C6H4": 0.49718361679430034,
+       "NH3": 0.016023705537141997,
+       "SO2NH2": 0.13817531514353906
+      }
+     },
+     "CB": {
+      "window_eV": [
+       2.96765,
+       5.5403
+      ],
+      "fraction": {
+       "cation": 0.9934982168770173,
+       "anion": 0.006501783122982788,
+       "ring_C6H4": 0.9028775894792963,
+       "NH3": 0.014233162161459102,
+       "SO2NH2": 0.07638746523626178
+      }
+     }
+    }
+   },
+   "self_check": {
+    "max_abs_diff_vs_pdos_fragments_json_W_0.2_0.5_1.0": 0.0,
+    "max_abs_diff_fine_0.50_vs_json_0.5": 0.0,
+    "PASS": true,
+    "subgroups_sum_minus_cation_max": 1.1102230246251565e-16
+   },
+   "inputs_md5": {
+    "results/stage2/SA_H2PO4/pdos_projwfc.tar.gz": "53de281e5d2e87244a94685baac4079a"
+   }
+  },
+  "SA_ClO4": {
+   "fine": {
+    "0.48": {
+     "VB": {
+      "window_eV": [
+       0.5225,
+       3.045
+      ],
+      "fraction": {
+       "cation": 0.3785484838312648,
+       "anion": 0.6214515161687351,
+       "ring_C6H4": 0.2803384358959535,
+       "NH3": 0.007479532235912594,
+       "SO2NH2": 0.09073051569939883
+      }
+     },
+     "CB": {
+      "window_eV": [
+       3.045,
+       5.567500000000001
+      ],
+      "fraction": {
+       "cation": 0.9970654711555612,
+       "anion": 0.002934528844439081,
+       "ring_C6H4": 0.8769483838934716,
+       "NH3": 0.024301081581829236,
+       "SO2NH2": 0.09581600568026011
+      }
+     }
+    },
+    "0.50": {
+     "VB": {
+      "window_eV": [
+       0.5025,
+       3.045
+      ],
+      "fraction": {
+       "cation": 0.3803168677497032,
+       "anion": 0.6196831322502968,
+       "ring_C6H4": 0.28268344956587166,
+       "NH3": 0.007466798344777587,
+       "SO2NH2": 0.09016661983905393
+      }
+     },
+     "CB": {
+      "window_eV": [
+       3.045,
+       5.5875
+      ],
+      "fraction": {
+       "cation": 0.9970589018008728,
+       "anion": 0.002941098199127438,
+       "ring_C6H4": 0.8771048206256685,
+       "NH3": 0.02426952121462851,
+       "SO2NH2": 0.09568455996057545
+      }
+     }
+    },
+    "0.52": {
+     "VB": {
+      "window_eV": [
+       0.48249999999999993,
+       3.045
+      ],
+      "fraction": {
+       "cation": 0.38237396095586385,
+       "anion": 0.6176260390441362,
+       "ring_C6H4": 0.28515908779299015,
+       "NH3": 0.007445571976784069,
+       "SO2NH2": 0.08976930118608964
+      }
+     },
+     "CB": {
+      "window_eV": [
+       3.045,
+       5.6075
+      ],
+      "fraction": {
+       "cation": 0.9970412852292643,
+       "anion": 0.002958714770735925,
+       "ring_C6H4": 0.8775223130149017,
+       "NH3": 0.024185610106410283,
+       "SO2NH2": 0.09533336210795207
+      }
+     }
+    }
+   },
+   "self_check": {
+    "max_abs_diff_vs_pdos_fragments_json_W_0.2_0.5_1.0": 0.0,
+    "max_abs_diff_fine_0.50_vs_json_0.5": 0.0,
+    "PASS": true,
+    "subgroups_sum_minus_cation_max": 2.220446049250313e-16
+   },
+   "inputs_md5": {
+    "results/stage2/SA_ClO4/pdos_projwfc.tar.gz": "de46f4e3bf4b69c4862a6d2e841bb97e"
+   }
+  },
+  "SA_Cl": {
+   "fine": {
+    "0.48": {
+     "VB": {
+      "window_eV": [
+       0.16359999999999997,
+       2.5290500000000002
+      ],
+      "fraction": {
+       "cation": 0.39364443677610017,
+       "anion": 0.6063555632238998,
+       "ring_C6H4": 0.23954307430403438,
+       "NH3": 0.03502577949159228,
+       "SO2NH2": 0.11907558298047359
+      }
+     },
+     "CB": {
+      "window_eV": [
+       2.5290500000000002,
+       4.894500000000001
+      ],
+      "fraction": {
+       "cation": 0.9944676859997449,
+       "anion": 0.005532314000254993,
+       "ring_C6H4": 0.9067287195053619,
+       "NH3": 0.018627921845646687,
+       "SO2NH2": 0.06911104464873631
+      }
+     }
+    },
+    "0.50": {
+     "VB": {
+      "window_eV": [
+       0.14359999999999995,
+       2.5290500000000002
+      ],
+      "fraction": {
+       "cation": 0.3945567565632973,
+       "anion": 0.6054432434367026,
+       "ring_C6H4": 0.24013331346890066,
+       "NH3": 0.035061906982414716,
+       "SO2NH2": 0.11936153611198191
+      }
+     },
+     "CB": {
+      "window_eV": [
+       2.5290500000000002,
+       4.9145
+      ],
+      "fraction": {
+       "cation": 0.9946910934078839,
+       "anion": 0.005308906592115923,
+       "ring_C6H4": 0.9115790801326137,
+       "NH3": 0.017667709160573898,
+       "SO2NH2": 0.0654443041146965
+      }
+     }
+    },
+    "0.52": {
+     "VB": {
+      "window_eV": [
+       0.12359999999999993,
+       2.5290500000000002
+      ],
+      "fraction": {
+       "cation": 0.39527236433737994,
+       "anion": 0.60472763566262,
+       "ring_C6H4": 0.2405832192807697,
+       "NH3": 0.03512807237730561,
+       "SO2NH2": 0.11956107267930469
+      }
+     },
+     "CB": {
+      "window_eV": [
+       2.5290500000000002,
+       4.9345
+      ],
+      "fraction": {
+       "cation": 0.9948756173477827,
+       "anion": 0.005124382652217253,
+       "ring_C6H4": 0.915638491405587,
+       "NH3": 0.01688969741889891,
+       "SO2NH2": 0.06234742852329695
+      }
+     }
+    }
+   },
+   "self_check": {
+    "max_abs_diff_vs_pdos_fragments_json_W_0.2_0.5_1.0": 0.0,
+    "max_abs_diff_fine_0.50_vs_json_0.5": 0.0,
+    "PASS": true,
+    "subgroups_sum_minus_cation_max": 2.220446049250313e-16
+   },
+   "inputs_md5": {
+    "results/stage2/SA_Cl/pdos_projwfc.tar.gz": "1a42b51ffc41d7be5b550f5c65f88a00"
+   }
+  },
+  "SA_SO4": {
+   "fine": {
+    "0.48": {
+     "VB": {
+      "window_eV": [
+       0.7442,
+       3.1368
+      ],
+      "fraction": {
+       "cation": 0.43318679916933117,
+       "anion": 0.5668132008306688,
+       "ring_C6H4": 0.18267012650298128,
+       "NH3": 0.015351748708609685,
+       "SO2NH2": 0.23516492395774022
+      }
+     },
+     "CB": {
+      "window_eV": [
+       3.1368,
+       5.529400000000001
+      ],
+      "fraction": {
+       "cation": 0.99777257028676,
+       "anion": 0.002227429713239956,
+       "ring_C6H4": 0.9216986087492154,
+       "NH3": 0.01665685602524337,
+       "SO2NH2": 0.05941710551230131
+      }
+     }
+    },
+    "0.50": {
+     "VB": {
+      "window_eV": [
+       0.7242,
+       3.1368
+      ],
+      "fraction": {
+       "cation": 0.4372025962070683,
+       "anion": 0.5627974037929316,
+       "ring_C6H4": 0.18787902112820362,
+       "NH3": 0.015252711773642577,
+       "SO2NH2": 0.23407086330522214
+      }
+     },
+     "CB": {
+      "window_eV": [
+       3.1368,
+       5.5494
+      ],
+      "fraction": {
+       "cation": 0.9977826755838136,
+       "anion": 0.002217324416186098,
+       "ring_C6H4": 0.9248212245650337,
+       "NH3": 0.015985138957938915,
+       "SO2NH2": 0.0569763120608413
+      }
+     }
+    },
+    "0.52": {
+     "VB": {
+      "window_eV": [
+       0.7041999999999999,
+       3.1368
+      ],
+      "fraction": {
+       "cation": 0.44407697815176184,
+       "anion": 0.5559230218482382,
+       "ring_C6H4": 0.19712429963398448,
+       "NH3": 0.01507296076782063,
+       "SO2NH2": 0.23187971774995678
+      }
+     },
+     "CB": {
+      "window_eV": [
+       3.1368,
+       5.5694
+      ],
+      "fraction": {
+       "cation": 0.9977941009108351,
+       "anion": 0.002205899089164557,
+       "ring_C6H4": 0.92774862415012,
+       "NH3": 0.015350872084970605,
+       "SO2NH2": 0.05469460467574471
+      }
+     }
+    }
+   },
+   "self_check": {
+    "max_abs_diff_vs_pdos_fragments_json_W_0.2_0.5_1.0": 0.0,
+    "max_abs_diff_fine_0.50_vs_json_0.5": 0.0,
+    "PASS": true,
+    "subgroups_sum_minus_cation_max": 3.3306690738754696e-16
+   },
+   "inputs_md5": {
+    "results/stage2/SA_SO4/pdos_projwfc.tar.gz": "348b488e89fbe6205f30d346ad221117"
+   }
+  }
+ },
+ "ALL_PASS": true
+}

@@ -1,0 +1,73 @@
+{
+ "note": "18 Nov 2026: stage-5 DFPT eps_inf (local fields included, static) vs the IPA optic eps at its lowest frequency (0.00816 eV), same scissor; scripts/dfpt_eps_lf.py. SA_ClO4 is the control (must reproduce its committed rows). Static eps_inf only.",
+ "systems": {
+  "SA_ClO4": {
+   "frame": "calculation frame x||a, y||b, z = x cross y (P2_1, point group 2)",
+   "dfpt_settings": "ABINIT 10.0.3 DFPT (PBE), k 7x3x4 Gamma-centred half (kptopt 2), nband nocc (92), ecut 42 Ha; snlo-s2 (gcp-skdt-1); CONTROL: committed rows 0d359c1",
+   "out": "results/stage5/SA_ClO4/eps_inf_lf_vs_ipa",
+   "cases": [
+    {"case": "sciss0", "emacro": "results/stage5/SA_ClO4/emacro_cart.txt", "section": "sciss0",
+     "anaddb_nc": "results/stage5/SA_ClO4/anaddb_eps_sciss0_anaddb.nc", "ddb": "results/stage5/SA_ClO4/eps_sciss0_DDB",
+     "expect_sciss_Ha": 0.0, "ipa": "results/stage3/SA_ClO4/production/optic_pbe_analysis.json", "ipa_sciss_Ha": 0.0,
+     "ipa_label": "ABINIT 10.0.3 optic PBE, no scissor", "control_delta_n": 0.14690},
+    {"case": "hse", "emacro": "results/stage5/SA_ClO4/emacro_cart.txt", "section": "hse",
+     "anaddb_nc": "results/stage5/SA_ClO4/anaddb_eps_hse_anaddb.nc", "ddb": "results/stage5/SA_ClO4/eps_hse_DDB",
+     "expect_sciss_Ha": 0.0440294, "scissor_note": "(NC HSE scissor, results/stage2/SA_ClO4/scissor_nc.json)",
+     "ipa": "results/stage3/SA_ClO4/production_ar1083/optic_hse_analysis.json", "ipa_sciss_Ha": 0.0440294,
+     "ipa_label": "ABINIT 10.8.3 optic, NC scissor", "control_delta_n": 0.12807}
+   ]
+  },
+  "SA_NO3": {
+   "frame": "calculation frame x||a, y||b, z = x cross y (Cc, point group m; b-unique, so eps_xy = eps_yz = 0 and y = b is a principal axis)",
+   "dfpt_settings": "ABINIT 10.0.3 DFPT (PBE), k 5x5x4 Gamma-centred half (kptopt 2), nband nocc (84), ecut 42 Ha, tolvrs 1e-12; PBE+D3(BJ) fixed-cell geometry at the X-ray cell (COD 1577091); snlo-s2 (gcp-skdt-1) 16-17 Nov 2026",
+   "out": "results/stage5/SA_NO3/eps_inf_lf_vs_ipa",
+   "cases": [
+    {"case": "sciss0", "emacro": "results/stage5/SA_NO3/emacro_cart.txt", "section": "sciss0",
+     "anaddb_nc": "results/stage5/SA_NO3/anaddb_eps_sciss0_anaddb.nc", "ddb": "results/stage5/SA_NO3/eps_sciss0_DDB",
+     "expect_sciss_Ha": 0.0, "ipa": "results/stage3/SA_NO3/production_ar1083/optic_pbe_analysis.json", "ipa_sciss_Ha": 0.0,
+     "ipa_label": "ABINIT 10.8.3 optic PBE, no scissor, nband_sum 924",
+     "source": "snlo-s2:/data/runs/SA_NO3/05_abinit_dfpt_eps; archive /root/sulfa-nlo-archive/skdt/s2/runs/SA_NO3/05_abinit_dfpt_eps_nc"},
+    {"case": "hse", "emacro": "results/stage5/SA_NO3/emacro_cart.txt", "section": "hse",
+     "anaddb_nc": "results/stage5/SA_NO3/anaddb_eps_hse_anaddb.nc", "ddb": "results/stage5/SA_NO3/eps_hse_DDB",
+     "expect_sciss_Ha": 0.0597507, "scissor_note": "(NC HSE scissor 1.6259 eV, results/stage2/SA_NO3/scissor_nc.json; S2-2)",
+     "ipa": "results/stage3/SA_NO3/production_ar1083/optic_hse_analysis.json", "ipa_sciss_Ha": 0.0597507,
+     "ipa_label": "ABINIT 10.8.3 optic, NC scissor, nband_sum 924",
+     "source": "snlo-s2:/data/runs/SA_NO3/05_abinit_dfpt_eps; archive /root/sulfa-nlo-archive/skdt/s2/runs/SA_NO3/05_abinit_dfpt_eps_nc"}
+   ]
+  },
+  "SA_H2PO4": {
+   "frame": "calculation frame x||a, y||b, z = x cross y (Pc, point group m; b-unique, so eps_xy = eps_yz = 0 and y = b is a principal axis)",
+   "dfpt_settings": "ABINIT 10.0.3 DFPT (PBE), k 7x3x3 Gamma-centred half (kptopt 2), nband nocc (92), ecut 42 Ha, tolvrs 1e-12; S2-3 rerun of the hse E-field legs at the NC scissor on the kept nscf_half WFK and DDK 1WF (15 Nov); snlo-s2 (gcp-skdt-1) 17-18 Nov 2026",
+   "out": "results/stage5/SA_H2PO4/hse_nc/eps_inf_lf_vs_ipa",
+   "cases": [
+    {"case": "hse_nc", "emacro": "results/stage5/SA_H2PO4/hse_nc/emacro_cart.txt", "section": "hse",
+     "anaddb_nc": "results/stage5/SA_H2PO4/hse_nc/anaddb_eps_hse_anaddb.nc", "ddb": "results/stage5/SA_H2PO4/hse_nc/eps_hse_DDB",
+     "expect_sciss_Ha": 0.044926, "scissor_note": "(NC HSE scissor 1.2225 eV, results/stage2/SA_H2PO4/scissor_nc.json; S2-3)",
+     "ipa": "results/stage3/SA_H2PO4/production_ar1083/optic_hse_analysis.json", "ipa_sciss_Ha": 0.044926,
+     "ipa_label": "ABINIT 10.8.3 optic, NC scissor, nband_sum 1012",
+     "source": "snlo-s2:/data/runs/SA_H2PO4/05_abinit_dfpt_eps; archive /root/sulfa-nlo-archive/skdt/s2/runs/SA_H2PO4/05_abinit_dfpt_eps_nc",
+     "previous": {"label": "US-scissor hse run 15-16 Nov, dfpt_sciss 0.044896 Ha (summary rows d584755)",
+                  "emacro": "results/stage5/SA_H2PO4/emacro_cart.txt", "section": "hse"}}
+   ]
+  },
+  "KDP_a_Fdd2": {
+   "frame": "Fdd2 calculation frame (x||a, y||b, z||c of the orthorhombic cell; point group mm2, eps diagonal)",
+   "dfpt_settings": "ABINIT 10.0.3 DFPT (PBE), k 6x6x6 Gamma-centred half (kptopt 2), nband nocc (40), ecut 42 Ha, tolvrs 1e-12; GS rerun on s5 (ab_gs); snlo-s5 (gcp-skdt-2) 18 Nov 2026",
+   "out": "results/stage5/KDP_a_Fdd2/s5_nc/eps_inf_lf_vs_ipa",
+   "cases": [
+    {"case": "sciss0", "emacro": "results/stage5/KDP_a_Fdd2/s5_nc/emacro_cart.txt", "section": "sciss0",
+     "anaddb_nc": "results/stage5/KDP_a_Fdd2/s5_nc/anaddb_eps_sciss0_anaddb.nc", "ddb": "results/stage5/KDP_a_Fdd2/s5_nc/eps_sciss0_DDB",
+     "expect_sciss_Ha": 0.0, "ipa": "results/stage3/KDP_a_Fdd2/production/optic_pbe_analysis.json", "ipa_sciss_Ha": 0.0,
+     "ipa_label": "ABINIT 10.0.3 optic PBE, no scissor, nband_sum 440 (no 10.8.3 PBE run for KDP_a; linear optics identical between the builds)",
+     "source": "snlo-s5:/data/runs/KDP_a_Fdd2/05_abinit_dfpt_eps; archive /root/sulfa-nlo-archive/skdt2/s5/runs/KDP_a_Fdd2/05_abinit_dfpt_eps_nc",
+     "previous": {"label": "r1 run 29 Oct (summary row 6f8811e)", "emacro": "results/stage5/KDP_a_Fdd2/emacro_cart_sciss0.txt", "section": "-"}},
+    {"case": "hse", "emacro": "results/stage5/KDP_a_Fdd2/s5_nc/emacro_cart.txt", "section": "hse",
+     "anaddb_nc": "results/stage5/KDP_a_Fdd2/s5_nc/anaddb_eps_hse_anaddb.nc", "ddb": "results/stage5/KDP_a_Fdd2/s5_nc/eps_hse_DDB",
+     "expect_sciss_Ha": 0.0665493, "scissor_note": "(NC HSE scissor 1.8109 eV, results/stage2/KDP_a_Fdd2/scissor_nc.json)",
+     "ipa": "results/stage3/KDP_a_Fdd2/production_ar1083/optic_hse_analysis.json", "ipa_sciss_Ha": 0.0665493,
+     "ipa_label": "ABINIT 10.8.3 optic, NC scissor, nband_sum 440",
+     "source": "snlo-s5:/data/runs/KDP_a_Fdd2/05_abinit_dfpt_eps; archive /root/sulfa-nlo-archive/skdt2/s5/runs/KDP_a_Fdd2/05_abinit_dfpt_eps_nc"}
+   ]
+  }
+ }
+}

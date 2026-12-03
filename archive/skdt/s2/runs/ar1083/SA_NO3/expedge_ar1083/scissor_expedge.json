@@ -1,0 +1,38 @@
+{
+ "system": "SA_NO3",
+ "E_exp_eV": 4.56,
+ "phase": "Cc (SAN, 4-sulfamoylanilinium nitrate)",
+ "E_exp_source": "Zhang, Zhao, Wu, Yin, Zhang, Chen, Guo and Zhou, Chem. Sci. 17, 9930-9937 (2026), doi:10.1039/d5sc09306f, Fig. 5a and ESI Fig. S3: UV cut-off 272 nm of a crystal under 1 mm thick, quoted as an 'optical bandgap of 4.56 eV' (= 1240/272, the cut-off energy, not a Tauc fit)",
+ "E_exp_source_status": "secondary note reference/plan_research_2026-10-28/plan_literature_result.json (san_chem_sci_2026); PLAN.md 6.6 'UV cut-off 272 nm'; read the article/ESI before the paper (paper/drafts/methods_intro_v0.md [SAN_UV_nm])",
+ "plan": "PLAN.md 6.4 item 3 (scissor = experimental edge); restart plan D5; reports/PLAN_quality_novelty_2026-11-17.md item 1.9 (a)",
+ "recipe": "scissor_expedge = scissor_HSE + (E_exp - E_g^HSE06 estimate), as results/stage3/KDP_{a_Fdd2,c_midH}/expedge/scissor_expedge.json, with the BAND-EDGE estimate on the NC protocol (reports/PLAN_2026-11-16_decisions.md \u00a71): E_g^HSE06 estimate = E_g^US(band edges) + [E_g^ABINIT - E_g^QE-US](k_opt) + Delta_HSE^NC (+ delta_NC), scissor_HSE = scissor_NC = Delta_HSE^NC + delta_NC; equivalently scissor_expedge = E_exp - E_g^ABINIT(band edges), so the optic band-edge gap lands at E_exp. Checked equal to the US route of the KDP files.",
+ "protocol": "NC (reports/PLAN_2026-11-16_decisions.md \u00a71, D1 option b)",
+ "scissor_HSE_eV": 1.6259,
+ "scissor_HSE_Ha": 0.0597507,
+ "Delta_HSE_NC_eV": 1.6259,
+ "delta_NC_eV": 0.0,
+ "E_g_US_band_edges_eV": 3.6674,
+ "band_edge_gap_kind": "indirect",
+ "QE_US_minus_ABINIT_kopt_eV": 0.0058,
+ "E_g_ABINIT_band_edges_eV": 3.6616,
+ "E_g_HSE06_estimate_eV": 5.2875,
+ "E_g_HSE06_reported_decisions_s1_eV": 5.2875,
+ "scissor_eV": 0.8984,
+ "scissor_Ha": 0.0330156,
+ "Ha_eV": 27.211386245988,
+ "check_US_route": {
+  "scissor_US_eV": 1.6461,
+  "E_g_HSE06_estimate_US_eV": 5.3077,
+  "scissor_expedge_US_route_eV": 0.8984,
+  "note": "scissor_US + (E_exp - (E_g^US(band edges) + Delta_HSE^US)), the KDP-file recipe; E_g_HSE06_estimate_US = results/summary.csv E_gap_HSE06_estimate"
+ },
+ "not_used": {
+  "scissor_nc_gap_hse_eV": 5.3405,
+  "why": "QE NC HSE gap on the HSE k-set of scissor_nc.json (Gamma-only for the salts), not the band-edge gap; the first version of this script (17 Nov) used it by mistake"
+ },
+ "sources": {
+  "scissor_HSE": "results/stage2/SA_NO3/scissor_nc.json (scissor_eV, scissor_Ha, delta_hse_eV, delta_nc_eV) md5 50481a5951658ffa7f858c3721b72183",
+  "QE_US_minus_ABINIT_and_US_route": "results/stage2/SA_NO3/scissor.json (qe_minus_abinit_eV, delta_hse_eV, scissor_eV) md5 188baa83dadaf2fa5198aa355bc22612",
+  "E_g_US_band_edges": "results/stage2/SA_NO3/band_edges.json (union.gap_eV) md5 c7703f36da3d3958068298f221dae6fe"
+ }
+}

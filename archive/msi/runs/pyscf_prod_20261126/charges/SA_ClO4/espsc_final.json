@@ -1,0 +1,226 @@
+{
+ "salt": "SA_ClO4",
+ "model": "C3 self-consistent embedded ESP (MK shells 1.4/1.6/1.8/2.0 x Bondi, ~1 pt/A^2, sum q exact, no restraint)",
+ "converged": true,
+ "criterion": {
+  "dq_tol_e": 0.001,
+  "dmu_tol_au": 0.001,
+  "max_cycles": 8,
+  "residual_tol_e": 0.001,
+  "accel": "anderson",
+  "anderson_depth": 3
+ },
+ "history": [
+  {
+   "cycle": 1,
+   "dq_max": 1.4771622874930266,
+   "residual_max": 1.4771622874930266,
+   "dmu_max_au": null
+  },
+  {
+   "cycle": 2,
+   "dq_max": 0.1485794119007614,
+   "residual_max": 0.1485794119007614,
+   "dmu_max_au": 0.4891809467578519
+  },
+  {
+   "cycle": 3,
+   "dq_max": 0.012807755676151888,
+   "residual_max": 0.0160092032875363,
+   "dmu_max_au": 0.1312463906583725
+  },
+  {
+   "cycle": 4,
+   "dq_max": 0.01028736703993638,
+   "residual_max": 0.009464462061901546,
+   "dmu_max_au": 0.034771980379941565
+  },
+  {
+   "cycle": 5,
+   "dq_max": 0.0020216774195387366,
+   "residual_max": 0.0011254750073661501,
+   "dmu_max_au": 0.011606260899465355
+  },
+  {
+   "cycle": 6,
+   "dq_max": 0.00020505196421138905,
+   "residual_max": 0.00010992087925576488,
+   "dmu_max_au": 0.0004830426323893991
+  }
+ ],
+ "level": {
+  "xc": "camb3lyp",
+  "basis": "aug-cc-pvdz",
+  "grid_level": 5,
+  "rc_A": 20.0,
+  "fit_set": "spheres"
+ },
+ "cation": {
+  "symbols": [
+   "C",
+   "C",
+   "H",
+   "C",
+   "H",
+   "C",
+   "C",
+   "H",
+   "C",
+   "H",
+   "N",
+   "N",
+   "O",
+   "O",
+   "H",
+   "H",
+   "H",
+   "H",
+   "H",
+   "S"
+  ],
+  "atoms_0based": [
+   0,
+   2,
+   4,
+   6,
+   8,
+   10,
+   12,
+   14,
+   16,
+   18,
+   20,
+   22,
+   24,
+   26,
+   28,
+   30,
+   32,
+   34,
+   36,
+   48
+  ],
+  "q": [
+   -0.31009220979676766,
+   0.07081073745385116,
+   0.16906231913787115,
+   -0.4760820625118466,
+   0.2573462369567629,
+   0.7098487427838905,
+   -0.4158261161530106,
+   0.2525247627103667,
+   -0.08447141717510355,
+   0.1929302552854037,
+   -0.9484108836853163,
+   -0.8475915751120133,
+   -0.6613079324285974,
+   -0.7171678093548038,
+   0.47906438246831257,
+   0.44957660568367297,
+   0.47642929300079556,
+   0.48058594819629935,
+   0.4907533825608378,
+   1.4320173399793952
+  ],
+  "q_loewdin_C1": [
+   -0.23184999999999997,
+   -0.12845000000000026,
+   0.1727500000000001,
+   -0.15935000000000019,
+   0.17425000000000004,
+   0.12485000000000004,
+   -0.16585000000000014,
+   0.17725000000000005,
+   -0.15175000000000013,
+   0.17905000000000007,
+   -0.8172499999999999,
+   -0.4198499999999997,
+   -0.7912500000000001,
+   -0.80235,
+   0.3128500000000001,
+   0.30505000000000004,
+   0.32415000000000005,
+   0.33765,
+   0.33555,
+   2.22455
+  ]
+ },
+ "anion": {
+  "symbols": [
+   "Cl",
+   "O",
+   "O",
+   "O",
+   "O"
+  ],
+  "atoms_0based": [
+   38,
+   40,
+   42,
+   44,
+   46
+  ],
+  "q": [
+   1.057466284076863,
+   -0.4591461901388854,
+   -0.4823718408352795,
+   -0.5774160701870623,
+   -0.5385321829156356
+  ],
+  "q_loewdin_C1": [
+   2.5754,
+   -0.8938999999999997,
+   -0.893,
+   -0.9016000000000004,
+   -0.8869
+  ]
+ },
+ "frame": "crystal Cartesian frame of the calculation cell: x || a, y || b, z = x cross y (system_info 'frame')",
+ "meta": {
+  "script": {
+   "path": "/data/runs/pyscf_prod_20261126/scripts/sc_esp_charges.py",
+   "md5": "9384e3462a4fa5ab4fb02073b8878905"
+  },
+  "modules": {
+   "cut_cluster_gen": {
+    "path": "/data/runs/pyscf_prod_20261126/scripts/cut_cluster_gen.py",
+    "md5": "ddbcbff7b2558aa1b574f1d62c10c472"
+   },
+   "esp_fit": {
+    "path": "/data/runs/pyscf_prod_20261126/scripts/esp_fit.py",
+    "md5": "7a569c36f33a9669d29b2a74e769f8e4"
+   }
+  },
+  "args": {
+   "salt": "SA_ClO4",
+   "relax_out": "/data/runs/pyscf_prod_20261126/inputs/SA_ClO4/relax_fixedcell.out",
+   "scf_in": "/data/runs/pyscf_prod_20261126/inputs/SA_ClO4/scf.in",
+   "projwfc_out": "/data/runs/pyscf_prod_20261126/inputs/SA_ClO4/projwfc.out",
+   "clusters": "/data/runs/pyscf_prod_20261126/clusters/SA_ClO4",
+   "charges_dir": "/data/runs/pyscf_prod_20261126/charges/SA_ClO4",
+   "rc": 20.0,
+   "partner_radii": "15,25",
+   "fit_set": "spheres",
+   "basis": "aug-cc-pvdz",
+   "xc": "camb3lyp",
+   "grid_level": 5,
+   "conv_tol": 1e-12,
+   "conv_tol_grad": 1e-08,
+   "max_memory": 4500,
+   "max_cycles": 8,
+   "dq_tol": 0.001,
+   "dmu_tol": 0.001,
+   "esp_density": 1.0,
+   "accel": "anderson",
+   "anderson_depth": 3
+  },
+  "versions": {
+   "pyscf": "2.14.0",
+   "numpy": "2.5.4",
+   "python": "3.12.16"
+  },
+  "host": "msi",
+  "omp_threads": 4,
+  "start": "2026-11-27 02:53:48"
+ }
+}

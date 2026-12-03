@@ -1,0 +1,229 @@
+{
+ "source": {
+  "run": "/root/sulfa-nlo-archive/msi/ar1083/SA_H2PO4/production_ar1083/optic_pbe (msi, 10.8.3 c038e3cd, 1 rank, 17 Nov)",
+  "seconds_per_component": [
+   338.72351598739624,
+   338.7235162258148,
+   339.93755197525024,
+   338.7315299510956,
+   339.9075560569763
+  ],
+  "mean_s": 339.20473403930663,
+  "nkpt": 63,
+  "nband_sum": 1012,
+  "nmesh": 1333,
+  "s_per_k_pair_freq": 3.943938924655658e-09
+ },
+ "sacl": {
+  "nkpt": 9,
+  "nmesh": 1333,
+  "components": 6
+ },
+ "peak_rss": {
+  "source": "/root/sulfa-nlo-archive/skdt2/s3/runs/v4/SA_Cl_sc1e-10/run/optic_A3prod_{wfk,gsr}.in.time (s3, 10.0.3, 3 ranks: GNU time max RSS of one rank; optic holds the three EVK arrays and pmat in full on every rank, validation/optic1083/RESULT.md (e), so 1 rank on msi needs the same)",
+  "kB": [
+   2771500,
+   2776420
+  ]
+ },
+ "rate": 3.943938924655658e-09,
+ "legs": {
+  "optic_A3prod_gsr": {
+   "low": 52,
+   "central": 67,
+   "high": 131
+  },
+  "optic_hse": {
+   "low": 761,
+   "central": 776,
+   "high": 1194
+  },
+  "optic_pbe": {
+   "low": 761,
+   "central": 776,
+   "high": 1194
+  },
+  "optic_hse_plus300meV": {
+   "low": 761,
+   "central": 776,
+   "high": 1194
+  },
+  "optic_hse_minus300meV": {
+   "low": 761,
+   "central": 776,
+   "high": 1194
+  },
+  "optic_hse_nbs1224": {
+   "low": 430,
+   "central": 445,
+   "high": 698
+  },
+  "optic_hse_nbs816": {
+   "low": 194,
+   "central": 209,
+   "high": 344
+  },
+  "optic_hse_nbs656": {
+   "low": 127,
+   "central": 142,
+   "high": 243
+  }
+ },
+ "peak_rss_est_GB": 2.84,
+ "note": "est.: linopt time scales as nkpt x nband_sum^2 x nmesh x components; high = 1.5 x (laptop under sustained load) + 60 s; peak RSS does not depend on nband_sum (arrays sized by mband 1796)",
+ "chain_total_s": {
+  "low": 3967,
+  "central": 4087,
+  "high": 6312
+ },
+ "legs_detail": [
+  {
+   "stem": "optic_A3prod_gsr",
+   "what": "(i) A3_prod rerun, = the guarded VM input byte for byte",
+   "source": "/root/sulfa-nlo-archive/skdt2/s3/runs/v4/SA_Cl_sc1e-10/inputs/optic_A3prod_gsr.in",
+   "source_md5": "05fd383beb8a8c39093a844a3dfae892",
+   "nband_sum": 408,
+   "scissor_literal": "1.0E-10",
+   "scissor_Ha": 1e-10,
+   "scissor_source": "as the guarded VM input",
+   "est_wall_s": {
+    "low": 52,
+    "central": 67,
+    "high": 131
+   },
+   "timeout_h": 0.25
+  },
+  {
+   "stem": "optic_hse",
+   "what": "(ii) production, NC scissor",
+   "source": "/root/workspace/R012_sulfa-nlo/stage_v4/nb6/SA_Cl/03_abinit_optics/optic_hse.in",
+   "source_md5": "b3e0b17ca2a7024f804da61545f86eca",
+   "nband_sum": 1632,
+   "scissor_literal": "0.0512690000",
+   "scissor_Ha": 0.051269,
+   "scissor_source": "scissor_nc.json scissor_Ha",
+   "est_wall_s": {
+    "low": 761,
+    "central": 776,
+    "high": 1194
+   },
+   "timeout_h": 1.0
+  },
+  {
+   "stem": "optic_pbe",
+   "what": "(ii) production, PBE (scissor 0 of record -> 1.0E-10 guard)",
+   "source": "/root/workspace/R012_sulfa-nlo/stage_v4/nb6/SA_Cl/03_abinit_optics/optic_pbe.in",
+   "source_md5": "8859ab08cb0766bac75122cc4e049a71",
+   "nband_sum": 1632,
+   "scissor_literal": "1.0E-10",
+   "scissor_Ha": 1e-10,
+   "scissor_source": "guard literal of the guarded VM input",
+   "est_wall_s": {
+    "low": 761,
+    "central": 776,
+    "high": 1194
+   },
+   "timeout_h": 1.0
+  },
+  {
+   "stem": "optic_hse_plus300meV",
+   "what": "(ii) production, NC scissor + 0.3 eV",
+   "source": "/root/workspace/R012_sulfa-nlo/stage_v4/nb6/SA_Cl/03_abinit_optics/optic_hse_plus300meV.in",
+   "source_md5": "2d0c48213573b26352aeaa1209a04f7f",
+   "nband_sum": 1632,
+   "scissor_literal": "0.0622938000",
+   "scissor_Ha": 0.0622938,
+   "scissor_source": "scissor_nc.json scissor_plus300meV_Ha",
+   "est_wall_s": {
+    "low": 761,
+    "central": 776,
+    "high": 1194
+   },
+   "timeout_h": 1.0
+  },
+  {
+   "stem": "optic_hse_minus300meV",
+   "what": "(ii) production, NC scissor - 0.3 eV",
+   "source": "/root/workspace/R012_sulfa-nlo/stage_v4/nb6/SA_Cl/03_abinit_optics/optic_hse_minus300meV.in",
+   "source_md5": "f44c1c2613f91fc4b69d24d910001883",
+   "nband_sum": 1632,
+   "scissor_literal": "0.0402442000",
+   "scissor_Ha": 0.0402442,
+   "scissor_source": "scissor_nc.json scissor_minus300meV_Ha",
+   "est_wall_s": {
+    "low": 761,
+    "central": 776,
+    "high": 1194
+   },
+   "timeout_h": 1.0
+  },
+  {
+   "stem": "optic_hse_nbs1224",
+   "what": "(iii) band scan, NC scissor",
+   "source": "/root/workspace/R012_sulfa-nlo/stage_v4/nb6/SA_Cl/03_abinit_optics/optic_hse_nbs1224.in",
+   "source_md5": "65e757b21dba78f1d7649bff2dfeea70",
+   "nband_sum": 1224,
+   "scissor_literal": "0.0512690000",
+   "scissor_Ha": 0.051269,
+   "scissor_source": "scissor_nc.json scissor_Ha",
+   "est_wall_s": {
+    "low": 430,
+    "central": 445,
+    "high": 698
+   },
+   "timeout_h": 0.6
+  },
+  {
+   "stem": "optic_hse_nbs816",
+   "what": "(iii) band scan, NC scissor",
+   "source": "/root/workspace/R012_sulfa-nlo/stage_v4/nb6/SA_Cl/03_abinit_optics/optic_hse_nbs816.in",
+   "source_md5": "f271802f6dcc45e5c2bf4f16400777ac",
+   "nband_sum": 816,
+   "scissor_literal": "0.0512690000",
+   "scissor_Ha": 0.051269,
+   "scissor_source": "scissor_nc.json scissor_Ha",
+   "est_wall_s": {
+    "low": 194,
+    "central": 209,
+    "high": 344
+   },
+   "timeout_h": 0.3
+  },
+  {
+   "stem": "optic_hse_nbs656",
+   "what": "(iii) band scan, NC scissor",
+   "source": "/root/workspace/R012_sulfa-nlo/stage_v4/nb6/SA_Cl/03_abinit_optics/optic_hse_nbs656.in",
+   "source_md5": "e6b5ef31c612aaf91efe0c9721169718",
+   "nband_sum": 656,
+   "scissor_literal": "0.0512690000",
+   "scissor_Ha": 0.051269,
+   "scissor_source": "scissor_nc.json scissor_Ha",
+   "est_wall_s": {
+    "low": 127,
+    "central": 142,
+    "high": 243
+   },
+   "timeout_h": 0.25
+  }
+ ],
+ "after": "SA_NO3-b5_c03",
+ "hold": [
+  "SA_NO3-b5_c04",
+  "SA_NO3-b5_c05",
+  "SA_NO3-b5_c06",
+  "SA_NO3-b5_c07"
+ ],
+ "order": [
+  "V4R-SA_Cl-optic_A3prod_gsr",
+  "V4R-SA_Cl-cmp_A3prod",
+  "V4R-SA_Cl-optic_hse",
+  "V4R-SA_Cl-optic_pbe",
+  "V4R-SA_Cl-optic_hse_plus300meV",
+  "V4R-SA_Cl-optic_hse_minus300meV",
+  "V4R-SA_Cl-optic_hse_nbs1224",
+  "V4R-SA_Cl-optic_hse_nbs816",
+  "V4R-SA_Cl-optic_hse_nbs656",
+  "V4R-SA_Cl-gate_all"
+ ],
+ "staged_bytes": 1439885506
+}

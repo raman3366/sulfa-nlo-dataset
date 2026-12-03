@@ -1,0 +1,59 @@
+{
+ "what": "Literature values read for the derived3 track (S2, 3 Dec 2026): the AlP d = chi/2 anchor of the optic normalisation test (validation/optic_antiresonant/normalisation/RESULT.md section 3) and the powder-average coefficient set attributed to Kurtz & Perry. Read in the open arXiv preprints (fetched 3 Dec 2026 with a generic client, no login); the versions of record were not read. Values are copied as printed; nothing here is our calculation.",
+ "sources": {
+  "DalCorso1996": {
+   "citation": "A. Dal Corso, F. Mauri, A. Rubio, Density-functional theory of the nonlinear optical susceptibility: application to cubic semiconductors, Phys. Rev. B 53 (1996) 15638-15642, doi:10.1103/PhysRevB.53.15638",
+   "read_in": "arXiv:mtrl-th/9508006v1 (7 Aug 1995), https://arxiv.org/pdf/mtrl-th/9508006",
+   "pdf_md5_as_fetched": "2fd017e23d0c6c9e3b0150fd06c342e1",
+   "version_of_record_read": false
+  },
+  "Veithen2005": {
+   "citation": "M. Veithen, X. Gonze, Ph. Ghosez, Nonlinear optical susceptibilities, Raman efficiencies, and electro-optic tensors from first-principles density functional perturbation theory, Phys. Rev. B 71 (2005) 125107, doi:10.1103/PhysRevB.71.125107",
+   "read_in": "arXiv:cond-mat/0409067v1 (3 Sep 2004), https://arxiv.org/pdf/cond-mat/0409067",
+   "pdf_md5_as_fetched": "0da34f74c3cc9e84454cdee441ca1113",
+   "version_of_record_read": false
+  },
+  "Cheng2018": {
+   "citation": "X. Cheng, M.-H. Whangbo, G.-C. Guo, M. Hong, S. Deng, Large second harmonic generation of LiCs2PO4 caused by the metal-cation-centered groups (arXiv preprint; supporting information section 6.3, Eq. 10 and 11)",
+   "read_in": "arXiv:1803.00748, https://arxiv.org/pdf/1803.00748 (PDF page 25)",
+   "pdf_md5_as_fetched": "8895720201dc9bee800a918dd309ceb8",
+   "version_of_record_read": false
+  }
+ },
+ "values": {
+  "AlP_chi2_static_LDA_DalCorso1996": {
+   "value": 39,
+   "unit": "pm/V",
+   "source": "DalCorso1996",
+   "where": "Table I, row AlP, column 'chi(2) (pm/V)'; printed '39 (-)' (no experimental value)",
+   "quote": "TABLE I. LDA nonlinear susceptibilities (chi(2)) of III-V and II-VI cubic semiconductors. ... All computations are performed with 28 special k-points",
+   "row_AlP_as_printed": "AlP 10.19 (10.33) 3.5 (3.6) 8.2 (7.5) 39 (-)",
+   "columns": "a0 (a.u.), E_Gamma (eV), eps_inf, chi(2) (pm/V); experimental values in brackets",
+   "context": "LDA, 2n+1 theorem applied to the action functional (static), local fields included; theoretical LDA lattice constant a0 = 10.19 a.u.; their GaP 83 (74) and GaAs 205 (166) pm/V entries are printed in the same column"
+  },
+  "AlP_d123_static_LDA_Veithen2005_present": {
+   "value": 21,
+   "unit": "pm/V",
+   "source": "Veithen2005",
+   "where": "Table I, row '2n + 1 theorem (present)', column AlP",
+   "quote": "TABLE I: Non-linear optical susceptibilities d123 (pm/V) of some semiconductors. The values in the lower part of the table have been obtained using a scissors (SCI) correction.",
+   "context": "ABINIT nonlinear DFPT (2n+1 theorem, PEAD), LDA, 16x16x16 special k-points, 10 Ha, Troullier-Martins NC pseudopotentials, theoretical lattice constant (text before Fig. 1); no scissor"
+  },
+  "AlP_d123_static_LDA_DalCorso1996_as_tabulated_Veithen2005": {
+   "value": 19,
+   "unit": "pm/V",
+   "source": "Veithen2005",
+   "where": "Table I, row '2n + 1 theorem a', column AlP; footnote a = Ref. 9 = A. Dal Corso, F. Mauri and A. Rubio, Phys. Rev. B 53, 15638 (1996)",
+   "context": "the same table prints 'Finite fields b' 19 (Ref. 57) and 'Sum over states c' 21 (Ref. 30, Levine and Allan, Phys. Rev. B 44, 12781 (1991)) for AlP, and 13 / 13 with a scissors correction (present / Ref. 30)"
+  },
+  "KP_coefficients_as_printed_Cheng2018": {
+   "value": "19/105, 13/105, 44/105, 13/105, 5/7",
+   "unit": "-",
+   "source": "Cheng2018",
+   "where": "SI section 6.3, Eq. (10), 'the formula derived by Kurtz-Perry [24] and Cyvin et al. [25]' (Ref. 24 Kurtz & Perry, J. Appl. Phys. 39 (1968) 3798; Ref. 25 Cyvin, Rauch, Decius, J. Chem. Phys. 43 (1965) 4083; neither read here)",
+   "terms": "<(d_eff)^2> = 19/105 sum_a d_aaa^2 + 13/105 sum_{a!=b} d_aaa d_abb + 44/105 sum_{a!=b} d_aab^2 + 13/105 sum_{abc,cyclic} d_aab d_bcc + 5/7 d_abc^2",
+   "mm2_form_Eq11": "19/105 d333^2 + 13/105 (d333 d311 + d333 d322) + 44/105 (d113^2 + d223^2) + 26/105 d113 d322",
+   "reading_of_the_cyclic_sum": "read literally, as printed in Eq. (10): three terms, (a, b, c) = (1, 2, 3), (2, 3, 1), (3, 1, 2), i.e. d112 d233 + d223 d311 + d331 d122; for mm2 (z polar) only d223 d311 = d113 d322 survives, so Eq. (10) gives 13/105 d113 d322, while Eq. (11) prints 26/105 d113 d322 (as if the sum ran over all six orderings of distinct a, b, c): Eq. (11) is not consistent with Eq. (10) as printed. The literal (cyclic) reading is rotation-invariant; the six-ordering reading is not (compute_derived3.py, block kp, reading test). Corrected 3 Dec 2026 after the independent verification (VERIFY.md F-1); the first version of this file read the sum over all six orderings"
+  }
+ }
+}

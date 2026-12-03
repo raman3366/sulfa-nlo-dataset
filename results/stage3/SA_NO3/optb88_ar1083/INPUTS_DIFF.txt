@@ -1,0 +1,106 @@
+### [s36] optic_hse.in md5 73b8d178da101785752b9d8d7e0852cd (source conv/optb88/SA_NO3/03_abinit_optics/optic_hse.in md5 25133cc6d40398ff2810f9b585355be4; scissor conv/optb88/SA_NO3/scissor_nc.json:scissor_Ha = 0.0600998; nonlin_comp = point-group-allowed subset)
+--- conv/optb88/SA_NO3/03_abinit_optics/optic_hse.in
++++ results/stage3/SA_NO3/optb88_ar1083/optic_hse.in
+@@ -1,22 +1,23 @@
+ &FILES
+- ddkfile_1 = 'ddk_xo_1WF145',
+- ddkfile_2 = 'ddk_yo_1WF146',
+- ddkfile_3 = 'ddk_zo_1WF147',
+- wfkfile   = 'nscf_fullbzo_WFK'
++ ddkfile_1 = 'ddk_xo_EVK.nc',
++ ddkfile_2 = 'ddk_yo_EVK.nc',
++ ddkfile_3 = 'ddk_zo_EVK.nc',
++ wfkfile   = 'nscf_fullbzo_GSR.nc'
+ /
+ &PARAMETERS
+  broadening = 0.002,
+  domega     = 0.0003,
+  maxomega   = 0.40,
+- scissor    = 0.0604938000,
++ scissor    = 0.0600998000,
+  tolerance  = 0.002,
+  nband_sum  = 924
++ do_antiresonant = .FALSE.,
+ /
+ &COMPUTATIONS
+  num_lin_comp = 6,
+  lin_comp = 11,22,33,23,13,12,
+- num_nonlin_comp = 18,
+- nonlin_comp = 111,122,133,123,113,112,211,222,233,223,213,212,311,322,333,323,313,312,
++ num_nonlin_comp = 10,
++ nonlin_comp = 111,122,133,113,223,212,311,322,333,313,
+  num_linel_comp = 0,
+  num_nonlin2_comp = 0,
+ /
+
+### [s36] optic_hse_prodsc.in md5 f8e13d8f82a2e7763af8d82fb0398a1d (source conv/optb88/SA_NO3/03_abinit_optics/optic_hse.in md5 25133cc6d40398ff2810f9b585355be4; scissor results/stage2/SA_NO3/scissor_nc.json:scissor_Ha = 0.0597507; nonlin_comp = point-group-allowed subset)
+--- conv/optb88/SA_NO3/03_abinit_optics/optic_hse.in
++++ results/stage3/SA_NO3/optb88_ar1083/optic_hse_prodsc.in
+@@ -1,22 +1,23 @@
+ &FILES
+- ddkfile_1 = 'ddk_xo_1WF145',
+- ddkfile_2 = 'ddk_yo_1WF146',
+- ddkfile_3 = 'ddk_zo_1WF147',
+- wfkfile   = 'nscf_fullbzo_WFK'
++ ddkfile_1 = 'ddk_xo_EVK.nc',
++ ddkfile_2 = 'ddk_yo_EVK.nc',
++ ddkfile_3 = 'ddk_zo_EVK.nc',
++ wfkfile   = 'nscf_fullbzo_GSR.nc'
+ /
+ &PARAMETERS
+  broadening = 0.002,
+  domega     = 0.0003,
+  maxomega   = 0.40,
+- scissor    = 0.0604938000,
++ scissor    = 0.0597507000,
+  tolerance  = 0.002,
+  nband_sum  = 924
++ do_antiresonant = .FALSE.,
+ /
+ &COMPUTATIONS
+  num_lin_comp = 6,
+  lin_comp = 11,22,33,23,13,12,
+- num_nonlin_comp = 18,
+- nonlin_comp = 111,122,133,123,113,112,211,222,233,223,213,212,311,322,333,323,313,312,
++ num_nonlin_comp = 10,
++ nonlin_comp = 111,122,133,113,223,212,311,322,333,313,
+  num_linel_comp = 0,
+  num_nonlin2_comp = 0,
+ /
+
+### [s36] optic_hse_nbs462.in md5 acaf1dfe3ecd3bac965ebfada662734d (source conv/optb88/SA_NO3/03_abinit_optics/optic_hse.in md5 25133cc6d40398ff2810f9b585355be4; nband_sum = 462; scissor conv/optb88/SA_NO3/scissor_nc.json:scissor_Ha = 0.0600998; nonlin_comp = point-group-allowed subset)
+--- conv/optb88/SA_NO3/03_abinit_optics/optic_hse.in
++++ results/stage3/SA_NO3/optb88_ar1083/optic_hse_nbs462.in
+@@ -1,22 +1,23 @@
+ &FILES
+- ddkfile_1 = 'ddk_xo_1WF145',
+- ddkfile_2 = 'ddk_yo_1WF146',
+- ddkfile_3 = 'ddk_zo_1WF147',
+- wfkfile   = 'nscf_fullbzo_WFK'
++ ddkfile_1 = 'ddk_xo_EVK.nc',
++ ddkfile_2 = 'ddk_yo_EVK.nc',
++ ddkfile_3 = 'ddk_zo_EVK.nc',
++ wfkfile   = 'nscf_fullbzo_GSR.nc'
+ /
+ &PARAMETERS
+  broadening = 0.002,
+  domega     = 0.0003,
+  maxomega   = 0.40,
+- scissor    = 0.0604938000,
++ scissor    = 0.0600998000,
+  tolerance  = 0.002,
+- nband_sum  = 924
++ nband_sum  = 462
++ do_antiresonant = .FALSE.,
+ /
+ &COMPUTATIONS
+  num_lin_comp = 6,
+  lin_comp = 11,22,33,23,13,12,
+- num_nonlin_comp = 18,
+- nonlin_comp = 111,122,133,123,113,112,211,222,233,223,213,212,311,322,333,323,313,312,
++ num_nonlin_comp = 10,
++ nonlin_comp = 111,122,133,113,223,212,311,322,333,313,
+  num_linel_comp = 0,
+  num_nonlin2_comp = 0,
+ /
+

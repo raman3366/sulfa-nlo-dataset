@@ -1,0 +1,64 @@
+{
+ "system": "SA_H2PO4",
+ "protocol": "NC (reports/PLAN_2026-11-16_decisions.md \u00a71, D1 option b)",
+ "nocc": 92,
+ "gap_pbe_eV": 4.2334,
+ "gap_hse_eV": 5.4559,
+ "delta_hse_eV": 1.2225,
+ "gap_qe_kopt_eV": 4.2334,
+ "gap_abinit_kopt_eV": 4.233421,
+ "abinit_kpoints": 1,
+ "qe_minus_abinit_eV": -2.1e-05,
+ "plan_6_3_check": "pass (<= 0.05 eV)",
+ "delta_nc_kset": {
+  "kset": "gamma",
+  "qe_k_reduced": [
+   [
+    0.0,
+    0.0,
+    0.0
+   ]
+  ],
+  "abinit_k_reduced": [
+   [
+    0.0,
+    0.0,
+    0.0
+   ]
+  ],
+  "qe_direct_gaps_eV": [
+   4.2334
+  ],
+  "abinit_direct_gaps_eV": [
+   4.233421
+  ],
+  "definition": "band-edge gap over the k-set (max HOMO, min LUMO), each code's own IBZ representatives"
+ },
+ "delta_nc_raw_eV": -2.1e-05,
+ "delta_nc_rule": "|delta_NC| < 0.0005 eV counts as 0; otherwise used as measured, rounded to 1e-4 eV (QE prints eigenvalues to 1e-4 eV; 0.0005 eV moves d by <= 0.02 %)",
+ "delta_nc_eV": 0.0,
+ "scissor_eV": 1.2225,
+ "scissor_Ha": 0.044926,
+ "scissor_plus300meV_Ha": 0.0559508,
+ "scissor_minus300meV_Ha": 0.0339012,
+ "formula": "scissor_NC = Delta_HSE^NC + delta_NC; Delta_HSE^NC = E_g(HSE06) - E_g(PBE) of one QE NC run (PBE = its first SCF); delta_NC = E_g(PBE, QE NC) - E_g(PBE, ABINIT psp8) on the k-set",
+ "sources": {
+  "qe_hse_nc": "validation/hse_nc_crosscheck/SA_H2PO4/hse_nc_e90.out",
+  "qe_hse_nc_md5": "456e7e0559a75324a52bc89afbd608eb",
+  "pbe_from_hse": true,
+  "delta_qe": "validation/hse_nc_crosscheck/SA_H2PO4/pbe_nc_e90.out",
+  "delta_qe_md5": "51db79e446aa5fc7d49fe677be8ba245",
+  "delta_abinit": "validation/hse_nc_crosscheck/abinit_upf_vs_psp8/sah2po4_out/sah2po4_psp8_GSR_eig.txt",
+  "delta_abinit_md5": "73f79d4e028a35ef06e96f8039a3bec9"
+ },
+ "us_comparison": {
+  "file": "results/stage2/SA_H2PO4/scissor.json",
+  "us_scissor_eV": 1.2217,
+  "us_scissor_Ha": 0.044896,
+  "us_delta_hse_eV": 1.2266,
+  "us_qe_minus_abinit_eV": -0.0049,
+  "nc_minus_us_scissor_eV": 0.0008,
+  "nc_minus_us_delta_hse_eV": -0.0041
+ },
+ "note": "Gamma-only density on both sides: QE NC PBE 90 Ry (piserver, QE 7.5 aarch64) vs ABINIT 10.0.3 psp8 42 Ha Gamma-only SCF (piserver ARM64; full-precision GSR eigenvalues; validation/hse_nc_crosscheck/abinit_upf_vs_psp8/RESULT.md). Both piserver builds are covered by validation/piserver_20261114."
+}

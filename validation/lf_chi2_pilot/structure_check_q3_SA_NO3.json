@@ -1,0 +1,308 @@
+{
+ "generator": "make_q3_inputs.py --system SA_NO3",
+ "generator_md5": "477d070c314ffc51edac3089abbf9398",
+ "sources_md5": {
+  "gs.abi": "99af1775167546bbe72a35507aedbc78",
+  "gs_restart.abi": "f79fd5f3ec40d0705d84129e25816c00",
+  "nscf_ibz.abi": "6d63d6764e9715a170704686a5ff099d",
+  "nscf_ibz_restart.abi": "0b47784d155c38226e916a70d7105f50",
+  "optic_pbe.in": "f191bd7755ef8fd167051032b567a697",
+  "abinit_restart.py": "b966ded6f048be1cd3f7c73c08551107",
+  "step0_full.abi": "cc0e0e9cc3d3c498d1e906cbf82f3051",
+  "T2K/nscf_ibz.abi": "06fe42c650dffd808e0575195fa778f4",
+  "T2K/a1.abi": "391212116b88c1ee28930f67586f2434"
+ },
+ "structure_block_md5": "562e5a4c5f1be72dd14ee92e1db5a905",
+ "structure_block_lda_md5": "a5f1f5aadfbfdf61f3ec4dd0b386478c",
+ "structure_block_change": [
+  "pp_dirpath \"$ABI_PSPDIR\"  ->  pp_dirpath \"/data/runs/validation/lf_chi2_pilot/psp/ONCVPSP-LDA-PDv0.4_ed48f67_q3\"",
+  "ixc 11                 # PBE, as the psp8 files (pspxc 11)  ->  ixc -1012              # LDA PW92 (libxc Slater + PW92), as the five LDA v0.4 psp8 files (pspxc -1012); PLAN 6.5"
+ ],
+ "frame": "Cartesian frame of the conventional cell as read from the input: x || a, y in the a-b plane (y || b for orthorhombic and b-unique monoclinic cells), z = x cross y. Every QE CELL_PARAMETERS and ABINIT rprim (calculation cell) is written in this frame, so tensors from optic/DFPT/ph.x are in this frame.",
+ "psp_LDA_v0.4": {
+  "H.psp8": {
+   "md5": "314bcaf03656e059fe5e18308886932b",
+   "zatom": 1.0,
+   "zion": 1.0,
+   "pspcod": 8,
+   "pspxc": -1012
+  },
+  "C.psp8": {
+   "md5": "1bbc2828a8ff593c4920afd65e04f6c3",
+   "zatom": 6.0,
+   "zion": 4.0,
+   "pspcod": 8,
+   "pspxc": -1012
+  },
+  "N.psp8": {
+   "md5": "962206325f8e8bad9d65e5950c191d7a",
+   "zatom": 7.0,
+   "zion": 5.0,
+   "pspcod": 8,
+   "pspxc": -1012
+  },
+  "O.psp8": {
+   "md5": "53efa4611cf1d581a18f615e1ccbb85d",
+   "zatom": 8.0,
+   "zion": 6.0,
+   "pspcod": 8,
+   "pspxc": -1012
+  },
+  "S.psp8": {
+   "md5": "7af0ee962b08d6dacc1a60a58019eaf1",
+   "zatom": 16.0,
+   "zion": 6.0,
+   "pspcod": 8,
+   "pspxc": -1012
+  }
+ },
+ "nelec": 168,
+ "nband_dfpt": 84,
+ "spglib": {
+  "version": "2.8.0",
+  "symprec": 0.0001,
+  "international": "Cc",
+  "number": 9,
+  "pointgroup": "m",
+  "n_operations": 2,
+  "rotations_reduced": [
+   [
+    [
+     1,
+     0,
+     0
+    ],
+    [
+     0,
+     1,
+     0
+    ],
+    [
+     0,
+     0,
+     1
+    ]
+   ],
+   [
+    [
+     0,
+     1,
+     0
+    ],
+    [
+     1,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     1
+    ]
+   ]
+  ],
+  "translations": [
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    -0.0,
+    -0.0,
+    0.5
+   ]
+  ]
+ },
+ "cartesian_operations": [
+  [
+   [
+    1.0,
+    -0.0,
+    0.0
+   ],
+   [
+    0.0,
+    1.0,
+    -0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  [
+   [
+    1.0,
+    -0.0,
+    0.0
+   ],
+   [
+    -0.0,
+    -1.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ]
+  ]
+ ],
+ "kgrids_gamma": {
+  "3x3x2": {
+   "n_full_bz": 18,
+   "closed_under_point_group": true,
+   "n_ibz_kptopt1": 8,
+   "n_half_bz_kptopt2": 10
+  },
+  "4x4x3": {
+   "n_full_bz": 48,
+   "closed_under_point_group": true,
+   "n_ibz_kptopt1": 17,
+   "n_half_bz_kptopt2": 26
+  },
+  "5x5x4": {
+   "n_full_bz": 100,
+   "closed_under_point_group": true,
+   "n_ibz_kptopt1": 33,
+   "n_half_bz_kptopt2": 51
+  }
+ },
+ "selftest": {
+  "gs.abi structure block reproduced from the Q3 block (two lines reversed)": true,
+  "q3_k332.abi: block reversed -> gs.abi (99af1775)": true,
+  "q3_k443.abi: block reversed -> gs.abi (99af1775)": true,
+  "q3_k554.abi: block reversed -> gs.abi (99af1775)": true,
+  "q3_k443_ec48.abi: block reversed -> gs.abi (99af1775)": true,
+  "gs.abi reversed -> production gs.abi (99af1775)": true,
+  "gs_restart.abi reversed -> production gs_restart.abi (f79fd5f3)": true,
+  "nscf_ibz.abi reversed -> production nscf_ibz.abi (6d63d676)": true,
+  "nscf_ibz_restart.abi reversed -> production nscf_ibz_restart.abi (0b47784d)": true,
+  "T2 transformation on KDP_a nscf_ibz.abi -> T2_KDP_a/inputs/a1.abi (39121211)": true,
+  "optic_ipa_nbs924.in with the DDK file names -> optic_pbe.in (f191bd77)": true,
+  "abinit_restart.py copy = systems/SA_NO3 (b966ded6)": true
+ },
+ "ngfft48": [
+  100,
+  100,
+  108
+ ],
+ "dfpt_inputs": {
+  "q3_k332": {
+   "ngkpt": [
+    3,
+    3,
+    2
+   ],
+   "ecut_Ha": 42,
+   "ngfft": [
+    96,
+    96,
+    96
+   ],
+   "ibz_k": 8,
+   "half_BZ_k": 10
+  },
+  "q3_k443": {
+   "ngkpt": [
+    4,
+    4,
+    3
+   ],
+   "ecut_Ha": 42,
+   "ngfft": [
+    96,
+    96,
+    96
+   ],
+   "ibz_k": 17,
+   "half_BZ_k": 26
+  },
+  "q3_k554": {
+   "ngkpt": [
+    5,
+    5,
+    4
+   ],
+   "ecut_Ha": 42,
+   "ngfft": [
+    96,
+    96,
+    96
+   ],
+   "ibz_k": 33,
+   "half_BZ_k": 51
+  },
+  "q3_k443_ec48": {
+   "ngkpt": [
+    4,
+    4,
+    3
+   ],
+   "ecut_Ha": 48,
+   "ngfft": [
+    100,
+    100,
+    108
+   ],
+   "ibz_k": 17,
+   "half_BZ_k": 26
+  }
+ },
+ "ipa_inputs": [
+  "ipa/SA_NO3/03_abinit_optics/a1.abi",
+  "ipa/SA_NO3/03_abinit_optics/gs.abi",
+  "ipa/SA_NO3/03_abinit_optics/gs_restart.abi",
+  "ipa/SA_NO3/03_abinit_optics/nscf_ibz.abi",
+  "ipa/SA_NO3/03_abinit_optics/nscf_ibz_restart.abi",
+  "ipa/SA_NO3/03_abinit_optics/optic_ipa_nbs462.in",
+  "ipa/SA_NO3/03_abinit_optics/optic_ipa_nbs693.in",
+  "ipa/SA_NO3/03_abinit_optics/optic_ipa_nbs924.in"
+ ],
+ "m_allowed_components": [
+  "111",
+  "122",
+  "133",
+  "113",
+  "223",
+  "212",
+  "311",
+  "322",
+  "333",
+  "313"
+ ],
+ "inputs_md5": {
+  "anaddb_q3_k332_full.abi": "1de275f06a0f92e8b87d6658d63e7b44",
+  "anaddb_q3_k332_pead.abi": "094a1940251cf710175dc223dc3fd7ac",
+  "anaddb_q3_k443_ec48_full.abi": "648da20ff89c14686e1d86785ea6938c",
+  "anaddb_q3_k443_ec48_pead.abi": "329ea7eb8d7e96b2bd553b832586a477",
+  "anaddb_q3_k443_full.abi": "999226b29426dcd0f9d1358062f82838",
+  "anaddb_q3_k443_pead.abi": "42afe334c88246e09f1fdd939e93c33d",
+  "anaddb_q3_k554_full.abi": "bef0a197e0c5ee3fd87c512a1eb0a640",
+  "anaddb_q3_k554_pead.abi": "e0b9300b1f6b30994fe2fb62ea42ed15",
+  "ipa/SA_NO3/03_abinit_optics/a1.abi": "9e53bf27c2d7fe33a2a2ff848e7c6267",
+  "ipa/SA_NO3/03_abinit_optics/gs.abi": "10f34dffdf544c0150fd341491e487c7",
+  "ipa/SA_NO3/03_abinit_optics/gs_restart.abi": "e7440bd0c1fa399209ad5384e1ca8f3a",
+  "ipa/SA_NO3/03_abinit_optics/nscf_ibz.abi": "652e9568c042806870d0ead386adb507",
+  "ipa/SA_NO3/03_abinit_optics/nscf_ibz_restart.abi": "9deb85f63334eedf637cc734e093b1e8",
+  "ipa/SA_NO3/03_abinit_optics/optic_ipa_nbs462.in": "bf865c4b308926a1137fac3224172ba0",
+  "ipa/SA_NO3/03_abinit_optics/optic_ipa_nbs693.in": "654e11b603a4db766d9ffe9446404308",
+  "ipa/SA_NO3/03_abinit_optics/optic_ipa_nbs924.in": "10888446ed1ec54d1bfc3043fe79e5be",
+  "ipa/SA_NO3/abinit_restart.py": "b966ded6f048be1cd3f7c73c08551107",
+  "ipa/SA_NO3/system_info.json": "130e0397b3ffb35730889ffa45017067",
+  "mrgddb_q3_k332_full.in": "067e72046b93ad952fbcf39d16547ecd",
+  "mrgddb_q3_k332_pead.in": "4b04eed4c7c9ec9dceaaf7f2ffba43fe",
+  "mrgddb_q3_k443_ec48_full.in": "8cce1f9835ca2b3c0cd12d62476f7c18",
+  "mrgddb_q3_k443_ec48_pead.in": "6d648be7bdcd2e6ce464a3d47fa747d9",
+  "mrgddb_q3_k443_full.in": "3436f73ed8360c9fdd73bc283ad5d40b",
+  "mrgddb_q3_k443_pead.in": "0b339c58fcab57f50b4d1e3bada0b495",
+  "mrgddb_q3_k554_full.in": "7535d0e2c507d6c43d162f336829b36f",
+  "mrgddb_q3_k554_pead.in": "95fa52cd2d43f334e6eac56f19d56ab9",
+  "q3_k332.abi": "680456c087bd11a2a35b6736ac1c26fb",
+  "q3_k443.abi": "acaba644c3ebbb451afd6122c62fcdc2",
+  "q3_k443_ec48.abi": "df9d2d13aa7c85a20abb4f05b61a3919",
+  "q3_k554.abi": "4cd3b0299941d25ab80fc1f7f2c8f8f4"
+ }
+}

@@ -1,0 +1,76 @@
+  PASS  k3 full: projected allowed d = mm2.json
+  PASS  k3 full: forbidden rel = mm2.json
+  PASS  k3 full: anaddb Voigt-Cartesian = step1.json
+  PASS  k3 full: reduced invariance per symrel = g4_verify (independent reader)
+  PASS  k3 pead: projected allowed d = mm2.json
+  PASS  k3 pead: forbidden rel = mm2.json
+  PASS  k3 pead: anaddb Voigt-Cartesian = step1.json
+  PASS  k3 pead: reduced invariance per symrel = g4_verify (independent reader)
+  PASS  k3: eps_inf DS4, etot DS1, convergence_ok, nkpt_ok = step1.json
+  PASS  k3: ops = mm2 diag(+-1,+-1,1)
+  PASS  k3: reduced readers agree (own vs g4_review)
+  PASS  k4 full: projected allowed d = mm2.json
+  PASS  k4 full: forbidden rel = mm2.json
+  PASS  k4 full: anaddb Voigt-Cartesian = step1.json
+  PASS  k4 full: reduced invariance per symrel = g4_verify (independent reader)
+  PASS  k4 pead: projected allowed d = mm2.json
+  PASS  k4 pead: forbidden rel = mm2.json
+  PASS  k4 pead: anaddb Voigt-Cartesian = step1.json
+  PASS  k4 pead: reduced invariance per symrel = g4_verify (independent reader)
+  PASS  k4: eps_inf DS4, etot DS1, convergence_ok, nkpt_ok = step1.json
+  PASS  k4: ops = mm2 diag(+-1,+-1,1)
+  PASS  k4: reduced readers agree (own vs g4_review)
+  PASS  k6 full: projected allowed d = mm2.json
+  PASS  k6 full: forbidden rel = mm2.json
+  PASS  k6 full: anaddb Voigt-Cartesian = step1.json
+  PASS  k6 full: reduced invariance per symrel = g4_verify (independent reader)
+  PASS  k6 pead: projected allowed d = mm2.json
+  PASS  k6 pead: forbidden rel = mm2.json
+  PASS  k6 pead: anaddb Voigt-Cartesian = step1.json
+  PASS  k6 pead: reduced invariance per symrel = g4_verify (independent reader)
+  PASS  k6: eps_inf DS4, etot DS1, convergence_ok, nkpt_ok = step1.json
+  PASS  k6: ops = mm2 diag(+-1,+-1,1)
+  PASS  k6: reduced readers agree (own vs g4_review)
+  PASS  k4_ec48 full: projected allowed d = mm2.json
+  PASS  k4_ec48 full: forbidden rel = mm2.json
+  PASS  k4_ec48 full: anaddb Voigt-Cartesian = step1.json
+  PASS  k4_ec48 full: reduced invariance per symrel = g4_verify (independent reader)
+  PASS  k4_ec48 pead: projected allowed d = mm2.json
+  PASS  k4_ec48 pead: forbidden rel = mm2.json
+  PASS  k4_ec48 pead: anaddb Voigt-Cartesian = step1.json
+  PASS  k4_ec48 pead: reduced invariance per symrel = g4_verify (independent reader)
+  PASS  k4_ec48: eps_inf DS4, etot DS1, convergence_ok, nkpt_ok = step1.json
+  PASS  k4_ec48: ops = mm2 diag(+-1,+-1,1)
+  PASS  k4_ec48: reduced readers agree (own vs g4_review)
+  PASS  R_LF 440 full_projected: per-component, d36, d14, KP, dpar2 = mm2.json
+  PASS  R_LF 440 full_unprojected: per-component, d36, d14, KP, dpar2 = mm2.json
+  PASS  R_LF 440 pead: per-component, d36, d14, KP, dpar2 = mm2.json
+  PASS  IPA static d nbs440 = mm2.json ipa_reparse (exact)
+  PASS  IPA nbs440: own ChiTotRe reader = analyse_step1 reader; headers match names
+  PASS  R_LF 330 full_projected: per-component, d36, d14, KP, dpar2 = mm2.json
+  PASS  R_LF 330 full_unprojected: per-component, d36, d14, KP, dpar2 = mm2.json
+  PASS  R_LF 330 pead: per-component, d36, d14, KP, dpar2 = mm2.json
+  PASS  IPA static d nbs330 = mm2.json ipa_reparse (exact)
+  PASS  IPA nbs330: own ChiTotRe reader = analyse_step1 reader; headers match names
+  PASS  R_LF 220 full_projected: per-component, d36, d14, KP, dpar2 = mm2.json
+  PASS  R_LF 220 full_unprojected: per-component, d36, d14, KP, dpar2 = mm2.json
+  PASS  R_LF 220 pead: per-component, d36, d14, KP, dpar2 = mm2.json
+  PASS  IPA static d nbs220 = mm2.json ipa_reparse (exact)
+  PASS  IPA nbs220: own ChiTotRe reader = analyse_step1 reader; headers match names
+  PASS  R_LF of record: KP 0.69994, d36, d14 = mm2.json
+  PASS  R1 selected components and R_LF = mm2.json
+  PASS  R8 machinery on KDP_a itself: T_KP = T_PEAD = 1, T at 440/330/220 = 1
+  PASS  G1, G2, G3, G5, G6, G7, G11 pass as in step 1
+  PASS  G4' on KDP_a: (a) PASS, (c) PEAD invariance <= 3.5e-10, (d) PASS
+  PASS  G4'(b) k6 full forbidden 5.794e-4 = mm2.json G4_record
+  PASS  G5 diff, G6 spread, G7 gate prediction = step1.json
+  PASS  G8, G9: pass and d/eps changes = step1.json (projection-equal)
+  PASS  G10 numbers = step1.json
+  PASS  G11 signs = step1.json
+  PASS  R3 Kleinman ratios = step1.json
+  PASS  R4 full - PEAD = step1.json
+  PASS  R5 eps LDA and LDA gap = step1.json
+  PASS  R6 R1_LDA = step1.json
+  PASS  R7 KDP_a linear change = step1.json gap evidence
+verdict on KDP_a under the Q3 gates: PASS (G1-G3, G4'(a,c,d), G5-G9, G11; G4'(b) and G10 reported; G4'(c) limit 1e-6 accepted by the owner 29 Nov)
+SELFTEST_KDPA PASS (74/74)

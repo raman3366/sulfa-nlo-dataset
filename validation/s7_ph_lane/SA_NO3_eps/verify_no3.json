@@ -1,0 +1,316 @@
+{
+ "script": "verify_no3.py",
+ "archive": {
+  "files": 84,
+  "bad": [],
+  "md5sums_equal_snapshot_list": true,
+  "lines_not_equal_snapshot": [],
+  "snapshot_files_in_groups": 84,
+  "missing_from_archive": [],
+  "md5_of_MD5SUMS": "8ebcd052cfbc5c262622ff4a827e8788",
+  "snapshot_md5sums_equal_vm": true,
+  "md5_of_snapshot_MD5SUMS": "f2a8c6bca4a13bdca7757c79c74ed2fe",
+  "snapshot_files": 655
+ },
+ "inputs": {
+  "full": {
+   "keys_differing_from_full": [],
+   "value": null,
+   "recover": null,
+   "epsil": ".true.",
+   "trans": ".false.",
+   "max_seconds": "28000",
+   "tr2_ph": "1.0d-16",
+   "title": "SA_NO3 eps_inf with local fields and xc, E-field only (trans = .false.)",
+   "md5": "3c335bf787a132686d8c98a2de1a68d1",
+   "equals_repo_copy": true
+  },
+  "lrpa": {
+   "keys_differing_from_full": [
+    "fildyn",
+    "lrpa"
+   ],
+   "value": ".true.",
+   "recover": null,
+   "epsil": ".true.",
+   "trans": ".false.",
+   "max_seconds": "28000",
+   "tr2_ph": "1.0d-16",
+   "title": "SA_NO3 eps_inf at RPA (DV_xc = 0)",
+   "md5": "786a04ffc282d3d86058e445abafd63f",
+   "equals_repo_copy": true
+  },
+  "lnoloc": {
+   "keys_differing_from_full": [
+    "fildyn",
+    "lnoloc"
+   ],
+   "value": ".true.",
+   "recover": null,
+   "epsil": ".true.",
+   "trans": ".false.",
+   "max_seconds": "28000",
+   "tr2_ph": "1.0d-16",
+   "title": "SA_NO3 eps_inf without local fields",
+   "md5": "721a2c5351cee974b1244edc1f65fe99",
+   "equals_repo_copy": true
+  }
+ },
+ "scf_ph_in_md5": "1ca12bbe79d829fca5c75ed32231b527",
+ "full": {
+  "out_md5": "b80323d08c30d4f3f100fafd7c594702",
+  "efield_iterations": 17,
+  "last_ddv_scf2": 6.641e-17,
+  "tr2_ph": 1e-16,
+  "no_convergence": false,
+  "heading_printed": true,
+  "zstar_printed": true,
+  "queue": {
+   "state": "done",
+   "message": "done",
+   "last_rc": 0,
+   "segment": 0,
+   "restarts": 0,
+   "started_at": "2026-11-20T04:43:06Z",
+   "ended_at": "2026-11-20T07:33:08Z",
+   "elapsed_s": 10201.4,
+   "events": [
+    [
+     "submitted",
+     null
+    ],
+    [
+     "started",
+     null
+    ],
+    [
+     "ended",
+     0
+    ]
+   ],
+   "restartable": false,
+   "rerun_on_interrupt": true,
+   "restart_command": false,
+   "continue_if": false,
+   "note_input_md5": "3c335bf787a132686d8c98a2de1a68d1",
+   "command_md5_guard": "3c335bf787a132686d8c98a2de1a68d1",
+   "success_if": "grep -q 'Dielectric constant in cartesian axis' ph_eps_full.seg$SULFA_SEGMENT.out && grep -q 'JOB DONE.' ph_eps_full.seg$SULFA_SEGMENT.out",
+   "log_exit_code_0": true,
+   "rc_file": "0",
+   "ranks": 4
+  },
+  "time": {
+   "wall_s": 10196.0,
+   "max_rss_kB": 1062096,
+   "exit_status": 0
+  }
+ },
+ "lrpa": {
+  "out_md5": "c651126baacafc5e0d91a46b39e7df53",
+  "pre_efield_lines": {
+   "full": 535,
+   "variant": 534,
+   "full_kept": 529,
+   "variant_kept": 529,
+   "dropped_full": 6,
+   "dropped_variant": 5
+  },
+  "pre_efield_nonvolatile_diff": [],
+  "efield_iterations": 14,
+  "last_ddv_scf2": 1.439e-17,
+  "tr2_ph": 1e-16,
+  "no_convergence": false,
+  "heading_printed": true,
+  "zstar_printed": false,
+  "queue": {
+   "state": "done",
+   "message": "done",
+   "last_rc": 0,
+   "segment": 0,
+   "restarts": 0,
+   "started_at": "2026-11-20T07:33:08Z",
+   "ended_at": "2026-11-20T09:07:53Z",
+   "elapsed_s": 5685.3,
+   "events": [
+    [
+     "submitted",
+     null
+    ],
+    [
+     "started",
+     null
+    ],
+    [
+     "ended",
+     0
+    ]
+   ],
+   "restartable": false,
+   "rerun_on_interrupt": true,
+   "restart_command": false,
+   "continue_if": false,
+   "note_input_md5": "786a04ffc282d3d86058e445abafd63f",
+   "command_md5_guard": null,
+   "success_if": "grep -q 'RPA dielectric constant in cartesian axis' ph_eps_lrpa.seg$SULFA_SEGMENT.out && grep -q 'JOB DONE.' ph_eps_lrpa.seg$SULFA_SEGMENT.out",
+   "log_exit_code_0": true,
+   "rc_file": "0",
+   "ranks": 4
+  },
+  "time": {
+   "wall_s": 5684.0,
+   "max_rss_kB": 1061404,
+   "exit_status": 0
+  }
+ },
+ "lnoloc": {
+  "out_md5": "559bd55eb8d639d5a7fb66c3da5dd7df",
+  "pre_efield_lines": {
+   "full": 535,
+   "variant": 534,
+   "full_kept": 529,
+   "variant_kept": 529,
+   "dropped_full": 6,
+   "dropped_variant": 5
+  },
+  "pre_efield_nonvolatile_diff": [],
+  "efield_iterations": 4,
+  "last_ddv_scf2": 4.521e-17,
+  "tr2_ph": 1e-16,
+  "no_convergence": false,
+  "heading_printed": true,
+  "zstar_printed": false,
+  "queue": {
+   "state": "done",
+   "message": "done",
+   "last_rc": 0,
+   "segment": 0,
+   "restarts": 0,
+   "started_at": "2026-11-20T09:07:53Z",
+   "ended_at": "2026-11-20T09:54:26Z",
+   "elapsed_s": 2793.0,
+   "events": [
+    [
+     "submitted",
+     null
+    ],
+    [
+     "started",
+     null
+    ],
+    [
+     "ended",
+     0
+    ]
+   ],
+   "restartable": false,
+   "rerun_on_interrupt": true,
+   "restart_command": false,
+   "continue_if": false,
+   "note_input_md5": "721a2c5351cee974b1244edc1f65fe99",
+   "command_md5_guard": null,
+   "success_if": "grep -q 'Dielectric constant in cartesian axis' ph_eps_lnoloc.seg$SULFA_SEGMENT.out && grep -q 'JOB DONE.' ph_eps_lnoloc.seg$SULFA_SEGMENT.out",
+   "log_exit_code_0": true,
+   "rc_file": "0",
+   "ranks": 4
+  },
+  "time": {
+   "wall_s": 2790.6,
+   "max_rss_kB": 1061252,
+   "exit_status": 0
+  }
+ },
+ "earlier_steps": {
+  "ramprobe": {
+   "state": "done",
+   "last_rc": 0,
+   "restarts": 0,
+   "started_at": "2026-11-20T04:12:58Z",
+   "ended_at": "2026-11-20T04:20:20Z"
+  },
+  "scf": {
+   "state": "done",
+   "last_rc": 0,
+   "restarts": 0,
+   "started_at": "2026-11-20T04:20:20Z",
+   "ended_at": "2026-11-20T04:27:52Z"
+  },
+  "d3hess": {
+   "state": "done",
+   "last_rc": 0,
+   "restarts": 0,
+   "started_at": "2026-11-20T04:27:52Z",
+   "ended_at": "2026-11-20T04:33:03Z"
+  },
+  "setcheck": {
+   "state": "done",
+   "last_rc": 0,
+   "restarts": 0,
+   "started_at": "2026-11-20T04:33:03Z",
+   "ended_at": "2026-11-20T04:43:06Z"
+  }
+ },
+ "setcheck": "SETCHECK PASS (SA_NO3 ph_eps_full.in): ph.x ran 601 s (rc 124; stopped by the 600-s limit); FFT-grid warnings 0; error blocks 0; set-up summary lines 2; iteration-1 lines 0",
+ "check_fresh": [
+  {
+   "file": "check_SA_NO3_full.json",
+   "md5": "daaf1714e0c4fc05ec378a4d4198a19e",
+   "variant": "full",
+   "verdict": "PASS",
+   "out": "/data/runs/s7_ph_lane_SA_NO3_eps_20261120/archive/ph_eps_full.out"
+  },
+  {
+   "file": "check_SA_NO3_lrpa.json",
+   "md5": "6920f70a24fb0dc0c2218a57fbcf21c2",
+   "variant": "lrpa",
+   "verdict": "PASS",
+   "out": "/data/runs/s7_ph_lane_SA_NO3_eps_20261120/archive/ph_eps_lrpa.out"
+  },
+  {
+   "file": "check_SA_NO3_lnoloc.json",
+   "md5": "53e7888841246f6483bd70b0376d2ef7",
+   "variant": "lnoloc",
+   "verdict": "PASS",
+   "out": "/data/runs/s7_ph_lane_SA_NO3_eps_20261120/archive/ph_eps_lnoloc.out"
+  },
+  {
+   "file": "check_SA_NO3_full.pi_20261120.json",
+   "md5": "720a18666398400d31b313a8ce9fc68f",
+   "variant": "full",
+   "verdict": "PASS",
+   "out": "/root/sulfa-nlo-archive/skdt3/s7/runs/SA_NO3/04_phonons_20261120/ph_eps_full.out"
+  },
+  {
+   "file": "check_SA_NO3_lrpa.pi_20261120.json",
+   "md5": "cce748bddcdd7fa737604ab0ed1e4777",
+   "variant": "lrpa",
+   "verdict": "PASS",
+   "out": "/root/sulfa-nlo-archive/skdt3/s7/runs/SA_NO3/04_phonons_20261120/ph_eps_lrpa.out"
+  },
+  {
+   "file": "check_SA_NO3_lnoloc.pi_20261120.json",
+   "md5": "82187823d5205300dfba3c88a769d43a",
+   "variant": "lnoloc",
+   "verdict": "PASS",
+   "out": "/root/sulfa-nlo-archive/skdt3/s7/runs/SA_NO3/04_phonons_20261120/ph_eps_lnoloc.out"
+  }
+ ],
+ "structure_vs_abinit": {
+  "abinit_input": "/data/runs/s7_ph_lane_SA_NO3_eps_20261120/ref/abinit/efield_x_sciss0.abi",
+  "abinit_input_md5": "8b83c9e17974ed6e35fc2abba66f289a",
+  "natom": 48,
+  "acell_1_angstrom": true,
+  "max_abs_cell_diff_A": 0.0,
+  "max_abs_xred_diff": 0.0,
+  "species_identical": true
+ },
+ "scf_ph": {
+  "converged": "24",
+  "nk": 10,
+  "nbnd": 84,
+  "kpoints_input": "3 3 3 0 0 0",
+  "job_done": true
+ },
+ "phsave": "not archived: tmp/_ph0/SA_NO3_ph.phsave (control_ph.xml, status_run.xml, tensors.xml) is excluded by tools/hold_snapshot.sh (_ph0/) and stays on the s7 data disk (kept)",
+ "verdict": "PASS",
+ "fails": []
+}

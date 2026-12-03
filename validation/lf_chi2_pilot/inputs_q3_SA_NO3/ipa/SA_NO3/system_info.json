@@ -1,0 +1,29 @@
+{
+ "note": "LF chi(2) pilot Q3 (SA_NO3, IPA side): the step table of systems/SA_NO3/system_info.json abinit.restart.steps for ab_gs and ab_nscf_ibz, copied verbatim, so that abinit_restart.py (= systems/SA_NO3/abinit_restart.py, md5 b966ded6) runs the production nstep-3 chunk / restart contract on the LDA inputs of 03_abinit_optics/ (make_q3_inputs.py)",
+ "abinit": {
+  "restart": {
+   "steps": {
+    "ab_gs": {
+     "dir": "03_abinit_optics",
+     "input": "gs.abi",
+     "restart_input": "gs_restart.abi",
+     "output": "gso_WFK",
+     "prev": "gs_prev_WFK",
+     "kind": "WFK",
+     "done_if": "converged",
+     "links": {}
+    },
+    "ab_nscf_ibz": {
+     "dir": "03_abinit_optics",
+     "input": "nscf_ibz.abi",
+     "restart_input": "nscf_ibz_restart.abi",
+     "output": "nscf_ibzo_WFK",
+     "prev": "nscf_ibz_prev_WFK",
+     "kind": "WFK",
+     "done_if": "converged",
+     "links": {}
+    }
+   }
+  }
+ }
+}

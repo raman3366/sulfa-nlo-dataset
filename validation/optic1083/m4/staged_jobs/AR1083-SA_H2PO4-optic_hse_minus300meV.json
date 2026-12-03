@@ -1,0 +1,19 @@
+{
+ "job_id": "AR1083-SA_H2PO4-optic_hse_minus300meV",
+ "commands": [
+  "bash /data/runs/ar1083/tools/optic1083_job.sh /data/runs/ar1083/SA_H2PO4/production_ar1083 optic_hse_minus300meV /data/runs/validation/optic1083/m1/ref_SA_H2PO4"
+ ],
+ "cores": 1,
+ "ranks": 1,
+ "threads": 1,
+ "depends_on": [
+  "AR1083-SA_H2PO4-optic_hse_plus300meV"
+ ],
+ "env": "abinit",
+ "note": "M4 SA_H2PO4 optic_hse_minus300meV, NC scissor - 0.3 eV (0.0339012 Ha), nband_sum 1012, 10 point-group-m components. ABINIT 10.8.3 optic (msi build, md5 c038e3cd..., validated: validation/optic1083/RESULT.md), do_antiresonant .FALSE. = route (R+AR)/2 (scripts/optic_analysis.py chi_scale 0.5); input results/stage3/SA_H2PO4/production_ar1083/optic_hse_minus300meV.in (scripts/make_ar1083_inputs.py m4; md5 and diff in results/stage3/SA_H2PO4/production_ar1083/INPUTS_*.txt); EVK/GSR /data/runs/validation/optic1083/m1/ref_SA_H2PO4 (md5 checked). One job at a time on msi (chained).",
+ "rerun_on_interrupt": true,
+ "restartable": false,
+ "timeout_h": 24.0,
+ "workdir": "/data/runs/ar1083/SA_H2PO4/production_ar1083",
+ "success_if": "grep -q 'Calculation completed' optic_hse_minus300meV.log"
+}

@@ -1,0 +1,64 @@
+{
+ "system": "SA_NO3",
+ "protocol": "NC (reports/PLAN_2026-11-16_decisions.md \u00a71, D1 option b)",
+ "nocc": 84,
+ "gap_pbe_eV": 3.6681,
+ "gap_hse_eV": 5.3035,
+ "delta_hse_eV": 1.6354,
+ "gap_qe_kopt_eV": 3.6681,
+ "gap_abinit_kopt_eV": 3.668107,
+ "abinit_kpoints": 1,
+ "qe_minus_abinit_eV": -7e-06,
+ "plan_6_3_check": "pass (<= 0.05 eV)",
+ "delta_nc_kset": {
+  "kset": "gamma",
+  "qe_k_reduced": [
+   [
+    0.0,
+    0.0,
+    0.0
+   ]
+  ],
+  "abinit_k_reduced": [
+   [
+    0.0,
+    0.0,
+    0.0
+   ]
+  ],
+  "qe_direct_gaps_eV": [
+   3.6681
+  ],
+  "abinit_direct_gaps_eV": [
+   3.668107
+  ],
+  "definition": "band-edge gap over the k-set (max HOMO, min LUMO), each code's own IBZ representatives"
+ },
+ "delta_nc_raw_eV": -7e-06,
+ "delta_nc_rule": "|delta_NC| < 0.0005 eV counts as 0; otherwise used as measured, rounded to 1e-4 eV (QE prints eigenvalues to 1e-4 eV; 0.0005 eV moves d by <= 0.02 %)",
+ "delta_nc_eV": 0.0,
+ "scissor_eV": 1.6354,
+ "scissor_Ha": 0.0600998,
+ "scissor_plus300meV_Ha": 0.0711246,
+ "scissor_minus300meV_Ha": 0.049075,
+ "formula": "scissor_NC = Delta_HSE^NC + delta_NC; Delta_HSE^NC = E_g(HSE06) - E_g(PBE) of one QE NC run (PBE = its first SCF); delta_NC = E_g(PBE, QE NC) - E_g(PBE, ABINIT psp8) on the k-set",
+ "sources": {
+  "qe_hse_nc": "conv/optb88/SA_NO3/scissor/nc_hse/hse_nc_e90.out",
+  "qe_hse_nc_md5": "6a7408d3e58d902fedf77146e20a8c94",
+  "pbe_from_hse": true,
+  "delta_qe": "conv/optb88/SA_NO3/scissor/nc_hse/hse_nc_e90.out",
+  "delta_qe_md5": "6a7408d3e58d902fedf77146e20a8c94",
+  "delta_abinit": "conv/optb88/SA_NO3/scissor/delta_nc/gamma_pbeo_GSR_eigenvalues.txt",
+  "delta_abinit_md5": "4ad62a348100f408588acf2f31e82d74"
+ },
+ "us_comparison": {
+  "file": "results/stage2/SA_NO3/scissor.json",
+  "us_scissor_eV": 1.6461,
+  "us_scissor_Ha": 0.0604938,
+  "us_delta_hse_eV": 1.6403,
+  "us_qe_minus_abinit_eV": 0.0058,
+  "nc_minus_us_scissor_eV": -0.0107,
+  "nc_minus_us_delta_hse_eV": -0.0049
+ },
+ "note": "optB88-vdW geometry (item 3.6); us_comparison is the PBE-D3(BJ)-geometry US scissor"
+}

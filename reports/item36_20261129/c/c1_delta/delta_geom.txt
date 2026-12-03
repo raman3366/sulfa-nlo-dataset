@@ -1,0 +1,103 @@
+delta_geom = X(optB88)/X(production PBE-D3(BJ)) - 1; O1 protocol-identical (optB88 NC scissor), O2 geometry only (production scissor); frame: calculation frame x || a, y || b, z = x cross y (Cc, point group m); SHG ratios to KDP same protocol; KDP geometry = production PBE-D3(BJ)
+files: prod results/stage3/SA_NO3/production_ar1083/optic_hse_analysis.json (81730d4e); prod_p300 results/stage3/SA_NO3/production_ar1083/optic_hse_plus300meV_analysis.json (bc4fd850); prod_m300 results/stage3/SA_NO3/production_ar1083/optic_hse_minus300meV_analysis.json (3e10a96f); O1 results/stage3/SA_NO3/optb88_ar1083/optic_hse_analysis.json (0a72bfa6); O2 results/stage3/SA_NO3/optb88_ar1083/optic_hse_prodsc_analysis.json (109e214a); O3 results/stage3/SA_NO3/optb88_ar1083/optic_hse_nbs462_analysis.json (7bbced3b); lin reports/item36_20261129/c/c1_lin/lin1550.json (3322e25c); sc_prod results/stage2/SA_NO3/scissor_nc.json (50481a59); sc_opt conv/optb88/SA_NO3/scissor_nc.json (10559bb7); pw_prod validation/optic1083/s18/san_powder_benchmark.json (9ae95f52); pw_O1 reports/item36_20261129/c/c1_powder/san_powder_benchmark_O1.json (23d455b0); pw_O2 reports/item36_20261129/c/c1_powder/san_powder_benchmark_O2.json (a6d5a26e); kb_prod validation/optic1083/p6/kdpb_benchmarks.json (e956cd44); kb reports/item36_20261129/c/c1_powder/powder_kdpb.json (dc1fd438); pm_prod validation/optic1083/s18/san_phase_matched.json (d7853ff5); pm_O1 reports/item36_20261129/c/c1_pm/san_phase_matched_O1.json (b0f7d970); pm_O2 reports/item36_20261129/c/c1_pm/san_phase_matched_O2.json (e4978e8d); lf_prod validation/optic1083/s18/san_pm_lf.json (c2aac38f); lf reports/item36_20261129/c/c1_pm/pm_lf_optb88.json (9f138636); q2 reports/item36_20261129/c/c1_q2/q2_range.json (f44a8298); g8 reports/item36_20261129/c/c1_g8/scan_SA_NO3_optb88_steps.json (48445e70); g8_prod validation/optic1083/reruns/scan_SA_NO3_ar1083_steps.json (91769996)
+
+quantity                                                         production           O1           O2    d_O1 %    d_O2 %
+E_g(PBE, QE NC, Gamma)                                               3.7146       3.6681       3.6681     -1.25     -1.25
+E_g(PBE, ABINIT psp8, Gamma)                                        3.71466      3.66811      3.66811     -1.25     -1.25
+E_g(HSE06, QE NC, Gamma)                                             5.3405       5.3035       5.3035     -0.69     -0.69
+Delta_HSE^NC = HSE - PBE                                             1.6259       1.6354       1.6354     +0.58     +0.58
+delta_NC (|raw| < 0.0005 eV -> 0)                                         0            0            0         -         -
+scissor_NC (eV)                                                      1.6259       1.6354       1.6259     +0.58     +0.00
+scissor_NC (Ha) used in the optic input                           0.0597507    0.0600998    0.0597507     +0.58     +0.00
+max|d| 1064 nm                                                     0.957821      1.03169      1.03643     +7.71     +8.21  [d11/d11/d11]
+Re d11 1064 nm                                                    -0.957682     -1.03154     -1.03627     +7.71     +8.21
+Re d12 1064 nm                                                     0.768232     0.809171     0.811595     +5.33     +5.64
+Re d13 1064 nm                                                    -0.403182    -0.368493    -0.370591     -8.60     -8.08
+Re d15 1064 nm                                                    -0.591585    -0.633502    -0.637125     +7.09     +7.70
+Re d24 1064 nm                                                    -0.438803    -0.490812    -0.493892    +11.85    +12.55
+Re d26 1064 nm                                                     0.641236     0.675114     0.677485     +5.28     +5.65
+Re d31 1064 nm                                                    -0.569245    -0.612142    -0.615137     +7.54     +8.06
+Re d32 1064 nm                                                    -0.474564     -0.51807      -0.5212     +9.17     +9.83
+Re d33 1064 nm                                                     0.943072     0.865802     0.869469     -8.19     -7.80
+Re d35 1064 nm                                                    -0.556502    -0.530514    -0.532986     -4.67     -4.23
+max|d| 1550 nm                                                     0.892325     0.959699      0.96389     +7.55     +8.02  [d11/d11/d11]
+Re d11 1550 nm                                                    -0.892244    -0.959608    -0.963798     +7.55     +8.02
+Re d12 1550 nm                                                      0.72612     0.764596     0.766776     +5.30     +5.60
+Re d13 1550 nm                                                    -0.363482    -0.328612    -0.330384     -9.59     -9.11
+Re d15 1550 nm                                                    -0.525714    -0.562577    -0.565608     +7.01     +7.59
+Re d24 1550 nm                                                    -0.387448    -0.432127    -0.434696    +11.53    +12.19
+Re d26 1550 nm                                                     0.602047      0.63331     0.635424     +5.19     +5.54
+Re d31 1550 nm                                                    -0.508114    -0.545851    -0.548308     +7.43     +7.91
+Re d32 1550 nm                                                    -0.415871    -0.452817    -0.455378     +8.88     +9.50
+Re d33 1550 nm                                                     0.872855     0.803138     0.806349     -7.99     -7.62
+Re d35 1550 nm                                                    -0.509477    -0.483237    -0.485345     -5.15     -4.74
+max|d| lowest omega 0.008163 eV                                    0.840765     0.903215        0.907     +7.43     +7.88  [d11/d11/d11]
+Re d11 lowest omega 0.008163 eV                                   -0.840735    -0.903182    -0.906967     +7.43     +7.88
+Re d12 lowest omega 0.008163 eV                                    0.691926     0.728374     0.730367     +5.27     +5.56
+Re d13 lowest omega 0.008163 eV                                   -0.332805    -0.298125    -0.299662    -10.42     -9.96
+Re d15 lowest omega 0.008163 eV                                   -0.475548     -0.50869    -0.511297     +6.97     +7.52
+Re d24 lowest omega 0.008163 eV                                   -0.348498    -0.387927    -0.390132    +11.31    +11.95
+Re d26 lowest omega 0.008163 eV                                    0.570381     0.599602     0.601522     +5.12     +5.46
+Re d31 lowest omega 0.008163 eV                                   -0.461649    -0.495581    -0.497657     +7.35     +7.80
+Re d32 lowest omega 0.008163 eV                                    -0.37183    -0.404013    -0.406173     +8.66     +9.24
+Re d33 lowest omega 0.008163 eV                                    0.817784     0.753793     0.756661     -7.82     -7.47
+Re d35 lowest omega 0.008163 eV                                   -0.472971    -0.446763    -0.448608     -5.54     -5.15
+Kleinman spread d15/d31 (lowest omega)                            0.0292274    0.0257696    0.0266768    -11.83     -8.73
+Kleinman spread d12/d26 (lowest omega)                             0.175662     0.176794     0.176412     +0.64     +0.43
+Kleinman spread d24/d32 (lowest omega)                            0.0627498    0.0398156    0.0394948    -36.55    -37.06
+Kleinman spread d13/d35 (lowest omega)                             0.296353       0.3327     0.332018    +12.26    +12.03
+n1 532 nm                                                           1.58614      1.58592      1.58634     -0.01     +0.01
+n2 532 nm                                                           1.77544      1.77911      1.77985     +0.21     +0.25
+n3 532 nm                                                           1.79112      1.79468      1.79542     +0.20     +0.24
+Delta n 532 nm                                                     0.204989     0.208764      0.20908     +1.84     +2.00
+n1 546 nm                                                             1.585      1.58478       1.5852     -0.01     +0.01
+n2 546 nm                                                           1.77299      1.77665      1.77738     +0.21     +0.25
+n3 546 nm                                                           1.78872      1.79226      1.79298     +0.20     +0.24
+Delta n 546 nm                                                     0.203719     0.207476     0.207785     +1.84     +2.00
+n1 1064 nm                                                          1.57019      1.56999      1.57036     -0.01     +0.01
+n2 1064 nm                                                          1.74195      1.74541      1.74601     +0.20     +0.23
+n3 1064 nm                                                          1.75802      1.76136      1.76196     +0.19     +0.22
+Delta n 1064 nm                                                    0.187831     0.191368     0.191604     +1.88     +2.01
+n1 1550 nm                                                          1.56756      1.56737      1.56773     -0.01     +0.01
+n2 1550 nm                                                          1.73659      1.74002      1.74059     +0.20     +0.23
+n3 1550 nm                                                           1.7527        1.756      1.75659     +0.19     +0.22
+Delta n 1550 nm                                                    0.185137     0.188636     0.188859     +1.89     +2.01
+n1 static (lowest omega)                                            1.56526      1.56507      1.56542     -0.01     +0.01
+n2 static (lowest omega)                                            1.73194      1.73533      1.73589     +0.20     +0.23
+n3 static (lowest omega)                                            1.74807      1.75135      1.75191     +0.19     +0.22
+Delta n static (lowest omega)                                      0.182809     0.186275     0.186488     +1.90     +2.01
+<d_par^2> SA_NO3 1064 nm                                           0.373246     0.400555     0.404484     +7.32     +8.37
+powder ratio x KDP_a 1064 nm                                        5.99949      6.43845      6.50161     +7.32     +8.37
+powder ratio x KDP_b 1064 nm                                        6.38075      6.84761      6.91478     +7.32     +8.37
+max|d| / d36(KDP_a) 1064 nm                                         2.38997      2.57429      2.58611     +7.71     +8.21
+max|d| / d36(KDP_b) 1064 nm                                         2.28794      2.46439      2.47571     +7.71     +8.21
+<d_par^2> SA_NO3 1550 nm                                           0.313062     0.333155     0.336205     +6.42     +7.39
+powder ratio x KDP_a 1550 nm                                        5.43577      5.78465      5.83761     +6.42     +7.39
+powder ratio x KDP_b 1550 nm                                        5.77184      6.14229      6.19853     +6.42     +7.39
+max|d| / d36(KDP_a) 1550 nm                                         2.31005      2.48447      2.49532     +7.55     +8.02
+max|d| / d36(KDP_b) 1550 nm                                         2.21381      2.38095      2.39135     +7.55     +8.02
+<d_par^2> SA_NO3 lowest omega 0.008163 eV                          0.270408      0.28589     0.288361     +5.73     +6.64
+powder ratio x KDP_a lowest omega 0.008163 eV                       5.02244      5.30998      5.35589     +5.73     +6.64
+powder ratio x KDP_b lowest omega 0.008163 eV                       5.32561      5.63051      5.67919     +5.73     +6.64
+max|d| / d36(KDP_a) lowest omega 0.008163 eV                        2.24775       2.4147      2.42482     +7.43     +7.88
+max|d| / d36(KDP_b) lowest omega 0.008163 eV                        2.15604      2.31619       2.3259     +7.43     +7.88
+PM ratio IPA SA_NO3/KDP_a_Fdd2                                     0.699966     0.733986     0.739245     +4.86     +5.61
+PM ratio IPA SA_NO3/KDP_a_42m                                       0.52304     0.548461      0.55239     +4.86     +5.61
+PM ratio IPA SA_NO3/KDP_a_42m_nexp                                 0.403203     0.422799     0.425828     +4.86     +5.61
+PM ratio IPA SA_NO3/KDP_exp                                        0.416577     0.436824     0.439954     +4.86     +5.61
+PM ratio LFmul SA_NO3/KDP_a_Fdd2 (DFPT axes, main; production LF factors reused)     0.805266     0.860159      0.86604     +6.82     +7.55
+PM ratio LFmul SA_NO3/KDP_a_Fdd2 (own IPA axes; production LF factors reused)      0.79521     0.835435     0.841095     +5.06     +5.77
+PM ratio LFadd SA_NO3/KDP_a_Fdd2 (DFPT axes, main; production LF factors reused)     0.778128     0.825505      0.83061     +6.09     +6.74
+PM ratio LFadd SA_NO3/KDP_a_Fdd2 (own IPA axes; production LF factors reused)     0.767748     0.800014      0.80491     +4.20     +4.84
+Q2 apparent Delta n span at 546 nm, lower end (smallest principal cut)    0.0157226    0.0156018    0.0156015     -0.77     -0.77
+Q2 apparent Delta n span at 546 nm, upper end (n_max - n_min)      0.203719     0.207476     0.207785     +1.84     +2.00
+
+G8 band check O3 (nbs462) -> O1 (nbs924), (max|d|_924 - max|d|_462)/max|d|_924, limit 5 %: FAIL
+    1064: 0.9781 (d12) -> 1.0317 (d11) +5.19 % (production +2.41 %); worst component d12 16.4 % of max; Re sign changes none
+    1550: 0.9234 (d12) -> 0.9597 (d11) +3.79 % (production +1.08 %); worst component d12 16.5 % of max; Re sign changes none
+  static: 0.8792 (d12) -> 0.9032 (d11) +2.66 % (production +0.00 %); worst component d12 16.7 % of max; Re sign changes none
+
+§7 reading: SAN powder ratio stays above 5.0 x KDP_a (and x KDP_b): geometry is not the reason SAN lies outside x2; the Q1 caveats stand as written
+  powder x KDP_a 1064 nm: production 5.9995, O1 6.4385, O2 6.5016; x KDP_b: production 6.3807, O1 6.8476, O2 6.9148 (limit 5.0)
+  geometry error-budget entry |delta_geom| (O1; O2 in brackets): max|d| 1064 nm 7.71 % [+8.21 %]; max|d| 1550 nm 7.55 % [+8.02 %]; max|d| lowest omega 0.008163 eV 7.43 % [+7.88 %]; Delta n 1064 nm 1.88 % [+2.01 %]; Delta n 532 nm 1.84 % [+2.00 %]; Delta n 546 nm 1.84 % [+2.00 %]; Delta n 1550 nm 1.89 % [+2.01 %]; Delta n static (lowest omega) 1.90 % [+2.01 %]; powder ratio x KDP_a 1064 nm 7.32 % [+8.37 %]; powder ratio x KDP_b 1064 nm 7.32 % [+8.37 %]; <d_par^2> SA_NO3 1064 nm 7.32 % [+8.37 %]
+  scale: production scissor +-0.3 eV: max|d| 1064 nm +13.8 / -11.8 % (-0.3 / +0.3 eV); max|d| 1550 nm +12.9 / -11.2 % (-0.3 / +0.3 eV); max|d| lowest omega 0.008163 eV +12.3 / -10.8 % (-0.3 / +0.3 eV); Delta n 1064 +4.1 / -3.7 % (-0.3 / +0.3 eV); Delta n 532 +5.1 / -4.5 % (-0.3 / +0.3 eV); Delta n 546 +5.0 / -4.5 % (-0.3 / +0.3 eV); Delta n lowest_omega +3.8 / -3.5 % (-0.3 / +0.3 eV)

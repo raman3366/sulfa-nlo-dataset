@@ -1,0 +1,19 @@
+== KDP_c_midH: DFPT eps_inf with local fields (static) vs IPA optic at its lowest frequency, same scissor
+Frame: KDP tetragonal frame x||a, y||b, z||c of the I-42d cell (paraelectric midpoint-H model; point group -42m, eps diagonal with xx = yy)
+DFPT: ABINIT 10.0.3 DFPT (PBE), k 6x6x6 Gamma-centred half (kptopt 2, 112 k), nband nocc (40), ecut 42 Ha, tolvrs 1e-12; GS rerun on s5 (ab_gs); snlo-s5 (gcp-skdt-2) 18 Nov 2026
+
+-- sciss0: dfpt_sciss 0.0000000 Ha 
+   DFPT eps_inf (calc frame): xx 2.40966 yy 2.40966 zz 2.24342 xz -0.00000 xy -1.4e-16 yz -1.4e-16 (asym 6.0e-17; DDB check 4.1e-08)
+   DFPT principal eps 2.24342 2.40966 2.40966; n 1.49780 1.55231 1.55231; Delta n 0.05450; xz-plane axes at [-90.0, 0.0] deg from x (y principal |e_y| 1.000000)
+   IPA (ABINIT 10.0.3 optic PBE, no scissor, nband_sum 440 (the 10.8.3 optic_pbe rerun of KDP_c equals it: linopt vs archive PASS at 1e-6, validation/optic1083/RERUN_CHECKS.md); scissor 0.0 Ha, nband_sum 440, E 0.00816 eV): xx 2.61695 yy 2.61695 zz 2.44512 xz 0.00000
+   IPA principal eps 2.44512 2.61695 2.61695; n 1.56369 1.61770 1.61770; Delta n 0.05401; xz-plane axes at [-90.0, 0.0] deg
+   local fields: Delta n +0.9 %; principal eps -8.25, -7.92, -7.92 %; principal n -4.21, -4.04, -4.04 %; mean eps -8.03 % (eps-1 -13.17 %)
+   vs previous (v1 run 29 Oct (summary row c835d77)): max |d eps| 4.16e-12; Delta n 0.05450 -> 0.05450 (+0.00 %)
+
+-- hse: dfpt_sciss 0.0653440 Ha (NC HSE scissor 1.7781 eV, results/stage2/KDP_c_midH/scissor_nc.json)
+   DFPT eps_inf (calc frame): xx 2.24920 yy 2.24920 zz 2.10619 xz 0.00000 xy 1.4e-16 yz -6.8e-17 (asym 1.4e-16; DDB check 3.2e-08)
+   DFPT principal eps 2.10619 2.24920 2.24920; n 1.45127 1.49973 1.49973; Delta n 0.04846; xz-plane axes at [-90.0, 0.0] deg from x (y principal |e_y| 1.000000)
+   IPA (ABINIT 10.8.3 optic, NC scissor, nband_sum 440 (piserver ARM64 run of 16 Nov, RERUN_CHECKS static PASS; archive piserver/ar1083/KDP_c_midH/production_ar1083; analysed 18 Nov with scripts/optic_analysis.py 564aafe4 on msi); scissor 0.065344 Ha, nband_sum 440, E 0.00816 eV): xx 2.42303 yy 2.42303 zz 2.27643 xz -0.00000
+   IPA principal eps 2.27643 2.42303 2.42303; n 1.50878 1.55661 1.55661; Delta n 0.04783; xz-plane axes at [-90.0, 0.0] deg
+   local fields: Delta n +1.3 %; principal eps -7.48, -7.17, -7.17 %; principal n -3.81, -3.65, -3.65 %; mean eps -7.27 % (eps-1 -12.56 %)
+

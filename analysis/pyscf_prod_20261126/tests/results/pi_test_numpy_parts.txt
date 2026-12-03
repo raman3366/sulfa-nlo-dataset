@@ -1,0 +1,49 @@
+test_all_salts_neutral_clusters (__main__.TestCutter.test_all_salts_neutral_clusters) ... ok
+test_anion_pair (__main__.TestCutter.test_anion_pair) ... ok
+test_espsc_mapping_and_site_symmetry (__main__.TestCutter.test_espsc_mapping_and_site_symmetry) ... ok
+test_ewald_selftest (__main__.TestCutter.test_ewald_selftest) ... ok
+test_field_fit (__main__.TestCutter.test_field_fit) ... ok
+test_kernel_equals_gate_formula_at_nuclei (__main__.TestCutter.test_kernel_equals_gate_formula_at_nuclei) ... ok
+test_v1_gate_cluster (__main__.TestCutter.test_v1_gate_cluster) ... ok
+test_memory_kill_switch (__main__.TestDriverAndT.test_memory_kill_switch) ... 2026-11-26T21:22:17+0530 start mem (J): /root/.venvs/sulfa/bin/python -c 'import time; b = bytearray(400*1024*1024); time.sleep(20)' ...
+2026-11-26T21:22:19+0530 end mem rc=143 wall=2s maxRSS=417664 kB peak swap=0 kB
+2026-11-26T21:22:19+0530 FAIL mem: {"rc": 143} (failed attempts: 1)
+2026-11-26T21:22:19+0530 STOP mem: RSS 417876 kB + swap 0 kB > 153600 kB (P0g)
+ok
+test_p0_embedded_anion_homo_and_field (__main__.TestDriverAndT.test_p0_embedded_anion_homo_and_field) ... ok
+test_p0_nan_safe_bare_cl (__main__.TestDriverAndT.test_p0_nan_safe_bare_cl) ... ok
+test_rerun_once_then_stop_skip_and_condition (__main__.TestDriverAndT.test_rerun_once_then_stop_skip_and_condition) ... 2026-11-26T21:22:27+0530 start ok_after_1 (J): /root/.venvs/sulfa/bin/python <scratch>/pyscf_p0/tmp/pyscf_prod_drv_zy2hq7dw/s.py <scratch>/pyscf_p0/tmp/pyscf_prod_drv_zy2hq7dw/count <scratch>/pyscf_p0/tmp/pyscf_prod_drv_zy2hq7dw/v/a.json 1 ...
+2026-11-26T21:22:27+0530 end ok_after_1 rc=1 wall=0s maxRSS=9728 kB peak swap=0 kB
+2026-11-26T21:22:27+0530 FAIL ok_after_1: {"rc": 1} (failed attempts: 1)
+2026-11-26T21:22:27+0530 start ok_after_1 (J): /root/.venvs/sulfa/bin/python <scratch>/pyscf_p0/tmp/pyscf_prod_drv_zy2hq7dw/s.py <scratch>/pyscf_p0/tmp/pyscf_prod_drv_zy2hq7dw/count <scratch>/pyscf_p0/tmp/pyscf_prod_drv_zy2hq7dw/v/a.json 1 ...
+2026-11-26T21:22:27+0530 end ok_after_1 rc=0 wall=0s maxRSS=9728 kB peak swap=0 kB
+2026-11-26T21:22:27+0530 PASS ok_after_1
+2026-11-26T21:22:27+0530 skip ok_after_1 (DONE, inputs unchanged)
+2026-11-26T21:22:27+0530 not needed cond (condition false:v/a.json:pass not met)
+2026-11-26T21:22:27+0530 start never (K): /root/.venvs/sulfa/bin/python <scratch>/pyscf_p0/tmp/pyscf_prod_drv_zy2hq7dw/s.py <scratch>/pyscf_p0/tmp/pyscf_prod_drv_zy2hq7dw/count <scratch>/pyscf_p0/tmp/pyscf_prod_drv_zy2hq7dw/v/b.json 9 ...
+2026-11-26T21:22:27+0530 end never rc=1 wall=0s maxRSS=9728 kB peak swap=0 kB
+2026-11-26T21:22:27+0530 FAIL never: {"rc": 1} (failed attempts: 1)
+2026-11-26T21:22:27+0530 start never (K): /root/.venvs/sulfa/bin/python <scratch>/pyscf_p0/tmp/pyscf_prod_drv_zy2hq7dw/s.py <scratch>/pyscf_p0/tmp/pyscf_prod_drv_zy2hq7dw/count <scratch>/pyscf_p0/tmp/pyscf_prod_drv_zy2hq7dw/v/b.json 9 ...
+2026-11-26T21:22:27+0530 end never rc=1 wall=0s maxRSS=9728 kB peak swap=0 kB
+2026-11-26T21:22:27+0530 FAIL never: {"rc": 1} (failed attempts: 2)
+2026-11-26T21:22:27+0530 STOP never: the same failure twice: {"rc": 1} (see <scratch>/pyscf_p0/tmp/pyscf_prod_drv_zy2hq7dw/steps/b/run.log)
+ok
+test_t1_floor_and_cl (__main__.TestDriverAndT.test_t1_floor_and_cl) ... ok
+test_t8_policy_switch (__main__.TestDriverAndT.test_t8_policy_switch) ... T1 SA_Cl 15-20 cation True anion True
+T1 SA_Cl 15-20 cation False anion True
+2026-11-26T21:22:33+0530 Q-X: T8 cycle cap 12 from policy/t8_max_cycles.json (approved by owner)
+ok
+test_exact_recovery_and_constraint (__main__.TestESP.test_exact_recovery_and_constraint) ... ok
+test_mk_points (__main__.TestESP.test_mk_points) ... ok
+test_jobs_validate_with_runner (__main__.TestJobs.test_jobs_validate_with_runner) ... ok
+test_d_units_au_route (__main__.TestOG.test_d_units_au_route)
+d via a.u. (P_au = (1/V) f^3 beta/2 E^2 -> SI) equals the SI formula of d_static_pm_V. ... ok
+test_powder_and_LL (__main__.TestOG.test_powder_and_LL) ... ok
+test_run_end_to_end_synthetic (__main__.TestOG.test_run_end_to_end_synthetic)
+og_analysis run on synthetic results.json (random tensors) with real clusters/geometry: T10 passes, the ... ok
+test_selftest_V4 (__main__.TestOG.test_selftest_V4) ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 193.796s
+
+OK

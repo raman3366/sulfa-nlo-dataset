@@ -1,0 +1,19 @@
+# Read-only command output, 19 Nov 2026 (copied verbatim): SA_Cl@nb6-ab_nscf_ibz on snlo-s3 (n2-standard-32), 9 ranks,
+# 9 IBZ k = one k per rank (default distrb2 blocks: rank r holds k r+1), ABINIT 10.0.3, chunk 1 running since 23:15:55 UTC
+# 18 Nov (no WFK write yet). rss_kB = VmRSS now, hwm_kB = VmHWM (peak RSS since the start of the process).
+# command (Pi, repo root): python3 tools/gcp_vm.py --slot s3 ssh -- 'cd /data/runs/conv/nb6/SA_Cl/03_abinit_optics &&
+#   date -u +%FT%TZ && grep -n "mkmem =\|should need less than" nscf_ibz.abo | head -2 && grep -n "^ *istwfk" nscf_ibz.abo |
+#   head -1 && for p in $(pgrep -x abinit | sort -n); do ... PMI_RANK from /proc/$p/environ, VmRSS/VmHWM from /proc/$p/status'
+2026-11-19T03:32:02Z
+38:-    mband =        1796        mffmem =           1         mkmem =           1
+41:P This job should need less than                    5221.908 Mbytes of memory.
+64:           istwfk        2    0    0    0    0    0    6    0    0
+pid=1808 PMI_RANK=0 rss_kB=3015732 hwm_kB=7516472
+pid=1809 PMI_RANK=1 rss_kB=5442736 hwm_kB=5442736
+pid=1810 PMI_RANK=2 rss_kB=5438988 hwm_kB=5438988
+pid=1811 PMI_RANK=3 rss_kB=5442748 hwm_kB=5442748
+pid=1812 PMI_RANK=4 rss_kB=5441452 hwm_kB=5441452
+pid=1813 PMI_RANK=5 rss_kB=5438400 hwm_kB=5438400
+pid=1814 PMI_RANK=6 rss_kB=2995936 hwm_kB=5245116
+pid=1815 PMI_RANK=7 rss_kB=5441360 hwm_kB=5441360
+pid=1816 PMI_RANK=8 rss_kB=5439120 hwm_kB=5439120

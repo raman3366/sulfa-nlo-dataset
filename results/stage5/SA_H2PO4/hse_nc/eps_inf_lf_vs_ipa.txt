@@ -1,0 +1,12 @@
+== SA_H2PO4: DFPT eps_inf with local fields (static) vs IPA optic at its lowest frequency, same scissor
+Frame: calculation frame x||a, y||b, z = x cross y (Pc, point group m; b-unique, so eps_xy = eps_yz = 0 and y = b is a principal axis)
+DFPT: ABINIT 10.0.3 DFPT (PBE), k 7x3x3 Gamma-centred half (kptopt 2), nband nocc (92), ecut 42 Ha, tolvrs 1e-12; S2-3 rerun of the hse E-field legs at the NC scissor on the kept nscf_half WFK and DDK 1WF (15 Nov); snlo-s2 (gcp-skdt-1) 17-18 Nov 2026
+
+-- hse_nc: dfpt_sciss 0.0449260 Ha (NC HSE scissor 1.2225 eV, results/stage2/SA_H2PO4/scissor_nc.json; S2-3)
+   DFPT eps_inf (calc frame): xx 2.40347 yy 2.52187 zz 2.46359 xz 0.16105 xy -0.0e+00 yz -0.0e+00 (asym 1.0e-15; DDB check 4.0e-15)
+   DFPT principal eps 2.26970 2.52187 2.59736; n 1.50655 1.58804 1.61163; Delta n 0.10508; xz-plane axes at [-39.714, 50.286] deg from x (y principal |e_y| 1.000000)
+   IPA (ABINIT 10.8.3 optic, NC scissor, nband_sum 1012; scissor 0.044926 Ha, nband_sum 1012, E 0.00816 eV): xx 2.74316 yy 2.85524 zz 2.83591 xz 0.22771
+   IPA principal eps 2.55716 2.85524 3.02192; n 1.59911 1.68975 1.73837; Delta n 0.13926; xz-plane axes at [-39.244, 50.756] deg
+   local fields: Delta n -24.5 %; principal eps -11.24, -11.68, -14.05 %; principal n -5.79, -6.02, -7.29 %; mean eps -12.39 % (eps-1 -19.24 %)
+   vs previous (US-scissor hse run 15-16 Nov, dfpt_sciss 0.044896 Ha (summary rows d584755)): max |d eps| 1.01e-04; Delta n 0.10509 -> 0.10508 (-0.01 %)
+

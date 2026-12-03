@@ -1,0 +1,50 @@
+SA_NO3 vs KDP_b_ice: phase-matched powder SHG at 1064 nm (INFORMATION ONLY; acceptance stays the non-PM <d_par^2> ratio, PLAN 6.6)
+functions: validation/optic1083/s18/san_phase_matched.py (md5 abeb0eb3), unchanged; S_PM = 3/8 J_I + 1/2 J_II (san_phase_matched.py, unchanged); ratio = S_PM(sample)/S_PM(KDP)
+self-test: max dev 4.7e-06: PASS; regression vs san_phase_matched.json (SA_NO3, KDP_a_Fdd2): max rel dev 0.0e+00 (limit 1e-9): PASS
+numerics: Fibonacci N 2000000, meridian nphi 2880; host msi; 66.1 s
+
+== SA_NO3: results/stage3/SA_NO3/production_ar1083/optic_hse_analysis.json (md5 81730d4e; scissor 0.0597507 Ha, nband_sum 924)
+   frame: calculation frame x || a, y || b, z = x cross y (Cc, point group m); principal n 1064 1.57019, 1.74195, 1.75802; 532 1.58614, 1.77544, 1.79112; 2V_X 31.4 deg
+   type I: J 6.73791e-02 (meridian 6.73784e-02); d_PM rms 0.3742 pm/V; max|d_eff| 0.6595 pm/V; acceptance 2.5803
+   type II: J 2.88255e-01 (meridian 2.88255e-01); d_PM rms 0.5359 pm/V; max|d_eff| 0.9491 pm/V; acceptance 5.1216
+   S_PM 1.69394e-01
+== KDP_a_Fdd2: results/stage3/KDP_a_Fdd2/production_ar1083/optic_hse_analysis.json (md5 6105ddfb; scissor 0.0665493 Ha, nband_sum 440)
+   frame: Fdd2 calculation frame x || a_o, y || b_o, z || c; principal n 1064 1.51720, 1.55061, 1.56847; 532 1.52553, 1.55947, 1.57810; 2V_X 71.0 deg
+   type I: J 7.63614e-02 (meridian 8.38290e-02); d_PM rms 0.1924 pm/V; max|d_eff| 0.2838 pm/V; acceptance 7.7624
+   type II: J 4.26736e-01 (meridian 4.27781e-01); d_PM rms 0.1728 pm/V; max|d_eff| 0.3845 pm/V; acceptance 52.9000
+   S_PM 2.42004e-01
+== KDP_b_ice: results/stage3/KDP_b_ice/production_ar1083/optic_hse_analysis.json (md5 eeae75c7; scissor 0.0642709 Ha, nband_sum 880)
+   frame: KDP tetragonal frame = calculation frame (P2_12_12_1 ice-rule model); principal n 1064 1.51434, 1.55277, 1.55283; 532 1.52289, 1.56208, 1.56214; 2V_X 4.6 deg
+   type I: J 8.30259e-02 (meridian 8.30261e-02); d_PM rms 0.1477 pm/V; max|d_eff| 0.2089 pm/V; acceptance 14.2428
+   type II: J 7.88481e-01 (meridian 7.88481e-01); d_PM rms 0.2929 pm/V; max|d_eff| 0.4152 pm/V; acceptance 33.8269
+   S_PM 4.25375e-01
+== KDP_b_ice_plus300meV: results/stage3/KDP_b_ice/production_ar1083/optic_hse_plus300meV_analysis.json (md5 f65264e6; scissor 0.0752957 Ha, nband_sum 880)
+   frame: KDP tetragonal frame = calculation frame (P2_12_12_1 ice-rule model); principal n 1064 1.50602, 1.54376, 1.54383; 532 1.51402, 1.55247, 1.55254; 2V_X 4.7 deg
+   type I: J 6.81288e-02 (meridian 6.81290e-02); d_PM rms 0.1319 pm/V; max|d_eff| 0.1866 pm/V; acceptance 14.4059
+   type II: J 6.65618e-01 (meridian 6.65618e-01); d_PM rms 0.2670 pm/V; max|d_eff| 0.3786 pm/V; acceptance 33.7934
+   S_PM 3.58357e-01
+== SA_NO3_plus300meV: results/stage3/SA_NO3/production_ar1083/optic_hse_plus300meV_analysis.json (md5 bc4fd850; scissor 0.0707755 Ha, nband_sum 924)
+   frame: calculation frame x || a, y || b, z = x cross y (Cc, point group m); principal n 1064 1.55891, 1.72385, 1.73976; 532 1.57333, 1.75339, 1.76906; 2V_X 31.9 deg
+   type I: J 5.52418e-02 (meridian 5.52387e-02); d_PM rms 0.3235 pm/V; max|d_eff| 0.5891 pm/V; acceptance 2.7434
+   type II: J 2.30034e-01 (meridian 2.30030e-01); d_PM rms 0.4620 pm/V; max|d_eff| 0.8394 pm/V; acceptance 5.3511
+   S_PM 1.35733e-01
+== KDP_b_ice_minus300meV: results/stage3/KDP_b_ice/production_ar1083/optic_hse_minus300meV_analysis.json (md5 55aa42b8; scissor 0.0532461 Ha, nband_sum 880)
+   frame: KDP tetragonal frame = calculation frame (P2_12_12_1 ice-rule model); principal n 1064 1.52299, 1.56214, 1.56220; 532 1.53216, 1.57211, 1.57217; 2V_X 4.5 deg
+   type I: J 1.01765e-01 (meridian 1.01765e-01); d_PM rms 0.1660 pm/V; max|d_eff| 0.2347 pm/V; acceptance 14.0869
+   type II: J 9.36293e-01 (meridian 9.36293e-01); d_PM rms 0.3213 pm/V; max|d_eff| 0.4556 pm/V; acceptance 33.9369
+   S_PM 5.06308e-01
+== SA_NO3_minus300meV: results/stage3/SA_NO3/production_ar1083/optic_hse_minus300meV_analysis.json (md5 3e10a96f; scissor 0.0487259 Ha, nband_sum 924)
+   frame: calculation frame x || a, y || b, z = x cross y (Cc, point group m); principal n 1064 1.58209, 1.76137, 1.77758; 532 1.59985, 1.79966, 1.81529; 2V_X 30.8 deg
+   type I: J 8.39404e-02 (meridian 8.39401e-02); d_PM rms 0.4376 pm/V; max|d_eff| 0.7518 pm/V; acceptance 2.4298
+   type II: J 3.65302e-01 (meridian 3.65299e-01); d_PM rms 0.6258 pm/V; max|d_eff| 1.0778 pm/V; acceptance 4.8957
+   S_PM 2.14129e-01
+
+Ratios (PM, large-particle limit); measured SAN 2.5 x KDP (Chem. Sci. 2026 Fig. 5c):
+  SA_NO3/KDP_b_ice [like-for-like (both NC)]: total 0.398 (x0.16 of 2.5; within x/2: NO); type I 0.812; type II 0.366; meridian 0.398; with Im 0.398
+  SA_NO3_plus300meV/KDP_b_ice_plus300meV [like-for-like (both +0.3 eV)]: total 0.379 (x0.15 of 2.5; within x/2: NO); type I 0.811; type II 0.346; meridian 0.379; with Im 0.379
+  SA_NO3_minus300meV/KDP_b_ice_minus300meV [like-for-like (both -0.3 eV)]: total 0.423 (x0.17 of 2.5; within x/2: NO); type I 0.825; type II 0.390; meridian 0.423; with Im 0.423
+  SA_NO3_plus300meV/KDP_b_ice [SAMPLE-ONLY (SA_NO3 +0.3 eV, KDP_b at NC)]: total 0.319 (x0.13 of 2.5; within x/2: NO); type I 0.665; type II 0.292; meridian 0.319; with Im 0.319
+  SA_NO3_minus300meV/KDP_b_ice [SAMPLE-ONLY (SA_NO3 -0.3 eV, KDP_b at NC)]: total 0.503 (x0.20 of 2.5; within x/2: NO); type I 1.011; type II 0.463; meridian 0.503; with Im 0.504
+  SA_NO3/KDP_a_Fdd2 [like-for-like (both NC); = san_phase_matched.json]: total 0.700 (x0.28 of 2.5; within x/2: NO); type I 0.882; type II 0.675; meridian 0.690; with Im 0.700
+  KDP_b_ice/KDP_a_Fdd2 [context: the two ordered KDP models (both NC)]: total 1.758 (SAN measurement not applicable); type I 1.087; type II 1.848; meridian 1.734; with Im 1.758
+Context, non-PM <d_par^2> ratio at 1064 nm (kdpb_benchmarks.json): SA_NO3/KDP_b_ice 6.381; SA_NO3_plus300meV/KDP_b_ice_plus300meV 5.755; SA_NO3_minus300meV/KDP_b_ice_minus300meV 7.167; SA_NO3_plus300meV/KDP_b_ice 4.807; SA_NO3_minus300meV/KDP_b_ice 8.620; SA_NO3/KDP_a_Fdd2 5.999

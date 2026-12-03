@@ -1,0 +1,19 @@
+== KDP_b_ice: DFPT eps_inf with local fields (static) vs IPA optic at its lowest frequency, same scissor
+Frame: calculation frame x||a, y||b, z||c of the orthorhombic P2_12_12_1 cell (ordered ice-rule KDP model; point group 222, eps diagonal)
+DFPT: ABINIT 10.0.3 DFPT (PBE), k 5x5x5 Gamma-centred half (kptopt 2, 63 k), nband nocc (80), ecut 42 Ha, tolvrs 1e-12; GS rerun on s5 (ab_gs); snlo-s5 (gcp-skdt-2) 18-19 Nov 2026
+
+-- sciss0: dfpt_sciss 0.0000000 Ha 
+   DFPT eps_inf (calc frame): xx 2.37748 yy 2.37860 zz 2.24490 xz -0.00000 xy -0.0e+00 yz -0.0e+00 (asym 0.0e+00; DDB check 4.9e-15)
+   DFPT principal eps 2.24490 2.37748 2.37860; n 1.49830 1.54191 1.54227; Delta n 0.04397; xz-plane axes at [-90.0, 0.0] deg from x (y principal |e_y| 1.000000)
+   IPA (ABINIT 10.8.3 optic PBE, no scissor (its lowest-frequency n equals the 10.0.3 production optic_pbe to every digit); scissor 0.0 Ha, nband_sum 880, E 0.00816 eV): xx 2.58829 yy 2.58848 zz 2.45276 xz 0.00000
+   IPA principal eps 2.45276 2.58829 2.58848; n 1.56613 1.60882 1.60888; Delta n 0.04275; xz-plane axes at [-90.0, 0.0] deg
+   local fields: Delta n +2.9 %; principal eps -8.47, -8.14, -8.11 %; principal n -4.33, -4.16, -4.14 %; mean eps -8.24 % (eps-1 -13.58 %)
+   vs previous (run 29 Oct (PROGRESS 2026-10-29 KDP_b stage 5)): max |d eps| 0.00e+00; Delta n 0.04397 -> 0.04397 (+0.00 %)
+
+-- hse: dfpt_sciss 0.0642709 Ha (NC HSE scissor 1.7489 eV, results/stage2/KDP_b_ice/scissor_nc.json)
+   DFPT eps_inf (calc frame): xx 2.22462 yy 2.22553 zz 2.10978 xz -0.00000 xy -0.0e+00 yz -0.0e+00 (asym 0.0e+00; DDB check 3.6e-15)
+   DFPT principal eps 2.10978 2.22462 2.22553; n 1.45251 1.49152 1.49182; Delta n 0.03931; xz-plane axes at [-90.0, 0.0] deg from x (y principal |e_y| 1.000000)
+   IPA (ABINIT 10.8.3 optic, NC scissor (piserver P7 run, archive piserver/ar1083/KDP_b_ice/production_ar1083; analysed 18 Nov); scissor 0.0642709 Ha, nband_sum 880, E 0.00816 eV): xx 2.40177 yy 2.40197 zz 2.28487 xz 0.00000
+   IPA principal eps 2.28487 2.40177 2.40197; n 1.51158 1.54976 1.54983; Delta n 0.03825; xz-plane axes at [-90.0, 0.0] deg
+   local fields: Delta n +2.8 %; principal eps -7.66, -7.38, -7.35 %; principal n -3.91, -3.76, -3.74 %; mean eps -7.46 % (eps-1 -12.93 %)
+

@@ -1,0 +1,26 @@
+SAN powder SHG benchmark (PLAN 6.6; HANDOVER Stage 3)
+formula: scripts/optics_tools.py powder(): <d_par^2> over 40,000 Fibonacci-sphere field directions of the full Re d tensor (pm/V)^2; ratio = <d_par^2>(SA_NO3)/<d_par^2>(KDP_a) (self-test KDP-type 0.34286 vs 0.34286, d33-only 0.14286 vs 0.14286: PASS)
+SA_NO3: results/stage3/SA_NO3/production_ar1083/optic_hse_plus300meV_analysis.json (scissor 0.0707755 Ha, nband_sum 924)
+KDP   : results/stage3/KDP_a_Fdd2/production_ar1083/optic_hse_plus300meV_analysis.json (KDP_a_Fdd2, scissor 0.0775741 Ha, nband_sum 440)
+measured: 2.5 x KDP (Chem. Sci. 2026 Fig. 5c); window x/2: 1.25-5.0
+
+1064 nm (SA_NO3 1.16527 eV, KDP 1.16527 eV):
+  SA_NO3 <d_par^2> 0.28117 (pm/V)^2 (d_eff rms 0.5303 pm/V); <d_perp^2> 0.15206; Im part 1.06e-04
+  KDP_a  <d_par^2> 0.05188 (pm/V)^2 (d_eff rms 0.2278 pm/V); <d_perp^2> 0.03039; Im part 5.66e-06; d36_t 0.3670 pm/V
+  powder ratio <d_par^2>(SA_NO3)/<d_par^2>(KDP_a) = 5.420  (with Im: 5.422; perp: 5.003)
+  vs measured 2.5: x2.168; within a factor of 2: NO
+  max|d| 0.8446 (d11) / d36(KDP_a) 0.3670 = 2.301
+
+1550 nm (SA_NO3 0.79990 eV, KDP 0.79990 eV):
+  SA_NO3 <d_par^2> 0.24004 (pm/V)^2 (d_eff rms 0.4899 pm/V); <d_perp^2> 0.13011; Im part 5.57e-05
+  KDP_a  <d_par^2> 0.04821 (pm/V)^2 (d_eff rms 0.2196 pm/V); <d_perp^2> 0.02832; Im part 3.91e-06; d36_t 0.3544 pm/V
+  powder ratio <d_par^2>(SA_NO3)/<d_par^2>(KDP_a) = 4.979  (with Im: 4.979; perp: 4.594)
+  vs measured 2.5: x1.991; within a factor of 2: yes
+  max|d| 0.7920 (d11) / d36(KDP_a) 0.3544 = 2.235
+
+lowest omega 0.008163 eV (SA_NO3 0.00816 eV, KDP 0.00816 eV):
+  SA_NO3 <d_par^2> 0.21024 (pm/V)^2 (d_eff rms 0.4585 pm/V); <d_perp^2> 0.11408; Im part 1.79e-05
+  KDP_a  <d_par^2> 0.04523 (pm/V)^2 (d_eff rms 0.2127 pm/V); <d_perp^2> 0.02662; Im part 1.91e-06; d36_t 0.3438 pm/V
+  powder ratio <d_par^2>(SA_NO3)/<d_par^2>(KDP_a) = 4.649  (with Im: 4.649; perp: 4.285)
+  vs measured 2.5: x1.859; within a factor of 2: yes
+  max|d| 0.7501 (d11) / d36(KDP_a) 0.3438 = 2.182

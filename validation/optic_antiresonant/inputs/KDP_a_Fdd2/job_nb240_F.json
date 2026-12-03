@@ -1,0 +1,18 @@
+{
+ "job_id": "D5AR-KDP_a-nb240_F",
+ "commands": [
+  "bash /data/runs/validation/antiresonant_kdpa/tools/run_optic_msi.sh nb240_F"
+ ],
+ "cores": 1,
+ "ranks": 1,
+ "threads": 1,
+ "depends_on": [
+  "D5AR-KDP_a-nb240_T"
+ ],
+ "env": "abinit",
+ "note": "D5 anti-resonant factor test, KDP_a_Fdd2, band check of the 160-band factor (lead's request 16 Nov): ABINIT 10.0.3 optic, nonlin2 do_antiresonant .FALSE. (R+AR), nband_sum 240, production HSE scissor 0.0680757 Ha, components 113,223,311,322,333 (d15 d24 d31 d32 d33, calculation frame); input validation/optic_antiresonant/inputs/KDP_a_Fdd2/optic_kdpa_hse_nb240_F.in (make_kdpa_inputs.py 240); EVK/GSR from /root/sulfa-nlo-archive/v1_final/runs/KDP_a_Fdd2/03_abinit_optics (md5 checked both ends). 1 rank; one optic peaks at 4.58 GiB while reading, so the runs go one after another.",
+ "rerun_on_interrupt": true,
+ "restartable": false,
+ "timeout_h": 10.0,
+ "workdir": "/data/runs/validation/antiresonant_kdpa"
+}

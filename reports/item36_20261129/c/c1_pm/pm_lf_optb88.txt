@@ -1,0 +1,40 @@
+SAN PM powder ratio S_PM(SA_NO3)/S_PM(KDP_a_Fdd2), large-particle limit, 1064 nm; INFORMATION ONLY; LF rows: 'production DFPT LF ratio reused, not recomputed on the optB88 geometry'
+machinery san_phase_matched.py abeb0eb3, san_pm_lf.py a87e936a (lf_tensor, run_crystal, lf_inputs), unchanged; Fibonacci 2000000, meridian nphi 2880; 437.8 s on piserver
+self-test PASS (4.7e-06); controls vs validation/optic1083/s18/san_pm_lf.json (c2aac38f) and validation/optic1083/s18/san_phase_matched.json (d7853ff5): max rel dev 2.7e-14 (limit 1e-09): PASS
+production per-axis LF factors (mul r_i, add s_i): dfpt axes r 0.869973, 0.854015, 0.841797 s -0.318581, -0.437897, -0.483415; ipa axes r 0.870021, 0.854015, 0.841760 s -0.318454, -0.437897, -0.483542
+frames: SA_NO3 calculation frame x || a, y || b, z = x cross y (Cc, point group m); KDP_a Fdd2 calculation frame x || a_o, y || b_o, z || c
+
+production (control)
+  IPA/KDP_a_Fdd2 IPA                         0.7000 (x0.280 of 2.5; window 1.25-5.0 OUTSIDE); type I 0.882, type II 0.675, meridian 0.6905
+  LFmul (dfpt axes)/KDP_a_Fdd2 LFmul         0.8053 (x0.322 of 2.5; window 1.25-5.0 OUTSIDE); type I 1.081, type II 0.772, meridian 0.8073
+  LFmul (ipa axes)/KDP_a_Fdd2 LFmul          0.7952 (x0.318 of 2.5; window 1.25-5.0 OUTSIDE); type I 1.104, type II 0.758, meridian 0.7972
+  LFadd (dfpt axes)/KDP_a_Fdd2 LFadd         0.7781 (x0.311 of 2.5; window 1.25-5.0 OUTSIDE); type I 1.024, type II 0.748, meridian 0.7777
+  LFadd (ipa axes)/KDP_a_Fdd2 LFadd          0.7677 (x0.307 of 2.5; window 1.25-5.0 OUTSIDE); type I 1.043, type II 0.734, meridian 0.7673
+O1: results/stage3/SA_NO3/optb88_ar1083/optic_hse_analysis.json (0a72bfa6; scissor 0.0600998 Ha); IPA crystal = CLI reports/item36_20261129/c/c1_pm/san_phase_matched_O1.json (dev 0.0e+00)
+  IPA/KDP_a_Fdd2 IPA                         0.7340 (x0.294 of 2.5; window 1.25-5.0 OUTSIDE); type I 0.958, type II 0.704, meridian 0.7240
+  LFmul (dfpt axes)/KDP_a_Fdd2 LFmul         0.8602 (x0.344 of 2.5; window 1.25-5.0 OUTSIDE); type I 1.138, type II 0.827, meridian 0.8623
+  LFmul (ipa axes)/KDP_a_Fdd2 LFmul          0.8354 (x0.334 of 2.5; window 1.25-5.0 OUTSIDE); type I 1.196, type II 0.793, meridian 0.8375
+  LFadd (dfpt axes)/KDP_a_Fdd2 LFadd         0.8255 (x0.330 of 2.5; window 1.25-5.0 OUTSIDE); type I 1.073, type II 0.795, meridian 0.8250
+  LFadd (ipa axes)/KDP_a_Fdd2 LFadd          0.8000 (x0.320 of 2.5; window 1.25-5.0 OUTSIDE); type I 1.120, type II 0.761, meridian 0.7995
+O2: results/stage3/SA_NO3/optb88_ar1083/optic_hse_prodsc_analysis.json (109e214a; scissor 0.0597507 Ha); IPA crystal = CLI reports/item36_20261129/c/c1_pm/san_phase_matched_O2.json (dev 0.0e+00)
+  IPA/KDP_a_Fdd2 IPA                         0.7392 (x0.296 of 2.5; window 1.25-5.0 OUTSIDE); type I 0.964, type II 0.709, meridian 0.7292
+  LFmul (dfpt axes)/KDP_a_Fdd2 LFmul         0.8660 (x0.346 of 2.5; window 1.25-5.0 OUTSIDE); type I 1.145, type II 0.833, meridian 0.8682
+  LFmul (ipa axes)/KDP_a_Fdd2 LFmul          0.8411 (x0.336 of 2.5; window 1.25-5.0 OUTSIDE); type I 1.204, type II 0.798, meridian 0.8432
+  LFadd (dfpt axes)/KDP_a_Fdd2 LFadd         0.8306 (x0.332 of 2.5; window 1.25-5.0 OUTSIDE); type I 1.080, type II 0.800, meridian 0.8301
+  LFadd (ipa axes)/KDP_a_Fdd2 LFadd          0.8049 (x0.322 of 2.5; window 1.25-5.0 OUTSIDE); type I 1.126, type II 0.765, meridian 0.8044
+
+corrected index ellipsoids (n principal 1064 nm; dn(1064); own IPA axes vs production LF axes, deg):
+  KDP_a_Fdd2_LFmul             n(1064) 1.4593, 1.4963, 1.5050; dn 0.0457
+  SA_NO3_prod_LFmul_dfpt       n(1064) 1.4646, 1.6098, 1.6130; dn 0.1484; own IPA vs prod LF axes 0.631, 0.000, 0.631
+  SA_NO3_prod_LFmul_ipa        n(1064) 1.4646, 1.6098, 1.6129; dn 0.1483; own IPA vs prod LF axes 0.631, 0.000, 0.631
+  KDP_a_Fdd2_LFadd             n(1064) 1.4595, 1.4965, 1.5052; dn 0.0457
+  SA_NO3_prod_LFadd_dfpt       n(1064) 1.4653, 1.6114, 1.6147; dn 0.1494; own IPA vs prod LF axes 0.631, 0.000, 0.631
+  SA_NO3_prod_LFadd_ipa        n(1064) 1.4653, 1.6114, 1.6146; dn 0.1494; own IPA vs prod LF axes 0.631, 0.000, 0.631
+  SA_NO3_O1_LFmul_dfpt         n(1064) 1.4645, 1.6130, 1.6159; dn 0.1514; own IPA vs prod LF axes 1.484, 0.000, 1.484
+  SA_NO3_O1_LFmul_ipa          n(1064) 1.4644, 1.6130, 1.6160; dn 0.1516; own IPA vs prod LF axes 1.484, 0.000, 1.484
+  SA_NO3_O1_LFadd_dfpt         n(1064) 1.4652, 1.6151, 1.6182; dn 0.1530; own IPA vs prod LF axes 1.484, 0.000, 1.484
+  SA_NO3_O1_LFadd_ipa          n(1064) 1.4651, 1.6151, 1.6183; dn 0.1532; own IPA vs prod LF axes 1.484, 0.000, 1.484
+  SA_NO3_O2_LFmul_dfpt         n(1064) 1.4648, 1.6135, 1.6165; dn 0.1516; own IPA vs prod LF axes 1.485, 0.000, 1.485
+  SA_NO3_O2_LFmul_ipa          n(1064) 1.4647, 1.6135, 1.6166; dn 0.1518; own IPA vs prod LF axes 1.485, 0.000, 1.485
+  SA_NO3_O2_LFadd_dfpt         n(1064) 1.4656, 1.6157, 1.6188; dn 0.1533; own IPA vs prod LF axes 1.485, 0.000, 1.485
+  SA_NO3_O2_LFadd_ipa          n(1064) 1.4655, 1.6157, 1.6189; dn 0.1535; own IPA vs prod LF axes 1.485, 0.000, 1.485

@@ -1,0 +1,26 @@
+{
+ "job_id": "SA_Cl-dfpt_ddk_x",
+ "env": "abinit",
+ "timeout_h": 36.0,
+ "workdir": "/data/runs/q2_SA_Cl/lanes/dfpt_ddk_x/SA_Cl/05_abinit_dfpt_eps",
+ "depends_on": [
+  "SA_Cl-dfpt_eigcheck"
+ ],
+ "cores": 12,
+ "ranks": 11,
+ "threads": 1,
+ "commands": [
+  "[ \"$(md5sum < \"$(command -v abinit)\" | cut -c1-32)\" = be6b0e900d8b60270cb2c0eaffdc0d72 ] || { echo 'dfpt_ddk_x: abinit is not the build validated on rit-hpc (md5 be6b0e90); not started' >&2; exit 94; }\n{ test -s nscf_halfo_WFK; } || { echo 'dfpt_ddk_x: lane link(s) nscf_halfo_WFK missing or empty (LINKS.txt; link job); not started' >&2; exit 96; }\nif ! /usr/bin/python3 -I /data/runs/q2_SA_Cl/lanes/dfpt_ddk_x/SA_Cl/abinit_restart.py dfpt_ddk_x 2>/dev/null | grep -q '^DONE '; then t0=$(date +%s); while a=$(awk '/^MemAvailable:/ {print $2}' /proc/meminfo); [ \"$a\" -lt 46137344 ]; do if [ $(( $(date +%s) - t0 )) -ge 3600 ]; then echo \"dfpt_ddk_x: MemAvailable $a kB < 46137344 kB (44 GiB) for 60 min; not started\" >&2; exit 95; fi; sleep 60; done; fi\nbash /data/runs/q2_SA_Cl/_q2/memlog.sh mem_dfpt_ddk_x.seg$SULFA_SEGMENT.txt & memlog=$!; trap 'kill $memlog 2>/dev/null' EXIT\nr=$(/usr/bin/python3 -I /data/runs/q2_SA_Cl/lanes/dfpt_ddk_x/SA_Cl/abinit_restart.py dfpt_ddk_x --apply) || { echo 'dfpt_ddk_x: abinit_restart.py failed' >&2; exit 90; }\nset -- $r\ncase \"$1\" in DONE) echo 'dfpt_ddk_x: done already'; exit 0 ;; START|RESTART|RERUN) ;; *) echo \"dfpt_ddk_x: unexpected answer: $r\" >&2; exit 91 ;; esac\n[ \"$3\" = 05_abinit_dfpt_eps ] || { echo \"dfpt_ddk_x: helper directory $3 is not 05_abinit_dfpt_eps\" >&2; exit 92; }\nlog=dfpt_ddk_x.seg$SULFA_SEGMENT.log; timer=\n( sleep 86400; : > abinit.exit ) & timer=$!\necho \"dfpt_ddk_x: $1 $2 (log $log)\"\n$MPIRUN abinit \"$2\" > \"$log\" 2>&1; rc=$?\n[ -n \"$timer\" ] && kill \"$timer\" 2>/dev/null\nif [ \"$rc\" -ne 0 ]; then echo \"dfpt_ddk_x: abinit $2 exited with $rc\" >&2; [ \"$rc\" -eq 75 ] && rc=1; exit \"$rc\"; fi\n/usr/bin/python3 -I /data/runs/q2_SA_Cl/lanes/dfpt_ddk_x/SA_Cl/abinit_restart.py dfpt_ddk_x --clean-stop && exit 75\nexit 0"
+ ],
+ "restartable": true,
+ "restart_command": "[ \"$(md5sum < \"$(command -v abinit)\" | cut -c1-32)\" = be6b0e900d8b60270cb2c0eaffdc0d72 ] || { echo 'dfpt_ddk_x: abinit is not the build validated on rit-hpc (md5 be6b0e90); not started' >&2; exit 94; }\n{ test -s nscf_halfo_WFK; } || { echo 'dfpt_ddk_x: lane link(s) nscf_halfo_WFK missing or empty (LINKS.txt; link job); not started' >&2; exit 96; }\nif ! /usr/bin/python3 -I /data/runs/q2_SA_Cl/lanes/dfpt_ddk_x/SA_Cl/abinit_restart.py dfpt_ddk_x 2>/dev/null | grep -q '^DONE '; then t0=$(date +%s); while a=$(awk '/^MemAvailable:/ {print $2}' /proc/meminfo); [ \"$a\" -lt 46137344 ]; do if [ $(( $(date +%s) - t0 )) -ge 3600 ]; then echo \"dfpt_ddk_x: MemAvailable $a kB < 46137344 kB (44 GiB) for 60 min; not started\" >&2; exit 95; fi; sleep 60; done; fi\nbash /data/runs/q2_SA_Cl/_q2/memlog.sh mem_dfpt_ddk_x.seg$SULFA_SEGMENT.txt & memlog=$!; trap 'kill $memlog 2>/dev/null' EXIT\nr=$(/usr/bin/python3 -I /data/runs/q2_SA_Cl/lanes/dfpt_ddk_x/SA_Cl/abinit_restart.py dfpt_ddk_x --apply) || { echo 'dfpt_ddk_x: abinit_restart.py failed' >&2; exit 90; }\nset -- $r\ncase \"$1\" in DONE) echo 'dfpt_ddk_x: done already'; exit 0 ;; START|RESTART|RERUN) ;; *) echo \"dfpt_ddk_x: unexpected answer: $r\" >&2; exit 91 ;; esac\n[ \"$3\" = 05_abinit_dfpt_eps ] || { echo \"dfpt_ddk_x: helper directory $3 is not 05_abinit_dfpt_eps\" >&2; exit 92; }\nlog=dfpt_ddk_x.seg$SULFA_SEGMENT.log; timer=\n( sleep 86400; : > abinit.exit ) & timer=$!\necho \"dfpt_ddk_x: $1 $2 (log $log)\"\n$MPIRUN abinit \"$2\" > \"$log\" 2>&1; rc=$?\n[ -n \"$timer\" ] && kill \"$timer\" 2>/dev/null\nif [ \"$rc\" -ne 0 ]; then echo \"dfpt_ddk_x: abinit $2 exited with $rc\" >&2; [ \"$rc\" -eq 75 ] && rc=1; exit \"$rc\"; fi\n/usr/bin/python3 -I /data/runs/q2_SA_Cl/lanes/dfpt_ddk_x/SA_Cl/abinit_restart.py dfpt_ddk_x --clean-stop && exit 75\nexit 0",
+ "restart_after_kill": true,
+ "stop_files": [
+  "abinit.exit"
+ ],
+ "segment_exit_codes": [
+  75
+ ],
+ "success_if": "/usr/bin/python3 -I /data/runs/q2_SA_Cl/lanes/dfpt_ddk_x/SA_Cl/abinit_restart.py dfpt_ddk_x 2>/dev/null | grep -q '^DONE '",
+ "note": "SA_Cl dfpt_ddk_x: abinit 05_abinit_dfpt_eps/ddk_x.abi (md5 255966776cf416fd289e8caa8e8547d7); stage 5; restart: abinit: abinit_restart.py --apply before every run; clean stop = exit 75; abinit.exit after 24 h; vm/submit_system.py; validation/q2_SA_Cl_rithpc_20261126/make_q2_rithpc.py: rit-hpc lane /data/runs/q2_SA_Cl/lanes/dfpt_ddk_x, 11 ranks on 12 cores, abinit md5 gate (94), lane-link gate (96), MemAvailable gate (95), memlog.sh sampler"
+}

@@ -1,0 +1,745 @@
+# SA_SO4 V4 msi rerun analysis (validation/v4/SA_SO4/msi_reruns_20261129/analysis) against the SA_Cl precedent
+# (validation/v4/SA_Cl/msi_reruns_20261126/analysis), 29 Nov 2026. Every difference, then the unified diffs.
+#
+# Unchanged copies (byte-identical):
+#   lin_lambda.py            73eb12e5 (1550 nm through optic_analysis.py's own analyse(); its docstring still names SA_Cl)
+#   geometry_label_check.py  24ceac11
+# Changed scripts:
+#   run_analysis_msi.sh   SA_SO4 system_info/gs.abi paths and md5 (c57af2eb / 5c918425); 11 msi legs (band counts
+#                         1368/912/732 instead of 1224/816/656, plus the 3 PBE scan legs SA_Cl did not have); md5 check of
+#                         helper/lin_lambda.py added; a second --compare --series bands for the PBE guard scan
+#                         (information); header comments. Same nice 19, 1 BLAS thread, same env py, same calls.
+#   stage_and_run.sh      SA_SO4 archive paths; the s6 VM archive's md5 list is MD5SUMS.pull (s3's was MD5SUMS);
+#                         msi folder /data/runs/v4_reruns/SA_SO4_ana_20261129; destination results/stage3/SA_SO4/
+#                         msi_reruns_ar1083; refuses if the destination exists; helpers copied from the SA_SO4 folder.
+#   band_check_linear.py  constants (nocc 304, NC scissor 0.0512653 Ha, scan 732/912/1368/1824, PBE scan legs);
+#                         criterion of record = the HANDOVER Stage-3 rule (ruling 2A's rule) computed explicitly:
+#                         1368 -> 1824 (x 1.333), max |rel. change of Re eps_ii| (xx, yy, zz) < 1 % at 1064 and 532 nm
+#                         (SA_Cl's script had only the V4 draft check; the 2A numbers were read from its step data);
+#                         the V4 draft §5 check is kept, as information, on 912 -> 1824; added: band uncertainty at every
+#                         point, the PBE scan steps and the HANDOVER rule on the PBE scan (information), a principal-axis
+#                         order check, rerun (i) also against the VM wfk leg, the forbidden-component maximum over all
+#                         runs, 546 nm and Re eps_ii in the text.
+#   make_rows_candidate.py  SA_SO4 paths; values SA_Cl typed are read from files (scissor eV and the +-300 meV scissors
+#                         from results/stage2/SA_SO4/scissor_nc.json; nocc, nband, k, ecut from the analysis JSON; the
+#                         s6 V4-C verdict from V4C_VERDICT.json); "accepted for SA_SO4 29 Nov" added to the rerun (i)
+#                         text (reports/decisions/2026-11-29_DECISIONS.md, New limits (2)); the band flag quotes the
+#                         last-step |dDelta n| at each row's own point with 5 decimals (SA_Cl: the 1064 nm value, 4
+#                         decimals, in every row); the flag also starts the band-scan row, and that row names the
+#                         HANDOVER rule as the criterion of record (SA_Cl's band-scan row still called the V4 draft the
+#                         criterion of record); PENDING path if the HANDOVER rule fails; refuses (system, quantity)
+#                         duplicates within the file and against results/summary.csv; space group number 60 (spglib).
+#                         Same six quantity names; the band-scan row is named for SA_SO4's last doubling (912_1824).
+#                         Verifier fix (29 Nov, ~12:50 IST): no ';' inside the parentheses of the band flag (hrule and
+#                         the 1064 nm "also" text use ','), because scripts/gonogo_table.py reads the flags with
+#                         'BAND-CONVERGED by[^;]*' / 'band uncertainty [^;]*' and cut them mid-parenthesis; md5
+#                         d691ed7b -> f3a95f9d; rows_candidate.csv 305bca46 -> 8bc9f2a1 (notes only; values unchanged).
+# New (no SA_Cl counterpart file):
+#   indep_recheck.py      the independent recomputation that SA_Cl RESULT §3 records without a kept script
+#                         (sqrt of the interpolated Re eps_ii from the linopt text, numpy only).
+#   Pi NaN-gate record    results/stage3/SA_SO4/msi_reruns_ar1083/nan_gate_legs_pi.txt and nan_gate_all_pi.json:
+#                         tools/optic_nan_check.py e0d17c33 per leg on the Pi archive copies with --require-nc
+#                         (aitf-venv, h5py); SA_Cl recorded gate_all plus the per-root gates inside optic_analysis.
+
+### run_analysis_msi.sh: SA_Cl ce04bd99 -> SA_SO4 c4072b0d
+--- SA_Cl/msi_reruns_20261126/analysis/run_analysis_msi.sh	2026-11-27 08:56:04.367376092 +0530
++++ SA_SO4/msi_reruns_20261129/analysis/run_analysis_msi.sh	2026-11-29 12:29:10.894846488 +0530
+@@ -1,32 +1,35 @@
+ #!/bin/bash
+-# SA_Cl V4 msi 10.8.3 reruns: analysis of record for the linear optics (track B, 27 Nov 2026).
++# SA_SO4 V4 msi 10.8.3 reruns: analysis of record for the linear optics (29 Nov 2026). Copy of the SA_Cl package's
++# run_analysis_msi.sh (validation/v4/SA_Cl/msi_reruns_20261126/analysis, md5 ce04bd99) with SA_SO4 paths, md5s and legs;
++# every difference is listed in DIFFS_vs_SA_Cl.txt.
+ # Runs ON msi, inside the staged tree $ROOT (stage_and_run.sh copies it there from the Pi):
+ #   $ROOT/scripts/optic_analysis.py (f0726aba), $ROOT/tools/optic_nan_check.py (e0d17c33),
+-#   $ROOT/stage_v4/nb6/SA_Cl/{system_info.json, 03_abinit_optics/gs.abi} (the V4 inputs of record),
+-#   $ROOT/data/msi/run/<leg>/ (= /root/sulfa-nlo-archive/msi/v4_reruns/SA_Cl/run/<leg>/),
+-#   $ROOT/data/vm/run/ (= /root/sulfa-nlo-archive/skdt2/s3/runs/v4/SA_Cl_sc1e-10/run/, the guarded 10.0.3 VM legs),
++#   $ROOT/stage_v4/nb6/SA_SO4/{system_info.json, 03_abinit_optics/gs.abi} (the V4 inputs of record),
++#   $ROOT/data/msi/run/<leg>/ (= /root/sulfa-nlo-archive/msi/v4_reruns/SA_SO4/run/<leg>/),
++#   $ROOT/data/vm/run/ (= /root/sulfa-nlo-archive/skdt3/s6/runs/v4/SA_SO4/run/, the guarded 10.0.3 VM legs),
+ #   $ROOT/data/MD5SUMS (the archive md5 of every staged data file), $ROOT/helper/lin_lambda.py.
+-# Light: one Python process at a time, nice 19, 1 BLAS thread (msi runs the PySCF chain beside it).
++# Light: one Python process at a time, nice 19, 1 BLAS thread.
+ set -u
+ ROOT=${1:?usage: run_analysis_msi.sh ROOT}
+ cd "$ROOT" || exit 2
+ PY=/data/miniforge3/envs/py/bin/python
+ export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1
+-SI=stage_v4/nb6/SA_Cl/system_info.json
+-GS=stage_v4/nb6/SA_Cl/03_abinit_optics/gs.abi
++SI=stage_v4/nb6/SA_SO4/system_info.json
++GS=stage_v4/nb6/SA_SO4/03_abinit_optics/gs.abi
+ OUT=out
+ mkdir -p $OUT
+ stop() { echo "ANALYSIS_STOP: $*"; exit 3; }
+ chk() { [ "$(md5sum < "$1" | cut -c1-32)" = "$2" ] || stop "$1 md5 $(md5sum < "$1" | cut -c1-32), expected $2"; }
+ chk scripts/optic_analysis.py f0726aba799e893061f3ff2c8b2d96e2
+ chk tools/optic_nan_check.py e0d17c332e464418cdc17dec2a05d9d4
+-chk $SI 97b2a374078692560f123ec687534d3b
+-chk $GS 1a455a19b71f979f3fcf6d6ec4995910
++chk $SI c57af2ebf95ccf7719e2c27f9112b35b
++chk $GS 5c918425c3f9ae8f7c390279830b5464
++chk helper/lin_lambda.py 73eb12e531f67e966f460cfdbad5f15b
+ (cd data && md5sum -c --quiet MD5SUMS) || stop "data md5 differs from the archive MD5SUMS"
+ echo "DATA_MD5_OK $(wc -l < data/MD5SUMS)"
+ T() { /usr/bin/time -f "%e s %M kB" -o "$1.time" nice -n 19 "${@:2}"; }
+ 
+-MSI_LEGS="optic_A3prod_gsr optic_hse optic_pbe optic_hse_plus300meV optic_hse_minus300meV optic_hse_nbs1224 optic_hse_nbs816 optic_hse_nbs656"
++MSI_LEGS="optic_A3prod_gsr optic_hse optic_pbe optic_hse_plus300meV optic_hse_minus300meV optic_hse_nbs1368 optic_hse_nbs912 optic_hse_nbs732 optic_pbe_nbs1368 optic_pbe_nbs912 optic_pbe_nbs732"
+ for L in $MSI_LEGS; do
+   D=data/msi/run/$L
+   T $OUT/${L}_analysis $PY -I scripts/optic_analysis.py $D/$L.in --optic-log $D/$L.log --system-info $SI \
+@@ -47,12 +50,19 @@
+       > $OUT/vm_${L}_lin1550.txt 2> $OUT/vm_${L}_lin1550.err || stop "lin_lambda vm $L"
+   echo "OK vm $L"
+ done
+-# band scan at the NC scissor: optic_analysis.py --compare --series bands (656 / 816 / 1224 / 1632)
++# band scan at the NC scissor: optic_analysis.py --compare --series bands (732 / 912 / 1368 / 1824)
+ T $OUT/bandscan_hse_compare $PY -I scripts/optic_analysis.py --compare --series bands \
+-    data/msi/run/optic_hse_nbs656/optic_hse_nbs656.in data/msi/run/optic_hse_nbs816/optic_hse_nbs816.in \
+-    data/msi/run/optic_hse_nbs1224/optic_hse_nbs1224.in data/msi/run/optic_hse/optic_hse.in \
++    data/msi/run/optic_hse_nbs732/optic_hse_nbs732.in data/msi/run/optic_hse_nbs912/optic_hse_nbs912.in \
++    data/msi/run/optic_hse_nbs1368/optic_hse_nbs1368.in data/msi/run/optic_hse/optic_hse.in \
+     --system-info $SI --structure-abi $GS --json $OUT/bandscan_hse_compare.json \
+     > $OUT/bandscan_hse_compare.txt 2> $OUT/bandscan_hse_compare.err || stop "compare: $(tail -n 2 $OUT/bandscan_hse_compare.err)"
+ echo "OK compare"
++# PBE band scan (guard 1e-10 Ha), information (SA_SO4 only: SA_Cl had no PBE scan legs)
++T $OUT/bandscan_pbe_compare $PY -I scripts/optic_analysis.py --compare --series bands \
++    data/msi/run/optic_pbe_nbs732/optic_pbe_nbs732.in data/msi/run/optic_pbe_nbs912/optic_pbe_nbs912.in \
++    data/msi/run/optic_pbe_nbs1368/optic_pbe_nbs1368.in data/msi/run/optic_pbe/optic_pbe.in \
++    --system-info $SI --structure-abi $GS --json $OUT/bandscan_pbe_compare.json \
++    > $OUT/bandscan_pbe_compare.txt 2> $OUT/bandscan_pbe_compare.err || stop "compare pbe: $(tail -n 2 $OUT/bandscan_pbe_compare.err)"
++echo "OK compare pbe"
+ (cd $OUT && md5sum $(ls | grep -v '^MD5SUMS.out$') > MD5SUMS.out)
+ echo "ANALYSIS_DONE $(ls $OUT | wc -l) files"
+
+### stage_and_run.sh: SA_Cl 992f5dcb -> SA_SO4 f9d744e1
+--- SA_Cl/msi_reruns_20261126/analysis/stage_and_run.sh	2026-11-27 08:56:26.329252949 +0530
++++ SA_SO4/msi_reruns_20261129/analysis/stage_and_run.sh	2026-11-29 12:29:10.938846748 +0530
+@@ -1,29 +1,34 @@
+ #!/bin/bash
+-# Pi side (repo root): stage the SA_Cl V4 rerun analysis to msi, run it there (run_analysis_msi.sh), fetch the outputs
+-# to results/stage3/SA_Cl/msi_reruns_ar1083/ and check their md5 on both ends. Light work only (nice 19, one process).
++# Pi side (repo root): stage the SA_SO4 V4 rerun analysis to msi, run it there (run_analysis_msi.sh), fetch the outputs
++# to results/stage3/SA_SO4/msi_reruns_ar1083/ and check their md5 on both ends. Light work only (nice 19, one process).
++# Copy of the SA_Cl package's stage_and_run.sh (md5 992f5dcb) with SA_SO4 paths; the s6 VM archive's md5 list is
++# MD5SUMS.pull (s3's was MD5SUMS). Every difference is listed in DIFFS_vs_SA_Cl.txt.
+ # Data come from the Pi archive copies (md5 = the archive MD5SUMS, checked again on msi before any analysis).
+ set -u
+ REPO=$(cd "$(dirname "$0")/../../../../.." && pwd)
+ cd "$REPO" || exit 2
+ H=msi
+-RROOT=/data/runs/v4_reruns/SA_Cl_ana_20261127
+-A_MSI=/root/sulfa-nlo-archive/msi/v4_reruns/SA_Cl
+-A_VM=/root/sulfa-nlo-archive/skdt2/s3/runs/v4/SA_Cl_sc1e-10
+-DEST=results/stage3/SA_Cl/msi_reruns_ar1083
++RROOT=/data/runs/v4_reruns/SA_SO4_ana_20261129
++A_MSI=/root/sulfa-nlo-archive/msi/v4_reruns/SA_SO4
++A_VM=/root/sulfa-nlo-archive/skdt3/s6/runs/v4/SA_SO4
++VM_MD5=MD5SUMS.pull
++DEST=results/stage3/SA_SO4/msi_reruns_ar1083
++HERE=validation/v4/SA_SO4/msi_reruns_20261129/analysis
+ ST=${STAGE_DIR:?set STAGE_DIR to an empty local staging folder (scratchpad)}
+ fail() { echo "STAGE_FAIL: $*"; exit 3; }
+ [ -z "$(ls -A "$ST" 2>/dev/null)" ] || fail "$ST is not empty"
++[ -e "$DEST" ] && fail "$DEST exists already"
+ (cd $A_MSI && md5sum -c --quiet MD5SUMS) || fail "msi archive md5"
+-(cd $A_VM && md5sum -c --quiet MD5SUMS) || fail "VM archive md5"
+-mkdir -p $ST/scripts $ST/tools $ST/helper $ST/stage_v4/nb6/SA_Cl/03_abinit_optics $ST/data/msi $ST/data/vm/run
++(cd $A_VM && md5sum -c --quiet $VM_MD5) || fail "VM archive md5"
++mkdir -p $ST/scripts $ST/tools $ST/helper $ST/stage_v4/nb6/SA_SO4/03_abinit_optics $ST/data/msi $ST/data/vm/run
+ cp -p scripts/optic_analysis.py $ST/scripts/
+ cp -p tools/optic_nan_check.py $ST/tools/
+-cp -p stage_v4/nb6/SA_Cl/system_info.json $ST/stage_v4/nb6/SA_Cl/
+-cp -p stage_v4/nb6/SA_Cl/03_abinit_optics/gs.abi $ST/stage_v4/nb6/SA_Cl/03_abinit_optics/
+-cp -p validation/v4/SA_Cl/msi_reruns_20261126/analysis/{lin_lambda.py,run_analysis_msi.sh} $ST/helper/
++cp -p stage_v4/nb6/SA_SO4/system_info.json $ST/stage_v4/nb6/SA_SO4/
++cp -p stage_v4/nb6/SA_SO4/03_abinit_optics/gs.abi $ST/stage_v4/nb6/SA_SO4/03_abinit_optics/
++cp -p $HERE/{lin_lambda.py,run_analysis_msi.sh} $ST/helper/
+ cp -rp $A_MSI/run $ST/data/msi/
+ cp -p $A_VM/run/optic_* $ST/data/vm/run/
+-{ grep '  run/' $A_MSI/MD5SUMS | sed 's#  run/#  msi/run/#'; grep '  run/optic_' $A_VM/MD5SUMS | sed 's#  run/#  vm/run/#'; } \
++{ grep '  run/' $A_MSI/MD5SUMS | sed 's#  run/#  msi/run/#'; grep '  run/optic_' $A_VM/$VM_MD5 | sed 's#  run/#  vm/run/#'; } \
+     > $ST/data/MD5SUMS
+ (cd $ST/data && md5sum -c --quiet MD5SUMS) || fail "staged copy md5"
+ n=$(find $ST/data -type f ! -name MD5SUMS | wc -l); [ "$n" = "$(wc -l < $ST/data/MD5SUMS)" ] || fail "staged $n files"
+
+### band_check_linear.py: SA_Cl 16128421 -> SA_SO4 694d2e1f
+--- SA_Cl/msi_reruns_20261126/analysis/band_check_linear.py	2026-11-27 08:58:35.548726439 +0530
++++ SA_SO4/msi_reruns_20261129/analysis/band_check_linear.py	2026-11-29 12:30:49.063436832 +0530
+@@ -1,19 +1,25 @@
+ #!/usr/bin/env python3
+-"""SA_Cl V4 linear optics: band-convergence check of the msi 10.8.3 band scan (656 / 816 / 1224 / 1632 at the NC
+-scissor), plus the variant table, from the optic_analysis.py (f0726aba) JSONs of record and their lin_lambda.py
+-1550-nm companions in results/stage3/SA_Cl/msi_reruns_ar1083/.
+-
+-Criterion (reports/V4_PLAN_DRAFT_2026-11-17.md §5 "Band convergence", the one written for SA_Cl's 6 x nocc scan,
+-PLAN §6.2 / §6.3), applied as written, never loosened:
+-  over the last doubling, 3 x -> 6 x nocc (nband_sum 816 -> 1632, nocc 272):
+-    |Delta(Delta n)| < 0.002 and |Delta n_i| < 0.003 (each principal n) at 532 nm, 1064 nm and static (lowest omega),
+-    and eps_inf (principal eps at the lowest omega) changes < 0.5 % (relative, each principal value);
+-  if it fails, the result is reported, and more bands is Anantha's decision.
+-The 1224 -> 1632 and 656 -> 1632 steps and 1550 nm are reported for information only.
+-Also (information): the rerun (i) leg (10.8.3, 408 bands, guard 1e-10) against the guarded VM 10.0.3 legs, n and Delta n
+-at 532/1064/1550 nm and static (V4-C check 5 limit |Delta| < 1e-5), and the scissor variants at 1632.
++"""SA_SO4 V4 linear optics: band-convergence check of the msi 10.8.3 band scan (732 / 912 / 1368 / 1824 at the NC
++scissor; and the PBE guard scan, information), plus the variant table, from the optic_analysis.py (f0726aba) JSONs of
++record and their lin_lambda.py 1550-nm companions in results/stage3/SA_SO4/msi_reruns_ar1083/.
++
++Copy of validation/v4/SA_Cl/msi_reruns_20261126/analysis/band_check_linear.py (md5 16128421) with SA_SO4 constants,
++plus the HANDOVER Stage-3 band rule as the criterion of record (the rule of Anantha's ruling 2A for SA_Cl, 29 Nov 2026,
++reports/decisions/2026-11-27_rulings_SA_ClO4_phonons_SA_Cl_bands.md item 2 / 2026-11-29 decisions), applied as
++written, never loosened. Every difference is listed in DIFFS_vs_SA_Cl.txt.
++
++Criterion of record (HANDOVER.md Stage 3 "Convergence": raise nband ~1.3x until Re eps at 1064/532 nm changes by < 1 %):
++  last band step 1368 -> 1824 (x 1.333 = 4.5 -> 6 x nocc 304): max over xx, yy, zz of |rel. change of Re eps_ii| < 1 %
++  at 1064 nm and at 532 nm (eps diagonal by symmetry, mmm); the last-step change of Delta n is quoted as the band
++  uncertainty (ruling 2A). The ruling was given for SA_Cl: if SA_SO4 fails this rule the verdict is FAIL and the
++  rows become an owner question (never extended to a failing case).
++Information only, as for SA_Cl (reports/V4_PLAN_DRAFT_2026-11-17.md §5, proposed there 'to be confirmed by Anantha',
++never confirmed; not adopted by ruling 2A): over the last doubling 912 -> 1824 (3 -> 6 x nocc):
++    |Delta(Delta n)| < 0.002 and |Delta n_i| < 0.003 at 532 nm, 1064 nm and static, and eps_inf < 0.5 %.
++Also (information): the rerun (i) leg (10.8.3, 456 bands, guard 1e-10) against the guarded VM 10.0.3 legs (V4-C check
++5 limit |Delta| < 1e-5), the VM routes against R, the scissor variants at 1824 and the PBE guard band scan.
+ 
+-usage: python3 band_check_linear.py DIR [--json OUT] [--txt OUT]   (DIR = results/stage3/SA_Cl/msi_reruns_ar1083)
++usage: python3 band_check_linear.py DIR [--json OUT] [--txt OUT]   (DIR = results/stage3/SA_SO4/msi_reruns_ar1083)
+ """
+ import argparse
+ import hashlib
+@@ -21,13 +27,21 @@
+ import os
+ import sys
+ 
+-NOCC = 272
+-LIM = dict(ddn=0.002, dn_i=0.003, eps_rel=0.005)
+-KEYS = ("1064", "532", "lowest_omega")          # criterion points
++NOCC = 304
++SCISSOR_NC = 0.0512653                          # results/stage2/SA_SO4/scissor_nc.json scissor_Ha
++GUARD = 1.0e-10
++LIM = dict(ddn=0.002, dn_i=0.003, eps_rel=0.005)  # V4 draft §5 (information)
++HANDOVER_LIM = 0.01                             # HANDOVER Stage 3: Re eps at 1064/532 nm < 1 % (criterion of record)
++KEYS = ("1064", "532", "lowest_omega")          # V4 draft points
++HKEYS = ("1064", "532")                         # HANDOVER points
+ INFO_KEYS = ("1550", "546")
+-SCAN = {656: "optic_hse_nbs656", 816: "optic_hse_nbs816", 1224: "optic_hse_nbs1224", 1632: "optic_hse"}
++SCAN = {732: "optic_hse_nbs732", 912: "optic_hse_nbs912", 1368: "optic_hse_nbs1368", 1824: "optic_hse"}
++PSCAN = {732: "optic_pbe_nbs732", 912: "optic_pbe_nbs912", 1368: "optic_pbe_nbs1368", 1824: "optic_pbe"}
++LAST, PREV, HALF = 1824, 1368, 912
+ VARIANTS = ["optic_hse", "optic_hse_plus300meV", "optic_hse_minus300meV", "optic_pbe", "optic_A3prod_gsr"]
+ VM = ["vm_optic_A3prod_gsr", "vm_optic_A3prod_wfk", "vm_optic_R", "vm_optic_A3ref", "vm_optic_A1ref"]
++DIAG = ("xx", "yy", "zz")
++OFFD = ("yz", "xz", "xy")
+ 
+ 
+ def md5(p):
+@@ -52,7 +66,7 @@
+                 nband_sum=op["nband_sum"], scissor_Ha=op["scissor"], broadening_Ha=op["broadening"],
+                 optic_version=ra["shg_normalisation"]["optic_version"], nan_gate=ra["nan_gate"],
+                 pointgroup=ra["symmetry"]["pointgroup"], spacegroup=ra["symmetry"]["spacegroup"],
+-                frame=ra["frame"]["definition"], frame_source=ra["frame"]["source"], at=at)
++                frame=ra["frame"]["definition"], frame_source=ra["frame"]["source"], system=ra["system"], at=at)
+ 
+ 
+ def axes(at):
+@@ -71,11 +85,14 @@
+     A, B = a["at"][key], b["at"][key]
+     dn_i = [B["n_principal"][i] - A["n_principal"][i] for i in range(3)]
+     eps = [(B["principal_eps"][i] - A["principal_eps"][i]) / A["principal_eps"][i] for i in range(3)]
++    re = {c: (B["re_eps"][c] - A["re_eps"][c]) / A["re_eps"][c] for c in DIAG}
+     return dict(n_from=A["n_principal"], n_to=B["n_principal"], dn_i=dn_i, max_abs_dn_i=max(abs(x) for x in dn_i),
+                 delta_n_from=A["delta_n"], delta_n_to=B["delta_n"], d_delta_n=B["delta_n"] - A["delta_n"],
+                 d_delta_n_rel=(B["delta_n"] - A["delta_n"]) / A["delta_n"],
+                 eps_from=A["principal_eps"], eps_to=B["principal_eps"], eps_rel=eps,
+-                max_abs_eps_rel=max(abs(x) for x in eps))
++                max_abs_eps_rel=max(abs(x) for x in eps),
++                re_eps_diag_rel=re, max_abs_re_eps_diag_rel=max(abs(x) for x in re.values()),
++                axes_from=axes(A), axes_to=axes(B))
+ 
+ 
+ def main():
+@@ -84,13 +101,23 @@
+     ap.add_argument("--json")
+     ap.add_argument("--txt")
+     a = ap.parse_args()
+-    R = {s: load(a.dir, s) for s in sorted(set(list(SCAN.values()) + VARIANTS + VM))}
++    R = {s: load(a.dir, s) for s in sorted(set(list(SCAN.values()) + list(PSCAN.values()) + VARIANTS + VM))}
+     for nb, s in SCAN.items():
+-        if R[s]["nband_sum"] != nb or abs(R[s]["scissor_Ha"] - 0.051269) > 1e-12:
++        if R[s]["nband_sum"] != nb or abs(R[s]["scissor_Ha"] - SCISSOR_NC) > 1e-12:
+             sys.exit(f"STOP: {s}: nband_sum {R[s]['nband_sum']}, scissor {R[s]['scissor_Ha']}")
+-    out = dict(script=os.path.basename(__file__), script_md5=md5(__file__), nocc=NOCC, limits=LIM,
+-               criterion_source="reports/V4_PLAN_DRAFT_2026-11-17.md §5 'Band convergence' (proposed there 'to be "
+-                                "confirmed by Anantha'; PLAN §6.2 SA_Cl/SA_SO4 density row, §6.3 thresholds)",
++    for nb, s in PSCAN.items():
++        if R[s]["nband_sum"] != nb or abs(R[s]["scissor_Ha"] - GUARD) > 1e-22:
++            sys.exit(f"STOP: {s}: nband_sum {R[s]['nband_sum']}, scissor {R[s]['scissor_Ha']}")
++    if R["optic_hse"]["system"]["nocc"] != NOCC or R["optic_hse"]["pointgroup"] != "mmm":
++        sys.exit("STOP: nocc / point group")
++    out = dict(script=os.path.basename(__file__), script_md5=md5(__file__), nocc=NOCC,
++               criterion_of_record=dict(source="HANDOVER.md Stage 3 'Convergence' (nband ~1.3x: Re eps at 1064/532 nm "
++                                               "< 1 %); the rule of Anantha's ruling 2A for SA_Cl (29 Nov 2026)",
++                                        step=f"{PREV}->{LAST}", ratio=LAST / PREV, limit_rel=HANDOVER_LIM,
++                                        points=list(HKEYS)),
++               limits_v4_draft_information=LIM,
++               v4_draft_source="reports/V4_PLAN_DRAFT_2026-11-17.md §5 'Band convergence' (proposed there 'to be "
++                               "confirmed by Anantha', never confirmed; not adopted: ruling 2A uses the HANDOVER rule)",
+                frame=R["optic_hse"]["frame"], frame_source=R["optic_hse"]["frame_source"],
+                pointgroup=R["optic_hse"]["pointgroup"], spacegroup=R["optic_hse"]["spacegroup"],
+                runs={s: {k: v for k, v in r.items() if k != "at"} for s, r in R.items()})
+@@ -104,12 +131,30 @@
+                           im_eps_diag_max=r["at"][k]["im_eps_diag_max"])
+                   for k in KEYS + INFO_KEYS}
+     out["values"] = tab
+-    # ---- band scan
+-    steps = {}
+-    for lo, hi in ((816, 1632), (1224, 1632), (656, 1632), (656, 816), (816, 1224)):
+-        steps[f"{lo}->{hi}"] = {k: step(R[SCAN[lo]], R[SCAN[hi]], k) for k in KEYS + INFO_KEYS}
++    # ---- band scans
++    pairs = ((PREV, LAST), (HALF, LAST), (732, LAST), (732, 912), (912, 1368))
++    steps = {f"{lo}->{hi}": {k: step(R[SCAN[lo]], R[SCAN[hi]], k) for k in KEYS + INFO_KEYS} for lo, hi in pairs}
++    psteps = {f"{lo}->{hi}": {k: step(R[PSCAN[lo]], R[PSCAN[hi]], k) for k in KEYS + INFO_KEYS} for lo, hi in pairs}
+     out["band_steps"] = steps
+-    ld = steps["816->1632"]
++    out["band_steps_pbe_information"] = psteps
++    # criterion of record: HANDOVER Stage 3 on the last ~1.3x step
++    hs = steps[f"{PREV}->{LAST}"]
++    hchecks = [dict(point=k, quantity="max |rel. change of Re eps_ii| (xx, yy, zz)",
++                    per_component=hs[k]["re_eps_diag_rel"], value=hs[k]["max_abs_re_eps_diag_rel"], limit=HANDOVER_LIM,
++                    verdict="PASS" if hs[k]["max_abs_re_eps_diag_rel"] < HANDOVER_LIM else "FAIL") for k in HKEYS]
++    out["criterion_handover_1368_1824"] = hchecks
++    out["band_verdict_handover"] = "PASS" if all(c["verdict"] == "PASS" for c in hchecks) else "FAIL"
++    out["band_uncertainty_last_step"] = {k: dict(d_delta_n=hs[k]["d_delta_n"], max_abs_dn_i=hs[k]["max_abs_dn_i"],
++                                                 max_abs_eps_rel=hs[k]["max_abs_eps_rel"])
++                                         for k in KEYS + INFO_KEYS}
++    out["handover_information_other_points"] = {k: hs[k]["max_abs_re_eps_diag_rel"] for k in ("lowest_omega",) + INFO_KEYS}
++    ps = psteps[f"{PREV}->{LAST}"]
++    out["handover_pbe_scan_information"] = {k: dict(value=ps[k]["max_abs_re_eps_diag_rel"],
++                                                    verdict="PASS" if ps[k]["max_abs_re_eps_diag_rel"] < HANDOVER_LIM
++                                                    else "FAIL", d_delta_n=ps[k]["d_delta_n"])
++                                            for k in HKEYS}
++    # information: V4 draft §5 on the last doubling 912 -> 1824
++    ld = steps[f"{HALF}->{LAST}"]
+     checks = []
+     for k in KEYS:
+         checks.append(dict(point=k, quantity="|Delta(Delta n)|", value=abs(ld[k]["d_delta_n"]), limit=LIM["ddn"],
+@@ -119,16 +164,14 @@
+     checks.append(dict(point="lowest_omega", quantity="max |rel. change of principal eps_inf|",
+                        value=ld["lowest_omega"]["max_abs_eps_rel"], limit=LIM["eps_rel"],
+                        verdict="PASS" if ld["lowest_omega"]["max_abs_eps_rel"] < LIM["eps_rel"] else "FAIL"))
+-    out["criterion_last_doubling_816_1632"] = checks
+-    out["band_verdict"] = "PASS" if all(c["verdict"] == "PASS" for c in checks) else "FAIL"
+-    # information: the same checks on 1224 -> 1632
+-    info = []
+-    s2 = steps["1224->1632"]
+-    for k in KEYS:
+-        info.append(dict(point=k, d_delta_n=s2[k]["d_delta_n"], max_abs_dn_i=s2[k]["max_abs_dn_i"],
+-                         max_abs_eps_rel=s2[k]["max_abs_eps_rel"]))
+-    out["info_1224_1632"] = info
+-    # ---- (i) msi 10.8.3 vs VM 10.0.3 (same input, 408 bands, guard); and VM routes
++    out["v4_draft_last_doubling_912_1824_information"] = checks
++    out["v4_draft_verdict_information"] = "PASS" if all(c["verdict"] == "PASS" for c in checks) else "FAIL"
++    # principal-axis order at every band count, scissor and wavelength
++    orders = {s: {k: "/".join(tab[s][k]["principal_axes"]) for k in KEYS + INFO_KEYS} for s in R}
++    out["principal_axis_order"] = orders
++    out["principal_axis_order_same_everywhere_msi"] = len({v for s in R if not s.startswith("vm_")
++                                                           for v in orders[s].values()}) == 1
++    # ---- (i) msi 10.8.3 vs VM 10.0.3 (same input, 456 bands, guard); and VM routes
+     def diff(sa, sb):
+         o = {}
+         for k in KEYS + INFO_KEYS:
+@@ -137,51 +180,83 @@
+                         abs_delta_n=abs(A["delta_n"] - B["delta_n"]))
+         o["worst"] = max(max(v["max_abs_n"], v["abs_delta_n"]) for v in o.values())
+         return o
+-    out["rerun_i_vs_vm"] = dict(pair="optic_A3prod_gsr (msi 10.8.3) vs vm_optic_A3prod_gsr (s3 10.0.3)", limit=1e-5,
++    out["rerun_i_vs_vm"] = dict(pair="optic_A3prod_gsr (msi 10.8.3) vs vm_optic_A3prod_gsr (s6 10.0.3)", limit=1e-5,
+                                 **diff("optic_A3prod_gsr", "vm_optic_A3prod_gsr"))
++    out["rerun_i_vs_vm_wfk"] = dict(pair="optic_A3prod_gsr (msi 10.8.3) vs vm_optic_A3prod_wfk (s6 10.0.3, the "
++                                         "comparator's reference leg)", limit=1e-5,
++                                    **diff("optic_A3prod_gsr", "vm_optic_A3prod_wfk"))
+     out["vm_routes_vs_R"] = {s: diff(s, "vm_optic_R")["worst"] for s in VM if s != "vm_optic_R"}
+-    # ---- PBE (guard) 408 -> 1632, same optic version (information)
+-    out["pbe_408_1632_info"] = {k: step(R["optic_A3prod_gsr"], R["optic_pbe"], k) for k in KEYS + INFO_KEYS}
+-    # ---- scissor variants at 1632
+-    out["scissor_variants_1632"] = {s: {k: dict(delta_n=R[s]["at"][k]["delta_n"], n=R[s]["at"][k]["n_principal"])
++    # ---- PBE (guard) 456 -> 1824, same optic version (information)
++    out["pbe_456_1824_info"] = {k: step(R["optic_A3prod_gsr"], R["optic_pbe"], k) for k in KEYS + INFO_KEYS}
++    # ---- scissor variants at 1824
++    out["scissor_variants_1824"] = {s: {k: dict(delta_n=R[s]["at"][k]["delta_n"], n=R[s]["at"][k]["n_principal"])
+                                         for k in KEYS + INFO_KEYS}
+                                     for s in ("optic_hse", "optic_hse_plus300meV", "optic_hse_minus300meV", "optic_pbe")}
++    # ---- symmetry: forbidden off-diagonal components, worst over every run and point
++    out["forbidden_max_rel_all"] = max(tab[s][k]["forbidden_max_rel"] for s in R for k in KEYS + INFO_KEYS)
+     # ---- text
+     L = []
+     p = L.append
+-    p(f"SA_Cl V4 linear optics, msi ABINIT optic 10.8.3 (A3 production EVK; k 5x4x1; ecut 42 Ha; broadening 0.002 Ha)")
++    sysi = R["optic_hse"]["system"]
++    p(f"SA_SO4 V4 linear optics, msi ABINIT optic 10.8.3 (A3 production EVK; k {'x'.join(map(str, sysi['k_optics']))}; "
++      f"ecut {sysi['ecut_Ha']} Ha; broadening 0.002 Ha)")
+     p(f"Frame: {out['frame']} (source {out['frame_source']}); point group {out['pointgroup']} ({out['spacegroup']}): "
+-      f"eps diagonal, principal axes = x || a, y || b, z || c")
++      f"eps diagonal, principal axes = x || a, y || b, z || c; forbidden eps_yz/xz/xy max "
++      f"{out['forbidden_max_rel_all']:.1e} of the largest component (all runs, all points)")
+     p(f"script {out['script']} md5 {out['script_md5']}; inputs: optic_analysis.py f0726aba JSONs + lin_lambda.py 1550 nm")
+     p("")
+     p("Values (principal n ascending, axis of each; Delta n = n_max - n_min):")
+-    for s in ["optic_hse_nbs656", "optic_hse_nbs816", "optic_hse_nbs1224", "optic_hse", "optic_hse_plus300meV",
+-              "optic_hse_minus300meV", "optic_pbe", "optic_A3prod_gsr"] + VM:
++    for s in ["optic_hse_nbs732", "optic_hse_nbs912", "optic_hse_nbs1368", "optic_hse", "optic_hse_plus300meV",
++              "optic_hse_minus300meV", "optic_pbe_nbs732", "optic_pbe_nbs912", "optic_pbe_nbs1368", "optic_pbe",
++              "optic_A3prod_gsr"] + VM:
+         r = R[s]
+         p(f"  {s:24s} nband_sum {r['nband_sum']:5d} scissor {r['scissor_Ha']:.10g} Ha optic {r['optic_version']}")
+-        for k in ("1064", "532", "1550", "lowest_omega"):
++        for k in ("1064", "532", "546", "1550", "lowest_omega"):
+             t = tab[s][k]
+             p(f"     {k:>12s} ({t['E_eV']:.5f} eV): n " + " ".join(f"{x:.5f}" for x in t['n_principal']) +
+-              f" along {'/'.join(t['principal_axes'])}; Delta n {t['delta_n']:.5f}; forbidden eps max "
+-              f"{t['forbidden_max_rel']:.1e} of max")
++              f" along {'/'.join(t['principal_axes'])}; Delta n {t['delta_n']:.5f}; Re eps xx/yy/zz "
++              + "/".join(f"{t['re_eps'][c]:.5f}" for c in DIAG) + f"; forbidden eps max {t['forbidden_max_rel']:.1e} of max")
+     p("")
+-    p(f"Band check (criterion of record, last doubling 816 -> 1632 = {816 / NOCC:g} x -> {1632 / NOCC:g} x nocc):")
++    p(f"Band check of record (HANDOVER Stage 3, ruling-2A rule): last step {PREV} -> {LAST} (x {LAST / PREV:.3f}; "
++      f"{PREV / NOCC:g} -> {LAST / NOCC:g} x nocc {NOCC}), |rel. change of Re eps_ii| < 1 % at 1064 and 532 nm:")
++    for c in hchecks:
++        p(f"  {c['verdict']}  {c['point']:>6s} nm: " + ", ".join(f"{k} {v * 100:+.3f} %" for k, v in
++                                                            c["per_component"].items()) +
++          f"; max {c['value'] * 100:.3f} % (limit 1 %)")
++    p(f"  BAND VERDICT (HANDOVER rule): {out['band_verdict_handover']}")
++    p("  information, same step: static " + f"{out['handover_information_other_points']['lowest_omega'] * 100:.3f} %, "
++      f"1550 nm {out['handover_information_other_points']['1550'] * 100:.3f} %, 546 nm "
++      f"{out['handover_information_other_points']['546'] * 100:.3f} %")
++    p("  band uncertainty (last-step change of Delta n): " +
++      "; ".join(f"{k} {v['d_delta_n']:+.5f} (n_i up to {v['max_abs_dn_i']:.5f})"
++                for k, v in out["band_uncertainty_last_step"].items()))
++    p("  PBE scan, same rule (information): " + "; ".join(f"{k} nm {v['value'] * 100:.3f} % {v['verdict']} "
++                                                          f"(dDelta n {v['d_delta_n']:+.5f})"
++                                                          for k, v in out["handover_pbe_scan_information"].items()))
++    p("")
++    p(f"V4 draft §5 limits (information; never confirmed; last doubling {HALF} -> {LAST} = 3 -> 6 x nocc):")
+     for c in checks:
+         p(f"  {c['verdict']}  {c['point']:>12s} {c['quantity']}: {c['value']:.5f} (limit {c['limit']})")
+-    p(f"  BAND VERDICT: {out['band_verdict']}")
++    p(f"  V4 draft verdict (information): {out['v4_draft_verdict_information']}")
+     p("Steps (information), Delta(Delta n) and max |Delta n_i|, at 1064 / 532 / 1550 nm / static, and eps_inf rel.:")
+     for name, st in steps.items():
+-        p(f"  {name:>10s}: " + "; ".join(f"{k} {st[k]['d_delta_n']:+.5f} / {st[k]['max_abs_dn_i']:.5f}"
+-                                          for k in ("1064", "532", "1550", "lowest_omega")) +
++        p(f"  hse {name:>10s}: " + "; ".join(f"{k} {st[k]['d_delta_n']:+.5f} / {st[k]['max_abs_dn_i']:.5f}"
++                                              for k in ("1064", "532", "1550", "lowest_omega")) +
++          f"; eps_inf {st['lowest_omega']['max_abs_eps_rel'] * 100:.2f} %")
++    for name, st in psteps.items():
++        p(f"  pbe {name:>10s}: " + "; ".join(f"{k} {st[k]['d_delta_n']:+.5f} / {st[k]['max_abs_dn_i']:.5f}"
++                                              for k in ("1064", "532", "1550", "lowest_omega")) +
+           f"; eps_inf {st['lowest_omega']['max_abs_eps_rel'] * 100:.2f} %")
++    p(f"Principal-axis order the same for every msi run and point: {out['principal_axis_order_same_everywhere_msi']} "
++      f"({orders['optic_hse']['1064']})")
+     p("")
+-    ri = out["rerun_i_vs_vm"]
+-    p(f"Rerun (i) msi 10.8.3 vs VM 10.0.3 (408 bands, guard): worst |Delta n| or |Delta(Delta n)| {ri['worst']:.2e} "
+-      f"(V4-C limit 1e-5)")
+-    p("VM routes vs R (408 bands, guard), worst n / Delta n difference: " +
++    ri, rw = out["rerun_i_vs_vm"], out["rerun_i_vs_vm_wfk"]
++    p(f"Rerun (i) msi 10.8.3 vs VM 10.0.3 (456 bands, guard): worst |Delta n| or |Delta(Delta n)| {ri['worst']:.2e} vs "
++      f"gsr leg, {rw['worst']:.2e} vs wfk leg (V4-C limit 1e-5)")
++    p("VM routes vs R (456 bands, guard), worst n / Delta n difference: " +
+       ", ".join(f"{k} {v:.2e}" for k, v in out["vm_routes_vs_R"].items()))
+-    pb = out["pbe_408_1632_info"]
+-    p("PBE (guard) 408 -> 1632 (information; 1.5 x -> 6 x nocc): " +
++    pb = out["pbe_456_1824_info"]
++    p("PBE (guard) 456 -> 1824 (information; 1.5 x -> 6 x nocc): " +
+       "; ".join(f"{k} dDn {pb[k]['d_delta_n']:+.5f}, max|dn_i| {pb[k]['max_abs_dn_i']:.5f}"
+                 for k in ("1064", "532", "1550", "lowest_omega")))
+     txt = "\n".join(L) + "\n"
+
+### make_rows_candidate.py: SA_Cl ee4bbc7c -> SA_SO4 f3a95f9d
+--- SA_Cl/msi_reruns_20261126/analysis/make_rows_candidate.py	2026-11-29 06:43:27.008306726 +0530
++++ SA_SO4/msi_reruns_20261129/analysis/make_rows_candidate.py	2026-11-29 12:47:37.411173826 +0530
+@@ -1,10 +1,19 @@
+ #!/usr/bin/env python3
+-"""Candidate summary.csv rows for SA_Cl V4 linear optics (msi 10.8.3 reruns), built only from
+-results/stage3/SA_Cl/msi_reruns_ar1083/band_check_linear.json (which holds the optic_analysis.py f0726aba values and the
+-md5 of every analysis JSON it read). Written to a separate CSV with results/summary.csv's header and column order,
+-csv.writer(lineterminator='\\r\\n'). The lead appends after the verifier; this script never touches summary.csv.
++"""Candidate summary.csv rows for SA_SO4 V4 linear optics (msi 10.8.3 reruns), built only from
++results/stage3/SA_SO4/msi_reruns_ar1083/band_check_linear.json (which holds the optic_analysis.py f0726aba values and
++the md5 of every analysis JSON it read), the rerun (i) comparator record, results/stage2/SA_SO4/scissor_nc.json and the
++s6 V4-C verdict. Written to a separate CSV with results/summary.csv's header and column order,
++csv.writer(lineterminator='\\r\\n'). The lead appends (tools/append_rows.py); this script never touches summary.csv.
++
++Copy of validation/v4/SA_Cl/msi_reruns_20261126/analysis/make_rows_candidate.py (md5 ee4bbc7c) with SA_SO4 paths and
++values read from files instead of SA_Cl's typed ones; every difference is listed in DIFFS_vs_SA_Cl.txt. Same six
++quantity names as SA_Cl (scripts/gonogo_table.py reads Delta_n_1064nm_v4_ar1083 / Delta_n_532nm_v4_ar1083 for SA_SO4);
++the band-scan row is named for SA_SO4's last doubling 912 -> 1824.
++Band status: the HANDOVER Stage-3 rule (ruling 2A's rule). PASS -> 'BAND-CONVERGED ...' with the last-step change as
++the band uncertainty. FAIL -> every row's note starts '[PENDING owner ruling: ...]' (ruling 2A is not extended to a
++failing SA_SO4; tools/append_rows.py refuses such rows).
+ 
+-usage: python3 make_rows_candidate.py BAND_CHECK_JSON OUT_CSV [--date YYYY-MM-DD] [--commit SHA]
++usage: python3 make_rows_candidate.py BAND_CHECK_JSON OUT_CSV --commit SHA [--date YYYY-MM-DD]
+ """
+ import argparse
+ import csv
+@@ -14,9 +23,19 @@
+ import sys
+ 
+ HEADER = ["system", "quantity", "value", "unit", "level_of_theory", "source_file", "date", "git_commit", "note"]
+-RES = "results/stage3/SA_Cl/msi_reruns_ar1083"
+-ARCH = "/root/sulfa-nlo-archive/msi/v4_reruns/SA_Cl"
+-CMP = ARCH + "/cmp/A3prod_1083_vs_vm.json"      # rerun (i) comparator record (archive MD5SUMS ac09f39d)
++RES = "results/stage3/SA_SO4/msi_reruns_ar1083"
++ARCH = "/root/sulfa-nlo-archive/msi/v4_reruns/SA_SO4"
++ARCH_MD5 = "fef9a8c7"                           # md5 of ARCH/MD5SUMS (pull_msi.sh COPY_OK SA_SO4 199 files)
++CMP = ARCH + "/cmp/A3prod_1083_vs_vm.json"      # rerun (i) comparator record
++SCISSOR = "results/stage2/SA_SO4/scissor_nc.json"
++V4C = "/root/sulfa-nlo-archive/skdt3/s6/runs/v4/SA_SO4/cmp/V4C_VERDICT.json"
++SG_NUMBER = 60                                  # Pbcn; spglib 2.8.0 on gs.abi (symprec 1e-3): 60 Pbcn mmm, 8 rotations
++NB, NB_PREV, NB_HALF = 1824, 1368, 912
++SCAN = ("optic_hse_nbs732", "optic_hse_nbs912", "optic_hse_nbs1368", "optic_hse")
++
++
++def md5(p):
++    return hashlib.md5(open(p, "rb").read()).hexdigest()
+ 
+ 
+ def main():
+@@ -27,19 +46,25 @@
+     ap.add_argument("--commit", required=True)
+     a = ap.parse_args()
+     B = json.load(open(a.band_check))
+-    B["_md5"] = hashlib.md5(open(a.band_check, "rb").read()).hexdigest()
++    B["_md5"] = md5(a.band_check)
+     with open("results/summary.csv", newline="") as f:
+-        hdr = next(csv.reader(f))
++        rd = csv.reader(f)
++        hdr = next(rd)
++        have = {(r[0], r[1]) for r in rd if len(r) >= 2}
+     if hdr != HEADER:
+         sys.exit(f"STOP: summary.csv header {hdr}")
+     V = B["values"]
+     runs = B["runs"]
+     hse, plus, minus, pbe = (V[s] for s in ("optic_hse", "optic_hse_plus300meV", "optic_hse_minus300meV", "optic_pbe"))
++    S = json.load(open(SCISSOR))
+     rh = runs["optic_hse"]
+-    if rh["nband_sum"] != 1632 or abs(rh["scissor_Ha"] - 0.051269) > 1e-12 or rh["optic_version"] != "10.8.3":
+-        sys.exit("STOP: optic_hse is not the 1632-band NC-scissor 10.8.3 leg")
+-    if B["pointgroup"] != "mmm":
+-        sys.exit("STOP: point group")
++    if rh["nband_sum"] != NB or abs(rh["scissor_Ha"] - S["scissor_Ha"]) > 1e-12 or rh["optic_version"] != "10.8.3":
++        sys.exit("STOP: optic_hse is not the 1824-band NC-scissor 10.8.3 leg")
++    for s, k in (("optic_hse_plus300meV", "scissor_plus300meV_Ha"), ("optic_hse_minus300meV", "scissor_minus300meV_Ha")):
++        if abs(runs[s]["scissor_Ha"] - S[k]) > 1e-12:
++            sys.exit(f"STOP: {s} scissor {runs[s]['scissor_Ha']} != {SCISSOR} {k}")
++    if B["pointgroup"] != "mmm" or B["spacegroup"] != "Pbcn":
++        sys.exit("STOP: point group / space group")
+     for s, r in runs.items():
+         if r["nan_gate"]["status"] != "PASS":
+             sys.exit(f"STOP: NaN gate {s}")
+@@ -48,40 +73,59 @@
+         sys.exit("STOP: rerun (i) comparator is not NC_DECISIVE PASS")
+     nc_rel = C["optic_nc"]["linopt_epsilon_rel"]
+     nc_abs = C["information"]["optic_nc_numeric_datasets_that_differ"]["linopt_epsilon"]
++    if json.load(open(V4C))["V4C_verdict"] != "PASS":
++        sys.exit("STOP: SA_SO4 V4-C verdict is not PASS")
+     sc = {s: runs[s]["scissor_Ha"] for s in ("optic_hse", "optic_hse_plus300meV", "optic_hse_minus300meV")}
+-    # verifier fix (27 Nov): state the cell lengths and the CIF setting with the frame, because spglib's standard
+-    # symbol Pccn labels the axes differently from the CIF's Pbnb setting that a, b, c refer to
+-    FR = json.load(open(runs["optic_hse"]["analysis_json"]))["results"][0]["frame"]
+-    LAT = FR["conventional_lattice_A"]
++    FR = json.load(open(runs["optic_hse"]["analysis_json"]))["results"][0]
++    SY = FR["system"]
++    LAT = FR["frame"]["conventional_lattice_A"]
+     if any(abs(LAT[i][j]) > 0 for i in range(3) for j in range(3) if i != j):
+         sys.exit("STOP: conventional lattice not diagonal")
+     with open("structures/expected_cells.csv", newline="") as f:
+-        sg_cif = next(r["space_group"] for r in csv.DictReader(f) if r["id"] == "SA_Cl")
++        sg_cif = next(r["space_group"] for r in csv.DictReader(f) if r["id"] == "SA_SO4")
+     abc = f"a {LAT[0][0]:g}, b {LAT[1][1]:g}, c {LAT[2][2]:g} A"
+-    s14 = B["band_steps"]["1224->1632"]["1064"]
+-    flag = (f"BAND-CONVERGED by the HANDOVER Stage-3 rule (Anantha ruling 2A, 29 Nov 2026: 1224 -> 1632 Re eps change "
+-            f"{100 * s14['max_abs_eps_rel']:.2f} % < 1 %); band uncertainty |dDelta n| {abs(s14['d_delta_n']):.4f} (1224 -> 1632, 1064 nm); "
+-            f"the stricter V4 draft limits (never confirmed) are reported for information: ")
++    kmesh = "x".join(str(x) for x in SY["k_optics"])
++    # band status: HANDOVER Stage-3 rule (criterion of record, ruling 2A's rule)
++    H = {c["point"]: c for c in B["criterion_handover_1368_1824"]}
++    U = B["band_uncertainty_last_step"]
++    hpass = B["band_verdict_handover"] == "PASS"
++    # no ';' inside these parentheses: scripts/gonogo_table.py reads the flags with 'BAND-CONVERGED by[^;]*' and
++    # 'band uncertainty [^;]*' (verifier fix, 29 Nov: a ';' there cut the flags in GONOGO_TABLE.csv mid-parenthesis)
++    hrule = (f"HANDOVER Stage-3 rule (nband x {NB / NB_PREV:.3f}, {NB_PREV} -> {NB}: max |change of Re eps_ii| "
++             f"{100 * H['1064']['value']:.3f} % at 1064 nm, {100 * H['532']['value']:.3f} % at 532 nm, limit 1 %, "
++             f"the rule of Anantha ruling 2A, 29 Nov 2026, given for SA_Cl)")
++
++    def flag(key):
++        u = U[key]
++        lab = {"lowest_omega": "static"}.get(key, f"{key} nm")
++        also = "" if key == "1064" else f", 1064 nm {abs(U['1064']['d_delta_n']):.5f}"
++        if hpass:
++            return (f"BAND-CONVERGED by the {hrule}; band uncertainty |dDelta n| {abs(u['d_delta_n']):.5f} "
++                    f"({NB_PREV} -> {NB}, {lab}{also}); the stricter V4 draft "
++                    f"limits (never confirmed) are reported for information: ")
++        return (f"[PENDING owner ruling: SA_SO4 FAILS the {hrule}; ruling 2A is not extended to SA_SO4; last-step "
++                f"|dDelta n| {abs(u['d_delta_n']):.5f} ({lab})] ")
+     lot = ("ABINIT 10.8.3 optic (IPA, length gauge), linear only (components 11 22 33 23 13 12); A3 route: wfk_ddk EVKs "
+-           "on the production IBZ WFK (snlo-s3, ABINIT 10.0.3; V4-C PASS with the 1e-10 Ha guard, Anantha 26 Nov) and the "
++           "on the production IBZ WFK (snlo-s6, ABINIT 10.0.3; V4-C PASS with the 1e-10 Ha guard, Anantha 26 Nov) and the "
+            "IBZ GSR; rerun (i) PASS (NC_DECISIVE: OPTIC.nc linopt_epsilon max abs diff "
+-           f"{nc_abs:.1e}, {nc_rel:.1e} of max, limit 1.3e-7; owner's full-precision rule, 26 Nov); "
+-           f"NC HSE scissor {sc['optic_hse']:.7f} Ha (1.3951 eV, results/stage2/SA_Cl/scissor_nc.json); nband_sum 1632 (6 x nocc "
+-           "272; nband 1796, 1632 converged to tolwfr); k 5x4x1; ecut 42.0 Ha; broadening 0.002 Ha; PBE+D3(BJ) "
+-           "fixed-cell relaxed geometry at the X-ray cell (results/stage1/SA_Cl/relax_fixedcell.out); calculation frame "
+-           f"x||a, y||b, z||c ({abc}, the CIF's {sg_cif} setting of space group 56, spglib standard symbol "
++           f"{nc_abs:.1e}, {nc_rel:.1e} of max, limit 1.3e-7; owner's full-precision rule, 26 Nov, accepted for SA_SO4 "
++           f"29 Nov); NC HSE scissor {sc['optic_hse']:.7f} Ha ({S['scissor_eV']:.4f} eV, {SCISSOR}); nband_sum {NB} "
++           f"(6 x nocc {SY['nocc']}; nband {SY['nband_optics']}, {SY['nband_converged']} converged to tolwfr); "
++           f"k {kmesh}; ecut {SY['ecut_Ha']:.1f} Ha; broadening {rh['broadening_Ha']:g} Ha; PBE+D3(BJ) fixed-cell relaxed "
++           "geometry at the X-ray cell (results/stage1/SA_SO4/relax_fixedcell.out); calculation frame "
++           f"x||a, y||b, z||c ({abc}, the CIF's {sg_cif} setting of space group {SG_NUMBER}, spglib standard symbol "
+            f"{B['spacegroup']}; point group mmm: eps diagonal, principal axes = a, b, c); msi 1 rank, optic binary "
+            "c038e3cd")
+-    ld = {c["point"] + "|" + c["quantity"]: c for c in B["criterion_last_doubling_816_1632"]}
+     st = B["band_steps"]
+-    scan = [V[s]["1064"]["delta_n"] for s in ("optic_hse_nbs656", "optic_hse_nbs816", "optic_hse_nbs1224", "optic_hse")]
++    scan = [V[s]["1064"]["delta_n"] for s in SCAN]
+ 
+     def band_status():
+-        c = B["criterion_last_doubling_816_1632"]
++        c = B["v4_draft_last_doubling_912_1824_information"]
+         bad = [x for x in c if x["verdict"] != "PASS"]
+-        return (f"band check (V4_PLAN_DRAFT §5, last doubling 816 -> 1632 = 3 -> 6 x nocc): {B['band_verdict']} "
+-                f"({len(bad)} of {len(c)} checks over the limits: |dDelta n| < 0.002, |dn_i| < 0.003 at 1064/532 nm and "
+-                f"static, eps_inf < 0.5 %; proposed, not adopted: Anantha ruling 2A, 29 Nov 2026, uses the HANDOVER Stage-3 rule)")
++        return (f"band check (V4_PLAN_DRAFT §5, last doubling {NB_HALF} -> {NB} = 3 -> 6 x nocc): "
++                f"{B['v4_draft_verdict_information']} ({len(bad)} of {len(c)} checks over the limits: |dDelta n| < 0.002, "
++                f"|dn_i| < 0.003 at 1064/532 nm and static, eps_inf < 0.5 %; proposed, not adopted: Anantha ruling 2A, "
++                f"29 Nov 2026, uses the HANDOVER Stage-3 rule)")
+ 
+     def src(stems, extra=""):
+         parts = []
+@@ -90,8 +134,8 @@
+             j, m = (r["analysis_json"], r["analysis_md5"]) if kind == "a" else (r["lin1550_json"], r["lin1550_md5"])
+             parts.append(f"{RES}/{os.path.basename(j)} (md5 {m[:8]})")
+         legs = sorted({s.replace('optic_', '') for s, _ in stems})
+-        return ("; ".join(parts) + f" (msi:/data/runs/v4_reruns/SA_Cl/run/{{{','.join('optic_' + x for x in legs)}}}; "
+-                f"archive {ARCH}/run, MD5SUMS ac09f39d; analysis msi:/data/runs/v4_reruns/SA_Cl_ana_20261127)" + extra)
++        return ("; ".join(parts) + f" (msi:/data/runs/v4_reruns/SA_SO4/run/{{{','.join('optic_' + x for x in legs)}}}; "
++                f"archive {ARCH}/run, MD5SUMS {ARCH_MD5}; analysis msi:/data/runs/v4_reruns/SA_SO4_ana_20261129)" + extra)
+ 
+     def nline(v, key):
+         t = v[key]
+@@ -102,61 +146,77 @@
+ 
+     def dn_row(key, qname, label, kind):
+         h, p, m, b = (x[key]["delta_n"] for x in (hse, plus, minus, pbe))
+-        trend = " / ".join(f"{V[s][key]['delta_n']:.5f}" for s in ("optic_hse_nbs656", "optic_hse_nbs816",
+-                                                                     "optic_hse_nbs1224", "optic_hse"))
+-        s = st["816->1632"][key]
+-        note = (f"{flag}V4 production ({label}, {hse[key]['E_eV']:.5f} eV); principal n {nline(hse, key)} (IPA, no local "
+-                f"fields); {band_status()}; at this point 816 -> 1632: Delta n {s['d_delta_n']:+.5f}, n_i up to "
+-                f"{s['max_abs_dn_i']:.5f}; band trend 656 / 816 / 1224 / 1632: {trend}; scissor -/+0.3 eV: {m:.5f} / "
++        trend = " / ".join(f"{V[s][key]['delta_n']:.5f}" for s in SCAN)
++        s = st[f"{NB_HALF}->{NB}"][key]
++        note = (f"{flag(key)}V4 production ({label}, {hse[key]['E_eV']:.5f} eV); principal n {nline(hse, key)} (IPA, no "
++                f"local fields); {band_status()}; at this point {NB_HALF} -> {NB}: Delta n {s['d_delta_n']:+.5f}, n_i up "
++                f"to {s['max_abs_dn_i']:.5f}; band trend 732 / 912 / 1368 / 1824: {trend}; scissor -/+0.3 eV: {m:.5f} / "
+                 f"{p:.5f}; PBE (scissor 1e-10 Ha guard, 0 of record): {b:.5f}")
+-        stems = [("optic_hse", kind)]
+-        rows.append(["SA_Cl", qname, f"{h:.5f}", "-", lot, src(stems), a.date, a.commit, note])
++        rows.append(["SA_SO4", qname, f"{h:.5f}", "-", lot, src([("optic_hse", kind)]), a.date, a.commit, note])
+ 
+     dn_row("1064", "Delta_n_1064nm_v4_ar1083", "1064 nm", "a")
+     dn_row("532", "Delta_n_532nm_v4_ar1083", "532 nm", "a")
+     dn_row("1550", "Delta_n_1550nm_v4_ar1083", "1550 nm; scripts/optic_analysis.py code with LAMBDA_N + 1550 nm via "
+-           "validation/v4/SA_Cl/msi_reruns_20261126/analysis/lin_lambda.py", "l")
++           "validation/v4/SA_SO4/msi_reruns_20261129/analysis/lin_lambda.py", "l")
+     dn_row("lowest_omega", "Delta_n_static_IPA_v4_ar1083", "lowest optic energy; IPA eps_inf without local "
+            "fields (DFPT eps_inf with local fields is Q2, stage 5)", "a")
+     # scissor sensitivity of Delta n(1064)
+     h, p, m = (x["1064"]["delta_n"] for x in (hse, plus, minus))
+-    note = (f"{flag}Delta n(1064) {m:.5f} / {h:.5f} / {p:.5f} at -0.3 / 0 / +0.3 eV about the NC scissor ({sc['optic_hse_minus300meV']:.7f} / "
+-            f"{sc['optic_hse']:.7f} / {sc['optic_hse_plus300meV']:.7f} Ha); 532 nm {minus['532']['delta_n']:.5f} / {hse['532']['delta_n']:.5f} / "
+-            f"{plus['532']['delta_n']:.5f} ({(minus['532']['delta_n'] - hse['532']['delta_n']) / hse['532']['delta_n'] * 100:+.1f}/"
++    note = (f"{flag('1064')}Delta n(1064) {m:.5f} / {h:.5f} / {p:.5f} at -0.3 / 0 / +0.3 eV about the NC scissor "
++            f"({sc['optic_hse_minus300meV']:.7f} / {sc['optic_hse']:.7f} / {sc['optic_hse_plus300meV']:.7f} Ha); 532 nm "
++            f"{minus['532']['delta_n']:.5f} / {hse['532']['delta_n']:.5f} / {plus['532']['delta_n']:.5f} "
++            f"({(minus['532']['delta_n'] - hse['532']['delta_n']) / hse['532']['delta_n'] * 100:+.1f}/"
+             f"{(plus['532']['delta_n'] - hse['532']['delta_n']) / hse['532']['delta_n'] * 100:+.1f} %); static "
+             f"{minus['lowest_omega']['delta_n']:.5f} / {hse['lowest_omega']['delta_n']:.5f} / "
+-            f"{plus['lowest_omega']['delta_n']:.5f}; nband_sum 1632; {band_status()}")
+-    rows.append(["SA_Cl", "Delta_n_1064nm_scissor_sensitivity_v4_ar1083",
++            f"{plus['lowest_omega']['delta_n']:.5f}; nband_sum {NB}; {band_status()}")
++    old = f"NC HSE scissor {sc['optic_hse']:.7f} Ha ({S['scissor_eV']:.4f} eV, {SCISSOR})"
++    if old not in lot:
++        sys.exit("STOP: scissor text not found in the level of theory")
++    rows.append(["SA_SO4", "Delta_n_1064nm_scissor_sensitivity_v4_ar1083",
+                  f"{(m - h) / h * 100:+.1f}/{(p - h) / h * 100:+.1f}", "%",
+-                 lot.replace(f"NC HSE scissor {sc['optic_hse']:.7f} Ha (1.3951 eV, results/stage2/SA_Cl/scissor_nc.json)",
+-                             f"scissor NC HSE -/+0.3 eV ({sc['optic_hse_minus300meV']:.7f}/{sc['optic_hse_plus300meV']:.7f} "
+-                             f"Ha; NC {sc['optic_hse']:.7f} Ha, results/stage2/SA_Cl/scissor_nc.json); value = (-0.3 eV - 0)/0 / (+0.3 eV - 0)/0 of "
+-                             "Delta n(1064)"),
++                 lot.replace(old, f"scissor NC HSE -/+0.3 eV ({sc['optic_hse_minus300meV']:.7f}/"
++                                  f"{sc['optic_hse_plus300meV']:.7f} Ha; NC {sc['optic_hse']:.7f} Ha, {SCISSOR}); value = "
++                                  "(-0.3 eV - 0)/0 / (+0.3 eV - 0)/0 of Delta n(1064)"),
+                  src([("optic_hse_minus300meV", "a"), ("optic_hse", "a"), ("optic_hse_plus300meV", "a")]),
+                  a.date, a.commit, note])
+     # band scan
+-    s1, s2 = st["816->1632"], st["1224->1632"]
++    s1, s2 = st[f"{NB_HALF}->{NB}"], st[f"{NB_PREV}->{NB}"]
+     chk = "; ".join(f"{c['point']} {c['quantity']} {c['value']:.5f} (limit {c['limit']}) {c['verdict']}"
+-                    for c in B["criterion_last_doubling_816_1632"])
+-    note = (f"V4 band scan at the NC scissor, nband_sum 656 / 816 / 1224 / 1632 (2.4 / 3 / 4.5 / 6 x nocc 272), the "
+-            f"same EVK/GSR, inputs differ only in nband_sum; criterion of record for SA_Cl linear optics "
+-            f"(reports/V4_PLAN_DRAFT_2026-11-17.md §5, proposed there 'to be confirmed by Anantha'; PLAN §6.2/§6.3): "
+-            f"{chk}; BAND VERDICT {B['band_verdict']}: SA_Cl linear optics are NOT band-converged at 1632 by this "
+-            f"criterion (V4 draft, not adopted; ruling 2A: HANDOVER Stage-3 rule). Delta n(1064) 656 / 816 / 1224 / "
+-            f"1632: {' / '.join(f'{x:.5f}' for x in scan)}; information 1224 -> 1632: Delta n {s2['1064']['d_delta_n']:+.5f} "
+-            f"(1064), n_i up to {s2['1064']['max_abs_dn_i']:.5f}, eps_inf {s2['lowest_omega']['max_abs_eps_rel'] * 100:.5f} %; "
+-            f"principal axes the same (n_b < n_c < n_a) at every band count")
+-    rows.append(["SA_Cl", "nband_sum_scan_abs_change_Delta_n_1064nm_816_1632_v4_ar1083",
+-                 f"{s1['1064']['d_delta_n']:+.5f}", "-", lot.replace("nband_sum 1632 (6 x nocc", "nband_sum scan "
+-                 "656/816/1224/1632 (production 1632 = 6 x nocc"),
+-                 f"{RES}/band_check_linear.json (md5 {B['_md5'][:8]}); " + src([("optic_hse_nbs656", "a"),
+-                 ("optic_hse_nbs816", "a"), ("optic_hse_nbs1224", "a"), ("optic_hse", "a")]),
++                    for c in B["v4_draft_last_doubling_912_1824_information"])
++    hchk = "; ".join(f"{c['point']} nm max |dRe eps_ii| {100 * c['value']:.3f} % (limit 1 %) {c['verdict']}"
++                     for c in B["criterion_handover_1368_1824"])
++    note = (f"{flag('1064')}V4 band scan at the NC scissor, nband_sum 732 / 912 / 1368 / 1824 (2.4 / 3 / 4.5 / 6 x nocc "
++            f"{SY['nocc']}), the same EVK/GSR, inputs differ only in nband_sum; criterion of record (HANDOVER Stage 3, "
++            f"ruling 2A's rule) on {NB_PREV} -> {NB}: {hchk}; BAND VERDICT (HANDOVER rule) {B['band_verdict_handover']}; "
++            f"value = Delta n(1064) change over the last doubling {NB_HALF} -> {NB}; V4 draft §5 limits on that doubling "
++            f"(reports/V4_PLAN_DRAFT_2026-11-17.md §5, proposed there 'to be confirmed by Anantha', not adopted; "
++            f"information): {chk}; V4 draft verdict {B['v4_draft_verdict_information']}. Delta n(1064) 732 / 912 / 1368 / "
++            f"1824: {' / '.join(f'{x:.5f}' for x in scan)}; last step {NB_PREV} -> {NB}: Delta n "
++            f"{s2['1064']['d_delta_n']:+.5f} (1064), {s2['532']['d_delta_n']:+.5f} (532), n_i up to "
++            f"{s2['1064']['max_abs_dn_i']:.5f}, eps_inf {s2['lowest_omega']['max_abs_eps_rel'] * 100:.5f} %; PBE guard scan "
++            f"(information) {NB_PREV} -> {NB}: max |dRe eps_ii| "
++            f"{100 * B['handover_pbe_scan_information']['1064']['value']:.3f} % (1064), "
++            f"{100 * B['handover_pbe_scan_information']['532']['value']:.3f} % (532); principal axes the same "
++            f"(n_b < n_a < n_c) at every band count, scissor and wavelength")
++    if not B["principal_axis_order_same_everywhere_msi"] or V["optic_hse"]["1064"]["principal_axes"] != ["y", "x", "z"]:
++        sys.exit("STOP: principal-axis order is not y/x/z everywhere")
++    rows.append(["SA_SO4", f"nband_sum_scan_abs_change_Delta_n_1064nm_{NB_HALF}_{NB}_v4_ar1083",
++                 f"{s1['1064']['d_delta_n']:+.5f}", "-",
++                 lot.replace(f"nband_sum {NB} (6 x nocc", f"nband_sum scan 732/912/1368/1824 (production {NB} = 6 x nocc"),
++                 f"{RES}/band_check_linear.json (md5 {B['_md5'][:8]}); " + src([(s, "a") for s in SCAN]),
+                  a.date, a.commit, note])
++    keys = [(r[0], r[1]) for r in rows]
++    if len(set(keys)) != len(keys):
++        sys.exit("STOP: duplicate (system, quantity) among the candidate rows")
++    dup = [k for k in keys if k in have]
++    if dup:
++        sys.exit(f"STOP: already in results/summary.csv: {dup}")
+     with open(a.out, "w", newline="") as f:
+         w = csv.writer(f, lineterminator="\r\n")
+         w.writerow(HEADER)
+         w.writerows(rows)
+-    print(f"wrote {len(rows)} rows to {a.out}")
++    print(f"wrote {len(rows)} rows to {a.out} (band verdict, HANDOVER rule: {B['band_verdict_handover']}; "
++          f"{'no PENDING row' if hpass else 'all rows PENDING owner ruling'})")
+ 
+ 
+ if __name__ == "__main__":

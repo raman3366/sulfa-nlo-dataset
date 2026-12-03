@@ -1,0 +1,20 @@
+{
+ "job_id": "SA_Cl-dfpt_mrgddb_sciss0",
+ "env": "abinit",
+ "timeout_h": 1.0,
+ "workdir": "/data/runs/q2_SA_Cl/SA_Cl/05_abinit_dfpt_eps",
+ "depends_on": [
+  "SA_Cl-dfpt_efield_x_sciss0",
+  "SA_Cl-dfpt_efield_y_sciss0",
+  "SA_Cl-dfpt_efield_z_sciss0"
+ ],
+ "cores": 1,
+ "ranks": 0,
+ "threads": 1,
+ "commands": [
+  "[ \"$(md5sum < \"$(command -v mrgddb)\" | cut -c1-32)\" = 9f1212fbf573120742a84e9e421ecf58 ] || { echo 'dfpt_mrgddb_sciss0: mrgddb is not the build validated on rit-hpc (md5 9f1212fb); not started' >&2; exit 94; }\nmrgddb < mrgddb_sciss0.in > mrgddb_sciss0.seg$SULFA_SEGMENT.log 2>&1; rc=$?; cp -f mrgddb_sciss0.seg$SULFA_SEGMENT.log mrgddb_sciss0.log; exit $rc"
+ ],
+ "rerun_on_interrupt": true,
+ "success_if": "test -s eps_sciss0_DDB",
+ "note": "SA_Cl dfpt_mrgddb_sciss0: mrgddb (stdin) 05_abinit_dfpt_eps/mrgddb_sciss0.in (md5 b6f42d2079d7d6362928e192081f1fe2); stage 5; restart: rerun; vm/submit_system.py; validation/q2_SA_Cl_rithpc_20261126/make_q2_rithpc.py: mrgddb md5 gate (94)"
+}

@@ -1,0 +1,845 @@
+  ABINIT 10.0.3
+  
+-instrng: 34 lines of input have been read from file t0_a2.abi
+
+
+.Version 10.0.3 of ABINIT, released Apr 2024.
+.(MPI version, prepared for a x86_64_linux_gnu13.3 computer) 
+
+.Copyright (C) 1998-2024 ABINIT group . 
+ ABINIT comes with ABSOLUTELY NO WARRANTY.
+ It is free software, and you are welcome to redistribute it
+ under certain conditions (GNU General Public License,
+ see ~abinit/COPYING or http://www.gnu.org/copyleft/gpl.txt).
+
+ ABINIT is a project of the Universite Catholique de Louvain,
+ Corning Inc. and other collaborators, see ~abinit/doc/developers/contributors.txt .
+ Please read https://docs.abinit.org/theory/acknowledgments for suggested
+ acknowledgments of the ABINIT effort.
+ For more information, see https://www.abinit.org .
+
+.Starting date : Sun 15 Nov 2026.
+- ( at 08h43 )
+  
+- The starting date is more than 2 years after the initial release
+- of this version of ABINIT, namely Apr 2024.
+- Note that the use beyond 3 years after the release will not be supported.
+- Action: please, switch to a more recent version of ABINIT.
+
+
+ ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+ === Build Information === 
+  Version       : 10.0.3
+  Build target  : x86_64_linux_gnu13.3
+  Build date    : 20241210
+
+ === Compiler Suite === 
+  C compiler       : gnu
+  C++ compiler     : gnu13.3
+  Fortran compiler : gnu13.3
+  CFLAGS           : -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protect ...
+  CXXFLAGS         : -fvisibility-inlines-hidden -fmessage-length=0 -march=nocona -mtune ...
+  FCFLAGS          : -g -ffree-line-length-none -fallow-argument-mismatch   -fallow-argument-mismatch
+  FC_LDFLAGS       : 
+
+ === Optimizations === 
+  Debug level        : basic
+  Optimization level : standard
+  Architecture       : intel_xeon
+
+ === Multicore === 
+  Parallel build : yes
+  Parallel I/O   : yes
+  openMP support : 
+  GPU support    : 
+
+ === Connectors / Fallbacks === 
+  LINALG flavor  : netlib
+  FFT flavor     : fftw3
+  HDF5           : yes
+  NetCDF         : yes
+  NetCDF Fortran : yes
+  LibXC          : yes
+  Wannier90      : no
+
+ === Experimental features === 
+  Exports             : 
+  GW double-precision : 
+
+ ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+
+ ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ Default optimizations:
+   -O2 -march=nocona -mtune=haswell
+
+
+ Optimizations for 43_ptgroups:
+   -O0
+
+
+ ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+
+ ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ CPP options activated during the build:
+
+                    CC_GNU                   CXX_GNU                    FC_GNU
+ 
+ HAVE_FC_ALLOCATABLE_DT...             HAVE_FC_ASYNC         HAVE_FC_BACKTRACE
+ 
+  HAVE_FC_COMMAND_ARGUMENT      HAVE_FC_COMMAND_LINE        HAVE_FC_CONTIGUOUS
+ 
+           HAVE_FC_CPUTIME              HAVE_FC_EXIT             HAVE_FC_FLUSH
+ 
+             HAVE_FC_GAMMA            HAVE_FC_GETENV   HAVE_FC_IEEE_ARITHMETIC
+ 
+   HAVE_FC_IEEE_EXCEPTIONS          HAVE_FC_INT_QUAD             HAVE_FC_IOMSG
+ 
+     HAVE_FC_ISO_C_BINDING  HAVE_FC_ISO_FORTRAN_2008        HAVE_FC_LONG_LINES
+ 
+        HAVE_FC_MOVE_ALLOC  HAVE_FC_ON_THE_FLY_SHAPE           HAVE_FC_PRIVATE
+ 
+         HAVE_FC_PROTECTED           HAVE_FC_SHIFTLR         HAVE_FC_STREAM_IO
+ 
+            HAVE_FC_SYSTEM                HAVE_FFTW3          HAVE_FORTRAN2003
+ 
+                 HAVE_HDF5             HAVE_HDF5_MPI        HAVE_LIBPAW_ABINIT
+ 
+      HAVE_LIBTETRA_ABINIT                HAVE_LIBXC                  HAVE_MPI
+ 
+                 HAVE_MPI2         HAVE_MPI2_INPLACE       HAVE_MPI_IALLGATHER
+ 
+       HAVE_MPI_IALLREDUCE        HAVE_MPI_IALLTOALL       HAVE_MPI_IALLTOALLV
+ 
+           HAVE_MPI_IBCAST         HAVE_MPI_IGATHERV        HAVE_MPI_INTEGER16
+ 
+               HAVE_MPI_IO HAVE_MPI_TYPE_CREATE_S...               HAVE_NETCDF
+ 
+       HAVE_NETCDF_FORTRAN   HAVE_NETCDF_FORTRAN_MPI           HAVE_NETCDF_MPI
+ 
+             HAVE_OS_LINUX         HAVE_TIMER_ABINIT                            
+ ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+- input  file    -> t0_a2.abi
+- output file    -> t0_a2.abo
+- root for input  files -> t0_a2i
+- root for output files -> t0_a2o
+
+ Netcdf library supports MPI-IO
+-instrng: 34 lines of input have been read from file t0_a2.abi
+
+ For atom type 1, psp file is ../psp/Pseudodojo_nc_sr_04_pw_largecore_psp8/Ga-low.psp8
+ For atom type 2, psp file is ../psp/Pseudodojo_nc_sr_04_pw_largecore_psp8/As.psp8
+  read the values zionpsp=  3.0 , pspcod=   8 , lmax=   2
+  read the values zionpsp=  5.0 , pspcod=   8 , lmax=   2
+
+ inpspheads: deduce mpsang = 3, n1xccc = 2501.
+
+======================================================= 
+ invars1m : enter jdtset= 0
+  xred   is defined in input file
+ ingeo: takes atomic coordinates from input array xred
+
+--- !COMMENT
+src_file: m_symfind.F90
+src_line: 823
+message: |
+    The tolerance on symmetries =   1.000E-05 is bigger than 1.0e-8.
+    In order to avoid spurious effects, the atomic coordinates have been
+    symmetrized before storing them in the dataset internal variable.
+    So, do not be surprised by the fact that your input variables (xcart, xred, ...)
+    do not correspond exactly to the ones echoed by ABINIT, the latter being used to do the calculations.
+    This is not a problem per se.
+    Still, in order to avoid this symmetrization (e.g. for specific debugging/development), decrease tolsym to 1.0e-8 or lower,
+    or (much preferred) use input primitive vectors that are accurate to better than 1.0e-8.
+    This message will only be printed once, even if there are other datasets where tolsym is bigger than 1.0e-8.
+...
+
+
+ symlatt: the Bravais lattice is cF (face-centered cubic)
+ symspgr: spgroup= 216  F-4 3 m   (=Td^2)
+ symspgr: optical characteristics = isotropic
+ Slater exchange
+ P. A. M. Dirac, Math. Proc. Cambridge Philos. Soc. 26, 376 (1930)
+ F. Bloch, Z. Phys. 57, 545 (1929)
+ Perdew & Wang
+ J. P. Perdew and Y. Wang, Phys. Rev. B 45, 13244 (1992)
+
+ LMac pawujat is:            0
+ For input ecut=  2.000000E+00 best grid ngfft=      10      10      10
+       max ecut=  2.239898E+00
+
+ ==== FFT mesh ====
+  FFT mesh divisions ........................    10   10   10
+  Augmented FFT divisions ...................    11   11   10
+  FFT algorithm .............................   312
+  FFT cache size ............................    16
+ getmpw: optimal value of mpw= 43
+ Symmetries : space group F-4 3 m (#216); Bravais cF (face-center cubic)
+
+ getdim_nloc: deduce lmnmax  =  18, lnmax  =   6,
+                      lmnmaxso=  18, lnmaxso=   6.
+memory: analysis of memory needs
+================================================================================
+ Values of the parameters that define the memory need of the present run
+     intxc =       0    ionmov =       0      iscf =       7    lmnmax =       6
+     lnmax =       6     mgfft =      10  mpssoang =       3    mqgrid =    3001
+     natom =       2  nloc_mem =       1    nspden =       1   nspinor =       1
+    nsppol =       1      nsym =      24    n1xccc =    2501    ntypat =       2
+    occopt =       1   xclevel =       1
+-    mband =          20        mffmem =           1         mkmem =         128
+       mpw =          43          nfft =        1000          nkpt =         256
+================================================================================
+P This job should need less than                       4.043 Mbytes of memory.
+  Rough estimation (10% accuracy) of disk space for files :
+_ WF disk file :      3.361 Mbytes ; DEN or POT disk file :      0.010 Mbytes.
+================================================================================
+
+ Biggest array : cg(disk), with      1.6817 MBytes.
+ memana : allocated an array of      1.682 Mbytes, for testing purposes.
+ memana: allocated       4.043Mbytes, for testing purposes. 
+ The job will continue.
+--------------------------------------------------------------------------------
+------------- Echo of variables that govern the present computation ------------
+--------------------------------------------------------------------------------
+-
+- outvars: echo of selected default values                                      
+-   iomode0 =  0 , fftalg0 =312 , wfoptalg0 =  0
+-
+- outvars: echo of global parameters not present in the input file              
+-  max_nthreads =    0
+-
+ -outvars: echo values of preprocessed input variables --------
+ 
+ These variables are accessible in NetCDF format (t0_a2o_OUT.nc)
+
+            acell      1.0600000000E+01  1.0600000000E+01  1.0600000000E+01 Bohr
+              amu      6.97230000E+01  7.49215900E+01
+           diemac      1.00000000E+01
+             ecut      2.00000000E+00 Hartree
+-          fftalg         312
+              ixc       -1012
+              kpt     -1.25000000E-01 -2.50000000E-01  0.00000000E+00
+                      -2.50000000E-01 -1.25000000E-01  0.00000000E+00
+                      -1.25000000E-01 -1.25000000E-01  1.25000000E-01
+                      -1.25000000E-01  5.00000000E-01  0.00000000E+00
+                      -2.50000000E-01 -3.75000000E-01  0.00000000E+00
+                      -1.25000000E-01 -3.75000000E-01  1.25000000E-01
+                      -3.75000000E-01 -2.50000000E-01  0.00000000E+00
+                      -2.50000000E-01 -2.50000000E-01  1.25000000E-01
+                      -1.25000000E-01 -2.50000000E-01  2.50000000E-01
+                       5.00000000E-01 -1.25000000E-01  0.00000000E+00
+                      -3.75000000E-01 -1.25000000E-01  1.25000000E-01
+                      -2.50000000E-01 -1.25000000E-01  2.50000000E-01
+                      -1.25000000E-01 -1.25000000E-01  3.75000000E-01
+                      -1.25000000E-01  2.50000000E-01  0.00000000E+00
+                      -2.50000000E-01  3.75000000E-01  0.00000000E+00
+                      -1.25000000E-01  3.75000000E-01  1.25000000E-01
+                      -3.75000000E-01  5.00000000E-01  0.00000000E+00
+                      -2.50000000E-01  5.00000000E-01  1.25000000E-01
+                      -1.25000000E-01  5.00000000E-01  2.50000000E-01
+                       5.00000000E-01 -3.75000000E-01  0.00000000E+00
+                      -3.75000000E-01 -3.75000000E-01  1.25000000E-01
+                      -2.50000000E-01 -3.75000000E-01  2.50000000E-01
+                      -1.25000000E-01 -3.75000000E-01  3.75000000E-01
+                       3.75000000E-01 -2.50000000E-01  0.00000000E+00
+                       5.00000000E-01 -2.50000000E-01  1.25000000E-01
+                      -3.75000000E-01 -2.50000000E-01  2.50000000E-01
+                      -2.50000000E-01 -2.50000000E-01  3.75000000E-01
+                      -1.25000000E-01 -2.50000000E-01  5.00000000E-01
+                       2.50000000E-01 -1.25000000E-01  0.00000000E+00
+                       3.75000000E-01 -1.25000000E-01  1.25000000E-01
+                       5.00000000E-01 -1.25000000E-01  2.50000000E-01
+                      -3.75000000E-01 -1.25000000E-01  3.75000000E-01
+                      -2.50000000E-01 -1.25000000E-01  5.00000000E-01
+                      -1.25000000E-01 -1.25000000E-01 -3.75000000E-01
+                      -1.25000000E-01  0.00000000E+00  0.00000000E+00
+                      -2.50000000E-01  1.25000000E-01  0.00000000E+00
+                      -1.25000000E-01  1.25000000E-01  1.25000000E-01
+                      -3.75000000E-01  2.50000000E-01  0.00000000E+00
+                      -2.50000000E-01  2.50000000E-01  1.25000000E-01
+                      -1.25000000E-01  2.50000000E-01  2.50000000E-01
+                       5.00000000E-01  3.75000000E-01  0.00000000E+00
+                      -3.75000000E-01  3.75000000E-01  1.25000000E-01
+                      -2.50000000E-01  3.75000000E-01  2.50000000E-01
+                      -1.25000000E-01  3.75000000E-01  3.75000000E-01
+                       3.75000000E-01  5.00000000E-01  0.00000000E+00
+                       5.00000000E-01  5.00000000E-01  1.25000000E-01
+                      -3.75000000E-01  5.00000000E-01  2.50000000E-01
+                      -2.50000000E-01  5.00000000E-01  3.75000000E-01
+                      -1.25000000E-01  5.00000000E-01  5.00000000E-01
+                       2.50000000E-01 -3.75000000E-01  0.00000000E+00
+                       outvar_i_n : Printing only first  50 k-points.
+           kptopt           3
+         kptrlatt        4   -4    4     -4    4    4     -4   -4    4
+          kptrlen      4.24000000E+01
+P           mkmem         128
+            natom           2
+            nband          20
+           nbdbuf           2
+            ngfft          10      10      10
+             nkpt         256
+             nsym          24
+           ntypat           2
+              occ      2.000000  2.000000  2.000000  2.000000  0.000000  0.000000
+                       0.000000  0.000000  0.000000  0.000000  0.000000  0.000000
+                       0.000000  0.000000  0.000000  0.000000  0.000000  0.000000
+                       0.000000  0.000000
+        optdriver           8
+            rprim      0.0000000000E+00  5.0000000000E-01  5.0000000000E-01
+                       5.0000000000E-01  0.0000000000E+00  5.0000000000E-01
+                       5.0000000000E-01  5.0000000000E-01  0.0000000000E+00
+           shiftk      5.00000000E-01  5.00000000E-01  5.00000000E-01
+          spgroup         216
+           symrel      1  0  0   0  1  0   0  0  1       0 -1  1   0 -1  0   1 -1  0
+                      -1  0  0  -1  0  1  -1  1  0       0  1 -1   1  0 -1   0  0 -1
+                      -1  0  0  -1  1  0  -1  0  1       0 -1  1   1 -1  0   0 -1  0
+                       1  0  0   0  0  1   0  1  0       0  1 -1   0  0 -1   1  0 -1
+                      -1  0  1  -1  1  0  -1  0  0       0 -1  0   1 -1  0   0 -1  1
+                       1  0 -1   0  0 -1   0  1 -1       0  1  0   0  0  1   1  0  0
+                       1  0 -1   0  1 -1   0  0 -1       0 -1  0   0 -1  1   1 -1  0
+                      -1  0  1  -1  0  0  -1  1  0       0  1  0   1  0  0   0  0  1
+                       0  0 -1   0  1 -1   1  0 -1       1 -1  0   0 -1  1   0 -1  0
+                       0  0  1   1  0  0   0  1  0      -1  1  0  -1  0  0  -1  0  1
+                       0  0  1   0  1  0   1  0  0       1 -1  0   0 -1  0   0 -1  1
+                       0  0 -1   1  0 -1   0  1 -1      -1  1  0  -1  0  1  -1  0  0
+           tolwfr      1.00000000E-20
+            typat      1  2
+         wfk_task           5
+              wtk        0.00391    0.00391    0.00391    0.00391    0.00391    0.00391
+                         0.00391    0.00391    0.00391    0.00391    0.00391    0.00391
+                         0.00391    0.00391    0.00391    0.00391    0.00391    0.00391
+                         0.00391    0.00391    0.00391    0.00391    0.00391    0.00391
+                         0.00391    0.00391    0.00391    0.00391    0.00391    0.00391
+                         0.00391    0.00391    0.00391    0.00391    0.00391    0.00391
+                         0.00391    0.00391    0.00391    0.00391    0.00391    0.00391
+                         0.00391    0.00391    0.00391    0.00391    0.00391    0.00391
+                         0.00391    0.00391
+                       outvars : Printing only first  50 k-points.
+           xangst      0.0000000000E+00  0.0000000000E+00  0.0000000000E+00
+                       1.4023196028E+00  1.4023196028E+00  1.4023196028E+00
+            xcart      0.0000000000E+00  0.0000000000E+00  0.0000000000E+00
+                       2.6500000000E+00  2.6500000000E+00  2.6500000000E+00
+             xred      0.0000000000E+00  0.0000000000E+00  0.0000000000E+00
+                       2.5000000000E-01  2.5000000000E-01  2.5000000000E-01
+            znucl       31.00000   33.00000
+
+================================================================================
+
+ chkinp: Checking input parameters for consistency.
+ Slater exchange
+ P. A. M. Dirac, Math. Proc. Cambridge Philos. Soc. 26, 376 (1930)
+ F. Bloch, Z. Phys. 57, 545 (1929)
+ Perdew & Wang
+ J. P. Perdew and Y. Wang, Phys. Rev. B 45, 13244 (1992)
+
+ DATA TYPE INFORMATION: 
+ REAL:      Data type name: REAL(DP) 
+            Kind value:      8
+            Precision:      15
+            Smallest nonnegligible quantity relative to 1:  0.22204460E-015
+            Smallest positive number:                       0.22250739E-307
+            Largest representable number:                   0.17976931E+309
+ INTEGER:   Data type name: INTEGER(default) 
+            Kind value: 4
+            Bit size:   32
+            Largest representable number: 2147483647
+ LOGICAL:   Data type name: LOGICAL 
+            Kind value: 4
+ CHARACTER: Data type name: CHARACTER             Kind value: 1
+
+  ==== OpenMP parallelism is OFF ====
+ 
+  ==== Using MPI-2 specifications ==== 
+  MPI-IO support is ON
+  xmpi_tag_ub ................   1073741823
+  xmpi_bsize_ch ..............            1
+  xmpi_bsize_int .............            4
+  xmpi_bsize_sp ..............            4
+  xmpi_bsize_dp ..............            8
+  xmpi_bsize_spc .............            8
+  xmpi_bsize_dpc .............           16
+  xmpio_bsize_frm ............            4
+  xmpi_address_kind ..........            8
+  xmpi_offset_kind ...........            8
+  MPI_WTICK ..................    1.0000000000000001E-009
+
+================================================================================
+== DATASET  1 ==================================================================
+-   mpi_nproc: 2, omp_nthreads: -1 (-1 if OMP is not activated)
+
+
+--- !COMMENT
+src_file: m_xgScalapack.F90
+src_line: 236
+message: |
+    xgScalapack in auto mode
+...
+
+ mkfilename: getwfk from: ../toptic_1o_DS3_WFK
+
+
+ getdim_nloc: deduce lmnmax  =  18, lnmax  =   6,
+                      lmnmaxso=  18, lnmaxso=   6.
+ Slater exchange
+ P. A. M. Dirac, Math. Proc. Cambridge Philos. Soc. 26, 376 (1930)
+ F. Bloch, Z. Phys. 57, 545 (1929)
+ Perdew & Wang
+ J. P. Perdew and Y. Wang, Phys. Rev. B 45, 13244 (1992)
+
+ Reading eigenvalues from: ../toptic_1o_DS3_WFK , with iomode: IO_MODE_FORTRAN
+ wfk_read_eigenvalues_io , wall:  0.00 [s] , cpu:  0.00 [s] <<< TIME
+ wfk_read_eigenvalues , wall:  0.00 [s] , cpu:  0.00 [s] <<< TIME
+
+  ==== Crystal structure from WFK file ====
+ Real(R)+Recip(G) space primitive vectors, cartesian coordinates (Bohr,Bohr^-1):
+ R(1)=  0.0000000  5.3000000  5.3000000  G(1)= -0.0943396  0.0943396  0.0943396
+ R(2)=  5.3000000  0.0000000  5.3000000  G(2)=  0.0943396 -0.0943396  0.0943396
+ R(3)=  5.3000000  5.3000000  0.0000000  G(3)=  0.0943396  0.0943396 -0.0943396
+ Unit cell volume ucvol=  2.9775400E+02 bohr^3
+ Angles (23,13,12)=  6.00000000E+01  6.00000000E+01  6.00000000E+01 degrees
+ Time-reversal symmetry is not present
+ Reduced atomic positions [iatom, xred, symbol]:
+    1)    0.0000000  0.0000000  0.0000000  Ga
+    2)    0.2500000  0.2500000  0.2500000  As
+ ==== Ground state energies ====
+  Number of spinorial components ...... 1
+  Number of spin polarizations ........ 1
+  Number of k-points in the IBZ ....... 256
+  kptopt .............................. 3
+  Maximum number of bands ............. 20
+  Occupation option ................... 1
+
+  kptrlatt .............. [4, -4, 4, -4, 4, 4, -4, -4, 4]
+  shiftk ................ [   5.0000E-01,    5.0000E-01,    5.0000E-01]
+  Number of valence electrons .........           8.00
+  Extra cell charge (from GS run)......           0.00
+  Extra electrons (after GS run).......           0.00
+  Fermi level  ........................       0.170314
+  Entropy .............................       0.000000
+  Tsmear value ........................       0.010000
+  Tphysel value .......................       0.000000
+
+
+ getcut: wavevector=  0.0000  0.0000  0.0000  ngfft=  10  10  10
+         ecut(hartree)=      2.000   => boxcut(ratio)=   2.11655
+
+ ==== Coarse FFT mesh used for the wavefunctions ====
+  FFT mesh divisions ........................    10   10   10
+  Augmented FFT divisions ...................    11   11   10
+  FFT algorithm .............................   312
+  FFT cache size ............................    16
+
+ ==== Dense FFT mesh used for densities and potentials ====
+  FFT mesh divisions ........................    10   10   10
+  Augmented FFT divisions ...................    11   11   10
+  FFT algorithm .............................   312
+  FFT cache size ............................    16
+- pspini: atom type   1  psp file is ../psp/Pseudodojo_nc_sr_04_pw_largecore_psp8/Ga-low.psp8
+- pspatm: opening atomic psp file    ../psp/Pseudodojo_nc_sr_04_pw_largecore_psp8/Ga-low.psp8
+- Ga    ONCVPSP-3.3.0  r_core=   1.85767   1.81388   2.62545
+- 31.00000   3.00000    171103                znucl, zion, pspdat
+    8   -1012    2    4       600   0.00000   pspcod,pspxc,lmax,lloc,mmax,r2well
+    5.99000000000000    0.50000000000000    0.00000000000000   rchrg,fchrg,qchrg
+     nproj     2     2     2
+     extension_switch     1
+  valence charge (before rescaling) integrates to:    2.9309581901103465     
+  pspatm : epsatm=   -3.56818959
+         --- l  ekb(1:nproj) -->
+             0    6.504115    0.670662
+             1    3.839620    0.587528
+             2    1.406259    0.234121
+ pspatm: atomic psp has been read  and splines computed
+
+- pspini: atom type   2  psp file is ../psp/Pseudodojo_nc_sr_04_pw_largecore_psp8/As.psp8
+- pspatm: opening atomic psp file    ../psp/Pseudodojo_nc_sr_04_pw_largecore_psp8/As.psp8
+- As    ONCVPSP-3.3.0  r_core=   1.83037   1.80867   2.40819
+- 33.00000   5.00000    171103                znucl, zion, pspdat
+    8   -1012    2    4       600   0.00000   pspcod,pspxc,lmax,lloc,mmax,r2well
+    5.99000000000000    8.00000000000000    0.00000000000000   rchrg,fchrg,qchrg
+     nproj     2     2     2
+     extension_switch     1
+  valence charge (before rescaling) integrates to:    4.9698921711004242     
+  pspatm : epsatm=    5.00053535
+         --- l  ekb(1:nproj) -->
+             0    8.184687    0.910108
+             1    4.831850    0.670180
+             2    1.371359    0.277622
+ pspatm: atomic psp has been read  and splines computed
+
+   1.14587661E+01                                ecore*ucvol(ha*bohr**3)
+ ==== Info on pseudopotentials ====
+  Norm-conserving pseudopotentials
+  Number of pseudopotentials ..    2
+  Number of types of atoms   ..    2
+  Scalar calculation (no spin-orbit term)
+  Nonlocal part applied using Legendre polynomials
+  Max number of non-local projectors over l and type   2
+  Highest angular momentum +1 .......   3
+  Max number of (l,n)   components ..   6
+  Max number of (l,m,n) components ..   6
+
+ Pseudo-Core Charge Info: 
+   Number of radial points for pseudo-core charge .. 2501
+   XC core-correction treatment (optnlxccc) ........    1
+   Radius for pseudo-core charge for each type ..... 
+
+  - Atom type    1 has pseudo-core radius ..  5.9900
+  - Atom type    2 has pseudo-core radius ..  5.9900
+
+ Info on the Q-grid used for form factors in spline form: 
+   Number of q-points for radial functions ffspl ..   3001
+   Number of q-points for vlspl ...................   3001
+   vloc is computed in Reciprocal Space
+   model core charge treated in real-space
+
+  XC functional for type 1 is -1012
+  Pseudo valence available: yes
+  XC functional for type 2 is -1012
+  Pseudo valence available: yes
+
+ Computation of velocity matrix elements (DDK)
+
+ Reading eigenvalues from: ../toptic_1o_DS3_WFK , with iomode: IO_MODE_FORTRAN
+ wfk_read_eigenvalues_io , wall:  0.00 [s] , cpu:  0.00 [s] <<< TIME
+ wfk_read_eigenvalues , wall:  0.00 [s] , cpu:  0.00 [s] <<< TIME
+ Rank: 0 will treat 51200
+ Memory needed for Fourier components u(G):      0.8 [Mb] <<< MEM
+ Storing wavefunctions in single precision as `enable_gw_dpc="no"`
+ Memory needed for real-space u(r):      0.0 [Mb] <<< MEM
+ wfd_init , wall:  0.00 [s] , cpu:  0.00 [s] <<< TIME
+ ==== Wavefunctions on the k-points grid ====
+  Number of irreducible k-points ........ 256
+  Number of spinorial components ........ 1
+  Number of spin-density components ..... 1
+  Number of spin polarizations .......... 1
+  Plane wave cutoff energy ..............   2.0
+  Max number of G-vectors ............... 43
+  Total number of FFT points ............ 1000
+  Number of FFT points treated by me .... 1000
+
+
+ ==== FFT mesh for wavefunctions ====
+  FFT mesh divisions ........................    10   10   10
+  Augmented FFT divisions ...................    11   11   10
+  FFT algorithm .............................   312
+  FFT cache size ............................    16
+
+ Total number of (b,k,s) states stored by this rank: 2560
+ Memory allocated for Fourier components u(G):      0.8 [Mb] <<< MEM
+ Memory needed for wfd%s datastructure:      0.0 [Mb] <<< MEM
+ Memory needed for wfd%s(0)%k datastructure:      0.0 [Mb] <<< MEM
+ Memory allocated for Kdata array:      0.2 [Mb] <<< MEM
+
+
+
+ wfd_read_wfk: Reading file: ../toptic_1o_DS3_WFK  with iomode: IO_MODE_MPI , master_only: yes
+ If MPI-IO is too slow, use the command line option `abinit --enforce-fortran-io ...` 
+  to make the master proc read data with Fortran-IO and then broadcast (requires more memory)
+ About to read: 2560  (b, k, s) states in total.
+ For spin: 1 , will read: 128  k-points out of: 256
+    Reading kpt [1/256] spin [1/1] , wall:  0.00 [s] , cpu:  0.00 [s] <<< TIME
+    Reading kpt [2/256] spin [1/1] , wall:  0.00 [s] , cpu:  0.00 [s] <<< TIME
+    Reading kpt [3/256] spin [1/1] , wall:  0.00 [s] , cpu:  0.00 [s] <<< TIME
+    Reading kpt [4/256] spin [1/1] , wall:  0.00 [s] , cpu:  0.00 [s] <<< TIME
+    Reading kpt [5/256] spin [1/1] , wall:  0.00 [s] , cpu:  0.00 [s] <<< TIME
+    Reading kpt [6/256] spin [1/1] , wall:  0.00 [s] , cpu:  0.00 [s] <<< TIME
+    Reading kpt [7/256] spin [1/1] , wall:  0.00 [s] , cpu:  0.00 [s] <<< TIME
+    Reading kpt [8/256] spin [1/1] , wall:  0.00 [s] , cpu:  0.00 [s] <<< TIME
+    Reading kpt [9/256] spin [1/1] , wall:  0.00 [s] , cpu:  0.00 [s] <<< TIME
+    Reading kpt [10/256] spin [1/1] , wall:  0.00 [s] , cpu:  0.00 [s] <<< TIME
+    Reading kpt [200/256] spin [1/1] , wall:  0.00 [s] , cpu:  0.00 [s] <<< TIME
+ WFK IO , wall:  0.00 [s] , cpu:  0.00 [s] <<< TIME
+
+
+ k-point [129/256] , wall:  0.00 [s] , cpu:  0.00 [s] <<< TIME
+ k-point [130/256] , wall:  0.00 [s] , cpu:  0.00 [s] <<< TIME
+ k-point [131/256] , wall:  0.00 [s] , cpu:  0.00 [s] <<< TIME
+ k-point [132/256] , wall:  0.00 [s] , cpu:  0.00 [s] <<< TIME
+ k-point [133/256] , wall:  0.00 [s] , cpu:  0.00 [s] <<< TIME
+ k-point [134/256] , wall:  0.00 [s] , cpu:  0.00 [s] <<< TIME
+ k-point [135/256] , wall:  0.00 [s] , cpu:  0.00 [s] <<< TIME
+ k-point [136/256] , wall:  0.00 [s] , cpu:  0.00 [s] <<< TIME
+ k-point [137/256] , wall:  0.00 [s] , cpu:  0.00 [s] <<< TIME
+ k-point [138/256] , wall:  0.00 [s] , cpu:  0.00 [s] <<< TIME
+ k-point [139/256] , wall:  0.00 [s] , cpu:  0.00 [s] <<< TIME
+ k-point [140/256] , wall:  0.00 [s] , cpu:  0.00 [s] <<< TIME
+ k-point [141/256] , wall:  0.00 [s] , cpu:  0.00 [s] <<< TIME
+ k-point [142/256] , wall:  0.00 [s] , cpu:  0.00 [s] <<< TIME
+ k-point [143/256] , wall:  0.00 [s] , cpu:  0.00 [s] <<< TIME
+ k-point [144/256] , wall:  0.00 [s] , cpu:  0.00 [s] <<< TIME
+ k-point [145/256] , wall:  0.00 [s] , cpu:  0.00 [s] <<< TIME
+ k-point [146/256] , wall:  0.00 [s] , cpu:  0.00 [s] <<< TIME
+ k-point [147/256] , wall:  0.00 [s] , cpu:  0.00 [s] <<< TIME
+ k-point [148/256] , wall:  0.00 [s] , cpu:  0.00 [s] <<< TIME
+ k-point [149/256] , wall:  0.00 [s] , cpu:  0.00 [s] <<< TIME
+ k-point [150/256] , wall:  0.00 [s] , cpu:  0.00 [s] <<< TIME
+ k-point [151/256] , wall:  0.00 [s] , cpu:  0.00 [s] <<< TIME
+ k-point [152/256] , wall:  0.00 [s] , cpu:  0.00 [s] <<< TIME
+ k-point [153/256] , wall:  0.00 [s] , cpu:  0.00 [s] <<< TIME
+ k-point [154/256] , wall:  0.00 [s] , cpu:  0.00 [s] <<< TIME
+ k-point [155/256] , wall:  0.00 [s] , cpu:  0.00 [s] <<< TIME
+ k-point [156/256] , wall:  0.00 [s] , cpu:  0.00 [s] <<< TIME
+ k-point [157/256] , wall:  0.00 [s] , cpu:  0.00 [s] <<< TIME
+ k-point [158/256] , wall:  0.00 [s] , cpu:  0.00 [s] <<< TIME
+ k-point [159/256] , wall:  0.00 [s] , cpu:  0.00 [s] <<< TIME
+ k-point [160/256] , wall:  0.00 [s] , cpu:  0.00 [s] <<< TIME
+ k-point [161/256] , wall:  0.00 [s] , cpu:  0.00 [s] <<< TIME
+ k-point [162/256] , wall:  0.00 [s] , cpu:  0.00 [s] <<< TIME
+ k-point [163/256] , wall:  0.00 [s] , cpu:  0.00 [s] <<< TIME
+ k-point [164/256] , wall:  0.00 [s] , cpu:  0.00 [s] <<< TIME
+ k-point [165/256] , wall:  0.00 [s] , cpu:  0.00 [s] <<< TIME
+ k-point [166/256] , wall:  0.00 [s] , cpu:  0.00 [s] <<< TIME
+ k-point [167/256] , wall:  0.00 [s] , cpu:  0.00 [s] <<< TIME
+ k-point [168/256] , wall:  0.00 [s] , cpu:  0.00 [s] <<< TIME
+ k-point [169/256] , wall:  0.00 [s] , cpu:  0.00 [s] <<< TIME
+ k-point [170/256] , wall:  0.00 [s] , cpu:  0.00 [s] <<< TIME
+ k-point [171/256] , wall:  0.00 [s] , cpu:  0.00 [s] <<< TIME
+ k-point [172/256] , wall:  0.00 [s] , cpu:  0.00 [s] <<< TIME
+ k-point [173/256] , wall:  0.00 [s] , cpu:  0.00 [s] <<< TIME
+ k-point [174/256] , wall:  0.00 [s] , cpu:  0.00 [s] <<< TIME
+ k-point [175/256] , wall:  0.00 [s] , cpu:  0.00 [s] <<< TIME
+ k-point [176/256] , wall:  0.00 [s] , cpu:  0.00 [s] <<< TIME
+ k-point [177/256] , wall:  0.00 [s] , cpu:  0.00 [s] <<< TIME
+ k-point [178/256] , wall:  0.00 [s] , cpu:  0.00 [s] <<< TIME
+ k-point [179/256] , wall:  0.00 [s] , cpu:  0.00 [s] <<< TIME
+ k-point [180/256] , wall:  0.00 [s] , cpu:  0.00 [s] <<< TIME
+ k-point [181/256] , wall:  0.00 [s] , cpu:  0.00 [s] <<< TIME
+ k-point [182/256] , wall:  0.00 [s] , cpu:  0.00 [s] <<< TIME
+ k-point [183/256] , wall:  0.00 [s] , cpu:  0.00 [s] <<< TIME
+ k-point [184/256] , wall:  0.00 [s] , cpu:  0.00 [s] <<< TIME
+ k-point [185/256] , wall:  0.00 [s] , cpu:  0.00 [s] <<< TIME
+ k-point [186/256] , wall:  0.00 [s] , cpu:  0.00 [s] <<< TIME
+ k-point [187/256] , wall:  0.00 [s] , cpu:  0.00 [s] <<< TIME
+ k-point [188/256] , wall:  0.00 [s] , cpu:  0.00 [s] <<< TIME
+ k-point [189/256] , wall:  0.00 [s] , cpu:  0.00 [s] <<< TIME
+ k-point [190/256] , wall:  0.00 [s] , cpu:  0.00 [s] <<< TIME
+ k-point [191/256] , wall:  0.00 [s] , cpu:  0.00 [s] <<< TIME
+ k-point [192/256] , wall:  0.00 [s] , cpu:  0.00 [s] <<< TIME
+ k-point [193/256] , wall:  0.00 [s] , cpu:  0.00 [s] <<< TIME
+ k-point [194/256] , wall:  0.00 [s] , cpu:  0.00 [s] <<< TIME
+ k-point [195/256] , wall:  0.00 [s] , cpu:  0.00 [s] <<< TIME
+ k-point [196/256] , wall:  0.00 [s] , cpu:  0.00 [s] <<< TIME
+ k-point [197/256] , wall:  0.00 [s] , cpu:  0.00 [s] <<< TIME
+ k-point [198/256] , wall:  0.00 [s] , cpu:  0.00 [s] <<< TIME
+ k-point [199/256] , wall:  0.00 [s] , cpu:  0.00 [s] <<< TIME
+ k-point [200/256] , wall:  0.00 [s] , cpu:  0.00 [s] <<< TIME
+ k-point [201/256] , wall:  0.00 [s] , cpu:  0.00 [s] <<< TIME
+ k-point [202/256] , wall:  0.00 [s] , cpu:  0.00 [s] <<< TIME
+ k-point [203/256] , wall:  0.00 [s] , cpu:  0.00 [s] <<< TIME
+ k-point [204/256] , wall:  0.00 [s] , cpu:  0.00 [s] <<< TIME
+ k-point [205/256] , wall:  0.00 [s] , cpu:  0.00 [s] <<< TIME
+ k-point [206/256] , wall:  0.00 [s] , cpu:  0.00 [s] <<< TIME
+ k-point [207/256] , wall:  0.00 [s] , cpu:  0.00 [s] <<< TIME
+ k-point [208/256] , wall:  0.00 [s] , cpu:  0.00 [s] <<< TIME
+ k-point [209/256] , wall:  0.00 [s] , cpu:  0.00 [s] <<< TIME
+ k-point [210/256] , wall:  0.00 [s] , cpu:  0.00 [s] <<< TIME
+ k-point [211/256] , wall:  0.00 [s] , cpu:  0.00 [s] <<< TIME
+ k-point [212/256] , wall:  0.00 [s] , cpu:  0.00 [s] <<< TIME
+ k-point [213/256] , wall:  0.00 [s] , cpu:  0.00 [s] <<< TIME
+ k-point [214/256] , wall:  0.00 [s] , cpu:  0.00 [s] <<< TIME
+ k-point [215/256] , wall:  0.00 [s] , cpu:  0.00 [s] <<< TIME
+ k-point [216/256] , wall:  0.00 [s] , cpu:  0.00 [s] <<< TIME
+ k-point [217/256] , wall:  0.00 [s] , cpu:  0.00 [s] <<< TIME
+ k-point [218/256] , wall:  0.00 [s] , cpu:  0.00 [s] <<< TIME
+ k-point [219/256] , wall:  0.00 [s] , cpu:  0.00 [s] <<< TIME
+ k-point [220/256] , wall:  0.00 [s] , cpu:  0.00 [s] <<< TIME
+ k-point [221/256] , wall:  0.00 [s] , cpu:  0.00 [s] <<< TIME
+ k-point [222/256] , wall:  0.00 [s] , cpu:  0.00 [s] <<< TIME
+ k-point [223/256] , wall:  0.00 [s] , cpu:  0.00 [s] <<< TIME
+ k-point [224/256] , wall:  0.00 [s] , cpu:  0.00 [s] <<< TIME
+ k-point [225/256] , wall:  0.00 [s] , cpu:  0.00 [s] <<< TIME
+ k-point [226/256] , wall:  0.00 [s] , cpu:  0.00 [s] <<< TIME
+ k-point [227/256] , wall:  0.00 [s] , cpu:  0.00 [s] <<< TIME
+ k-point [228/256] , wall:  0.00 [s] , cpu:  0.00 [s] <<< TIME
+ k-point [229/256] , wall:  0.00 [s] , cpu:  0.00 [s] <<< TIME
+ k-point [230/256] , wall:  0.00 [s] , cpu:  0.00 [s] <<< TIME
+ k-point [231/256] , wall:  0.00 [s] , cpu:  0.00 [s] <<< TIME
+ k-point [232/256] , wall:  0.00 [s] , cpu:  0.00 [s] <<< TIME
+ k-point [233/256] , wall:  0.00 [s] , cpu:  0.00 [s] <<< TIME
+ k-point [234/256] , wall:  0.00 [s] , cpu:  0.00 [s] <<< TIME
+ k-point [235/256] , wall:  0.00 [s] , cpu:  0.00 [s] <<< TIME
+ k-point [236/256] , wall:  0.00 [s] , cpu:  0.00 [s] <<< TIME
+ k-point [237/256] , wall:  0.00 [s] , cpu:  0.00 [s] <<< TIME
+ k-point [238/256] , wall:  0.00 [s] , cpu:  0.00 [s] <<< TIME
+ k-point [239/256] , wall:  0.00 [s] , cpu:  0.00 [s] <<< TIME
+ k-point [240/256] , wall:  0.00 [s] , cpu:  0.00 [s] <<< TIME
+ k-point [241/256] , wall:  0.00 [s] , cpu:  0.00 [s] <<< TIME
+ k-point [242/256] , wall:  0.00 [s] , cpu:  0.00 [s] <<< TIME
+ k-point [243/256] , wall:  0.00 [s] , cpu:  0.00 [s] <<< TIME
+ k-point [244/256] , wall:  0.00 [s] , cpu:  0.00 [s] <<< TIME
+ k-point [245/256] , wall:  0.00 [s] , cpu:  0.00 [s] <<< TIME
+ k-point [246/256] , wall:  0.00 [s] , cpu:  0.00 [s] <<< TIME
+ k-point [247/256] , wall:  0.00 [s] , cpu:  0.00 [s] <<< TIME
+ k-point [248/256] , wall:  0.00 [s] , cpu:  0.00 [s] <<< TIME
+ k-point [249/256] , wall:  0.00 [s] , cpu:  0.00 [s] <<< TIME
+ k-point [250/256] , wall:  0.00 [s] , cpu:  0.00 [s] <<< TIME
+ k-point [251/256] , wall:  0.00 [s] , cpu:  0.00 [s] <<< TIME
+ k-point [252/256] , wall:  0.00 [s] , cpu:  0.00 [s] <<< TIME
+ k-point [253/256] , wall:  0.00 [s] , cpu:  0.00 [s] <<< TIME
+ k-point [254/256] , wall:  0.00 [s] , cpu:  0.00 [s] <<< TIME
+ k-point [255/256] , wall:  0.00 [s] , cpu:  0.00 [s] <<< TIME
+ k-point [256/256] , wall:  0.00 [s] , cpu:  0.00 [s] <<< TIME
+ k-point [256/256] , wall:  0.12 [s] , cpu:  0.12 [s] <<< TIME
+- Creating HDf5 file with MPI-IO support: t0_a2o_1_EVK.nc
+- Creating HDf5 file with MPI-IO support: t0_a2o_2_EVK.nc
+- Creating HDf5 file with MPI-IO support: t0_a2o_3_EVK.nc
+ dataset: 1 , wall:  0.51 [s] , cpu:  0.48 [s] <<< TIME
+
+== END DATASET(S) ==============================================================
+================================================================================
+  
+ -outvars: echo values of variables after computation  --------
+ 
+ These variables are accessible in NetCDF format (t0_a2o_OUT.nc)
+
+            acell      1.0600000000E+01  1.0600000000E+01  1.0600000000E+01 Bohr
+              amu      6.97230000E+01  7.49215900E+01
+           diemac      1.00000000E+01
+             ecut      2.00000000E+00 Hartree
+           etotal      0.0000000000E+00
+            fcart      0.0000000000E+00  0.0000000000E+00  0.0000000000E+00
+                       0.0000000000E+00  0.0000000000E+00  0.0000000000E+00
+-          fftalg         312
+              ixc       -1012
+              kpt     -1.25000000E-01 -2.50000000E-01  0.00000000E+00
+                      -2.50000000E-01 -1.25000000E-01  0.00000000E+00
+                      -1.25000000E-01 -1.25000000E-01  1.25000000E-01
+                      -1.25000000E-01  5.00000000E-01  0.00000000E+00
+                      -2.50000000E-01 -3.75000000E-01  0.00000000E+00
+                      -1.25000000E-01 -3.75000000E-01  1.25000000E-01
+                      -3.75000000E-01 -2.50000000E-01  0.00000000E+00
+                      -2.50000000E-01 -2.50000000E-01  1.25000000E-01
+                      -1.25000000E-01 -2.50000000E-01  2.50000000E-01
+                       5.00000000E-01 -1.25000000E-01  0.00000000E+00
+                      -3.75000000E-01 -1.25000000E-01  1.25000000E-01
+                      -2.50000000E-01 -1.25000000E-01  2.50000000E-01
+                      -1.25000000E-01 -1.25000000E-01  3.75000000E-01
+                      -1.25000000E-01  2.50000000E-01  0.00000000E+00
+                      -2.50000000E-01  3.75000000E-01  0.00000000E+00
+                      -1.25000000E-01  3.75000000E-01  1.25000000E-01
+                      -3.75000000E-01  5.00000000E-01  0.00000000E+00
+                      -2.50000000E-01  5.00000000E-01  1.25000000E-01
+                      -1.25000000E-01  5.00000000E-01  2.50000000E-01
+                       5.00000000E-01 -3.75000000E-01  0.00000000E+00
+                      -3.75000000E-01 -3.75000000E-01  1.25000000E-01
+                      -2.50000000E-01 -3.75000000E-01  2.50000000E-01
+                      -1.25000000E-01 -3.75000000E-01  3.75000000E-01
+                       3.75000000E-01 -2.50000000E-01  0.00000000E+00
+                       5.00000000E-01 -2.50000000E-01  1.25000000E-01
+                      -3.75000000E-01 -2.50000000E-01  2.50000000E-01
+                      -2.50000000E-01 -2.50000000E-01  3.75000000E-01
+                      -1.25000000E-01 -2.50000000E-01  5.00000000E-01
+                       2.50000000E-01 -1.25000000E-01  0.00000000E+00
+                       3.75000000E-01 -1.25000000E-01  1.25000000E-01
+                       5.00000000E-01 -1.25000000E-01  2.50000000E-01
+                      -3.75000000E-01 -1.25000000E-01  3.75000000E-01
+                      -2.50000000E-01 -1.25000000E-01  5.00000000E-01
+                      -1.25000000E-01 -1.25000000E-01 -3.75000000E-01
+                      -1.25000000E-01  0.00000000E+00  0.00000000E+00
+                      -2.50000000E-01  1.25000000E-01  0.00000000E+00
+                      -1.25000000E-01  1.25000000E-01  1.25000000E-01
+                      -3.75000000E-01  2.50000000E-01  0.00000000E+00
+                      -2.50000000E-01  2.50000000E-01  1.25000000E-01
+                      -1.25000000E-01  2.50000000E-01  2.50000000E-01
+                       5.00000000E-01  3.75000000E-01  0.00000000E+00
+                      -3.75000000E-01  3.75000000E-01  1.25000000E-01
+                      -2.50000000E-01  3.75000000E-01  2.50000000E-01
+                      -1.25000000E-01  3.75000000E-01  3.75000000E-01
+                       3.75000000E-01  5.00000000E-01  0.00000000E+00
+                       5.00000000E-01  5.00000000E-01  1.25000000E-01
+                      -3.75000000E-01  5.00000000E-01  2.50000000E-01
+                      -2.50000000E-01  5.00000000E-01  3.75000000E-01
+                      -1.25000000E-01  5.00000000E-01  5.00000000E-01
+                       2.50000000E-01 -3.75000000E-01  0.00000000E+00
+                       outvar_i_n : Printing only first  50 k-points.
+           kptopt           3
+         kptrlatt        4   -4    4     -4    4    4     -4   -4    4
+          kptrlen      4.24000000E+01
+P           mkmem         128
+            natom           2
+            nband          20
+           nbdbuf           2
+            ngfft          10      10      10
+             nkpt         256
+             nsym          24
+           ntypat           2
+              occ      2.000000  2.000000  2.000000  2.000000  0.000000  0.000000
+                       0.000000  0.000000  0.000000  0.000000  0.000000  0.000000
+                       0.000000  0.000000  0.000000  0.000000  0.000000  0.000000
+                       0.000000  0.000000
+        optdriver           8
+            rprim      0.0000000000E+00  5.0000000000E-01  5.0000000000E-01
+                       5.0000000000E-01  0.0000000000E+00  5.0000000000E-01
+                       5.0000000000E-01  5.0000000000E-01  0.0000000000E+00
+           shiftk      5.00000000E-01  5.00000000E-01  5.00000000E-01
+          spgroup         216
+           strten      0.0000000000E+00  0.0000000000E+00  0.0000000000E+00
+                       0.0000000000E+00  0.0000000000E+00  0.0000000000E+00
+           symrel      1  0  0   0  1  0   0  0  1       0 -1  1   0 -1  0   1 -1  0
+                      -1  0  0  -1  0  1  -1  1  0       0  1 -1   1  0 -1   0  0 -1
+                      -1  0  0  -1  1  0  -1  0  1       0 -1  1   1 -1  0   0 -1  0
+                       1  0  0   0  0  1   0  1  0       0  1 -1   0  0 -1   1  0 -1
+                      -1  0  1  -1  1  0  -1  0  0       0 -1  0   1 -1  0   0 -1  1
+                       1  0 -1   0  0 -1   0  1 -1       0  1  0   0  0  1   1  0  0
+                       1  0 -1   0  1 -1   0  0 -1       0 -1  0   0 -1  1   1 -1  0
+                      -1  0  1  -1  0  0  -1  1  0       0  1  0   1  0  0   0  0  1
+                       0  0 -1   0  1 -1   1  0 -1       1 -1  0   0 -1  1   0 -1  0
+                       0  0  1   1  0  0   0  1  0      -1  1  0  -1  0  0  -1  0  1
+                       0  0  1   0  1  0   1  0  0       1 -1  0   0 -1  0   0 -1  1
+                       0  0 -1   1  0 -1   0  1 -1      -1  1  0  -1  0  1  -1  0  0
+           tolwfr      1.00000000E-20
+            typat      1  2
+         wfk_task           5
+              wtk        0.00391    0.00391    0.00391    0.00391    0.00391    0.00391
+                         0.00391    0.00391    0.00391    0.00391    0.00391    0.00391
+                         0.00391    0.00391    0.00391    0.00391    0.00391    0.00391
+                         0.00391    0.00391    0.00391    0.00391    0.00391    0.00391
+                         0.00391    0.00391    0.00391    0.00391    0.00391    0.00391
+                         0.00391    0.00391    0.00391    0.00391    0.00391    0.00391
+                         0.00391    0.00391    0.00391    0.00391    0.00391    0.00391
+                         0.00391    0.00391    0.00391    0.00391    0.00391    0.00391
+                         0.00391    0.00391
+                       outvars : Printing only first  50 k-points.
+           xangst      0.0000000000E+00  0.0000000000E+00  0.0000000000E+00
+                       1.4023196028E+00  1.4023196028E+00  1.4023196028E+00
+            xcart      0.0000000000E+00  0.0000000000E+00  0.0000000000E+00
+                       2.6500000000E+00  2.6500000000E+00  2.6500000000E+00
+             xred      0.0000000000E+00  0.0000000000E+00  0.0000000000E+00
+                       2.5000000000E-01  2.5000000000E-01  2.5000000000E-01
+            znucl       31.00000   33.00000
+
+================================================================================
+
+ symlatt: the Bravais lattice is cF (face-centered cubic)
+ symspgr: spgroup= 216  F-4 3 m   (=Td^2)
+ symspgr: optical characteristics = isotropic
+ Symmetries : space group F-4 3 m (#216); Bravais cF (face-center cubic)
+
+================================================================================
+  
+ Proc.   0 individual time (sec): cpu=          0.5  wall=          0.6
+
+ Calculation completed.
+.Delivered   0 WARNINGs and   0 COMMENTs to log file.
+
+--- !FinalSummary
+program: abinit
+version: 10.0.3
+start_datetime: Sun Nov 15 08:43:23 2026
+end_datetime: Sun Nov 15 08:43:24 2026
+overall_cpu_time:           1.1
+overall_wall_time:           1.1
+exit_requested_by_user: no 
+timelimit: 0
+pseudos: 
+    Ga  : 202b1b7e919147eb180de7a241906cd1
+    As  : 79c7f4a167d0f3a215f2f9923b4c6642
+usepaw: 0
+mpi_procs: 2
+omp_threads: 1
+num_warnings: 0
+num_comments: 0
+...

@@ -1,0 +1,31 @@
+GaAs (ABINIT test v7/t48: zinc blende, LDA, scissor 0, broadening 0.001 Ha, do_antiresonant = .FALSE.) reference
+outputs of ABINIT's own test suite, read as data: chi(2)_xyz(-2w;w,w) from
+  nlinopt 10.0.3 (= 10.2.7): resonant terms only (nlinopt ignored do_antiresonant before 10.4)
+  nlinopt 10.4.7 / 10.8.3:  resonant + anti-resonant terms (MR1143, release notes v10.4 D.10)
+  nonlin2 10.0.3 / 10.8.3:  nonlinopt, all band pairs with occupation factors (do_antiresonant = .FALSE.)
+
+identity checks (max relative difference over all 149 energies, column 3 = pm/V):
+  nlinopt 10.2.7 vs 10.0.3: 0.0e+00
+  nlinopt 10.4.7 vs 10.8.3: 0.0e+00
+  nonlin2 10.0.3 vs 10.8.3: 0.0e+00
+  nonlin2 10.0.3 (AR=F) vs nlinopt 10.8.3 (AR=F): 5.0e-04
+
+   E (eV)    nlin 10.0.3 R nlin 10.8.3 R+AR   nonlin2 10.0.3 10.8.3/10.0.3  nonlin2/R
+   0.0544       2.0134e+02       3.8560e+02       3.8553e+02      1.915      1.915
+   0.1088       2.1104e+02       3.8766e+02       3.8760e+02      1.837      1.837
+   0.1633       2.2160e+02       3.9115e+02       3.9108e+02      1.765      1.765
+   0.2177       2.3315e+02       3.9611e+02       3.9605e+02      1.699      1.699
+   0.2721       2.4581e+02       4.0264e+02       4.0259e+02      1.638      1.638
+   0.3810       2.7519e+02       4.2091e+02       4.2087e+02      1.530      1.529
+   0.5442       3.3293e+02       4.6446e+02       4.6443e+02      1.395      1.395
+   0.8163       4.9543e+02       6.0823e+02       6.0821e+02      1.228      1.228
+   1.0885       8.8342e+02       9.8185e+02       9.8184e+02      1.111      1.111
+   1.6327      -3.7290e+03      -3.6510e+03      -3.6510e+03      0.979      0.979
+   2.1769      -4.1730e+01       2.2515e+01       2.2510e+01     -0.540     -0.539
+   2.7211       1.2509e+04       1.2563e+04       1.2563e+04      1.004      1.004
+   3.2654      -1.6346e+03      -1.5875e+03      -1.5875e+03      0.971      0.971
+   4.3538       2.8753e+03       2.9124e+03       2.9124e+03      1.013      1.013
+   5.4423      -1.2432e+03      -1.2128e+03      -1.2128e+03      0.976      0.976
+   6.5307      -7.8799e+01      -5.3078e+01      -5.3078e+01      0.674      0.674
+   7.6192      -7.3946e+01      -5.1669e+01      -5.1669e+01      0.699      0.699
+   8.1090      -2.5686e+01      -4.6797e+00      -4.6799e+00      0.182      0.182

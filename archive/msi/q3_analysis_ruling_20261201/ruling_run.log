@@ -1,0 +1,59 @@
+{
+ "verdict": "FAIL: G11_sign (G11 fails as written; ruling G11-A, reports/decisions/2026-12-01_G11_Q3_ruling.md md5 f0a36d3d: convention check clean (computed here, g11_ruling), the d_111 sign flip is treated as physical and stated beside R_LF; R1/R2/R8 written)",
+ "gates_pass": {
+  "G1_pseudopotentials": true,
+  "G2_structure": true,
+  "G3_convergence": true,
+  "G4p_dfpt_tensor": true,
+  "G5_same_density": true,
+  "G6_A1_star_spread": true,
+  "G7_memory": true,
+  "G8_k_convergence": true,
+  "G9_ecut": true,
+  "G11_sign": false
+ },
+ "frame": "SA_NO3 calculation frame: x || a, y || b, z = x cross y (systems/SA_NO3/system_info.json frame; Cc, point group m, mirror perpendicular to y; Cartesian operations E and diag(1,-1,1) read from the .abo)",
+ "G4c_limit": "1e-6, accepted by the owner 29 Nov",
+ "R1_R_LF": {
+  "111": -0.266312355464059,
+  "122": 0.7552665661458775,
+  "113": 0.21277171783571655,
+  "223": 0.11120552018786069,
+  "212": 0.878157525459571,
+  "311": 0.2298069214942402,
+  "322": 0.1021263023398243,
+  "333": 0.10741477495471156
+ },
+ "R2": {
+  "R_LF_KP": 0.5259019487763723,
+  "max_abs_d_DFPT_component": "122",
+  "R_LF_max_component": 0.7552665661458775,
+  "band_trend_R_LF_KP": {
+   "924": 0.5259019487763723,
+   "693": 0.5111591561373063,
+   "462": 0.5291010192537061
+  },
+  "R_LF_KP_PEAD_numerator": 0.5131480067890931
+ },
+ "R8": {
+  "T_KP": 0.7513565202184069,
+  "T^2": 0.5645366204747133,
+  "statement": "|T - 1| > 0.20: ratios to KDP do not cancel local fields (static, LDA)",
+  "usable_only_after_verdict_PASS": false,
+  "T_matched": {
+   "924/440": 0.7513565202184069,
+   "693/330": 0.7303522379125229,
+   "462/220": 0.7720126703857748
+  },
+  "T_PEAD": 0.7502389069030558,
+  "T_max": 1.0479066774279953
+ },
+ "g11_ruling": {
+  "status": "applied: G11 fails as written; convention check clean; R1/R2/R8 written with the flip stated beside R_LF",
+  "verdict_under_ruling": "PASS under ruling G11-A: G1-G3, G4'(a,c,d), G5-G9 pass; G11 fails as written (d_111 sign flip), convention check clean, the flip is stated beside R_LF; G4'(b) and G10 reported; R1/R2/R8 are information rows",
+  "convention_check_clean": true,
+  "flips": [
+   "d_111 changes sign: DFPT +0.4463 pm/V, IPA -1.6758 pm/V (|d_DFPT| 41.4 % of the largest DFPT |d|, |d_IPA| 99.6 % of the largest IPA |d|), R_LF -0.2663; G11 fails as written; convention check clean; treated as the local-field (DFPT) vs IPA difference (ruling G11-A)"
+  ]
+ }
+}

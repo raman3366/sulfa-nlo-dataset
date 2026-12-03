@@ -1,0 +1,318 @@
+{
+ "system": "SA_ClO4",
+ "frame": "calculation frame x||a, y||b, z = x cross y (P2_1, point group 2)",
+ "dfpt_settings": "ABINIT 10.0.3 DFPT (PBE), k 7x3x4 Gamma-centred half (kptopt 2), nband nocc (92), ecut 42 Ha; snlo-s2 (gcp-skdt-1); CONTROL: committed rows 0d359c1",
+ "note": "29 Nov 2026 (sciss0), 30 Nov 2026 (hse added): stage-5 DFPT eps_inf (local fields included, static) vs the IPA optic eps at its lowest frequency (0.00816 eV), same scissor, for SA_Cl from the rit-hpc Q2 chain, cases sciss0 (dfpt_sciss 0) and hse (NC HSE scissor 0.051269 Ha, results/stage2/SA_Cl/scissor_nc.json); scripts/dfpt_eps_lf.py unchanged (313ea5b5). SA_ClO4 is the control, copied unchanged from results/stage5/dfpt_eps_lf_config_KDP_b_20261119.json (must reproduce its committed rows). The SA_Cl sciss0 IPA reference carries the optic scissor guard 1e-10 Ha in place of 0 (owner's NaN rule, 26 Nov 2026: effect <= 1.3e-8 relative, validation/v4/SA_Cl/diag_sc1e-10/NAN_GUARD.md); the script's scissor check (|scissor - ipa_sciss_Ha| <= 5e-8) takes ipa_sciss_Ha = 1e-10 as given, so no script change is needed. Run dates in dfpt_settings are UTC. Static eps_inf only.",
+ "script": "scripts/dfpt_eps_lf.py",
+ "config": "results/stage5/dfpt_eps_lf_config_SA_Cl_20261129.json",
+ "cases": [
+  {
+   "case": "sciss0",
+   "scissor_Ha": 0.0,
+   "scissor_note": "",
+   "dfpt": {
+    "eps_cart": {
+     "xx": 2.53831048860113,
+     "yy": 2.54885679614384,
+     "zz": 2.86395698007993,
+     "yz": -0.0,
+     "xz": -0.177929258182111,
+     "xy": -0.0
+    },
+    "eps_matrix": [
+     [
+      2.53831048860113,
+      -0.0,
+      -0.177929258182111
+     ],
+     [
+      -0.0,
+      2.54885679614384,
+      -0.0
+     ],
+     [
+      -0.177929258182111,
+      -0.0,
+      2.86395698007993
+     ]
+    ],
+    "asymmetry_max": 0.0,
+    "principal": {
+     "eps": [
+      2.4599486803459896,
+      2.548856796143839,
+      2.9423187883350703
+     ],
+     "n": [
+      1.5684223539423268,
+      1.5965139511272175,
+      1.715318859085701
+     ],
+     "delta_n": 0.14689650514337416,
+     "axes_columns": [
+      [
+       0.9151766901816515,
+       1.9984014443252818e-15,
+       0.40305288207399953
+      ],
+      [
+       -2.2587772045497305e-15,
+       1.0,
+       2.220446049250313e-16
+      ],
+      [
+       -0.40305288207399953,
+       -9.992007221626409e-16,
+       0.9151766901816515
+      ]
+     ],
+     "y_principal_index": 1,
+     "y_axis_alignment": 1.0,
+     "xz_angles_from_x_deg": [
+      23.769,
+      -66.231
+     ]
+    },
+    "emacro_file": "results/stage5/SA_ClO4/emacro_cart.txt",
+    "emacro_md5": "b0e0a5e0ba4e9c8b1448ef03f0b1b309",
+    "section": "sciss0",
+    "anaddb_nc": "results/stage5/SA_ClO4/anaddb_eps_sciss0_anaddb.nc",
+    "anaddb_nc_md5": "dd4955eb30aad3b5afc924952d042680",
+    "ddb": "results/stage5/SA_ClO4/eps_sciss0_DDB",
+    "ddb_md5": "7a7224d26dbf5bf1c125141b5240d1a2",
+    "ddb_title": "SA_ClO4 DFPT eps_inf, dfpt_sciss 0.0000000000 Ha",
+    "ddb_check_max_abs_diff": 5.329070518200751e-15,
+    "omega_bohr3": 3415.78732572298,
+    "natom": 50,
+    "source": ""
+   },
+   "ipa": {
+    "json": "results/stage3/SA_ClO4/production/optic_pbe_analysis.json",
+    "json_md5": "2d81eae0fee4fc90bdadc623466c7a8c",
+    "E_eV": 0.008163415,
+    "scissor_Ha": 0.0,
+    "nband_sum": 1012,
+    "do_antiresonant": null,
+    "eps_cart": {
+     "xx": 3.074121,
+     "yy": 3.083636,
+     "zz": 3.410642,
+     "yz": 0.0,
+     "xz": -0.2180225,
+     "xy": 0.0
+    },
+    "principal": {
+     "eps": [
+      2.9669810527118736,
+      3.0836360000000003,
+      3.5177819472881255
+     ],
+     "n": [
+      1.7224926858224605,
+      1.7560284735732505,
+      1.8755750977468553
+     ],
+     "delta_n": 0.15308241192439476,
+     "axes_columns": [
+      [
+       0.897487239762847,
+       -1.6653345369377348e-15,
+       0.44104042270847
+      ],
+      [
+       1.9117567107676046e-15,
+       0.9999999999999999,
+       -0.0
+      ],
+      [
+       -0.44104042270847,
+       8.881784197001252e-16,
+       0.897487239762847
+      ]
+     ],
+     "y_principal_index": 1,
+     "y_axis_alignment": 0.9999999999999999,
+     "xz_angles_from_x_deg": [
+      26.17,
+      -63.83
+     ]
+    },
+    "label": "ABINIT 10.0.3 optic PBE, no scissor"
+   },
+   "lf_change_pct": {
+    "delta_n": -4.040899737113975,
+    "principal_eps": [
+     -17.08916785641241,
+     -17.342488019213718,
+     -16.358693278208516
+    ],
+    "principal_n": [
+     -8.944614577946254,
+     -9.083823232173751,
+     -8.544378673702353
+    ],
+    "mean_eps": -16.902250158831166,
+    "eps_minus_1_mean": -24.622053793856,
+    "diag_eps": {
+     "xx": -17.429714425647852,
+     "yy": -17.34248801921368,
+     "zz": -16.028801026905494
+    }
+   }
+  },
+  {
+   "case": "hse",
+   "scissor_Ha": 0.0440294,
+   "scissor_note": "(NC HSE scissor, results/stage2/SA_ClO4/scissor_nc.json)",
+   "dfpt": {
+    "eps_cart": {
+     "xx": 2.40389132166878,
+     "yy": 2.41319597925161,
+     "zz": 2.67359239635364,
+     "yz": -0.0,
+     "xz": -0.152922315929982,
+     "xy": -0.0
+    },
+    "eps_matrix": [
+     [
+      2.40389132166878,
+      -0.0,
+      -0.152922315929982
+     ],
+     [
+      -0.0,
+      2.41319597925161,
+      -0.0
+     ],
+     [
+      -0.152922315929982,
+      -0.0,
+      2.67359239635364
+     ]
+    ],
+    "asymmetry_max": 0.0,
+    "principal": {
+     "eps": [
+      2.334854875290004,
+      2.4131959792516104,
+      2.742628842732416
+     ],
+     "n": [
+      1.5280231920000442,
+      1.5534464841930058,
+      1.6560884163390601
+     ],
+     "delta_n": 0.1280652243390159,
+     "axes_columns": [
+      [
+       0.9114270298405024,
+       -2.3314683517128287e-15,
+       0.41146174703867683
+      ],
+      [
+       2.6313855122916326e-15,
+       1.0,
+       -1.1102230246251565e-16
+      ],
+      [
+       -0.41146174703867683,
+       1.2212453270876722e-15,
+       0.9114270298405024
+      ]
+     ],
+     "y_principal_index": 1,
+     "y_axis_alignment": 1.0,
+     "xz_angles_from_x_deg": [
+      24.297,
+      -65.703
+     ]
+    },
+    "emacro_file": "results/stage5/SA_ClO4/emacro_cart.txt",
+    "emacro_md5": "b0e0a5e0ba4e9c8b1448ef03f0b1b309",
+    "section": "hse",
+    "anaddb_nc": "results/stage5/SA_ClO4/anaddb_eps_hse_anaddb.nc",
+    "anaddb_nc_md5": "c792218eb3dcf448a3c94fbfc2813a84",
+    "ddb": "results/stage5/SA_ClO4/eps_hse_DDB",
+    "ddb_md5": "84cfd7238e49206654da3e5da2bf1e3a",
+    "ddb_title": "SA_ClO4 DFPT eps_inf, dfpt_sciss 0.0440294000 Ha",
+    "ddb_check_max_abs_diff": 4.884981308350689e-15,
+    "omega_bohr3": 3415.78732572298,
+    "natom": 50,
+    "source": ""
+   },
+   "ipa": {
+    "json": "results/stage3/SA_ClO4/production_ar1083/optic_hse_analysis.json",
+    "json_md5": "5a7d2991375a39687aadfefc17f5b1db",
+    "E_eV": 0.008163416,
+    "scissor_Ha": 0.0440294,
+    "nband_sum": 1012,
+    "do_antiresonant": false,
+    "eps_cart": {
+     "xx": 2.843149,
+     "yy": 2.850714,
+     "zz": 3.097613,
+     "yz": 0.0,
+     "xz": -0.1745849,
+     "xy": 0.0
+    },
+    "principal": {
+     "eps": [
+      2.754353526904539,
+      2.850713999999999,
+      3.18640847309546
+     ],
+     "n": [
+      1.6596245138297214,
+      1.6884057569198225,
+      1.7850513922841156
+     ],
+     "delta_n": 0.12542687845439415,
+     "axes_columns": [
+      [
+       0.8913366723053937,
+       -3.7192471324942744e-15,
+       0.45334196430900503
+      ],
+      [
+       4.268390488895585e-15,
+       0.9999999999999998,
+       1.1102230246251565e-16
+      ],
+      [
+       -0.4533419643090051,
+       2.1094237467877974e-15,
+       0.8913366723053936
+      ]
+     ],
+     "y_principal_index": 1,
+     "y_axis_alignment": 0.9999999999999998,
+     "xz_angles_from_x_deg": [
+      26.958,
+      -63.042
+     ]
+    },
+    "label": "ABINIT 10.8.3 optic, NC scissor"
+   },
+   "lf_change_pct": {
+    "delta_n": 2.1034932202199923,
+    "principal_eps": [
+     -15.230385189006066,
+     -15.34766450609878,
+     -13.927267458334702
+    ],
+    "principal_n": [
+     -7.929584115746533,
+     -7.993296171473878,
+     -7.22460857443645
+    ],
+    "mean_eps": -14.796108215798686,
+    "eps_minus_1_mean": -22.460531697376798,
+    "diag_eps": {
+     "xx": -15.449689000865593,
+     "yy": -15.347664506098823,
+     "zz": -13.688624229248783
+    }
+   }
+  }
+ ]
+}

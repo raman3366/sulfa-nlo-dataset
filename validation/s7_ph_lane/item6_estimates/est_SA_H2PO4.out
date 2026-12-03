@@ -1,0 +1,340 @@
+
+     Program PWSCF v.7.5 starts on 18Nov2026 at 15: 1:22 
+
+     This program is part of the open-source Quantum ESPRESSO suite
+     for quantum simulation of materials; please cite
+         "P. Giannozzi et al., J. Phys.:Condens. Matter 21 395502 (2009);
+         "P. Giannozzi et al., J. Phys.:Condens. Matter 29 465901 (2017);
+         "P. Giannozzi et al., J. Chem. Phys. 152 154105 (2020);
+          URL http://www.quantum-espresso.org", 
+     in publications or presentations arising from this work. More details at
+     http://www.quantum-espresso.org/quote
+
+     Parallel version (MPI & OpenMP), running on       1 processor cores
+     Number of MPI processes:                 1
+     Threads/MPI process:                     1
+
+     MPI processes distributed on     1 nodes
+     8704 MiB available memory on the printing compute node when the environment starts
+
+     Reading input from scf_ph.in
+
+     Current dimensions of program PWSCF are:
+     Max number of different atomic species (ntypx) = 10
+     Max number of k-points (npk) =  40000
+     Max angular momentum in pseudopotentials (lmaxx) =  4
+     file C.pbe-n-kjpaw_psl.1.0.0.UPF: wavefunction(s)  2S 2P renormalized
+     file O.pbe-n-kjpaw_psl.0.1.UPF: wavefunction(s)  2P renormalized
+     Message from routine setup:
+     using ibrav=0 with symmetry is DISCOURAGED, use correct ibrav instead
+
+     Subspace diagonalization in iterative solution of the eigenvalue problem:
+     a serial algorithm will be used
+
+
+     G-vector sticks info
+     --------------------
+     sticks:   dense  smooth     PW     G-vecs:    dense   smooth      PW
+     Sum        8319    4145   1121               802837   283847   39919
+
+     Using Slab Decomposition
+
+
+
+     bravais-lattice index     =            0
+     lattice parameter (alat)  =       9.0784  a.u.
+     unit-cell volume          =    3587.5560 (a.u.)^3
+     number of atoms/cell      =           54
+     number of atomic types    =            6
+     number of electrons       =       184.00
+     number of Kohn-Sham states=           92
+     kinetic-energy cutoff     =      70.0000  Ry
+     charge density cutoff     =     560.0000  Ry
+     scf convergence threshold =      1.1E-12
+     mixing beta               =       0.4000
+     number of iterations used =            8  plain     mixing
+     Exchange-correlation=  SLA  PW   PBX  PBC
+                           (   1   4   3   4   0   0   0)
+
+     celldm(1)=   9.078433  celldm(2)=   0.000000  celldm(3)=   0.000000
+     celldm(4)=   0.000000  celldm(5)=   0.000000  celldm(6)=   0.000000
+
+     crystal axes: (cart. coord. in units of alat)
+               a(1) = (   1.000000   0.000000   0.000000 )  
+               a(2) = (   0.000000   2.259820   0.000000 )  
+               a(3) = (  -0.415000   0.000000   2.121740 )  
+
+     reciprocal axes: (cart. coord. in units 2 pi/alat)
+               b(1) = (  1.000000 -0.000000  0.195594 )  
+               b(2) = (  0.000000  0.442513 -0.000000 )  
+               b(3) = (  0.000000  0.000000  0.471311 )  
+
+
+     PseudoPot. # 1 for H  read from file:
+     /data/pseudo/sssp/H.pbe-rrkjus_psl.1.0.0.UPF
+     MD5 check sum: f52b6d4d1c606e5624b1dc7b2218f220
+     Pseudo is Ultrasoft, Zval =  1.0
+     Generated using "atomic" code by A. Dal Corso  v.5.1
+     Using radial grid of  929 points,  2 beta functions with: 
+                l(1) =   0
+                l(2) =   0
+     Q(r) pseudized with 0 coefficients 
+
+
+     PseudoPot. # 2 for C  read from file:
+     /data/pseudo/sssp/C.pbe-n-kjpaw_psl.1.0.0.UPF
+     MD5 check sum: 5d2aebdfa2cae82b50a7e79e9516da0f
+     Pseudo is Projector augmented-wave + core cor, Zval =  4.0
+     Generated using "atomic" code by A. Dal Corso  v.5.1
+     Shape of augmentation charge: PSQ
+     Using radial grid of 1073 points,  4 beta functions with: 
+                l(1) =   0
+                l(2) =   0
+                l(3) =   1
+                l(4) =   1
+     Q(r) pseudized with 0 coefficients 
+
+
+     PseudoPot. # 3 for N  read from file:
+     /data/pseudo/sssp/N.pbe-n-radius_5.UPF
+     MD5 check sum: 16739722b17309cd8fe442a2ace49922
+     Pseudo is Ultrasoft + core correction, Zval =  5.0
+     Generated using "atomic" code by A. Dal Corso  v.5.1
+     Using radial grid of 1085 points,  4 beta functions with: 
+                l(1) =   0
+                l(2) =   0
+                l(3) =   1
+                l(4) =   1
+     Q(r) pseudized with 0 coefficients 
+
+
+     PseudoPot. # 4 for O  read from file:
+     /data/pseudo/sssp/O.pbe-n-kjpaw_psl.0.1.UPF
+     MD5 check sum: 0234752ac141de4415c5fc33072bef88
+     Pseudo is Projector augmented-wave + core cor, Zval =  6.0
+     Generated using "atomic" code by A. Dal Corso  v.5.0.99 svn rev. 10869
+     Shape of augmentation charge: BESSEL
+     Using radial grid of 1095 points,  4 beta functions with: 
+                l(1) =   0
+                l(2) =   0
+                l(3) =   1
+                l(4) =   1
+     Q(r) pseudized with 0 coefficients 
+
+
+     PseudoPot. # 5 for P  read from file:
+     /data/pseudo/sssp/P.pbe-n-rrkjus_psl.1.0.0.UPF
+     MD5 check sum: 8b930f418f0a4573dca56cd030ffe088
+     Pseudo is Ultrasoft + core correction, Zval =  5.0
+     Generated using "atomic" code by A. Dal Corso  v.5.1
+     Using radial grid of 1147 points,  6 beta functions with: 
+                l(1) =   0
+                l(2) =   0
+                l(3) =   1
+                l(4) =   1
+                l(5) =   2
+                l(6) =   2
+     Q(r) pseudized with 0 coefficients 
+
+
+     PseudoPot. # 6 for S  read from file:
+     /data/pseudo/sssp/s_pbe_v1.4.uspp.F.UPF
+     MD5 check sum: 88d86576ff6df21479756cfb9bdac1df
+     Pseudo is Ultrasoft + core correction, Zval =  6.0
+     Generated by new atomic code, or converted to UPF format
+     Using radial grid of  907 points,  6 beta functions with: 
+                l(1) =   0
+                l(2) =   0
+                l(3) =   1
+                l(4) =   1
+                l(5) =   2
+                l(6) =   2
+     Q(r) pseudized with  8 coefficients,  rinner =    1.300   1.300   1.300
+                                                       1.300   1.300
+
+     atomic species   valence    mass     pseudopotential
+     H                 1.00     1.00800     H ( 1.00)
+     C                 4.00    12.01100     C ( 1.00)
+     N                 5.00    14.00700     N ( 1.00)
+     O                 6.00    15.99900     O ( 1.00)
+     P                 5.00    30.97376     P ( 1.00)
+     S                 6.00    32.06000     S ( 1.00)
+
+      2 Sym. Ops. (no inversion) found ( 1 have fractional translation)
+
+
+
+   Cartesian axes
+
+     site n.     atom                  positions (alat units)
+         1        C      tau(   1) = (   0.7705812   0.3324782   0.1899539  )
+         2        C      tau(   2) = (   0.5630812   1.9273418   1.2508239  )
+         3        C      tau(   3) = (  -0.0630311   0.3352528   0.4270596  )
+         4        C      tau(   4) = (  -0.2705311   1.9245672   1.4879296  )
+         5        H      tau(   5) = (   0.0865453   0.1693589   0.4639678  )
+         6        H      tau(   6) = (  -0.1209547   2.0904611   1.5248378  )
+         7        C      tau(   7) = (  -0.0912189   0.5509560   0.6186448  )
+         8        C      tau(   8) = (  -0.2987189   1.7088640   1.6795148  )
+         9        H      tau(   9) = (   0.0356316   0.5507394   0.8056965  )
+        10        H      tau(  10) = (  -0.1718684   1.7090806   1.8665665  )
+        11        C      tau(  11) = (   0.7124344   0.7592255   0.5701278  )
+        12        C      tau(  12) = (   0.5049344   1.5005945   1.6309978  )
+        13        C      tau(  13) = (   0.5478156   0.7581753   0.3299655  )
+        14        C      tau(  14) = (   0.3403156   1.5016447   1.3908355  )
+        15        H      tau(  15) = (   0.3952442   0.9215228   0.2926968  )
+        16        H      tau(  16) = (   0.1877442   1.3382972   1.3535668  )
+        17        C      tau(  17) = (   0.5776431   0.5431390   0.1382006  )
+        18        C      tau(  18) = (   0.3701431   1.7166810   1.1990706  )
+        19        H      tau(  19) = (   0.0353047   0.5377657   2.0723902  )
+        20        H      tau(  20) = (   0.2428047   1.7220543   1.0115202  )
+        21        N      tau(  21) = (   0.3745257   0.0990551   2.1179756  )
+        22        N      tau(  22) = (   0.5820257   2.1607649   1.0571056  )
+        23        N      tau(  23) = (   0.8241089   1.3110134   0.7046241  )
+        24        N      tau(  24) = (   0.6166089   0.9488066   1.7654941  )
+        25        O      tau(  25) = (   0.0829202   0.1935463   1.1669600  )
+        26        O      tau(  26) = (   0.2904202   2.0662737   0.1060900  )
+        27        O      tau(  27) = (   0.4181720   0.2691099   1.5779623  )
+        28        O      tau(  28) = (   0.6256720   1.9907101   0.5170923  )
+        29        O      tau(  29) = (   0.2387055   0.6838897   1.3263794  )
+        30        O      tau(  30) = (   0.4462055   1.5759303   0.2655094  )
+        31        O      tau(  31) = (  -0.0817759   0.3931358   1.6386413  )
+        32        O      tau(  32) = (   0.1257241   1.8666842   0.5777713  )
+        33        O      tau(  33) = (  -0.1969982   0.9509999   1.0747097  )
+        34        O      tau(  34) = (   0.0105018   1.3088201   0.0138397  )
+        35        O      tau(  35) = (   0.3716050   1.0976299   0.8203112  )
+        36        O      tau(  36) = (   0.1641050   1.1621901   1.8811812  )
+        37        P      tau(  37) = (   0.1618750   0.3708281   1.4184892  )
+        38        P      tau(  38) = (   0.3693750   1.8889919   0.3576192  )
+        39        S      tau(  39) = (   0.6672081   1.0333294   0.8157946  )
+        40        S      tau(  40) = (   0.4597081   1.2264906   1.8766646  )
+        41        H      tau(  41) = (   0.3847084   0.1679742   1.9078334  )
+        42        H      tau(  42) = (   0.5922084   2.0918458   0.8469634  )
+        43        H      tau(  43) = (   0.6085896   2.2352111   0.0179642  )
+        44        H      tau(  44) = (   0.4010896   0.0246089   1.0788342  )
+        45        H      tau(  45) = (   0.9665786   2.2369783   0.0377833  )
+        46        H      tau(  46) = (   0.7590786   0.0228417   1.0986533  )
+        47        H      tau(  47) = (   0.7338193   1.3947084   0.5299271  )
+        48        H      tau(  48) = (   0.5263193   0.8651116   1.5907971  )
+        49        H      tau(  49) = (   0.0364516   1.2908119   0.6985040  )
+        50        H      tau(  50) = (  -0.1710484   0.9690081   1.7593740  )
+        51        H      tau(  51) = (   0.0923486   0.7810829   1.2178303  )
+        52        H      tau(  52) = (   0.2998486   1.4787371   0.1569603  )
+        53        H      tau(  53) = (  -0.2854134   0.3496872   1.5847088  )
+        54        H      tau(  54) = (  -0.0779134   1.9101328   0.5238388  )
+
+     --------------------------------------------
+     DFT-D3 Dispersion Correction (no 3-body):
+     --------------------------------------------
+       Reference C6 values for interpolation: 
+
+         atom   Coordination number   C6
+         H          0.912             6.05
+         H          0.000            15.18
+         C          0.000            98.23
+         C          0.987            86.49
+         C          1.998            58.72
+         C          2.999            51.56
+         C          3.984            36.41
+         N          0.000            50.54
+         N          0.994            44.25
+         N          2.014            39.35
+         N          2.990            31.16
+         O          0.000            31.01
+         O          0.993            25.63
+         O          1.989            20.74
+         P          0.000           383.38
+         P          0.995           361.25
+         P          2.010           351.11
+         P          2.986           303.38
+         S          0.000           268.01
+         S          0.995           261.99
+         S          1.990           251.62
+
+       Values used:
+
+         atom   Coordination number  R0_AB[au]  C6      C8
+         C          3.175            2.750     50.31   1455.02
+         C          3.175            2.750     50.31   1455.02
+         C          3.177            2.750     50.30   1454.73
+         C          3.177            2.750     50.30   1454.73
+         H          1.009            2.062      6.17     74.62
+         H          1.009            2.062      6.17     74.62
+         C          3.231            2.750     49.68   1436.90
+         C          3.231            2.750     49.68   1436.90
+         H          1.010            2.062      6.17     74.61
+         H          1.010            2.062      6.17     74.61
+         C          3.174            2.750     50.33   1455.51
+         C          3.174            2.750     50.33   1455.51
+         C          3.238            2.750     49.59   1434.19
+         C          3.238            2.750     49.59   1434.19
+         H          1.008            2.062      6.17     74.63
+         H          1.008            2.062      6.17     74.63
+         C          3.175            2.750     50.31   1455.15
+         C          3.175            2.750     50.31   1455.15
+         H          1.008            2.062      6.17     74.64
+         H          1.008            2.062      6.17     74.64
+         N          4.070            2.478     31.16    687.49
+         N          4.070            2.478     31.16    687.49
+         N          3.040            2.478     31.28    689.98
+         N          3.040            2.478     31.28    689.98
+         O          1.046            2.345     25.55    515.58
+         O          1.046            2.345     25.55    515.58
+         O          1.151            2.345     25.33    511.20
+         O          1.151            2.345     25.33    511.20
+         O          2.017            2.345     20.81    419.93
+         O          2.017            2.345     20.81    419.93
+         O          2.004            2.345     20.82    420.07
+         O          2.004            2.345     20.82    420.07
+         O          1.052            2.345     25.54    515.35
+         O          1.052            2.345     25.54    515.35
+         O          1.048            2.345     25.54    515.50
+         O          1.048            2.345     25.54    515.50
+         P          4.237            3.309    303.38  16807.02
+         P          4.237            3.309    303.38  16807.02
+         S          4.298            3.128    251.62  12327.25
+         S          4.298            3.128    251.62  12327.25
+         H          1.029            2.062      6.16     74.43
+         H          1.029            2.062      6.16     74.43
+         H          1.026            2.062      6.16     74.45
+         H          1.026            2.062      6.16     74.45
+         H          1.016            2.062      6.17     74.55
+         H          1.016            2.062      6.17     74.55
+         H          1.042            2.062      6.15     74.31
+         H          1.042            2.062      6.15     74.31
+         H          1.043            2.062      6.15     74.31
+         H          1.043            2.062      6.15     74.31
+         H          1.092            2.062      6.12     73.97
+         H          1.092            2.062      6.12     73.97
+         H          1.135            2.062      6.10     73.76
+         H          1.135            2.062      6.10     73.76
+
+         Molecular C6 ( Ry / a.u.^6 ) =     81209.35
+
+
+     number of k points=    12
+                       cart. coord. in units 2pi/alat
+        k(    1) = (   0.0000000   0.0000000   0.0000000), wk =   0.1000000
+        k(    2) = (   0.0000000   0.0000000  -0.2356556), wk =   0.1000000
+        k(    3) = (   0.0000000  -0.2212566   0.0000000), wk =   0.1000000
+        k(    4) = (   0.0000000  -0.2212566  -0.2356556), wk =   0.1000000
+        k(    5) = (   0.2000000   0.0000000   0.0391188), wk =   0.2000000
+        k(    6) = (   0.2000000   0.0000000  -0.1965368), wk =   0.2000000
+        k(    7) = (   0.2000000  -0.2212566   0.0391188), wk =   0.2000000
+        k(    8) = (   0.2000000  -0.2212566  -0.1965368), wk =   0.2000000
+        k(    9) = (   0.4000000   0.0000000   0.0782377), wk =   0.2000000
+        k(   10) = (   0.4000000   0.0000000  -0.1574180), wk =   0.2000000
+        k(   11) = (   0.4000000  -0.2212566   0.0782377), wk =   0.2000000
+        k(   12) = (   0.4000000  -0.2212566  -0.1574180), wk =   0.2000000
+
+     Dense  grid:   802837 G-vectors     FFT dimensions: (  72, 160, 150)
+
+     Smooth grid:   283847 G-vectors     FFT dimensions: (  50, 120, 108)
+
+     Estimated max dynamical RAM per process >       4.38 GB
+
+     Check: negative core charge=   -0.000002
+
+     Initial potential from superposition of free atoms
+
+     starting charge     183.9989, renormalised to     184.0000
+     Starting wfcs are  150 randomized atomic wfcs

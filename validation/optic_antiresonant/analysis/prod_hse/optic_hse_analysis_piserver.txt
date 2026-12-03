@@ -1,0 +1,40 @@
+== KDP_c_midH  optic_hse  (/data/runs/antiresonant/analysis/data/prod_hse)
+Frame: Cartesian frame of the conventional cell as read from the input: x || a, y in the a-b plane (y || b for orthorhombic and b-unique monoclinic cells), z = x cross y. Every QE CELL_PARAMETERS and ABINIT rprim (calculation cell) is written in this frame, so tensors from optic/DFPT/ph.x are in this frame.
+  model frame: Cartesian x||a, y||b, z||c of the tetragonal cell
+  conventional lattice vectors in this frame (A): 7.4521 0.0000 0.0000; 0.0000 7.4521 0.0000; 0.0000 0.0000 6.9740
+  (frame source: repo/systems/KDP_c_midH/system_info.json)
+Settings: ecut 42.0 Ha, k [6, 6, 6], nband 484 (converged 440), nband_sum 440, broadening 0.002 Ha, scissor 0.0669227 Ha
+Symmetry: point group -42m (I-42d) from repo/systems/KDP_c_midH/03_abinit_optics/gs.abi
+Units: column 3 of ChiTotRe/ChiTotIm = chi(2)(-2w;w,w) in 1e-12 m/V = pm/V: file header '# eV *10^-7 esu *10^-12 m/V SI units' and ABINIT 10.0.3 (f77dbb1) src/67_common/m_optic_tools.F90 nlinopt: write(fout2,'(f15.6,2es15.6)') ene,totre,totre*4._dp*pi*(1._dp/30000._dp)*(1._dp/1.d-5) with totre = Re chi_esu/1.d-7 (chi_SI = 4 pi/3e4 chi_esu); column 1 = hbar omega (fundamental) in eV; column3/column2 = 4 pi/0.3 checked in every file
+chi(2): computed 18 components (xxx xyy xzz xyz xxz xxy yxx yyy yzz yyz yxz yxy zxx zyy zzz zyz zxz zxy); Im read: True
+  1064 nm (hbar w = 1.16527 eV), d_il = chi_ijk/2 in pm/V, calculation frame:
+    d11=  0.0000   d12=  0.0000   d13=  0.0000   d14=  0.5704 +9.5e-03i   d15=  0.0000   d16=  0.0000 
+    d21=  0.0000   d22=  0.0000   d23=  0.0000   d24=  0.0000   d25=  0.5704 +9.5e-03i   d26=  0.0000 
+    d31=  0.0000   d32=  0.0000   d33=  0.0000   d34=  0.0000   d35=  0.0000   d36=  0.5843 +9.7e-03i 
+    max |d| = 0.5844 pm/V (d36; modulus of the complex d)
+    symmetry: 2 independent; forbidden components computed: max 0.0e+00 of max |chi|; inferred from symmetry: none; missing: none
+    KDP tetragonal frame x_t || a_t, y_t || b_t, z || c (identical to the calculation frame): d36 =     0.5843 +9.7e-03i pm/V, d14 =     0.5704 +9.5e-03i pm/V, d25 =     0.5704 +9.5e-03i pm/V; |d36|/0.39 pm/V = 1.498; R = [[1.0, 0.0, 0.0], [0.0, 1.0, 0.0], [0.0, 0.0, 1.0]] (kdp_models.json match: True)
+  1550 nm (hbar w = 0.79990 eV), d_il = chi_ijk/2 in pm/V, calculation frame:
+    d11=  0.0000   d12=  0.0000   d13=  0.0000   d14=  0.5125 +7.9e-03i   d15=  0.0000   d16=  0.0000 
+    d21=  0.0000   d22=  0.0000   d23=  0.0000   d24=  0.0000   d25=  0.5125 +7.9e-03i   d26=  0.0000 
+    d31=  0.0000   d32=  0.0000   d33=  0.0000   d34=  0.0000   d35=  0.0000   d36=  0.5249 +8.0e-03i 
+    max |d| = 0.5250 pm/V (d36; modulus of the complex d)
+    symmetry: 2 independent; forbidden components computed: max 0.0e+00 of max |chi|; inferred from symmetry: none; missing: none
+    KDP tetragonal frame x_t || a_t, y_t || b_t, z || c (identical to the calculation frame): d36 =     0.5249 +8.0e-03i pm/V, d14 =     0.5125 +7.9e-03i pm/V, d25 =     0.5125 +7.9e-03i pm/V; |d36|/0.39 pm/V = 1.346; R = [[1.0, 0.0, 0.0], [0.0, 1.0, 0.0], [0.0, 0.0, 1.0]] (kdp_models.json match: True)
+  Kleinman sets at the lowest omega (0.008163 eV, Re chi):
+    xxy/yxx      zero (forbidden)
+    xxz/zxx      zero (forbidden)
+    xyy/yxy      zero (forbidden)
+    yyz/zyy      zero (forbidden)
+    xzz/zxz      zero (forbidden)
+    yzz/zyz      zero (forbidden)
+    xyz/yxz/zxy  (d14/d25/d36): Re chi = 8.3405e-01, 8.3405e-01, 8.5454e-01 pm/V; ratios 1.000, 1.000, 1.025; spread 2.4 % (size 1.00 of max)
+Linear eps: computed xx yy zz yz xz xy (calculation frame)
+  1064 nm (1.16527 eV): Re eps xx=2.42840 yy=2.42840 zz=2.28099 yz=0.00000 xz=0.00000 xy=0.00000; max Im eps_ii 8.9e-04
+    principal n = 1.51029 1.55833 1.55833; Delta n = 0.04804
+  532 nm (2.33053 eV): Re eps xx=2.45773 yy=2.45773 zz=2.30616 yz=0.00000 xz=0.00000 xy=0.00000; max Im eps_ii 1.9e-03
+    principal n = 1.51860 1.56772 1.56772; Delta n = 0.04911
+  546 nm (2.27077 eV): Re eps xx=2.45570 yy=2.45570 zz=2.30442 yz=0.00000 xz=0.00000 xy=0.00000; max Im eps_ii 1.8e-03
+    principal n = 1.51803 1.56707 1.56707; Delta n = 0.04904
+  lowest omega (eps_inf) (0.00816 eV): Re eps xx=2.41898 yy=2.41898 zz=2.27289 yz=0.00000 xz=0.00000 xy=0.00000; max Im eps_ii 6.1e-06
+    principal n = 1.50761 1.55531 1.55531; Delta n = 0.04769

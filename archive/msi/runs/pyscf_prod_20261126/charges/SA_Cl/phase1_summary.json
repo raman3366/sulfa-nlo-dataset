@@ -1,0 +1,421 @@
+{
+ "salt": "SA_Cl",
+ "meta": {
+  "script": {
+   "path": "/data/runs/pyscf_prod_20261126/scripts/sc_esp_charges.py",
+   "md5": "9384e3462a4fa5ab4fb02073b8878905"
+  },
+  "modules": {
+   "cut_cluster_gen": {
+    "path": "/data/runs/pyscf_prod_20261126/scripts/cut_cluster_gen.py",
+    "md5": "ddbcbff7b2558aa1b574f1d62c10c472"
+   },
+   "esp_fit": {
+    "path": "/data/runs/pyscf_prod_20261126/scripts/esp_fit.py",
+    "md5": "7a569c36f33a9669d29b2a74e769f8e4"
+   }
+  },
+  "args": {
+   "salt": "SA_Cl",
+   "relax_out": "/data/runs/pyscf_prod_20261126/inputs/SA_Cl/relax_fixedcell.out",
+   "scf_in": "/data/runs/pyscf_prod_20261126/inputs/SA_Cl/scf.in",
+   "projwfc_out": "/data/runs/pyscf_prod_20261126/inputs/SA_Cl/projwfc.out",
+   "clusters": "/data/runs/pyscf_prod_20261126/clusters/SA_Cl",
+   "charges_dir": "/data/runs/pyscf_prod_20261126/charges/SA_Cl",
+   "rc": 20.0,
+   "partner_radii": "15,25",
+   "fit_set": "spheres",
+   "basis": "aug-cc-pvdz",
+   "xc": "camb3lyp",
+   "grid_level": 5,
+   "conv_tol": 1e-12,
+   "conv_tol_grad": 1e-08,
+   "max_memory": 4500,
+   "max_cycles": 12,
+   "dq_tol": 0.001,
+   "dmu_tol": 0.001,
+   "esp_density": 1.0,
+   "accel": "anderson",
+   "anderson_depth": 3
+  },
+  "versions": {
+   "pyscf": "2.14.0",
+   "numpy": "2.5.4",
+   "python": "3.12.16"
+  },
+  "host": "msi",
+  "omp_threads": 4,
+  "start": "2026-11-27 05:18:25",
+  "end": "2026-11-27 05:33:20",
+  "wall_s": 895.1
+ },
+ "clusters": {
+  "cation_loewdin_rc15.json": {
+   "md5": "f2d3cad930f0657a48d91f54508ca958",
+   "n_ions": 119,
+   "n_charges": 1240,
+   "mm_total_charge": -1.0000000000000053,
+   "qm_charge": 1,
+   "min_qm_mm_distance_A": 1.923499598051462,
+   "ewald_correction_field_au": [
+    -0.0020016382083983646,
+    -0.0017779209031313734,
+    -0.003899733942125185
+   ],
+   "E_fit_spheres_au": [
+    0.0020016382083983646,
+    0.0017779209031313734,
+    0.003899733942125185
+   ],
+   "E_fit_nuclei_au": [
+    0.0019845131277916182,
+    0.001724417377084106,
+    0.003913439879096451
+   ],
+   "fit_set_difference_norm_au": 5.7825153640422904e-05,
+   "implied_beta_vec_shift_au_at_gate_slope": 1.0565489163395596,
+   "rms_after_fit_spheres_au": 0.005141914240264577,
+   "ewald_param_check_max_abs_diff_au": 3.577910537289064e-14,
+   "ewald_selftest_rocksalt_madelung": 1.747565
+  },
+  "cation_loewdin_rc20.json": {
+   "md5": "d2c2465f01939d54d76594e92dd829b2",
+   "n_ions": 281,
+   "n_charges": 2941,
+   "mm_total_charge": -1.0000000000000302,
+   "qm_charge": 1,
+   "min_qm_mm_distance_A": 1.923499598051462,
+   "ewald_correction_field_au": [
+    0.0021913577422913288,
+    0.0005681924552760448,
+    0.006401183902847973
+   ],
+   "E_fit_spheres_au": [
+    -0.0021913577422913288,
+    -0.0005681924552760448,
+    -0.006401183902847973
+   ],
+   "E_fit_nuclei_au": [
+    -0.0022283763481979737,
+    -0.00036486969492914383,
+    -0.006340026983053158
+   ],
+   "fit_set_difference_norm_au": 0.00021552422345793104,
+   "implied_beta_vec_shift_au_at_gate_slope": 3.9379382570324766,
+   "rms_after_fit_spheres_au": 0.001804836071545454,
+   "ewald_param_check_max_abs_diff_au": 3.577910537289064e-14,
+   "ewald_selftest_rocksalt_madelung": 1.747565
+  },
+  "cation_loewdin_rc25.json": {
+   "md5": "1f1d393470e95442fc6f55e249c70996",
+   "n_ions": 571,
+   "n_charges": 5986,
+   "mm_total_charge": -1.0000000000000373,
+   "qm_charge": 1,
+   "min_qm_mm_distance_A": 1.923499598051462,
+   "ewald_correction_field_au": [
+    -0.0031263995178832525,
+    0.002229780943800993,
+    -0.0052938253340596535
+   ],
+   "E_fit_spheres_au": [
+    0.0031263995178832525,
+    -0.002229780943800993,
+    0.0052938253340596535
+   ],
+   "E_fit_nuclei_au": [
+    0.003134158581644123,
+    -0.0022686142837798303,
+    0.0052801876274054015
+   ],
+   "fit_set_difference_norm_au": 4.1883390587972385e-05,
+   "implied_beta_vec_shift_au_at_gate_slope": 0.7652699241150707,
+   "rms_after_fit_spheres_au": 0.0016499440717620214,
+   "ewald_param_check_max_abs_diff_au": 3.577910537289064e-14,
+   "ewald_selftest_rocksalt_madelung": 1.747565
+  },
+  "anion_loewdin_rc15.json": {
+   "md5": "0a0abaf0cb343b6c83e0859cd1f98eb2",
+   "n_ions": 99,
+   "n_charges": 1049,
+   "mm_total_charge": 0.9999999999999871,
+   "qm_charge": -1,
+   "min_qm_mm_distance_A": 2.0397945168126714,
+   "ewald_correction_field_au": [
+    -0.00013175857644413653,
+    -0.0016146424731216975,
+    -0.004932580498545922
+   ],
+   "E_fit_spheres_au": [
+    0.00013175857644413653,
+    0.0016146424731216975,
+    0.004932580498545922
+   ],
+   "E_fit_nuclei_au": null,
+   "fit_set_difference_norm_au": null,
+   "implied_beta_vec_shift_au_at_gate_slope": null,
+   "rms_after_fit_spheres_au": 0.0007046237226981346,
+   "ewald_param_check_max_abs_diff_au": 1.3818807209631245e-14,
+   "ewald_selftest_rocksalt_madelung": 1.747565
+  },
+  "anion_loewdin_rc20.json": {
+   "md5": "af843b4e88eae3058462d95476925242",
+   "n_ions": 281,
+   "n_charges": 2960,
+   "mm_total_charge": 0.9999999999999822,
+   "qm_charge": -1,
+   "min_qm_mm_distance_A": 2.0397945168126714,
+   "ewald_correction_field_au": [
+    -0.00023444537041519364,
+    0.0021506345797628595,
+    -0.0006285366888898668
+   ],
+   "E_fit_spheres_au": [
+    0.00023444537041519364,
+    -0.0021506345797628595,
+    0.0006285366888898668
+   ],
+   "E_fit_nuclei_au": null,
+   "fit_set_difference_norm_au": null,
+   "implied_beta_vec_shift_au_at_gate_slope": null,
+   "rms_after_fit_spheres_au": 0.0002388303793585069,
+   "ewald_param_check_max_abs_diff_au": 1.3818807209631245e-14,
+   "ewald_selftest_rocksalt_madelung": 1.747565
+  },
+  "anion_loewdin_rc25.json": {
+   "md5": "742234b42193d8a56f4efc7bd26d413f",
+   "n_ions": 571,
+   "n_charges": 6005,
+   "mm_total_charge": 0.9999999999999574,
+   "qm_charge": -1,
+   "min_qm_mm_distance_A": 2.0397945168126714,
+   "ewald_correction_field_au": [
+    0.0021137846702600294,
+    -0.0002295382729077816,
+    -0.0018776325552914883
+   ],
+   "E_fit_spheres_au": [
+    -0.0021137846702600294,
+    0.0002295382729077816,
+    0.0018776325552914883
+   ],
+   "E_fit_nuclei_au": null,
+   "fit_set_difference_norm_au": null,
+   "implied_beta_vec_shift_au_at_gate_slope": null,
+   "rms_after_fit_spheres_au": 7.886712126631658e-05,
+   "ewald_param_check_max_abs_diff_au": 1.3818807209631245e-14,
+   "ewald_selftest_rocksalt_madelung": 1.747565
+  },
+  "cation_espsc_rc15.json": {
+   "md5": "b78d7b3ebca0420674272f7d329c6341",
+   "n_ions": 119,
+   "n_charges": 1240,
+   "mm_total_charge": -1.000000000000006,
+   "qm_charge": 1,
+   "min_qm_mm_distance_A": 1.923499598051462,
+   "ewald_correction_field_au": [
+    -0.002745454911362031,
+    -0.003636630419552934,
+    -0.0007127526582813793
+   ],
+   "E_fit_spheres_au": [
+    0.002745454911362031,
+    0.003636630419552934,
+    0.0007127526582813793
+   ],
+   "E_fit_nuclei_au": [
+    0.002698267639614393,
+    0.0036956377314766005,
+    0.0007720292420020238
+   ],
+   "fit_set_difference_norm_au": 9.603236357100081e-05,
+   "implied_beta_vec_shift_au_at_gate_slope": 1.754649720351793,
+   "rms_after_fit_spheres_au": 0.0064118761700216334,
+   "ewald_param_check_max_abs_diff_au": 1.9022110275823678e-14,
+   "ewald_selftest_rocksalt_madelung": 1.747565
+  },
+  "cation_espsc_rc20.json": {
+   "md5": "5cd1c96a780158b540bcc47136db0a0e",
+   "n_ions": 281,
+   "n_charges": 2941,
+   "mm_total_charge": -1.0000000000000249,
+   "qm_charge": 1,
+   "min_qm_mm_distance_A": 1.923499598051462,
+   "ewald_correction_field_au": [
+    0.002239930830522815,
+    -0.0001822972773706053,
+    0.006406910161825025
+   ],
+   "E_fit_spheres_au": [
+    -0.002239930830522815,
+    0.0001822972773706053,
+    -0.006406910161825025
+   ],
+   "E_fit_nuclei_au": [
+    -0.002277577488463203,
+    0.0004436610306251203,
+    -0.006336113421468692
+   ],
+   "fit_set_difference_norm_au": 0.00027338701654330534,
+   "implied_beta_vec_shift_au_at_gate_slope": 4.995174900291403,
+   "rms_after_fit_spheres_au": 0.001941918402018311,
+   "ewald_param_check_max_abs_diff_au": 1.9022110275823678e-14,
+   "ewald_selftest_rocksalt_madelung": 1.747565
+  },
+  "cation_espsc_rc25.json": {
+   "md5": "b29765bb86034e82fc174da11489538e",
+   "n_ions": 571,
+   "n_charges": 5986,
+   "mm_total_charge": -1.0000000000000506,
+   "qm_charge": 1,
+   "min_qm_mm_distance_A": 1.923499598051462,
+   "ewald_correction_field_au": [
+    -0.003139655860469268,
+    0.0023735283627746603,
+    -0.006317704580275983
+   ],
+   "E_fit_spheres_au": [
+    0.003139655860469268,
+    -0.0023735283627746603,
+    0.006317704580275983
+   ],
+   "E_fit_nuclei_au": [
+    0.0031452703567069256,
+    -0.0023802561209580364,
+    0.006310649163491159
+   ],
+   "fit_set_difference_norm_au": 1.125007574126653e-05,
+   "implied_beta_vec_shift_au_at_gate_slope": 0.20555510162733034,
+   "rms_after_fit_spheres_au": 0.001828301065464544,
+   "ewald_param_check_max_abs_diff_au": 1.9022110275823678e-14,
+   "ewald_selftest_rocksalt_madelung": 1.747565
+  },
+  "anion_espsc_rc15.json": {
+   "md5": "3164d92ff1f823964e69a167655751ab",
+   "n_ions": 99,
+   "n_charges": 1049,
+   "mm_total_charge": 0.9999999999999909,
+   "qm_charge": -1,
+   "min_qm_mm_distance_A": 2.0397945168126714,
+   "ewald_correction_field_au": [
+    -0.00023801725581328351,
+    -0.0027992501411385783,
+    -0.003547456955881703
+   ],
+   "E_fit_spheres_au": [
+    0.00023801725581328351,
+    0.0027992501411385783,
+    0.003547456955881703
+   ],
+   "E_fit_nuclei_au": null,
+   "fit_set_difference_norm_au": null,
+   "implied_beta_vec_shift_au_at_gate_slope": null,
+   "rms_after_fit_spheres_au": 0.0008643936291307017,
+   "ewald_param_check_max_abs_diff_au": 1.4425960426223128e-14,
+   "ewald_selftest_rocksalt_madelung": 1.747565
+  },
+  "anion_espsc_rc20.json": {
+   "md5": "46374b4d43a417086ffebd31d1f52a03",
+   "n_ions": 281,
+   "n_charges": 2960,
+   "mm_total_charge": 0.9999999999999787,
+   "qm_charge": -1,
+   "min_qm_mm_distance_A": 2.0397945168126714,
+   "ewald_correction_field_au": [
+    6.845248181218242e-05,
+    0.0017563698254526347,
+    -0.001068872973644172
+   ],
+   "E_fit_spheres_au": [
+    -6.845248181218242e-05,
+    -0.0017563698254526347,
+    0.001068872973644172
+   ],
+   "E_fit_nuclei_au": null,
+   "fit_set_difference_norm_au": null,
+   "implied_beta_vec_shift_au_at_gate_slope": null,
+   "rms_after_fit_spheres_au": 0.0004016033884551204,
+   "ewald_param_check_max_abs_diff_au": 1.4425960426223128e-14,
+   "ewald_selftest_rocksalt_madelung": 1.747565
+  },
+  "anion_espsc_rc25.json": {
+   "md5": "ec4d7940439e94147fc796a6f33fd83b",
+   "n_ions": 571,
+   "n_charges": 6005,
+   "mm_total_charge": 0.9999999999999503,
+   "qm_charge": -1,
+   "min_qm_mm_distance_A": 2.0397945168126714,
+   "ewald_correction_field_au": [
+    0.002239228678769177,
+    -0.0002885389260182346,
+    -0.002302505415072166
+   ],
+   "E_fit_spheres_au": [
+    -0.002239228678769177,
+    0.0002885389260182346,
+    0.002302505415072166
+   ],
+   "E_fit_nuclei_au": null,
+   "fit_set_difference_norm_au": null,
+   "implied_beta_vec_shift_au_at_gate_slope": null,
+   "rms_after_fit_spheres_au": 6.720579279677666e-05,
+   "ewald_param_check_max_abs_diff_au": 1.4425960426223128e-14,
+   "ewald_selftest_rocksalt_madelung": 1.747565
+  }
+ },
+ "frame": "crystal Cartesian frame of the calculation cell: x || a, y || b, z = x cross y (system_info 'frame')",
+ "T8": {
+  "pass": true,
+  "cycles": 8,
+  "history": [
+   {
+    "cycle": 1,
+    "dq_max": 1.3304182081716793,
+    "residual_max": 1.3304182081716793,
+    "dmu_max_au": null
+   },
+   {
+    "cycle": 2,
+    "dq_max": 0.9837870000721647,
+    "residual_max": 0.9837870000721647,
+    "dmu_max_au": 5.558885913262368
+   },
+   {
+    "cycle": 3,
+    "dq_max": 0.45197566910674514,
+    "residual_max": 0.05117284473344108,
+    "dmu_max_au": 2.5635665671074985
+   },
+   {
+    "cycle": 4,
+    "dq_max": 0.012471815752864768,
+    "residual_max": 0.012552154320037978,
+    "dmu_max_au": 0.11675399091403671
+   },
+   {
+    "cycle": 5,
+    "dq_max": 0.0044345724785300675,
+    "residual_max": 0.0016868428971735794,
+    "dmu_max_au": 0.03431994578908846
+   },
+   {
+    "cycle": 6,
+    "dq_max": 0.0004910305818442984,
+    "residual_max": 0.0004184979401092477,
+    "dmu_max_au": 0.004880096588100348
+   },
+   {
+    "cycle": 7,
+    "dq_max": 0.000330673896707729,
+    "residual_max": 0.0002419751744276305,
+    "dmu_max_au": 0.002086934646084173
+   },
+   {
+    "cycle": 8,
+    "dq_max": 9.449317465877807e-05,
+    "residual_max": 2.4494688740890613e-05,
+    "dmu_max_au": 0.0005963622844548574
+   }
+  ]
+ }
+}

@@ -1,0 +1,54 @@
+=== Validation 1: AlP k6, nband_sum 38 (piserver ARM64 10.8.3 vs msi x86 10.8.3 and 10.0.3) ===
+T: ARM 10.8.3 vs x86 10.8.3 (all files)     files 15, bytes-identical 14, all rows identical 14, all value columns identical 14, max|dE| 0.0e+00 eV, worst max|d|/max 2.40e-12, missing []
+F: ARM 10.8.3 vs x86 10.8.3 (all files)     files 15, bytes-identical 14, all rows identical 14, all value columns identical 14, max|dE| 0.0e+00 eV, worst max|d|/max 2.40e-12, missing []
+T: ARM 10.8.3 vs 10.0.3 T (all files)       files 15, bytes-identical  0, all rows identical  0, all value columns identical 14, max|dE| 1.0e-06 eV, worst max|d|/max 3.83e-07, missing []
+
+comparison (999 frequencies)                       Re max|d|/max Im max|d|/max   first point Re chi (a vs b)
+10.8.3 nlinopt .TRUE. vs 10.0.3 nlinopt                0.00e+00     0.00e+00   21.622740 vs 21.622740 (0.008 eV)
+10.8.3 nonlin2 .TRUE. vs 10.0.3 nonlin2 .TRUE.         0.00e+00     0.00e+00   21.622820 vs 21.622820 (0.008 eV)
+10.8.3 nonlin2 .FALSE. vs 10.0.3 nonlin2 .FALSE.       0.00e+00     0.00e+00   43.061340 vs 43.061340 (0.008 eV)
+10.8.3 nlinopt .FALSE. vs 10.0.3 nonlin2 .FALSE.       6.47e-04     6.84e-04   43.076580 vs 43.061340 (0.008 eV)
+ARM nlinopt .TRUE. vs x86 nlinopt .TRUE.               0.00e+00     0.00e+00   21.622740 vs 21.622740 (0.008 eV)
+ARM nonlin2 .TRUE. vs x86 nonlin2 .TRUE.               0.00e+00     0.00e+00   21.622820 vs 21.622820 (0.008 eV)
+ARM nlinopt .FALSE. vs x86 nlinopt .FALSE.             0.00e+00     0.00e+00   43.076580 vs 43.076580 (0.008 eV)
+ARM nonlin2 .FALSE. vs x86 nonlin2 .FALSE.             0.00e+00     0.00e+00   43.061340 vs 43.061340 (0.008 eV)
+linopt (eps_xx) ARM 10.8.3 vs 10.0.3: bytes identical False, rows identical 4061/6993, value rows identical 6977/6993, max|dE| 1.0e-06 eV, max rel 3.83e-07 at {'block': 6, 'column': 1}
+linopt ARM vs x86 10.8.3 (T)          bytes identical False, rows identical 6992/6993, max|dE| 0.0e+00 eV, max rel 2.40e-12 at {'block': 3, 'column': 1}
+linopt ARM vs x86 10.8.3 (F)          bytes identical False, rows identical 6992/6993, max|dE| 0.0e+00 eV, max rel 2.40e-12 at {'block': 3, 'column': 1}
+linopt ARM 2 ranks vs ARM 1 rank (F)  bytes identical False, rows identical 6992/6993, max|dE| 0.0e+00 eV, max rel 2.40e-12 at {'block': 3, 'column': 1}
+linopt ARM 2 ranks vs x86 1 rank (F)  bytes identical True, rows identical 6993/6993, max|dE| 0.0e+00 eV, max rel 0.00e+00 at None
+(R+AR)/R, 10.8.3 nlinopt ARM, first three points: 1.9922 / 1.9837 / 1.9753
+MPI AlP .FALSE. 2 ranks vs 1 rank (ARM): 14 of 15 files byte-identical
+
+=== Validation 2: KDP_c_midH, nband_sum 160, HSE scissor 0.0669227 Ha, xyz (d14) and zxy (d36) ===
+T: ARM 10.8.3 vs x86 10.8.3 (all files)     files 28, bytes-identical 28, all rows identical 28, all value columns identical 28, max|dE| 0.0e+00 eV, worst max|d|/max 0.00e+00, missing []
+Fn: ARM 10.8.3 vs x86 10.8.3 (all files)    files 14, bytes-identical 14, all rows identical 14, all value columns identical 14, max|dE| 0.0e+00 eV, worst max|d|/max 0.00e+00, missing []
+T: ARM 10.8.3 vs ARM 10.0.3 T (all files)   files 28, bytes-identical  0, all rows identical  0, all value columns identical 28, max|dE| 1.0e-06 eV, worst max|d|/max 0.00e+00, missing []
+
+-- xyz (d14)
+                                                      static         1550 nm         1064 nm
+Re d .TRUE. ARM (pm/V)                              0.472681        0.579588        0.644312
+Re d true = Fn/2 ARM (pm/V)                         0.471798        0.487263        0.505580
+ARM/x86 - 1, .TRUE. nlinopt                          0.0e+00         0.0e+00         0.0e+00
+ARM 10.8.3/10.0.3 - 1, .TRUE. nlinopt                0.0e+00         0.0e+00         0.0e+00
+ARM/x86 - 1, .FALSE. nlinopt                         0.0e+00         0.0e+00         0.0e+00
+ARM nlinopt .F. / 10.0.3 nonlin2 .F.                 1.00093         1.00090         1.00090
+x86 nlinopt .F. / 10.0.3 nonlin2 .F.                 1.00093         1.00090         1.00090
+(R+AR)/R ARM 10.8.3                                   1.9963          1.6814          1.5694
+(R+AR)/R x86 10.8.3                                   1.9963          1.6814          1.5694
+spectrum, ARM nlinopt .F. vs 10.0.3 nonlin2 .F.: Re 3.13e-03 (at 6.58 eV), Im 2.43e-03; for E < 3.5 eV: Re 9.08e-04, Im 9.66e-02
+spectrum, ARM vs x86 nlinopt .F.: Re 0.00e+00, Im 0.00e+00; ARM 10.8.3 vs 10.0.3 nlinopt .T.: Re 0.00e+00, Im 0.00e+00
+
+-- zxy (d36)
+                                                      static         1550 nm         1064 nm
+Re d .TRUE. ARM (pm/V)                              0.539536        0.657302        0.728513
+Re d true = Fn/2 ARM (pm/V)                         0.538562        0.555485        0.575538
+ARM/x86 - 1, .TRUE. nlinopt                          0.0e+00         0.0e+00         0.0e+00
+ARM 10.8.3/10.0.3 - 1, .TRUE. nlinopt                0.0e+00         0.0e+00         0.0e+00
+ARM/x86 - 1, .FALSE. nlinopt                         0.0e+00         0.0e+00         0.0e+00
+ARM nlinopt .F. / 10.0.3 nonlin2 .F.                 0.99856         0.99852         0.99851
+x86 nlinopt .F. / 10.0.3 nonlin2 .F.                 0.99856         0.99852         0.99851
+(R+AR)/R ARM 10.8.3                                   1.9964          1.6902          1.5800
+(R+AR)/R x86 10.8.3                                   1.9964          1.6902          1.5800
+spectrum, ARM nlinopt .F. vs 10.0.3 nonlin2 .F.: Re 6.65e-03 (at 6.57 eV), Im 3.70e-03; for E < 3.5 eV: Re 1.65e-03, Im 9.93e-02
+spectrum, ARM vs x86 nlinopt .F.: Re 0.00e+00, Im 0.00e+00; ARM 10.8.3 vs 10.0.3 nlinopt .T.: Re 0.00e+00, Im 0.00e+00

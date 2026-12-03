@@ -1,0 +1,89 @@
+{
+ "label": "KDP_b optic_pbe_shg213 (piserver ARM64, one-component SHG job, scissor 0 unchanged)",
+ "run_dir": "/data/runs/validation/optic1083/reruns/data/piserver_KDP_b_ice_production_ar1083",
+ "stem": "optic_pbe_shg213",
+ "input_log": {
+  "do_antiresonant": "FALSE",
+  "nonlin_comp": [
+   213
+  ],
+  "scissor_Ha": 0.0,
+  "optic_version": "10.8.3",
+  "ar_line": true,
+  "completed": true,
+  "nc_version": "10.8.3",
+  "nc_do_antiresonant": 0,
+  "nc_components": [
+   213
+  ],
+  "ok": true
+ },
+ "static_RAR_minus_2R": {
+  "E_eV": 0.0081634158737943,
+  "max_abs_2R": 6.326678215539052e-09,
+  "components": {
+   "213": {
+    "R_plus_AR": 6.312771351991139e-09,
+    "two_R": 6.326678215539052e-09,
+    "diff_of_max_2R": 0.0021981303733381798,
+    "ratio": 1.9956037392533237
+   }
+  },
+  "worst": 0.0021981303733381798,
+  "worst_component": "213",
+  "limit": 0.004,
+  "ok_at_E1": true,
+  "omega0_diff_of_max_2R": {
+   "213": 0.00010491777066992174
+  },
+  "omega0_worst": 0.00010491777066992174,
+  "omega0_worst_component": "213",
+  "ok": true
+ },
+ "static_omega_trend_info": {
+  "E_eV": [
+   0.0081634158737943,
+   0.0163268317475886,
+   0.0244902476213829
+  ],
+  "components": {
+   "213": {
+    "signed_at_E1_E2_E3": [
+     -0.0021981303733381798,
+     -0.00450122900217639,
+     -0.006804433300722952
+    ],
+    "extrapolated_omega0": 0.00010503870197226244
+   }
+  },
+  "worst_abs_extrapolated_omega0": 0.00010503870197226244
+ },
+ "chitot_text_vs_nc_full": {
+  "max_rel_to_file_max": {
+   "213 Re": 7.374287211859831e-08,
+   "213 Im": 6.320995265508406e-08
+  },
+  "worst": 7.374287211859831e-08,
+  "text_rows": [
+   1332
+  ],
+  "first_text_E_eV": 0.008163,
+  "static_index_matches": true,
+  "ok": true
+ },
+ "R_vs_archive_10.0.3": {
+  "archive_dir": "/data/runs/validation/optic1083/reruns/ref/KDP_b_ice_r1_final",
+  "archive_stem": "optic_pbe",
+  "n_files": 2,
+  "max_rel_to_file_max": {
+   "213 Re": 7.287325282953047e-08,
+   "213 Im": 6.320995321939418e-08
+  },
+  "worst": 7.287325282953047e-08,
+  "worst_file": "213 Re",
+  "limit": 1e-06,
+  "ok": true
+ },
+ "ok_plan_checks": true,
+ "ok_consistency": true
+}

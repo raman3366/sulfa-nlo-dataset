@@ -1,0 +1,39 @@
+### O4 (item 3.6 G8 evidence, 30 Nov 2026): results/stage3/SA_NO3/optb88_ar1083/optic_hse_nbs693.in md5 1678e2cea8f2ba258af4139e353cb053
+# derived from results/stage3/SA_NO3/production_ar1083/optic_hse_nbs693.in (production S18SCAN nbs693, md5 1bd3328bc2526142f2667a187e136f40) by changing ONLY the scissor line
+# to the optB88 NC scissor conv/optb88/SA_NO3/scissor_nc.json:scissor_Ha = 0.0600998 (the O1/O3 value), with
+#   sed 's/^ scissor    = 0\.0597507000,$/ scissor    = 0.0600998000,/'  (1 line matched)
+# exactly as O3 results/stage3/SA_NO3/optb88_ar1083/optic_hse_nbs462.in (md5 acaf1dfe3ecd3bac965ebfada662734d) relates to production results/stage3/SA_NO3/production_ar1083/optic_hse_nbs462.in (md5 af8d051cb9764edbd7adcb4b49b147d8).
+# File names (ddk_[xyz]o_EVK.nc, nscf_fullbzo_GSR.nc) are relative and unchanged; on piserver the run dir holds symlinks with these names.
+
+## diff production nbs693 -> O4 (diff, exit 1 = files differ)
+11c11
+<  scissor    = 0.0597507000,
+---
+>  scissor    = 0.0600998000,
+
+## diff production nbs462 -> O3 (the reference derivation; must be the same lines)
+11c11
+<  scissor    = 0.0597507000,
+---
+>  scissor    = 0.0600998000,
+
+## cmp of the two diff outputs: identical
+
+## diff O3 -> O4 (nband_sum only)
+13c13
+<  nband_sum  = 462
+---
+>  nband_sum  = 693
+
+## diff O1 -> O4 (nband_sum only)
+13c13
+<  nband_sum  = 924
+---
+>  nband_sum  = 693
+
+## md5
+1bd3328bc2526142f2667a187e136f40  results/stage3/SA_NO3/production_ar1083/optic_hse_nbs693.in
+af8d051cb9764edbd7adcb4b49b147d8  results/stage3/SA_NO3/production_ar1083/optic_hse_nbs462.in
+acaf1dfe3ecd3bac965ebfada662734d  results/stage3/SA_NO3/optb88_ar1083/optic_hse_nbs462.in
+73b8d178da101785752b9d8d7e0852cd  results/stage3/SA_NO3/optb88_ar1083/optic_hse.in
+1678e2cea8f2ba258af4139e353cb053  results/stage3/SA_NO3/optb88_ar1083/optic_hse_nbs693.in

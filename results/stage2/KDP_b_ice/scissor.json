@@ -1,0 +1,21 @@
+{
+ "system": "KDP_b_ice",
+ "nocc": 80,
+ "gap_pbe_eV": 5.6522,
+ "gap_hse_eV": 7.4701,
+ "delta_hse_eV": 1.8179,
+ "gap_qe_kopt_eV": 5.6512,
+ "gap_abinit_kopt_eV": 5.6755,
+ "abinit_kpoints": 27,
+ "qe_minus_abinit_eV": -0.0243,
+ "plan_6_3_check": "pass (<= 0.05 eV)",
+ "scissor_eV": 1.7936,
+ "scissor_Ha": 0.0659144,
+ "sources": {
+  "qe_scf": "results/stage2/KDP_b_ice/scf.out",
+  "qe_hse": "results/stage2/KDP_b_ice/hse_gap.out",
+  "pbe_from_hse": false,
+  "qe_kopt": "results/stage2/KDP_b_ice/nscf_kopt.out",
+  "abinit_eig": "results/stage2/KDP_b_ice/nscf_ibzo_EIG"
+ }
+}

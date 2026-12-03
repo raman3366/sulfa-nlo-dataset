@@ -1,0 +1,74 @@
+{
+ "note": "19 Nov 2026 (morning): stage-5 DFPT eps_inf (local fields included, static) vs the IPA optic eps at its lowest frequency (0.00816 eV), same scissor, for KDP_b_ice from the s5 chain; scripts/dfpt_eps_lf.py unchanged (313ea5b5). SA_ClO4 is the control, copied unchanged from results/stage5/dfpt_eps_lf_config_KDP_c_20261118.json (must reproduce its committed rows). Static eps_inf only.",
+ "systems": {
+  "SA_ClO4": {
+   "frame": "calculation frame x||a, y||b, z = x cross y (P2_1, point group 2)",
+   "dfpt_settings": "ABINIT 10.0.3 DFPT (PBE), k 7x3x4 Gamma-centred half (kptopt 2), nband nocc (92), ecut 42 Ha; snlo-s2 (gcp-skdt-1); CONTROL: committed rows 0d359c1",
+   "out": "results/stage5/SA_ClO4/eps_inf_lf_vs_ipa",
+   "cases": [
+    {
+     "case": "sciss0",
+     "emacro": "results/stage5/SA_ClO4/emacro_cart.txt",
+     "section": "sciss0",
+     "anaddb_nc": "results/stage5/SA_ClO4/anaddb_eps_sciss0_anaddb.nc",
+     "ddb": "results/stage5/SA_ClO4/eps_sciss0_DDB",
+     "expect_sciss_Ha": 0.0,
+     "ipa": "results/stage3/SA_ClO4/production/optic_pbe_analysis.json",
+     "ipa_sciss_Ha": 0.0,
+     "ipa_label": "ABINIT 10.0.3 optic PBE, no scissor",
+     "control_delta_n": 0.1469
+    },
+    {
+     "case": "hse",
+     "emacro": "results/stage5/SA_ClO4/emacro_cart.txt",
+     "section": "hse",
+     "anaddb_nc": "results/stage5/SA_ClO4/anaddb_eps_hse_anaddb.nc",
+     "ddb": "results/stage5/SA_ClO4/eps_hse_DDB",
+     "expect_sciss_Ha": 0.0440294,
+     "scissor_note": "(NC HSE scissor, results/stage2/SA_ClO4/scissor_nc.json)",
+     "ipa": "results/stage3/SA_ClO4/production_ar1083/optic_hse_analysis.json",
+     "ipa_sciss_Ha": 0.0440294,
+     "ipa_label": "ABINIT 10.8.3 optic, NC scissor",
+     "control_delta_n": 0.12807
+    }
+   ]
+  },
+  "KDP_b_ice": {
+   "frame": "calculation frame x||a, y||b, z||c of the orthorhombic P2_12_12_1 cell (ordered ice-rule KDP model; point group 222, eps diagonal)",
+   "dfpt_settings": "ABINIT 10.0.3 DFPT (PBE), k 5x5x5 Gamma-centred half (kptopt 2, 63 k), nband nocc (80), ecut 42 Ha, tolvrs 1e-12; GS rerun on s5 (ab_gs); snlo-s5 (gcp-skdt-2) 18-19 Nov 2026",
+   "out": "results/stage5/KDP_b_ice/s5_nc/eps_inf_lf_vs_ipa",
+   "cases": [
+    {
+     "case": "sciss0",
+     "emacro": "results/stage5/KDP_b_ice/s5_nc/emacro_cart.txt",
+     "section": "sciss0",
+     "anaddb_nc": "results/stage5/KDP_b_ice/s5_nc/anaddb_eps_sciss0_anaddb.nc",
+     "ddb": "results/stage5/KDP_b_ice/s5_nc/eps_sciss0_DDB",
+     "expect_sciss_Ha": 0.0,
+     "ipa": "results/stage3/KDP_b_ice/production_ar1083/optic_pbe_analysis.json",
+     "ipa_sciss_Ha": 0.0,
+     "ipa_label": "ABINIT 10.8.3 optic PBE, no scissor (its lowest-frequency n equals the 10.0.3 production optic_pbe to every digit)",
+     "source": "snlo-s5:/data/runs/KDP_b_ice/05_abinit_dfpt_eps; archive /root/sulfa-nlo-archive/skdt2/s5/runs/KDP_b_ice/05_abinit_dfpt_eps_nc (150 files, MD5SUMS 19c2b068; run files = VM md5 90bd7cf5)",
+     "previous": {
+      "label": "run 29 Oct (PROGRESS 2026-10-29 KDP_b stage 5)",
+      "emacro": "results/stage5/KDP_b_ice/emacro_cart_sciss0.txt",
+      "section": "-"
+     }
+    },
+    {
+     "case": "hse",
+     "emacro": "results/stage5/KDP_b_ice/s5_nc/emacro_cart.txt",
+     "section": "hse",
+     "anaddb_nc": "results/stage5/KDP_b_ice/s5_nc/anaddb_eps_hse_anaddb.nc",
+     "ddb": "results/stage5/KDP_b_ice/s5_nc/eps_hse_DDB",
+     "expect_sciss_Ha": 0.0642709,
+     "scissor_note": "(NC HSE scissor 1.7489 eV, results/stage2/KDP_b_ice/scissor_nc.json)",
+     "ipa": "results/stage3/KDP_b_ice/production_ar1083/optic_hse_analysis.json",
+     "ipa_sciss_Ha": 0.0642709,
+     "ipa_label": "ABINIT 10.8.3 optic, NC scissor (piserver P7 run, archive piserver/ar1083/KDP_b_ice/production_ar1083; analysed 18 Nov)",
+     "source": "snlo-s5:/data/runs/KDP_b_ice/05_abinit_dfpt_eps; archive /root/sulfa-nlo-archive/skdt2/s5/runs/KDP_b_ice/05_abinit_dfpt_eps_nc (150 files, MD5SUMS 19c2b068; run files = VM md5 90bd7cf5)"
+    }
+   ]
+  }
+ }
+}

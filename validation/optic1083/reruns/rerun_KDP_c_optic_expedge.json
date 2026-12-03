@@ -1,0 +1,131 @@
+{
+ "label": "KDP_c optic_expedge (piserver ARM64, scissor 0.0495013 unchanged)",
+ "run_dir": "/data/runs/validation/optic1083/reruns/data/piserver_KDP_c_midH_expedge_ar1083",
+ "stem": "optic_expedge",
+ "input_log": {
+  "do_antiresonant": "FALSE",
+  "nonlin_comp": [
+   123,
+   213,
+   312
+  ],
+  "scissor_Ha": 0.0495013,
+  "optic_version": "10.8.3",
+  "ar_line": true,
+  "completed": true,
+  "nc_version": "10.8.3",
+  "nc_do_antiresonant": 0,
+  "nc_components": [
+   123,
+   213,
+   312
+  ],
+  "ok": true
+ },
+ "static_RAR_minus_2R": {
+  "E_eV": 0.0081634158737943,
+  "max_abs_2R": 4.692793122038286e-09,
+  "components": {
+   "123": {
+    "R_plus_AR": 4.583076158097702e-09,
+    "two_R": 4.592071656120458e-09,
+    "diff_of_max_2R": 0.0019168750440992806,
+    "ratio": 1.9960821613004378
+   },
+   "213": {
+    "R_plus_AR": 4.583076158097702e-09,
+    "two_R": 4.592071656120458e-09,
+    "diff_of_max_2R": 0.0019168750440992806,
+    "ratio": 1.9960821613004378
+   },
+   "312": {
+    "R_plus_AR": 4.683614804564418e-09,
+    "two_R": 4.692793122038286e-09,
+    "diff_of_max_2R": 0.0019558325362276645,
+    "ratio": 1.9960883349275447
+   }
+  },
+  "worst": 0.0019558325362276645,
+  "worst_component": "312",
+  "limit": 0.004,
+  "ok_at_E1": true,
+  "omega0_diff_of_max_2R": {
+   "123": 8.002755563884026e-05,
+   "213": 8.002755563884026e-05,
+   "312": 8.223680768307163e-05
+  },
+  "omega0_worst": 8.223680768307163e-05,
+  "omega0_worst_component": "312",
+  "ok": true
+ },
+ "static_omega_trend_info": {
+  "E_eV": [
+   0.0081634158737943,
+   0.0163268317475886,
+   0.0244902476213829
+  ],
+  "components": {
+   "123": {
+    "signed_at_E1_E2_E3": [
+     -0.0019168750440992806,
+     -0.003913811693877561,
+     -0.005910819151948281
+    ],
+    "extrapolated_omega0": 8.010881120729006e-05
+   },
+   "213": {
+    "signed_at_E1_E2_E3": [
+     -0.0019168750440992806,
+     -0.003913811693877561,
+     -0.005910819151948281
+    ],
+    "extrapolated_omega0": 8.010881120729006e-05
+   },
+   "312": {
+    "signed_at_E1_E2_E3": [
+     -0.0019558325362276645,
+     -0.003993937202646597,
+     -0.006032115360942005
+    ],
+    "extrapolated_omega0": 8.23211247755828e-05
+   }
+  },
+  "worst_abs_extrapolated_omega0": 8.23211247755828e-05
+ },
+ "chitot_text_vs_nc_full": {
+  "max_rel_to_file_max": {
+   "123 Re": 7.803780833109977e-08,
+   "123 Im": 7.326874012656185e-08,
+   "213 Re": 7.803780833109977e-08,
+   "213 Im": 7.326874012656185e-08,
+   "312 Re": 7.494372069760526e-08,
+   "312 Im": 6.916127865824883e-08
+  },
+  "worst": 7.803780833109977e-08,
+  "text_rows": [
+   1332
+  ],
+  "first_text_E_eV": 0.008163,
+  "static_index_matches": true,
+  "ok": true
+ },
+ "R_vs_archive_10.0.3": {
+  "archive_dir": "/data/runs/validation/optic1083/reruns/ref/KDP_c_midH_expedge_msi_10.0.3",
+  "archive_stem": "optic_expedge",
+  "n_files": 6,
+  "max_rel_to_file_max": {
+   "123 Re": 7.83518453102075e-08,
+   "123 Im": 7.327562955074448e-08,
+   "213 Re": 7.83518453102075e-08,
+   "213 Im": 7.327562955074448e-08,
+   "312 Re": 7.541225695191634e-08,
+   "312 Im": 6.91798421732676e-08
+  },
+  "worst": 7.83518453102075e-08,
+  "worst_file": "123 Re",
+  "limit": 1e-06,
+  "ok": true
+ },
+ "ok_plan_checks": true,
+ "ok_consistency": true
+}

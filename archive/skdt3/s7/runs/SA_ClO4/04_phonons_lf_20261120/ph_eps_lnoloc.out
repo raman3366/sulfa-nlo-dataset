@@ -1,0 +1,666 @@
+
+     Program PHONON v.7.5 starts on 20Nov2026 at  2:50:40 
+
+     This program is part of the open-source Quantum ESPRESSO suite
+     for quantum simulation of materials; please cite
+         "P. Giannozzi et al., J. Phys.:Condens. Matter 21 395502 (2009);
+         "P. Giannozzi et al., J. Phys.:Condens. Matter 29 465901 (2017);
+         "P. Giannozzi et al., J. Chem. Phys. 152 154105 (2020);
+          URL http://www.quantum-espresso.org", 
+     in publications or presentations arising from this work. More details at
+     http://www.quantum-espresso.org/quote
+
+     Parallel version (MPI & OpenMP), running on       4 processor cores
+     Number of MPI processes:                 4
+     Threads/MPI process:                     1
+
+     MPI processes distributed on     1 nodes
+     11470 MiB available memory on the printing compute node when the environment starts
+
+     Reading input from ph_eps_lnoloc.in
+
+     Reading xml data from directory:
+
+     ./tmp/SA_ClO4_ph.save/
+
+     R & G space division:  proc/nbgrp/npool/nimage =       4
+     Subspace diagonalization in iterative solution of the eigenvalue problem:
+     a serial algorithm will be used
+
+     file C.pbe-n-kjpaw_psl.1.0.0.UPF: wavefunction(s)  2S 2P renormalized
+     file O.pbe-n-kjpaw_psl.0.1.UPF: wavefunction(s)  2P renormalized
+
+     IMPORTANT: XC functional enforced from input :
+     Exchange-correlation= PBE
+                           (   1   4   3   4   0   0   0)
+     Any further DFT definition will be discarded
+     Please, verify this is what you really want
+
+
+     Parallelization info
+     --------------------
+     sticks:   dense  smooth     PW     G-vecs:    dense   smooth      PW
+     Min        2052    1028    277               191097    67594    9522
+     Max        2053    1029    278               191101    67596    9525
+     Sum        8209    4113   1111               764393   270379   38095
+
+     Using Slab Decomposition
+
+
+     Check: negative core charge=   -0.000002
+
+     negative rho (up, down):  9.027E-03 0.000E+00
+     Reading collected, re-writing distributed wavefunctions in ./tmp/
+
+     Number and degeneracy of irreps per q-point
+       N         xq(1)         xq(2)         xq(3)   N irreps
+Eigenvectors exchange needed   57  138
+       1   0.000000000   0.000000000   0.000000000     149
+        1   1   1   1   1   1   1   1   1   1   1   1   1   1   1   1   1   1
+   1   1   1   1   1   1   1   1   1   1   1   1   1   1   1   1   1   1
+   1   1   1   1   1   1   1   1   1   1   1   1   1   1   1   1   1   1
+   1   1   2   1   1   1   1   1   1   1   1   1   1   1   1   1   1   1
+   1   1   1   1   1   1   1   1   1   1   1   1   1   1   1   1   1   1
+   1   1   1   1   1   1   1   1   1   1   1   1   1   1   1   1   1   1
+   1   1   1   1   1   1   1   1   1   1   1   1   1   1   1   1   1   1
+   1   1   1   1   1   1   1   1   1   1   1   1   1   1   1   1   1   1
+   1   1   1   1   1
+
+     Calculation of q =    0.0000000   0.0000000   0.0000000
+
+     SA_ClO4 eps_inf without local fields                                       
+
+     bravais-lattice index     =            0
+     lattice parameter (alat)  =       9.2895  a.u.
+     unit-cell volume          =    3415.7873 (a.u.)^3
+     number of atoms/cell      =           50
+     number of atomic types    =            6
+     kinetic-energy cut-off    =      70.0000  Ry
+     charge density cut-off    =     560.0000  Ry
+     convergence threshold     =      1.0E-16
+     beta                      =       0.7000
+     number of iterations used =            4
+     Exchange-correlation= PBE
+                           (   1   4   3   4   0   0   0)
+
+
+     celldm(1)=    9.28952  celldm(2)=    0.00000  celldm(3)=    0.00000
+     celldm(4)=    0.00000  celldm(5)=    0.00000  celldm(6)=    0.00000
+
+     crystal axes: (cart. coord. in units of alat)
+               a(1) = (  1.0000  0.0000  0.0000 )  
+               a(2) = (  0.0000  2.1388  0.0000 )  
+               a(3) = ( -0.1294  0.0000  1.9922 )  
+
+     reciprocal axes: (cart. coord. in units 2 pi/alat)
+               b(1) = (  1.0000 -0.0000  0.0649 )  
+               b(2) = (  0.0000  0.4675 -0.0000 )  
+               b(3) = (  0.0000  0.0000  0.5020 )  
+
+
+     Atoms inside the unit cell: 
+
+     Cartesian axes
+
+     site n.  atom      mass           positions (alat units)
+        1  C      12.0110   tau(    1) = (    0.72585    1.13536    1.07362  )
+        2  C      12.0110   tau(    2) = (    0.14476    0.06595    0.91860  )
+        3  C      12.0110   tau(    3) = (    0.93334    0.98524    0.95223  )
+        4  C      12.0110   tau(    4) = (   -0.06273    2.05465    1.03999  )
+        5  H       1.0080   tau(    5) = (    0.02520    0.81613    1.06090  )
+        6  H       1.0080   tau(    6) = (    0.84541    1.88554    0.93132  )
+        7  C      12.0110   tau(    7) = (    0.02157    1.05425    0.69212  )
+        8  C      12.0110   tau(    8) = (    0.84904    2.12366    1.30011  )
+        9  H       1.0080   tau(    9) = (    0.18318    0.93805    0.59525  )
+       10  H       1.0080   tau(   10) = (    0.68743    2.00746    1.39697  )
+       11  C      12.0110   tau(   11) = (    0.89879    1.27077    0.55899  )
+       12  C      12.0110   tau(   12) = (   -0.02818    0.20136    1.43323  )
+       13  C      12.0110   tau(   13) = (    0.68833    1.42026    0.67658  )
+       14  C      12.0110   tau(   14) = (    0.18228    0.35086    1.31564  )
+       15  H       1.0080   tau(   15) = (    0.59335    1.58708    0.56594  )
+       16  H       1.0080   tau(   16) = (    0.27726    0.51767    1.42628  )
+       17  C      12.0110   tau(   17) = (    0.60107    1.35217    0.93760  )
+       18  C      12.0110   tau(   18) = (    0.26954    0.28276    1.05462  )
+       19  H       1.0080   tau(   19) = (    0.43628    1.46499    1.03385  )
+       20  H       1.0080   tau(   20) = (    0.43433    0.39558    0.95837  )
+       21  N      14.0070   tau(   21) = (    0.79223    1.25319    1.61937  )
+       22  N      14.0070   tau(   22) = (    0.07838    0.18378    0.37285  )
+       23  N      14.0070   tau(   23) = (   -0.00779    1.34135    0.28440  )
+       24  N      14.0070   tau(   24) = (    0.87840    0.27194    1.70782  )
+       25  O      15.9990   tau(   25) = (    0.34010    1.11096    1.43946  )
+       26  O      15.9990   tau(   26) = (    0.53051    0.04155    0.55276  )
+       27  O      15.9990   tau(   27) = (    0.72523    0.77615    1.46164  )
+       28  O      15.9990   tau(   28) = (    0.14538    1.84556    0.53058  )
+       29  H       1.0080   tau(   29) = (   -0.00047    1.23532    1.59730  )
+       30  H       1.0080   tau(   30) = (    0.87108    0.16591    0.39492  )
+       31  H       1.0080   tau(   31) = (    0.72105    1.44935    1.61022  )
+       32  H       1.0080   tau(   32) = (    0.14956    0.37994    0.38200  )
+       33  H       1.0080   tau(   33) = (    0.15947    1.22392    0.22791  )
+       34  H       1.0080   tau(   34) = (    0.71114    0.15451    1.76431  )
+       35  H       1.0080   tau(   35) = (    0.04574    1.54542    0.27463  )
+       36  H       1.0080   tau(   36) = (    0.82487    0.47601    1.71759  )
+       37  H       1.0080   tau(   37) = (    0.83969    1.30665    0.14284  )
+       38  H       1.0080   tau(   38) = (    0.03092    0.23724    1.84938  )
+       39  Cl     35.4500   tau(   39) = (    0.55749    0.75648    0.15665  )
+       40  Cl     35.4500   tau(   40) = (    0.31312    1.82588    1.83557  )
+       41  O      15.9990   tau(   41) = (    0.85392    0.73609    0.14096  )
+       42  O      15.9990   tau(   42) = (    0.01669    1.80550    1.85126  )
+       43  O      15.9990   tau(   43) = (    0.30482    0.59948    1.92933  )
+       44  O      15.9990   tau(   44) = (    0.56579    1.66889    0.06289  )
+       45  O      15.9990   tau(   45) = (    0.48002    1.04682    0.13030  )
+       46  O      15.9990   tau(   46) = (    0.39059    2.11623    1.86193  )
+       47  O      15.9990   tau(   47) = (    0.46281    0.65407    0.42106  )
+       48  O      15.9990   tau(   48) = (    0.40780    1.72348    1.57116  )
+       49  S      32.0600   tau(   49) = (    0.62791    1.05121    1.41270  )
+       50  S      32.0600   tau(   50) = (    0.24270    2.12062    0.57952  )
+
+     Computing dynamical matrix for 
+                    q = (   0.0000000   0.0000000   0.0000000 )
+
+      3 Sym.Ops. (with q -> -q+G )
+
+
+     G cutoff = 1224.0931  ( 191098 G-vectors)     FFT grid: ( 72,150,144)
+     G cutoff =  612.0466  (  67594 G-vectors)  smooth grid: ( 50,108,100)
+     number of k points=    16
+                       cart. coord. in units 2pi/alat
+        k(    1) = (   0.0000000   0.0000000   0.0000000), wk =   0.0666667
+        k(    2) = (   0.0000000   0.0000000   0.1673174), wk =   0.1333333
+        k(    3) = (   0.0000000  -0.2337740   0.0000000), wk =   0.0666667
+        k(    4) = (   0.0000000  -0.2337740   0.1673174), wk =   0.1333333
+        k(    5) = (   0.2000000   0.0000000   0.0129895), wk =   0.1333333
+        k(    6) = (   0.2000000   0.0000000   0.1803069), wk =   0.1333333
+        k(    7) = (   0.2000000   0.0000000  -0.1543278), wk =   0.1333333
+        k(    8) = (   0.2000000  -0.2337740   0.0129895), wk =   0.1333333
+        k(    9) = (   0.2000000  -0.2337740   0.1803069), wk =   0.1333333
+        k(   10) = (   0.2000000  -0.2337740  -0.1543278), wk =   0.1333333
+        k(   11) = (   0.4000000   0.0000000   0.0259790), wk =   0.1333333
+        k(   12) = (   0.4000000   0.0000000   0.1932964), wk =   0.1333333
+        k(   13) = (   0.4000000   0.0000000  -0.1413383), wk =   0.1333333
+        k(   14) = (   0.4000000  -0.2337740   0.0259790), wk =   0.1333333
+        k(   15) = (   0.4000000  -0.2337740   0.1932964), wk =   0.1333333
+        k(   16) = (   0.4000000  -0.2337740  -0.1413383), wk =   0.1333333
+
+     PseudoPot. # 1 for H  read from file:
+     /data/pseudo/sssp/H.pbe-rrkjus_psl.1.0.0.UPF
+     MD5 check sum: f52b6d4d1c606e5624b1dc7b2218f220
+     Pseudo is Ultrasoft, Zval =  1.0
+     Generated using "atomic" code by A. Dal Corso  v.5.1
+     Using radial grid of  929 points,  2 beta functions with: 
+                l(1) =   0
+                l(2) =   0
+     Q(r) pseudized with 0 coefficients 
+
+
+     PseudoPot. # 2 for C  read from file:
+     /data/pseudo/sssp/C.pbe-n-kjpaw_psl.1.0.0.UPF
+     MD5 check sum: 5d2aebdfa2cae82b50a7e79e9516da0f
+     Pseudo is Projector augmented-wave + core cor, Zval =  4.0
+     Generated using "atomic" code by A. Dal Corso  v.5.1
+     Shape of augmentation charge: PSQ
+     Using radial grid of 1073 points,  4 beta functions with: 
+                l(1) =   0
+                l(2) =   0
+                l(3) =   1
+                l(4) =   1
+     Q(r) pseudized with 0 coefficients 
+
+
+     PseudoPot. # 3 for N  read from file:
+     /data/pseudo/sssp/N.pbe-n-radius_5.UPF
+     MD5 check sum: 16739722b17309cd8fe442a2ace49922
+     Pseudo is Ultrasoft + core correction, Zval =  5.0
+     Generated using "atomic" code by A. Dal Corso  v.5.1
+     Using radial grid of 1085 points,  4 beta functions with: 
+                l(1) =   0
+                l(2) =   0
+                l(3) =   1
+                l(4) =   1
+     Q(r) pseudized with 0 coefficients 
+
+
+     PseudoPot. # 4 for O  read from file:
+     /data/pseudo/sssp/O.pbe-n-kjpaw_psl.0.1.UPF
+     MD5 check sum: 0234752ac141de4415c5fc33072bef88
+     Pseudo is Projector augmented-wave + core cor, Zval =  6.0
+     Generated using "atomic" code by A. Dal Corso  v.5.0.99 svn rev. 10869
+     Shape of augmentation charge: BESSEL
+     Using radial grid of 1095 points,  4 beta functions with: 
+                l(1) =   0
+                l(2) =   0
+                l(3) =   1
+                l(4) =   1
+     Q(r) pseudized with 0 coefficients 
+
+
+     PseudoPot. # 5 for S  read from file:
+     /data/pseudo/sssp/s_pbe_v1.4.uspp.F.UPF
+     MD5 check sum: 88d86576ff6df21479756cfb9bdac1df
+     Pseudo is Ultrasoft + core correction, Zval =  6.0
+     Generated by new atomic code, or converted to UPF format
+     Using radial grid of  907 points,  6 beta functions with: 
+                l(1) =   0
+                l(2) =   0
+                l(3) =   1
+                l(4) =   1
+                l(5) =   2
+                l(6) =   2
+     Q(r) pseudized with  8 coefficients,  rinner =    1.300   1.300   1.300
+                                                       1.300   1.300
+
+     PseudoPot. # 6 for Cl read from file:
+     /data/pseudo/sssp/cl_pbe_v1.4.uspp.F.UPF
+     MD5 check sum: fc6f6913ecf08c9257cb748ef0700058
+     Pseudo is Ultrasoft + core correction, Zval =  7.0
+     Generated by new atomic code, or converted to UPF format
+     Using radial grid of  909 points,  6 beta functions with: 
+                l(1) =   0
+                l(2) =   0
+                l(3) =   1
+                l(4) =   1
+                l(5) =   2
+                l(6) =   2
+     Q(r) pseudized with  8 coefficients,  rinner =    1.300   1.300   1.300
+                                                       1.300   1.300
+
+     Mode symmetry, C_2  (2)    point group:
+
+
+     Electric field:
+     Dielectric constant
+
+
+     Atomic displacements:
+     There are  149 irreducible representations
+
+     Representation     1      1 modes -  To be done
+
+     Representation     2      1 modes -  To be done
+
+     Representation     3      1 modes -  To be done
+
+     Representation     4      1 modes -  To be done
+
+     Representation     5      1 modes -  To be done
+
+     Representation     6      1 modes -  To be done
+
+     Representation     7      1 modes -  To be done
+
+     Representation     8      1 modes -  To be done
+
+     Representation     9      1 modes -  To be done
+
+     Representation    10      1 modes -  To be done
+
+     Representation    11      1 modes -  To be done
+
+     Representation    12      1 modes -  To be done
+
+     Representation    13      1 modes -  To be done
+
+     Representation    14      1 modes -  To be done
+
+     Representation    15      1 modes -  To be done
+
+     Representation    16      1 modes -  To be done
+
+     Representation    17      1 modes -  To be done
+
+     Representation    18      1 modes -  To be done
+
+     Representation    19      1 modes -  To be done
+
+     Representation    20      1 modes -  To be done
+
+     Representation    21      1 modes -  To be done
+
+     Representation    22      1 modes -  To be done
+
+     Representation    23      1 modes -  To be done
+
+     Representation    24      1 modes -  To be done
+
+     Representation    25      1 modes -  To be done
+
+     Representation    26      1 modes -  To be done
+
+     Representation    27      1 modes -  To be done
+
+     Representation    28      1 modes -  To be done
+
+     Representation    29      1 modes -  To be done
+
+     Representation    30      1 modes -  To be done
+
+     Representation    31      1 modes -  To be done
+
+     Representation    32      1 modes -  To be done
+
+     Representation    33      1 modes -  To be done
+
+     Representation    34      1 modes -  To be done
+
+     Representation    35      1 modes -  To be done
+
+     Representation    36      1 modes -  To be done
+
+     Representation    37      1 modes -  To be done
+
+     Representation    38      1 modes -  To be done
+
+     Representation    39      1 modes -  To be done
+
+     Representation    40      1 modes -  To be done
+
+     Representation    41      1 modes -  To be done
+
+     Representation    42      1 modes -  To be done
+
+     Representation    43      1 modes -  To be done
+
+     Representation    44      1 modes -  To be done
+
+     Representation    45      1 modes -  To be done
+
+     Representation    46      1 modes -  To be done
+
+     Representation    47      1 modes -  To be done
+
+     Representation    48      1 modes -  To be done
+
+     Representation    49      1 modes -  To be done
+
+     Representation    50      1 modes -  To be done
+
+     Representation    51      1 modes -  To be done
+
+     Representation    52      1 modes -  To be done
+
+     Representation    53      1 modes -  To be done
+
+     Representation    54      1 modes -  To be done
+
+     Representation    55      1 modes -  To be done
+
+     Representation    56      1 modes -  To be done
+
+     Representation    57      2 modes -  To be done
+
+     Representation    58      1 modes -  To be done
+
+     Representation    59      1 modes -  To be done
+
+     Representation    60      1 modes -  To be done
+
+     Representation    61      1 modes -  To be done
+
+     Representation    62      1 modes -  To be done
+
+     Representation    63      1 modes -  To be done
+
+     Representation    64      1 modes -  To be done
+
+     Representation    65      1 modes -  To be done
+
+     Representation    66      1 modes -  To be done
+
+     Representation    67      1 modes -  To be done
+
+     Representation    68      1 modes -  To be done
+
+     Representation    69      1 modes -  To be done
+
+     Representation    70      1 modes -  To be done
+
+     Representation    71      1 modes -  To be done
+
+     Representation    72      1 modes -  To be done
+
+     Representation    73      1 modes -  To be done
+
+     Representation    74      1 modes -  To be done
+
+     Representation    75      1 modes -  To be done
+
+     Representation    76      1 modes -  To be done
+
+     Representation    77      1 modes -  To be done
+
+     Representation    78      1 modes -  To be done
+
+     Representation    79      1 modes -  To be done
+
+     Representation    80      1 modes -  To be done
+
+     Representation    81      1 modes -  To be done
+
+     Representation    82      1 modes -  To be done
+
+     Representation    83      1 modes -  To be done
+
+     Representation    84      1 modes -  To be done
+
+     Representation    85      1 modes -  To be done
+
+     Representation    86      1 modes -  To be done
+
+     Representation    87      1 modes -  To be done
+
+     Representation    88      1 modes -  To be done
+
+     Representation    89      1 modes -  To be done
+
+     Representation    90      1 modes -  To be done
+
+     Representation    91      1 modes -  To be done
+
+     Representation    92      1 modes -  To be done
+
+     Representation    93      1 modes -  To be done
+
+     Representation    94      1 modes -  To be done
+
+     Representation    95      1 modes -  To be done
+
+     Representation    96      1 modes -  To be done
+
+     Representation    97      1 modes -  To be done
+
+     Representation    98      1 modes -  To be done
+
+     Representation    99      1 modes -  To be done
+
+     Representation   100      1 modes -  To be done
+
+     Representation   101      1 modes -  To be done
+
+     Representation   102      1 modes -  To be done
+
+     Representation   103      1 modes -  To be done
+
+     Representation   104      1 modes -  To be done
+
+     Representation   105      1 modes -  To be done
+
+     Representation   106      1 modes -  To be done
+
+     Representation   107      1 modes -  To be done
+
+     Representation   108      1 modes -  To be done
+
+     Representation   109      1 modes -  To be done
+
+     Representation   110      1 modes -  To be done
+
+     Representation   111      1 modes -  To be done
+
+     Representation   112      1 modes -  To be done
+
+     Representation   113      1 modes -  To be done
+
+     Representation   114      1 modes -  To be done
+
+     Representation   115      1 modes -  To be done
+
+     Representation   116      1 modes -  To be done
+
+     Representation   117      1 modes -  To be done
+
+     Representation   118      1 modes -  To be done
+
+     Representation   119      1 modes -  To be done
+
+     Representation   120      1 modes -  To be done
+
+     Representation   121      1 modes -  To be done
+
+     Representation   122      1 modes -  To be done
+
+     Representation   123      1 modes -  To be done
+
+     Representation   124      1 modes -  To be done
+
+     Representation   125      1 modes -  To be done
+
+     Representation   126      1 modes -  To be done
+
+     Representation   127      1 modes -  To be done
+
+     Representation   128      1 modes -  To be done
+
+     Representation   129      1 modes -  To be done
+
+     Representation   130      1 modes -  To be done
+
+     Representation   131      1 modes -  To be done
+
+     Representation   132      1 modes -  To be done
+
+     Representation   133      1 modes -  To be done
+
+     Representation   134      1 modes -  To be done
+
+     Representation   135      1 modes -  To be done
+
+     Representation   136      1 modes -  To be done
+
+     Representation   137      1 modes -  To be done
+
+     Representation   138      1 modes -  To be done
+
+     Representation   139      1 modes -  To be done
+
+     Representation   140      1 modes -  To be done
+
+     Representation   141      1 modes -  To be done
+
+     Representation   142      1 modes -  To be done
+
+     Representation   143      1 modes -  To be done
+
+     Representation   144      1 modes -  To be done
+
+     Representation   145      1 modes -  To be done
+
+     Representation   146      1 modes -  To be done
+
+     Representation   147      1 modes -  To be done
+
+     Representation   148      1 modes -  To be done
+
+     Representation   149      1 modes -  To be done
+
+
+     PHONON       :  28m34.21s CPU  29m13.29s WALL
+
+
+     Electric Fields Calculation
+
+      iter #   1 total cpu time :  2949.4 secs   av.it.:   9.6
+      thresh= 1.000E-02 alpha_mix =  0.700 |ddv_scf|^2 =  1.701E-11
+
+      iter #   2 total cpu time :  3513.5 secs   av.it.:  22.0
+      thresh= 4.124E-07 alpha_mix =  0.700 |ddv_scf|^2 =  2.236E-12
+
+      iter #   3 total cpu time :  4034.6 secs   av.it.:  20.3
+      thresh= 1.495E-07 alpha_mix =  0.700 |ddv_scf|^2 =  1.711E-13
+
+      iter #   4 total cpu time :  4476.8 secs   av.it.:  16.7
+      thresh= 4.137E-08 alpha_mix =  0.700 |ddv_scf|^2 =  2.274E-16
+
+      iter #   5 total cpu time :  4933.5 secs   av.it.:  17.6
+      thresh= 1.508E-09 alpha_mix =  0.700 |ddv_scf|^2 =  1.720E-19
+
+     End of electric fields calculation
+
+          Dielectric constant in cartesian axis (DV_Hxc=0)
+
+          (       3.062176444       0.000000000      -0.218080182 )
+          (       0.000000000       3.074303226       0.000000000 )
+          (      -0.218080204       0.000000000       3.405116562 )
+
+     PHONON       :      1h19m CPU      1h22m WALL
+
+     INITIALIZATION: 
+     phq_setup    :      0.60s CPU      0.72s WALL (       1 calls)
+     phq_init     :   1710.33s CPU   1730.30s WALL (       1 calls)
+
+     phq_init     :   1710.33s CPU   1730.30s WALL (       1 calls)
+     set_drhoc    :      0.01s CPU      0.01s WALL (       1 calls)
+     init_vloc    :      0.07s CPU      0.07s WALL (       1 calls)
+     init_us_1    :      0.19s CPU      0.20s WALL (       1 calls)
+     init_us_2    :      2.21s CPU      2.26s WALL (     160 calls)
+     newd         :      1.12s CPU      1.85s WALL (       1 calls)
+     dvanqq       :    682.18s CPU    683.64s WALL (       1 calls)
+     drho         :   1024.68s CPU   1043.11s WALL (       1 calls)
+     drhous       :    609.41s CPU    623.56s WALL (       1 calls)
+     nldyntot     :     17.43s CPU     17.46s WALL (       1 calls)
+     cmpt_qdipol  :      0.00s CPU      0.00s WALL (       1 calls)
+
+     DIELECTRIC CONSTANT AND EFFECTIVE CHARGES:
+     solve_e      :   3082.09s CPU   3180.30s WALL (       1 calls)
+     dielec       :      0.36s CPU      0.80s WALL (       1 calls)
+     psymdvscf    :      0.96s CPU      1.38s WALL (       5 calls)
+     newdq        :     38.47s CPU     38.62s WALL (       5 calls)
+     adddvscf     :     15.23s CPU     15.24s WALL (     192 calls)
+     com_dvloc    :      0.51s CPU      0.54s WALL (     150 calls)
+                                        0.00s GPU  (     150 calls)
+
+
+     add_vuspsi   :    279.82s CPU    280.33s WALL (    8558 calls)
+     addusdbec    :    123.39s CPU    123.92s WALL (    2640 calls)
+
+
+      General routines
+     calbec       :    732.66s CPU    736.66s WALL (   20204 calls)
+     fft          :      6.50s CPU      6.74s WALL (     377 calls)
+     ffts         :      0.83s CPU      0.89s WALL (     331 calls)
+     fftw         :   1167.47s CPU   1244.73s WALL ( 1421370 calls)
+     davcio       :      0.22s CPU      3.69s WALL (    1312 calls)
+     write_rec    :      0.02s CPU      0.15s WALL (       5 calls)
+
+      Additional routines
+     ch_psi       :   2731.90s CPU   2809.35s WALL (    8558 calls)
+     last         :    803.34s CPU    806.21s WALL (    8558 calls)
+     Hesh         :     17.50s CPU     17.57s WALL (    8558 calls)
+     ch_psi_all_k :    785.74s CPU    788.57s WALL (    8558 calls)
+                                        0.00s GPU  (    8558 calls)
+     ch_psi_calbe :    294.14s CPU    295.71s WALL (    8558 calls)
+                                        0.00s GPU  (    8558 calls)
+     h_psi_bgrp   :   1608.43s CPU   1679.66s WALL (    8558 calls)
+     h_psi        :   1608.38s CPU   1679.63s WALL (    8558 calls)
+     h_psi:pot    :   1593.80s CPU   1664.96s WALL (    8558 calls)
+     h_psi:calbec :    293.67s CPU    295.32s WALL (    8558 calls)
+     s_psi_bgrp   :    604.99s CPU    606.21s WALL (   17452 calls)
+     s_psi        :    576.65s CPU    577.58s WALL (   17452 calls)
+
+
+     PHONON       :      1h19m CPU      1h22m WALL
+
+
+   This run was terminated on:   4:12:55  20Nov2026            
+
+=------------------------------------------------------------------------------=
+   JOB DONE.
+=------------------------------------------------------------------------------=

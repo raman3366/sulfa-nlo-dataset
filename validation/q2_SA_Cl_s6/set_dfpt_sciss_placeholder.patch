@@ -1,0 +1,78 @@
+--- a/tools/set_dfpt_sciss.py	2026-11-19 09:00:07.821951038 +0530
++++ b/tools/set_dfpt_sciss.py	2026-11-19 09:00:35.494413144 +0530
+@@ -18,6 +18,11 @@
+ written for the old input). Every file is checked first and nothing is written unless all pass. With --system-info,
+ the record's "files" md5 of the changed inputs, dfpt_eps.dfpt_sciss_Ha.hse and a "history" entry are updated too
+ (json indent 1, as make_inputs.py writes it), so vm/submit_system.py still finds the repository copy consistent.
++
++First fill of a template (19 Nov 2026, SA_Cl): --old __DFPT_SCISS_HSE_HA__ replaces make_inputs.py's placeholder in the
++same lines (a system generated without a scissor). With --system-info the record must then have
++dfpt_eps.dfpt_sciss_Ha.hse = null, and dfpt_eps.status.hse and the three efield_*_hse steps' "status" become "ready",
++as a make_inputs.py --dfpt-sciss-ha NEW regeneration writes them; the history entry has old_Ha null.
+ """
+ import argparse
+ import datetime
+@@ -28,6 +33,7 @@
+ import sys
+ 
+ DIRS = ("x", "y", "z")
++PLACEHOLDER = "__DFPT_SCISS_HSE_HA__"        # make_inputs.py's template value of the 'hse' dfpt_sciss
+ 
+ 
+ def md5_bytes(b):
+@@ -35,7 +41,7 @@
+ 
+ 
+ def fmt(x):
+-    return f"{float(x):.10f}"
++    return PLACEHOLDER if x == PLACEHOLDER else f"{float(x):.10f}"
+ 
+ 
+ def plan_file(path, old, new, kind):
+@@ -86,6 +92,9 @@
+     old, new = fmt(a.old), fmt(a.new)
+     if old == new:
+         sys.exit(f"old and new are the same ({old})")
++    if new == PLACEHOLDER:
++        sys.exit(f"--new must be a number, not {PLACEHOLDER}")
++    fill = old == PLACEHOLDER
+     names = [f"efield_{c}_hse{s}.abi" for c in DIRS for s in ("", "_restart")] + ["mrgddb_hse.in"]
+     expect = dict(e.split("=", 1) for e in a.expect_md5)
+     plans = []
+@@ -113,8 +122,9 @@
+                 sys.exit(f"{a.system_info}: files[{rel}] = {info['files'].get(rel)}, but the file has md5 "
+                          f"{pl['md5_before']}; nothing written")
+         cur = info["dfpt_eps"]["dfpt_sciss_Ha"].get("hse")
+-        if cur is None or fmt(cur) != old:
+-            sys.exit(f"{a.system_info}: dfpt_eps.dfpt_sciss_Ha.hse = {cur}, not {old}; nothing written")
++        if (cur is not None) if fill else (cur is None or fmt(cur) != old):
++            sys.exit(f"{a.system_info}: dfpt_eps.dfpt_sciss_Ha.hse = {cur}, not {None if fill else old}; "
++                     "nothing written")
+     for pl in plans:
+         print(pl["diff"], end="")
+         print(f"md5 {pl['file']}: {pl['md5_before']} -> {pl['md5_after']}")
+@@ -132,12 +142,21 @@
+         for pl in plans:
+             info["files"][f"{sub}/{pl['file']}"] = pl["md5_after"]
+         info["dfpt_eps"]["dfpt_sciss_Ha"]["hse"] = float(a.new)
++        if fill:          # as a make_inputs.py --dfpt-sciss-ha regeneration writes them
++            info["dfpt_eps"]["status"]["hse"] = "ready"
++            hse_inputs = {f"{sub}/efield_{c}_hse.abi" for c in DIRS}
++            for st in info["steps"]:
++                if st["input"] in hse_inputs and "status" in st:
++                    st["status"] = "ready"
+         info["history"].append(dict(date=rec["date"][:10], mode="dfpt_sciss_only", command=rec["command"],
+-                                    reason=a.reason, old_Ha=float(a.old), new_Ha=float(a.new),
++                                    reason=a.reason, old_Ha=None if fill else float(a.old), new_Ha=float(a.new),
+                                     changed={f"{sub}/{pl['file']}": [pl["md5_before"], pl["md5_after"]]
+                                              for pl in plans},
+-                                    note="only the hse scissor value changed (title and dfpt_sciss lines, mrgddb "
+-                                         "title); every other input and the generator record are unchanged"))
++                                    note=("the hse scissor placeholder filled (title and dfpt_sciss lines, mrgddb "
++                                          "title; dfpt_eps.status.hse and the efield_*_hse steps' status -> ready)"
++                                          if fill else "only the hse scissor value changed (title and dfpt_sciss "
++                                          "lines, mrgddb title)") +
++                                         "; every other input and the generator record are unchanged"))
+         write_atomic(a.system_info, json.dumps(info, indent=1))
+         rec["system_info"] = dict(path=a.system_info, md5_before=md5_bytes(info_txt.encode()),
+                                   md5_after=md5_bytes(json.dumps(info, indent=1).encode()))

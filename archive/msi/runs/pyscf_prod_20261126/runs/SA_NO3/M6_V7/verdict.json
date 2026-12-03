@@ -1,0 +1,53 @@
+{
+ "gate": "PASS",
+ "production_route": "A (analytic 2n+1 incl. k_xc)",
+ "G0": {
+  "G0a_all_scf_converged": true,
+  "G0a_cpks_residual_max": 4.2331531197037364e-09,
+  "G0b_alpha_stencil_diff_over_max": 2.2691900696435e-07,
+  "G0b_beta_ijj_stencil_diff_over_max": 0.0005908674250098436,
+  "G0c_ff_perm_asym_ij_over_max": 0.00021336701764451072,
+  "G0d_alpha_ff_min_eig_au": 58.00105654029331,
+  "G0a_pass": true,
+  "G0b_pass": true,
+  "G0c_pass": true,
+  "G0d_pass": true,
+  "pass": true
+ },
+ "G1_alpha_cpks_vs_ff": {
+  "diag_rel_max": 5.663250910910545e-08,
+  "iso_rel": 3.133160623432495e-08,
+  "all_abs_max_over_max_ref": 7.801657967518419e-08,
+  "pass": true
+ },
+ "G2_beta_A_vs_ff": {
+  "frob_rel": 0.0001986301522628246,
+  "beta_vec_norm_rel": 0.00013828113886917785,
+  "beta_vec_comp_max_over_norm": 0.00010685622038350955,
+  "n_key_components": 20,
+  "key_rel_max": 0.0006012397742418713,
+  "other_abs_max_over_max_ref": 7.186502667777347e-05,
+  "pass": true
+ },
+ "G2_beta_B_vs_ff": {
+  "frob_rel": 0.00019855905014224694,
+  "beta_vec_norm_rel": 0.0001382666387021749,
+  "beta_vec_comp_max_over_norm": 0.00010683423133474861,
+  "n_key_components": 20,
+  "key_rel_max": 0.0006006989467139797,
+  "other_abs_max_over_max_ref": 7.184978260825662e-05,
+  "pass": true,
+  "perm_asym_ik_max_over_max": 2.7782620646685676e-07
+ },
+ "info_beta_A0_pkg_no_kxc_vs_ff": {
+  "frob_rel": 0.030088169335715766,
+  "beta_vec_norm_rel": 0.030126731510872813,
+  "beta_vec_comp_max_over_norm": 0.024476045282496858,
+  "n_key_components": 20,
+  "key_rel_max": 0.037996781758801945,
+  "other_abs_max_over_max_ref": 0.006677835688175015,
+  "pass": false
+ },
+ "criteria": "DESIGN.md section 7 (fixed before results)",
+ "label": "M6_V7"
+}

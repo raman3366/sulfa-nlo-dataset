@@ -1,0 +1,215 @@
+{
+ "system": "SA_H2PO4",
+ "frame": "calculation frame x||a, y||b, z = x cross y (Pc, point group m; b-unique, so eps_xy = eps_yz = 0 and y = b is a principal axis)",
+ "dfpt_settings": "ABINIT 10.0.3 DFPT (PBE), k 7x3x3 Gamma-centred half (kptopt 2), nband nocc (92), ecut 42 Ha, tolvrs 1e-12; S2-3 rerun of the hse E-field legs at the NC scissor on the kept nscf_half WFK and DDK 1WF (15 Nov); snlo-s2 (gcp-skdt-1) 17-18 Nov 2026",
+ "note": "18 Nov 2026: stage-5 DFPT eps_inf (local fields included, static) vs the IPA optic eps at its lowest frequency (0.00816 eV), same scissor; scripts/dfpt_eps_lf.py. SA_ClO4 is the control (must reproduce its committed rows). Static eps_inf only.",
+ "script": "scripts/dfpt_eps_lf.py",
+ "config": "results/stage5/dfpt_eps_lf_config_20261118.json",
+ "cases": [
+  {
+   "case": "hse_nc",
+   "scissor_Ha": 0.044926,
+   "scissor_note": "(NC HSE scissor 1.2225 eV, results/stage2/SA_H2PO4/scissor_nc.json; S2-3)",
+   "dfpt": {
+    "eps_cart": {
+     "xx": 2.40346981826871,
+     "yy": 2.52186592903158,
+     "zz": 2.46359054574027,
+     "yz": -0.0,
+     "xz": 0.161046123291837,
+     "xy": -0.0
+    },
+    "eps_matrix": [
+     [
+      2.40346981826871,
+      -0.0,
+      0.161046123291837
+     ],
+     [
+      -0.0,
+      2.52186592903158,
+      -0.0
+     ],
+     [
+      0.161046123291836,
+      -0.0,
+      2.46359054574027
+     ]
+    ],
+    "asymmetry_max": 9.992007221626409e-16,
+    "principal": {
+     "eps": [
+      2.2697025918517415,
+      2.52186592903158,
+      2.5973577721572374
+     ],
+     "n": [
+      1.5065532157384092,
+      1.5880383902889692,
+      1.6116320213241102
+     ],
+     "delta_n": 0.10507880558570104,
+     "axes_columns": [
+      [
+       0.7692489186858186,
+       1.1102230246251565e-15,
+       -0.6389492163706744
+      ],
+      [
+       -3.7569768925305604e-15,
+       0.9999999999999999,
+       -2.6645352591003757e-15
+      ],
+      [
+       0.6389492163706744,
+       4.551914400963142e-15,
+       0.7692489186858186
+      ]
+     ],
+     "y_principal_index": 1,
+     "y_axis_alignment": 0.9999999999999999,
+     "xz_angles_from_x_deg": [
+      -39.714,
+      50.286
+     ]
+    },
+    "emacro_file": "results/stage5/SA_H2PO4/hse_nc/emacro_cart.txt",
+    "emacro_md5": "7bc15830e0b535bb23abd24256773e12",
+    "section": "hse",
+    "anaddb_nc": "results/stage5/SA_H2PO4/hse_nc/anaddb_eps_hse_anaddb.nc",
+    "anaddb_nc_md5": "c6d85f6e164ae560f8c0c1cfb326ba3b",
+    "ddb": "results/stage5/SA_H2PO4/hse_nc/eps_hse_DDB",
+    "ddb_md5": "aead2880ac376d572ab6229fa45c0c6a",
+    "ddb_title": "SA_H2PO4 DFPT eps_inf, dfpt_sciss 0.0449260000 Ha",
+    "ddb_check_max_abs_diff": 3.9968028886505635e-15,
+    "omega_bohr3": 3587.556006147849,
+    "natom": 54,
+    "source": "snlo-s2:/data/runs/SA_H2PO4/05_abinit_dfpt_eps; archive /root/sulfa-nlo-archive/skdt/s2/runs/SA_H2PO4/05_abinit_dfpt_eps_nc"
+   },
+   "ipa": {
+    "json": "results/stage3/SA_H2PO4/production_ar1083/optic_hse_analysis.json",
+    "json_md5": "0c13fb5e0abc66ad406da2b81caf1025",
+    "E_eV": 0.008163416,
+    "scissor_Ha": 0.044926,
+    "nband_sum": 1012,
+    "do_antiresonant": false,
+    "eps_cart": {
+     "xx": 2.743165,
+     "yy": 2.855241,
+     "zz": 2.835913,
+     "yz": 0.0,
+     "xz": 0.2277082,
+     "xy": 0.0
+    },
+    "principal": {
+     "eps": [
+      2.5571566163663864,
+      2.855241,
+      3.0219213836336136
+     ],
+     "n": [
+      1.5991111957479338,
+      1.6897458388763678,
+      1.7383674478180997
+     ],
+     "delta_n": 0.1392562520701659,
+     "axes_columns": [
+      [
+       0.7744543294481202,
+       -0.0,
+       -0.6326298219330656
+      ],
+      [
+       -0.0,
+       1.0,
+       -0.0
+      ],
+      [
+       0.6326298219330656,
+       -0.0,
+       0.7744543294481202
+      ]
+     ],
+     "y_principal_index": 1,
+     "y_axis_alignment": 1.0,
+     "xz_angles_from_x_deg": [
+      -39.244,
+      50.756
+     ]
+    },
+    "label": "ABINIT 10.8.3 optic, NC scissor, nband_sum 1012"
+   },
+   "lf_change_pct": {
+    "delta_n": -24.542845277240513,
+    "principal_eps": [
+     -11.241158350445705,
+     -11.675899546427772,
+     -14.049459187646807
+    ],
+    "principal_n": [
+     -5.788089049444342,
+     -6.0190974433782936,
+     -7.290485487004524
+    ],
+    "mean_eps": -12.394512312842817,
+    "eps_minus_1_mean": -19.23686678973835,
+    "diag_eps": {
+     "xx": -12.383330267457113,
+     "yy": -11.675899546427772,
+     "zz": -13.128839081443271
+    }
+   },
+   "previous": {
+    "label": "US-scissor hse run 15-16 Nov, dfpt_sciss 0.044896 Ha (summary rows d584755)",
+    "emacro": "results/stage5/SA_H2PO4/emacro_cart.txt",
+    "section": "hse",
+    "eps_cart": {
+     "xx": 2.40355319753473,
+     "yy": 2.52196685516239,
+     "zz": 2.46368179400145,
+     "yz": -0.0,
+     "xz": 0.16105945993288,
+     "xy": -0.0
+    },
+    "principal": {
+     "eps": [
+      2.2697760734655006,
+      2.5219668551623893,
+      2.5974589180706786
+     ],
+     "n": [
+      1.5065776028686675,
+      1.5880701669518225,
+      1.6116634009838031
+     ],
+     "delta_n": 0.10508579811513563,
+     "axes_columns": [
+      [
+       0.769251688682564,
+       1.7763568394002505e-15,
+       -0.6389458814790371
+      ],
+      [
+       -6.077539655545907e-15,
+       1.0,
+       -4.32986979603811e-15
+      ],
+      [
+       0.6389458814790372,
+       7.327471962526033e-15,
+       0.7692516886825639
+      ]
+     ],
+     "y_principal_index": 1,
+     "y_axis_alignment": 1.0,
+     "xz_angles_from_x_deg": [
+      -39.713,
+      50.287
+     ]
+    },
+    "max_abs_diff_eps": 0.00010092613081003066,
+    "delta_n_change_pct": -0.006654114599700204
+   }
+  }
+ ]
+}

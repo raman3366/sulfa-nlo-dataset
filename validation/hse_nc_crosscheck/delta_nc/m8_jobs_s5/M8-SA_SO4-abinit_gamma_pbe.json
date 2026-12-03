@@ -1,0 +1,17 @@
+{
+ "job_id": "M8-SA_SO4-abinit_gamma_pbe",
+ "env": "abinit",
+ "cores": 1,
+ "ranks": 1,
+ "threads": 1,
+ "commands": [
+  "bash /data/runs/stage2_nc/delta_nc/run_m8.sh SA_SO4"
+ ],
+ "depends_on": [],
+ "workdir": "/data/runs/stage2_nc/delta_nc/SA_SO4",
+ "timeout_h": 16.0,
+ "restartable": false,
+ "rerun_on_interrupt": true,
+ "success_if": "grep -q '=>converged' gamma_pbe.abo && grep -q 'Calculation completed' gamma_pbe.abo && grep -q 'eigenvalues =' gamma_pbeo_GSR_eigenvalues.txt",
+ "note": "M8 SA_SO4: direct delta_NC (plan 2026-11-16 \u00a71/\u00a72 M8), ABINIT 10.0.3 psp8 Gamma-only PBE SCF /data/runs/stage2_nc/delta_nc/SA_SO4/gamma_pbe.abi = systems/SA_SO4/03_abinit_optics/gs.abi with the P4 changes (outdata_prefix gamma_pbeo, ngkpt 1 1 1, prtden 0); geometry = validation/hse_nc_crosscheck/SA_SO4/hse_nc_e90.in (QE NC side = first SCF of hse_nc_e90.seg0.out); 1 rank (P4 recipe, paral_kgb 0); est. 2.5-6 h on 1 c2d core, ~1-1.5 GB; validation/hse_nc_crosscheck/delta_nc/make_m8.py; s5 copy (gcp-skdt-2 snlo-s5 t2d-standard-4, lead's lane 2, 17 Nov 2026): m8_jobs/M8-SA_SO4-abinit_gamma_pbe.json with depends_on [] (no dependency); everything else unchanged"
+}

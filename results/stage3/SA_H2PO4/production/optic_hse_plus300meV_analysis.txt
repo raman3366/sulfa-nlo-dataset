@@ -1,0 +1,37 @@
+== SA_H2PO4  optic_hse_plus300meV  (/data/work/R012_sulfa-nlo/results/stage3/SA_H2PO4/production)
+Frame: Cartesian frame of the conventional cell as read from the input: x || a, y in the a-b plane (y || b for orthorhombic and b-unique monoclinic cells), z = x cross y. Every QE CELL_PARAMETERS and ABINIT rprim (calculation cell) is written in this frame, so tensors from optic/DFPT/ph.x are in this frame.
+  conventional lattice vectors in this frame (A): 4.8041 0.0000 0.0000; 0.0000 10.8564 0.0000; -1.9937 0.0000 10.1931
+  (frame source: systems/SA_H2PO4/system_info.json)
+Settings: ecut 42.0 Ha, k [7, 3, 3], nband 1116 (converged 1012), nband_sum 1012, broadening 0.002 Ha, scissor 0.0559207967 Ha
+Symmetry: point group m (Pc) from systems/SA_H2PO4/03_abinit_optics/gs.abi
+Units: column 3 of ChiTotRe/ChiTotIm = chi(2)(-2w;w,w) in 1e-12 m/V = pm/V: file header '# eV *10^-7 esu *10^-12 m/V SI units' and ABINIT 10.0.3 (f77dbb1) src/67_common/m_optic_tools.F90 nlinopt: write(fout2,'(f15.6,2es15.6)') ene,totre,totre*4._dp*pi*(1._dp/30000._dp)*(1._dp/1.d-5) with totre = Re chi_esu/1.d-7 (chi_SI = 4 pi/3e4 chi_esu); column 1 = hbar omega (fundamental) in eV; column3/column2 = 4 pi/0.3 checked in every file
+chi(2): computed 18 components (xxx xyy xzz xyz xxz xxy yxx yyy yzz yyz yxz yxy zxx zyy zzz zyz zxz zxy); Im read: True
+  1064 nm (hbar w = 1.16527 eV), d_il = chi_ijk/2 in pm/V, calculation frame:
+    d11= -0.9983 -1.8e-02i   d12=  0.4450 +1.0e-02i   d13=  0.4497 +9.3e-03i   d14=  0.0000   d15=  0.7062 +1.4e-02i   d16=  0.0000 
+    d21=  0.0000   d22=  0.0000   d23=  0.0000   d24= -0.0637 +5.4e-03i   d25=  0.0000   d26=  0.2664 +5.7e-03i 
+    d31=  0.4872 +1.2e-02i   d32= -0.2086 +6.7e-03i   d33= -0.0455 -9.9e-03i   d34=  0.0000   d35=  0.3751 +1.1e-02i   d36=  0.0000 
+    max |d| = 0.9985 pm/V (d11; modulus of the complex d)
+    symmetry: 10 independent; forbidden components computed: max 0.0e+00 of max |chi|; inferred from symmetry: none; missing: none
+  1550 nm (hbar w = 0.79990 eV), d_il = chi_ijk/2 in pm/V, calculation frame:
+    d11= -0.8890 -1.5e-02i   d12=  0.3851 +7.7e-03i   d13=  0.3938 +7.4e-03i   d14=  0.0000   d15=  0.6235 +1.1e-02i   d16=  0.0000 
+    d21=  0.0000   d22=  0.0000   d23=  0.0000   d24= -0.0874 +2.1e-03i   d25=  0.0000   d26=  0.2330 +4.4e-03i 
+    d31=  0.4209 +8.5e-03i   d32= -0.2336 +1.6e-03i   d33=  0.0060 -5.9e-03i   d34=  0.0000   d35=  0.3147 +7.7e-03i   d36=  0.0000 
+    max |d| = 0.8891 pm/V (d11; modulus of the complex d)
+    symmetry: 10 independent; forbidden components computed: max 0.0e+00 of max |chi|; inferred from symmetry: none; missing: none
+  Kleinman sets at the lowest omega (0.008163 eV, Re chi):
+    xxy/yxx      zero (forbidden)
+    xxz/zxx      (d15/d31): Re chi = 9.8963e-01, 6.4922e-01 pm/V; ratios 1.000, 0.656; spread 34.4 % (size 0.69 of max)
+    xyy/yxy      (d12/d26): Re chi = 5.9511e-01, 3.6535e-01 pm/V; ratios 1.000, 0.614; spread 38.6 % (size 0.42 of max)
+    yyz/zyy      (d24/d32): Re chi = -1.9389e-01, -4.5470e-01 pm/V; ratios 1.000, 2.345; spread 57.4 % (size 0.32 of max)
+    xzz/zxz      (d13/d35): Re chi = 6.1367e-01, 4.6027e-01 pm/V; ratios 1.000, 0.750; spread 25.0 % (size 0.43 of max)
+    yzz/zyz      zero (forbidden)
+    xyz/yxz/zxy  zero (forbidden)
+Linear eps: computed xx yy zz yz xz xy (calculation frame)
+  1064 nm (1.16527 eV): Re eps xx=2.71910 yy=2.83009 zz=2.81068 yz=0.00000 xz=0.22444 xy=0.00000; max Im eps_ii 2.7e-03
+    principal n = 1.59243 1.68229 1.73030; Delta n = 0.13788
+  532 nm (2.33053 eV): Re eps xx=2.78689 yy=2.92531 zz=2.89579 yz=0.00000 xz=0.24527 xy=0.00000; max Im eps_ii 6.5e-03
+    principal n = 1.60938 1.71035 1.75857; Delta n = 0.14919
+  546 nm (2.27077 eV): Re eps xx=2.78198 yy=2.91830 zz=2.88957 yz=0.00000 xz=0.24371 xy=0.00000; max Im eps_ii 6.3e-03
+    principal n = 1.60817 1.70830 1.75652; Delta n = 0.14835
+  lowest omega (eps_inf) (0.00816 eV): Re eps xx=2.69857 yy=2.80190 zz=2.78524 yz=0.00000 xz=0.21841 xy=0.00000; max Im eps_ii 1.8e-05
+    principal n = 1.58721 1.67389 1.72179; Delta n = 0.13458

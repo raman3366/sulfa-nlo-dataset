@@ -1,0 +1,92 @@
+{
+ "ref": "ref_us_hse_gap.in",
+ "out": "pbe_nc_e100.in",
+ "mode": "pbe",
+ "ecutwfc": 100.0,
+ "ecutrho": 400.0,
+ "counts": {
+  "C": 12,
+  "H": 18,
+  "N": 4,
+  "O": 12,
+  "Cl": 2,
+  "S": 2
+ },
+ "z_us": {
+  "H": 1.0,
+  "C": 4.0,
+  "N": 5.0,
+  "O": 6.0,
+  "S": 6.0,
+  "Cl": 7.0
+ },
+ "z_nc": {
+  "H": 1.0,
+  "C": 4.0,
+  "N": 5.0,
+  "O": 6.0,
+  "S": 6.0,
+  "Cl": 7.0
+ },
+ "nelec_us": 184.0,
+ "nelec_nc": 184.0,
+ "nbnd_change": 0,
+ "changes": [
+  [
+   "prefix = 'SA_ClO4_hse'",
+   "prefix = 'SA_ClO4_ncpbe100'"
+  ],
+  [
+   "ecutwfc = 70",
+   "ecutwfc = 100"
+  ],
+  [
+   "ecutrho = 560",
+   "ecutrho = 400"
+  ],
+  [
+   "input_dft = 'hse'",
+   "(removed: PBE run)"
+  ],
+  [
+   "exxdiv_treatment = 'gygi-baldereschi'",
+   "(removed: PBE run)"
+  ],
+  [
+   "nqx1 = 1",
+   "(removed: PBE run)"
+  ],
+  [
+   "nqx2 = 1",
+   "(removed: PBE run)"
+  ],
+  [
+   "nqx3 = 1",
+   "(removed: PBE run)"
+  ],
+  [
+   "H  1.00800 H.pbe-rrkjus_psl.1.0.0.UPF",
+   "H  1.00800 H.upf"
+  ],
+  [
+   "C  12.01100 C.pbe-n-kjpaw_psl.1.0.0.UPF",
+   "C  12.01100 C.upf"
+  ],
+  [
+   "N  14.00700 N.pbe-n-radius_5.UPF",
+   "N  14.00700 N.upf"
+  ],
+  [
+   "O  15.99900 O.pbe-n-kjpaw_psl.0.1.UPF",
+   "O  15.99900 O.upf"
+  ],
+  [
+   "S  32.06000 s_pbe_v1.4.uspp.F.UPF",
+   "S  32.06000 S.upf"
+  ],
+  [
+   "Cl 35.45000 cl_pbe_v1.4.uspp.F.UPF",
+   "Cl  35.45000 Cl.upf"
+  ]
+ ]
+}

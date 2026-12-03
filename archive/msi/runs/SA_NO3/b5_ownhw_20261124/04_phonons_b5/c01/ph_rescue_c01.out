@@ -1,0 +1,1889 @@
+
+     Program PHONON v.7.5 starts on 24Nov2026 at 16: 8:34 
+
+     This program is part of the open-source Quantum ESPRESSO suite
+     for quantum simulation of materials; please cite
+         "P. Giannozzi et al., J. Phys.:Condens. Matter 21 395502 (2009);
+         "P. Giannozzi et al., J. Phys.:Condens. Matter 29 465901 (2017);
+         "P. Giannozzi et al., J. Chem. Phys. 152 154105 (2020);
+          URL http://www.quantum-espresso.org", 
+     in publications or presentations arising from this work. More details at
+     http://www.quantum-espresso.org/quote
+
+     Parallel version (MPI & OpenMP), running on       2 processor cores
+     Number of MPI processes:                 2
+     Threads/MPI process:                     1
+
+     MPI processes distributed on     1 nodes
+     2666 MiB available memory on the printing compute node when the environment starts
+
+     Reading input from ph_rescue_c01.in
+
+     Reading xml data from directory:
+
+     ./tmp/SA_NO3_ph.save/
+
+     R & G space division:  proc/nbgrp/npool/nimage =       2
+     Subspace diagonalization in iterative solution of the eigenvalue problem:
+     a serial algorithm will be used
+
+     file C.pbe-n-kjpaw_psl.1.0.0.UPF: wavefunction(s)  2S 2P renormalized
+     file O.pbe-n-kjpaw_psl.0.1.UPF: wavefunction(s)  2P renormalized
+
+     IMPORTANT: XC functional enforced from input :
+     Exchange-correlation= PBE
+                           (   1   4   3   4   0   0   0)
+     Any further DFT definition will be discarded
+     Please, verify this is what you really want
+
+
+     Parallelization info
+     --------------------
+     sticks:   dense  smooth     PW     G-vecs:    dense   smooth      PW
+     Min        4613    2311    618               364065   128659   17889
+     Max        4614    2312    619               364066   128662   17892
+     Sum        9227    4623   1237               728131   257321   35781
+
+     Using Slab Decomposition
+
+
+     Check: negative core charge=   -0.000002
+     Reading collected, re-writing distributed wavefunctions in ./tmp/
+
+     Number and degeneracy of irreps per q-point
+       N         xq(1)         xq(2)         xq(3)   N irreps
+       1   0.000000000   0.000000000   0.000000000     144
+     No degeneracy
+
+     Calculation of q =    0.0000000   0.0000000   0.0000000
+
+     SA_NO3 B5 ph rescue c01: fresh irreps 1-16 (recover=.false.)               
+
+     bravais-lattice index     =            0
+     lattice parameter (alat)  =      15.4509  a.u.
+     unit-cell volume          =    3253.5911 (a.u.)^3
+     number of atoms/cell      =           48
+     number of atomic types    =            5
+     kinetic-energy cut-off    =      70.0000  Ry
+     charge density cut-off    =     560.0000  Ry
+     convergence threshold     =      1.0E-16
+     beta                      =       0.7000
+     number of iterations used =            4
+     Exchange-correlation= PBE
+                           (   1   4   3   4   0   0   0)
+
+
+     celldm(1)=   15.45091  celldm(2)=    0.00000  celldm(3)=    0.00000
+     celldm(4)=    0.00000  celldm(5)=    0.00000  celldm(6)=    0.00000
+
+     crystal axes: (cart. coord. in units of alat)
+               a(1) = (  0.8655 -0.5010  0.0000 )  
+               a(2) = (  0.8655  0.5010  0.0000 )  
+               a(3) = ( -0.3117  0.0000  1.0172 )  
+
+     reciprocal axes: (cart. coord. in units 2 pi/alat)
+               b(1) = (  0.5777 -0.9980  0.1771 )  
+               b(2) = (  0.5777  0.9980  0.1771 )  
+               b(3) = ( -0.0000  0.0000  0.9831 )  
+
+
+     Atoms inside the unit cell: 
+
+     Cartesian axes
+
+     site n.  atom      mass           positions (alat units)
+        1  C      12.0110   tau(    1) = (    0.55560   -0.15422    0.28189  )
+        2  C      12.0110   tau(    2) = (    0.39973    0.15422    0.79048  )
+        3  C      12.0110   tau(    3) = (    0.38805    0.13441    0.23593  )
+        4  C      12.0110   tau(    4) = (    0.23218   -0.13441    0.74452  )
+        5  C      12.0110   tau(    5) = (    0.60698   -0.01418    0.36442  )
+        6  C      12.0110   tau(    6) = (    0.45110    0.01418    0.87301  )
+        7  H       1.0080   tau(    7) = (    0.71233   -0.01886    0.44571  )
+        8  H       1.0080   tau(    8) = (    0.55645    0.01886    0.95431  )
+        9  C      12.0110   tau(    9) = (    0.42117   -0.15229    0.17718  )
+       10  C      12.0110   tau(   10) = (    0.26530    0.15229    0.68577  )
+       11  H       1.0080   tau(   11) = (    1.24614    0.23762    0.11581  )
+       12  H       1.0080   tau(   12) = (    1.09026   -0.23762    0.62440  )
+       13  C      12.0110   tau(   13) = (    0.52149    0.13146    0.34208  )
+       14  C      12.0110   tau(   14) = (    0.36562   -0.13146    0.85067  )
+       15  H       1.0080   tau(   15) = (    0.55941    0.24233    0.40512  )
+       16  H       1.0080   tau(   16) = (    0.40354   -0.24233    0.91372  )
+       17  C      12.0110   tau(   17) = (    0.33719   -0.00616    0.15300  )
+       18  C      12.0110   tau(   18) = (    0.18132    0.00616    0.66159  )
+       19  H       1.0080   tau(   19) = (    0.23392   -0.00247    0.06916  )
+       20  H       1.0080   tau(   20) = (    0.07805    0.00247    0.57775  )
+       21  N      14.0070   tau(   21) = (    0.64485   -0.30575    0.31007  )
+       22  N      14.0070   tau(   22) = (    0.48898    0.30575    0.81866  )
+       23  H       1.0080   tau(   23) = (    0.62865   -0.39550    0.22145  )
+       24  H       1.0080   tau(   24) = (    0.47278    0.39550    0.73004  )
+       25  H       1.0080   tau(   25) = (    0.61153   -0.35836    0.42464  )
+       26  H       1.0080   tau(   26) = (    0.45566    0.35836    0.93323  )
+       27  H       1.0080   tau(   27) = (    0.76952   -0.28304    0.31356  )
+       28  H       1.0080   tau(   28) = (    0.61365    0.28304    0.82216  )
+       29  N      14.0070   tau(   29) = (    0.81279    0.34732    0.20072  )
+       30  N      14.0070   tau(   30) = (    0.65692   -0.34732    0.70931  )
+       31  O      15.9990   tau(   31) = (    1.22385   -0.05376    0.30201  )
+       32  O      15.9990   tau(   32) = (    1.06798    0.05376    0.81060  )
+       33  S      32.0600   tau(   33) = (    1.14166   -0.18130    0.20851  )
+       34  S      32.0600   tau(   34) = (    0.98579    0.18130    0.71710  )
+       35  O      15.9990   tau(   35) = (    0.90155    0.23577    0.14766  )
+       36  O      15.9990   tau(   36) = (    0.74567   -0.23577    0.65625  )
+       37  O      15.9990   tau(   37) = (    0.71603    0.42428    0.10265  )
+       38  O      15.9990   tau(   38) = (    0.56016   -0.42428    0.61124  )
+       39  O      15.9990   tau(   39) = (    0.81401    0.38768    0.34943  )
+       40  O      15.9990   tau(   40) = (    0.65814   -0.38768    0.85802  )
+       41  N      14.0070   tau(   41) = (    1.14630   -0.13010    0.01713  )
+       42  N      14.0070   tau(   42) = (    0.99043    0.13010    0.52573  )
+       43  H       1.0080   tau(   43) = (    0.77958   -0.21453    0.95769  )
+       44  H       1.0080   tau(   44) = (    0.93545    0.21453    0.44910  )
+       45  H       1.0080   tau(   45) = (    0.94247   -0.08379    0.99086  )
+       46  H       1.0080   tau(   46) = (    1.09834    0.08379    0.48227  )
+       47  O      15.9990   tau(   47) = (    0.97157   -0.21992    0.24497  )
+       48  O      15.9990   tau(   48) = (    0.81570    0.21992    0.75356  )
+
+     Computing dynamical matrix for 
+                    q = (   0.0000000   0.0000000   0.0000000 )
+
+      3 Sym.Ops. (with q -> -q+G )
+
+
+     G cutoff = 3386.3873  ( 364065 G-vectors)     FFT grid: (120,120,128)
+     G cutoff = 1693.1936  ( 128662 G-vectors)  smooth grid: ( 90, 90, 90)
+     number of k points=    10
+                       cart. coord. in units 2pi/alat
+        k(    1) = (   0.0000000   0.0000000   0.0000000), wk =   0.0740741
+        k(    2) = (   0.0000000   0.0000000   0.3277017), wk =   0.1481481
+        k(    3) = (   0.1925769   0.3326772   0.0590200), wk =   0.2962963
+        k(    4) = (   0.1925769   0.3326772   0.3867217), wk =   0.2962963
+        k(    5) = (   0.1925769   0.3326772  -0.2686816), wk =   0.2962963
+        k(    6) = (   0.3851537   0.0000000   0.1180401), wk =   0.1481481
+        k(    7) = (   0.3851537   0.0000000   0.4457417), wk =   0.1481481
+        k(    8) = (   0.3851537   0.0000000  -0.2096616), wk =   0.1481481
+        k(    9) = (  -0.0000000  -0.6653544  -0.0000000), wk =   0.1481481
+        k(   10) = (  -0.0000000  -0.6653544   0.3277017), wk =   0.2962963
+
+     PseudoPot. # 1 for H  read from file:
+     /data/pseudo/sssp/H.pbe-rrkjus_psl.1.0.0.UPF
+     MD5 check sum: f52b6d4d1c606e5624b1dc7b2218f220
+     Pseudo is Ultrasoft, Zval =  1.0
+     Generated using "atomic" code by A. Dal Corso  v.5.1
+     Using radial grid of  929 points,  2 beta functions with: 
+                l(1) =   0
+                l(2) =   0
+     Q(r) pseudized with 0 coefficients 
+
+
+     PseudoPot. # 2 for C  read from file:
+     /data/pseudo/sssp/C.pbe-n-kjpaw_psl.1.0.0.UPF
+     MD5 check sum: 5d2aebdfa2cae82b50a7e79e9516da0f
+     Pseudo is Projector augmented-wave + core cor, Zval =  4.0
+     Generated using "atomic" code by A. Dal Corso  v.5.1
+     Shape of augmentation charge: PSQ
+     Using radial grid of 1073 points,  4 beta functions with: 
+                l(1) =   0
+                l(2) =   0
+                l(3) =   1
+                l(4) =   1
+     Q(r) pseudized with 0 coefficients 
+
+
+     PseudoPot. # 3 for N  read from file:
+     /data/pseudo/sssp/N.pbe-n-radius_5.UPF
+     MD5 check sum: 16739722b17309cd8fe442a2ace49922
+     Pseudo is Ultrasoft + core correction, Zval =  5.0
+     Generated using "atomic" code by A. Dal Corso  v.5.1
+     Using radial grid of 1085 points,  4 beta functions with: 
+                l(1) =   0
+                l(2) =   0
+                l(3) =   1
+                l(4) =   1
+     Q(r) pseudized with 0 coefficients 
+
+
+     PseudoPot. # 4 for O  read from file:
+     /data/pseudo/sssp/O.pbe-n-kjpaw_psl.0.1.UPF
+     MD5 check sum: 0234752ac141de4415c5fc33072bef88
+     Pseudo is Projector augmented-wave + core cor, Zval =  6.0
+     Generated using "atomic" code by A. Dal Corso  v.5.0.99 svn rev. 10869
+     Shape of augmentation charge: BESSEL
+     Using radial grid of 1095 points,  4 beta functions with: 
+                l(1) =   0
+                l(2) =   0
+                l(3) =   1
+                l(4) =   1
+     Q(r) pseudized with 0 coefficients 
+
+
+     PseudoPot. # 5 for S  read from file:
+     /data/pseudo/sssp/s_pbe_v1.4.uspp.F.UPF
+     MD5 check sum: 88d86576ff6df21479756cfb9bdac1df
+     Pseudo is Ultrasoft + core correction, Zval =  6.0
+     Generated by new atomic code, or converted to UPF format
+     Using radial grid of  907 points,  6 beta functions with: 
+                l(1) =   0
+                l(2) =   0
+                l(3) =   1
+                l(4) =   1
+                l(5) =   2
+                l(6) =   2
+     Q(r) pseudized with  8 coefficients,  rinner =    1.300   1.300   1.300
+                                                       1.300   1.300
+
+     Mode symmetry, C_s (m)     point group:
+
+
+     Electric field:
+     Dielectric constant
+     Born effective charges as d Force / d E
+
+
+     Atomic displacements:
+     There are  144 irreducible representations
+
+     Representation     1      1 modes -  To be done
+
+     Representation     2      1 modes -  To be done
+
+     Representation     3      1 modes -  To be done
+
+     Representation     4      1 modes -  To be done
+
+     Representation     5      1 modes -  To be done
+
+     Representation     6      1 modes -  To be done
+
+     Representation     7      1 modes -  To be done
+
+     Representation     8      1 modes -  To be done
+
+     Representation     9      1 modes -  To be done
+
+     Representation    10      1 modes -  To be done
+
+     Representation    11      1 modes -  To be done
+
+     Representation    12      1 modes -  To be done
+
+     Representation    13      1 modes -  To be done
+
+     Representation    14      1 modes -  To be done
+
+     Representation    15      1 modes -  To be done
+
+     Representation    16      1 modes -  To be done
+
+     Representation    17      1 modes -  Not done in this run
+
+     Representation    18      1 modes -  Not done in this run
+
+     Representation    19      1 modes -  Not done in this run
+
+     Representation    20      1 modes -  Not done in this run
+
+     Representation    21      1 modes -  Not done in this run
+
+     Representation    22      1 modes -  Not done in this run
+
+     Representation    23      1 modes -  Not done in this run
+
+     Representation    24      1 modes -  Not done in this run
+
+     Representation    25      1 modes -  Not done in this run
+
+     Representation    26      1 modes -  Not done in this run
+
+     Representation    27      1 modes -  Not done in this run
+
+     Representation    28      1 modes -  Not done in this run
+
+     Representation    29      1 modes -  Not done in this run
+
+     Representation    30      1 modes -  Not done in this run
+
+     Representation    31      1 modes -  Not done in this run
+
+     Representation    32      1 modes -  Not done in this run
+
+     Representation    33      1 modes -  Not done in this run
+
+     Representation    34      1 modes -  Not done in this run
+
+     Representation    35      1 modes -  Not done in this run
+
+     Representation    36      1 modes -  Not done in this run
+
+     Representation    37      1 modes -  Not done in this run
+
+     Representation    38      1 modes -  Not done in this run
+
+     Representation    39      1 modes -  Not done in this run
+
+     Representation    40      1 modes -  Not done in this run
+
+     Representation    41      1 modes -  Not done in this run
+
+     Representation    42      1 modes -  Not done in this run
+
+     Representation    43      1 modes -  Not done in this run
+
+     Representation    44      1 modes -  Not done in this run
+
+     Representation    45      1 modes -  Not done in this run
+
+     Representation    46      1 modes -  Not done in this run
+
+     Representation    47      1 modes -  Not done in this run
+
+     Representation    48      1 modes -  Not done in this run
+
+     Representation    49      1 modes -  Not done in this run
+
+     Representation    50      1 modes -  Not done in this run
+
+     Representation    51      1 modes -  Not done in this run
+
+     Representation    52      1 modes -  Not done in this run
+
+     Representation    53      1 modes -  Not done in this run
+
+     Representation    54      1 modes -  Not done in this run
+
+     Representation    55      1 modes -  Not done in this run
+
+     Representation    56      1 modes -  Not done in this run
+
+     Representation    57      1 modes -  Not done in this run
+
+     Representation    58      1 modes -  Not done in this run
+
+     Representation    59      1 modes -  Not done in this run
+
+     Representation    60      1 modes -  Not done in this run
+
+     Representation    61      1 modes -  Not done in this run
+
+     Representation    62      1 modes -  Not done in this run
+
+     Representation    63      1 modes -  Not done in this run
+
+     Representation    64      1 modes -  Not done in this run
+
+     Representation    65      1 modes -  Not done in this run
+
+     Representation    66      1 modes -  Not done in this run
+
+     Representation    67      1 modes -  Not done in this run
+
+     Representation    68      1 modes -  Not done in this run
+
+     Representation    69      1 modes -  Not done in this run
+
+     Representation    70      1 modes -  Not done in this run
+
+     Representation    71      1 modes -  Not done in this run
+
+     Representation    72      1 modes -  Not done in this run
+
+     Representation    73      1 modes -  Not done in this run
+
+     Representation    74      1 modes -  Not done in this run
+
+     Representation    75      1 modes -  Not done in this run
+
+     Representation    76      1 modes -  Not done in this run
+
+     Representation    77      1 modes -  Not done in this run
+
+     Representation    78      1 modes -  Not done in this run
+
+     Representation    79      1 modes -  Not done in this run
+
+     Representation    80      1 modes -  Not done in this run
+
+     Representation    81      1 modes -  Not done in this run
+
+     Representation    82      1 modes -  Not done in this run
+
+     Representation    83      1 modes -  Not done in this run
+
+     Representation    84      1 modes -  Not done in this run
+
+     Representation    85      1 modes -  Not done in this run
+
+     Representation    86      1 modes -  Not done in this run
+
+     Representation    87      1 modes -  Not done in this run
+
+     Representation    88      1 modes -  Not done in this run
+
+     Representation    89      1 modes -  Not done in this run
+
+     Representation    90      1 modes -  Not done in this run
+
+     Representation    91      1 modes -  Not done in this run
+
+     Representation    92      1 modes -  Not done in this run
+
+     Representation    93      1 modes -  Not done in this run
+
+     Representation    94      1 modes -  Not done in this run
+
+     Representation    95      1 modes -  Not done in this run
+
+     Representation    96      1 modes -  Not done in this run
+
+     Representation    97      1 modes -  Not done in this run
+
+     Representation    98      1 modes -  Not done in this run
+
+     Representation    99      1 modes -  Not done in this run
+
+     Representation   100      1 modes -  Not done in this run
+
+     Representation   101      1 modes -  Not done in this run
+
+     Representation   102      1 modes -  Not done in this run
+
+     Representation   103      1 modes -  Not done in this run
+
+     Representation   104      1 modes -  Not done in this run
+
+     Representation   105      1 modes -  Not done in this run
+
+     Representation   106      1 modes -  Not done in this run
+
+     Representation   107      1 modes -  Not done in this run
+
+     Representation   108      1 modes -  Not done in this run
+
+     Representation   109      1 modes -  Not done in this run
+
+     Representation   110      1 modes -  Not done in this run
+
+     Representation   111      1 modes -  Not done in this run
+
+     Representation   112      1 modes -  Not done in this run
+
+     Representation   113      1 modes -  Not done in this run
+
+     Representation   114      1 modes -  Not done in this run
+
+     Representation   115      1 modes -  Not done in this run
+
+     Representation   116      1 modes -  Not done in this run
+
+     Representation   117      1 modes -  Not done in this run
+
+     Representation   118      1 modes -  Not done in this run
+
+     Representation   119      1 modes -  Not done in this run
+
+     Representation   120      1 modes -  Not done in this run
+
+     Representation   121      1 modes -  Not done in this run
+
+     Representation   122      1 modes -  Not done in this run
+
+     Representation   123      1 modes -  Not done in this run
+
+     Representation   124      1 modes -  Not done in this run
+
+     Representation   125      1 modes -  Not done in this run
+
+     Representation   126      1 modes -  Not done in this run
+
+     Representation   127      1 modes -  Not done in this run
+
+     Representation   128      1 modes -  Not done in this run
+
+     Representation   129      1 modes -  Not done in this run
+
+     Representation   130      1 modes -  Not done in this run
+
+     Representation   131      1 modes -  Not done in this run
+
+     Representation   132      1 modes -  Not done in this run
+
+     Representation   133      1 modes -  Not done in this run
+
+     Representation   134      1 modes -  Not done in this run
+
+     Representation   135      1 modes -  Not done in this run
+
+     Representation   136      1 modes -  Not done in this run
+
+     Representation   137      1 modes -  Not done in this run
+
+     Representation   138      1 modes -  Not done in this run
+
+     Representation   139      1 modes -  Not done in this run
+
+     Representation   140      1 modes -  Not done in this run
+
+     Representation   141      1 modes -  Not done in this run
+
+     Representation   142      1 modes -  Not done in this run
+
+     Representation   143      1 modes -  Not done in this run
+
+     Representation   144      1 modes -  Not done in this run
+
+     Compute atoms:     3,    4,    7,    8,    9,   10,   11,   12,
+   21,   22,   23,   24,   25,   26,   27,   28,
+   37,   38,   39,   40,   41,   42,   43,   44,
+   45,   46,   47,   48,
+
+
+
+     Alpha used in Ewald sum =   2.8000
+
+     Reading Grimme-D3 Hessian from file: ./tmp/SA_NO3_ph.hess
+
+     Number of cells replicated along each semiaxis:    8   8   7
+     Number of cells in the supercell:      4335
+     Number of atoms in the supercell:    208080
+     Hessian allocation dimension:  89890560
+
+     Grimme-D3 Hessian read 
+
+     Computing dynamical matrix for q:     0.000000    0.000000    0.000000
+
+     Writing Hessian on file dynamical.false.dat
+
+     Dynamical matrix computed
+     PHONON       :  45m58.75s CPU  46m15.62s WALL
+
+
+     Electric Fields Calculation
+
+      iter #   1 total cpu time :  4334.6 secs   av.it.:   9.0
+      thresh= 1.000E-02 alpha_mix =  0.700 |ddv_scf|^2 =  4.967E-08
+
+      iter #   2 total cpu time :  5043.0 secs   av.it.:  20.0
+      thresh= 2.229E-05 alpha_mix =  0.700 |ddv_scf|^2 =  1.343E-07
+
+      iter #   3 total cpu time :  5705.5 secs   av.it.:  18.7
+      thresh= 3.665E-05 alpha_mix =  0.700 |ddv_scf|^2 =  4.304E-09
+
+      iter #   4 total cpu time :  6375.7 secs   av.it.:  19.0
+      thresh= 6.561E-06 alpha_mix =  0.700 |ddv_scf|^2 =  1.002E-09
+
+      iter #   5 total cpu time :  7045.2 secs   av.it.:  18.8
+      thresh= 3.165E-06 alpha_mix =  0.700 |ddv_scf|^2 =  9.709E-11
+
+      iter #   6 total cpu time :  7731.0 secs   av.it.:  19.5
+      thresh= 9.853E-07 alpha_mix =  0.700 |ddv_scf|^2 =  3.735E-11
+
+      iter #   7 total cpu time :  8410.4 secs   av.it.:  19.0
+      thresh= 6.112E-07 alpha_mix =  0.700 |ddv_scf|^2 =  1.084E-11
+
+      iter #   8 total cpu time :  9088.3 secs   av.it.:  19.0
+      thresh= 3.293E-07 alpha_mix =  0.700 |ddv_scf|^2 =  2.811E-12
+
+      iter #   9 total cpu time :  9764.6 secs   av.it.:  19.0
+      thresh= 1.677E-07 alpha_mix =  0.700 |ddv_scf|^2 =  5.256E-13
+
+      iter #  10 total cpu time : 10444.3 secs   av.it.:  19.0
+      thresh= 7.250E-08 alpha_mix =  0.700 |ddv_scf|^2 =  2.942E-13
+
+      iter #  11 total cpu time : 11116.3 secs   av.it.:  19.0
+      thresh= 5.424E-08 alpha_mix =  0.700 |ddv_scf|^2 =  5.400E-14
+
+      iter #  12 total cpu time : 11789.0 secs   av.it.:  18.7
+      thresh= 2.324E-08 alpha_mix =  0.700 |ddv_scf|^2 =  8.617E-15
+
+      iter #  13 total cpu time : 12475.9 secs   av.it.:  19.3
+      thresh= 9.283E-09 alpha_mix =  0.700 |ddv_scf|^2 =  5.875E-15
+
+      iter #  14 total cpu time : 13142.7 secs   av.it.:  18.7
+      thresh= 7.665E-09 alpha_mix =  0.700 |ddv_scf|^2 =  1.636E-15
+
+      iter #  15 total cpu time : 13827.8 secs   av.it.:  19.0
+      thresh= 4.045E-09 alpha_mix =  0.700 |ddv_scf|^2 =  5.286E-16
+
+      iter #  16 total cpu time : 14503.3 secs   av.it.:  19.0
+      thresh= 2.299E-09 alpha_mix =  0.700 |ddv_scf|^2 =  2.514E-16
+
+      iter #  17 total cpu time : 15173.0 secs   av.it.:  19.0
+      thresh= 1.585E-09 alpha_mix =  0.700 |ddv_scf|^2 =  6.641E-17
+
+     End of electric fields calculation
+
+          Dielectric constant in cartesian axis 
+
+          (       2.543400337      -0.000000000       0.269702604 )
+          (       0.000000000       2.810140153       0.000000000 )
+          (       0.269702591       0.000000000       2.552097328 )
+
+          Effective charges (d Force / dE) in cartesian axis without acoustic sum rule applied (asr)
+
+           atom    1  C     Mean Z*:        0.46282
+      Ex  (        0.38798       -0.50349        0.20541 )
+      Ey  (       -0.46164        0.91500       -0.15102 )
+      Ez  (        0.25118       -0.18077        0.08549 )
+           atom    2  C     Mean Z*:        0.46282
+      Ex  (        0.38798        0.50349        0.20541 )
+      Ey  (        0.46164        0.91500        0.15102 )
+      Ez  (        0.25118        0.18077        0.08549 )
+           atom    3  C     Mean Z*:       -0.30506
+      Ex  (       -0.20605        0.07244       -0.00531 )
+      Ey  (        0.03928       -0.38177        0.04023 )
+      Ez  (        0.03083        0.03599       -0.32736 )
+           atom    4  C     Mean Z*:       -0.30506
+      Ex  (       -0.20605       -0.07244       -0.00531 )
+      Ey  (       -0.03928       -0.38177       -0.04023 )
+      Ez  (        0.03083       -0.03599       -0.32736 )
+           atom    5  C     Mean Z*:       -0.15660
+      Ex  (       -0.07516        0.01931        0.02796 )
+      Ey  (        0.05357       -0.34288       -0.01334 )
+      Ez  (        0.03061       -0.01748       -0.05176 )
+           atom    6  C     Mean Z*:       -0.15660
+      Ex  (       -0.07516       -0.01931        0.02796 )
+      Ey  (       -0.05357       -0.34288        0.01334 )
+      Ez  (        0.03061        0.01748       -0.05176 )
+           atom    7  H     Mean Z*:        0.18542
+      Ex  (        0.19381        0.07109       -0.01111 )
+      Ey  (        0.08813        0.17359       -0.02454 )
+      Ez  (        0.01474       -0.01959        0.18887 )
+           atom    8  H     Mean Z*:        0.18542
+      Ex  (        0.19381       -0.07109       -0.01111 )
+      Ey  (       -0.08813        0.17359        0.02454 )
+      Ez  (        0.01474        0.01959        0.18887 )
+           atom    9  C     Mean Z*:       -0.12306
+      Ex  (       -0.17253        0.13570       -0.01987 )
+      Ey  (        0.11362       -0.07611        0.07138 )
+      Ez  (       -0.04303        0.08880       -0.12055 )
+           atom   10  C     Mean Z*:       -0.12306
+      Ex  (       -0.17253       -0.13570       -0.01987 )
+      Ey  (       -0.11362       -0.07611       -0.07138 )
+      Ez  (       -0.04303       -0.08880       -0.12055 )
+           atom   11  H     Mean Z*:        0.12667
+      Ex  (        0.15532        0.02518       -0.04990 )
+      Ey  (        0.02324        0.07095       -0.06761 )
+      Ez  (       -0.05128       -0.06319        0.15373 )
+           atom   12  H     Mean Z*:        0.12667
+      Ex  (        0.15532       -0.02518       -0.04990 )
+      Ey  (       -0.02324        0.07095        0.06761 )
+      Ez  (       -0.05128        0.06319        0.15373 )
+           atom   13  C     Mean Z*:       -0.07134
+      Ex  (       -0.07226        0.17642        0.06734 )
+      Ey  (       -0.12724       -0.08373       -0.06674 )
+      Ez  (       -0.00379        0.12536       -0.05802 )
+           atom   14  C     Mean Z*:       -0.07134
+      Ex  (       -0.07226       -0.17642        0.06734 )
+      Ey  (        0.12724       -0.08373        0.06674 )
+      Ez  (       -0.00379       -0.12536       -0.05802 )
+           atom   15  H     Mean Z*:        0.15586
+      Ex  (        0.20435        0.02733       -0.02424 )
+      Ey  (        0.03957        0.13279       -0.03834 )
+      Ez  (       -0.05456       -0.05767        0.13044 )
+           atom   16  H     Mean Z*:        0.15586
+      Ex  (        0.20435       -0.02733       -0.02424 )
+      Ey  (       -0.03957        0.13279        0.03834 )
+      Ez  (       -0.05456        0.05767        0.13044 )
+           atom   17  C     Mean Z*:       -0.08096
+      Ex  (       -0.06611       -0.06204        0.00427 )
+      Ey  (        0.15850       -0.12412        0.11596 )
+      Ez  (        0.08766       -0.01373       -0.05266 )
+           atom   18  C     Mean Z*:       -0.08096
+      Ex  (       -0.06611        0.06204        0.00427 )
+      Ey  (       -0.15850       -0.12412       -0.11596 )
+      Ez  (        0.08766        0.01373       -0.05266 )
+           atom   19  H     Mean Z*:        0.15538
+      Ex  (        0.12044        0.02244       -0.02403 )
+      Ey  (        0.01467        0.13283       -0.02379 )
+      Ez  (       -0.01875       -0.04798        0.21287 )
+           atom   20  H     Mean Z*:        0.15538
+      Ex  (        0.12044       -0.02244       -0.02403 )
+      Ey  (       -0.01467        0.13283        0.02379 )
+      Ez  (       -0.01875        0.04798        0.21287 )
+           atom   21  N     Mean Z*:       -0.80479
+      Ex  (       -0.58633        0.34763       -0.03791 )
+      Ey  (        0.17266       -0.97879        0.26433 )
+      Ez  (        0.11461        0.27209       -0.84926 )
+           atom   22  N     Mean Z*:       -0.80479
+      Ex  (       -0.58633       -0.34763       -0.03791 )
+      Ey  (       -0.17266       -0.97879       -0.26433 )
+      Ez  (        0.11461       -0.27209       -0.84926 )
+           atom   23  H     Mean Z*:        0.54543
+      Ex  (        0.34713       -0.22388       -0.19861 )
+      Ey  (       -0.07695        0.94024        0.38604 )
+      Ez  (       -0.09574        0.24773        0.34890 )
+           atom   24  H     Mean Z*:        0.54543
+      Ex  (        0.34713        0.22388       -0.19861 )
+      Ey  (        0.07695        0.94024       -0.38604 )
+      Ez  (       -0.09574       -0.24773        0.34890 )
+           atom   25  H     Mean Z*:        0.70714
+      Ex  (        0.17948        0.01058        0.08860 )
+      Ey  (        0.18456        0.42615       -0.56152 )
+      Ez  (       -0.30136       -0.39645        1.51580 )
+           atom   26  H     Mean Z*:        0.70714
+      Ex  (        0.17948       -0.01058        0.08860 )
+      Ey  (       -0.18456        0.42615        0.56152 )
+      Ez  (       -0.30136        0.39645        1.51580 )
+           atom   27  H     Mean Z*:        0.53552
+      Ex  (        1.06314        0.16558       -0.17071 )
+      Ey  (       -0.04298        0.21010       -0.07139 )
+      Ez  (       -0.14294       -0.00691        0.33330 )
+           atom   28  H     Mean Z*:        0.53552
+      Ex  (        1.06314       -0.16558       -0.17071 )
+      Ey  (        0.04298        0.21010        0.07139 )
+      Ez  (       -0.14294        0.00691        0.33330 )
+           atom   29  N     Mean Z*:        1.76781
+      Ex  (        1.31809       -1.07081        0.55907 )
+      Ey  (       -0.95721        1.25818        0.17667 )
+      Ez  (        0.48204        0.20487        2.72718 )
+           atom   30  N     Mean Z*:        1.76781
+      Ex  (        1.31809        1.07081        0.55907 )
+      Ey  (        0.95721        1.25818       -0.17667 )
+      Ez  (        0.48204       -0.20487        2.72718 )
+           atom   31  O     Mean Z*:       -1.27934
+      Ex  (       -0.94834       -0.10925       -0.10610 )
+      Ey  (       -0.24986       -1.74905       -0.49153 )
+      Ez  (       -0.21789       -0.49934       -1.14061 )
+           atom   32  O     Mean Z*:       -1.27934
+      Ex  (       -0.94834        0.10925       -0.10610 )
+      Ey  (        0.24986       -1.74905        0.49153 )
+      Ez  (       -0.21789        0.49934       -1.14061 )
+           atom   33  S     Mean Z*:        3.01840
+      Ex  (        2.84043       -0.27867        0.25430 )
+      Ey  (       -0.22155        3.24420       -0.18147 )
+      Ez  (        0.18371       -0.04355        2.97055 )
+           atom   34  S     Mean Z*:        3.01840
+      Ex  (        2.84043        0.27867        0.25430 )
+      Ey  (        0.22155        3.24420        0.18147 )
+      Ez  (        0.18371        0.04355        2.97055 )
+           atom   35  O     Mean Z*:       -0.89860
+      Ex  (       -0.85601        0.48694        0.10294 )
+      Ey  (        0.50803       -0.98059       -0.28661 )
+      Ez  (        0.11279       -0.33157       -0.85920 )
+           atom   36  O     Mean Z*:       -0.89860
+      Ex  (       -0.85601       -0.48694        0.10294 )
+      Ey  (       -0.50803       -0.98059        0.28661 )
+      Ez  (        0.11279        0.33157       -0.85920 )
+           atom   37  O     Mean Z*:       -1.22019
+      Ex  (       -0.97704        0.55644       -0.53652 )
+      Ey  (        0.54507       -1.01016       -0.05442 )
+      Ez  (       -0.36949        0.16298       -1.67336 )
+           atom   38  O     Mean Z*:       -1.22019
+      Ex  (       -0.97704       -0.55644       -0.53652 )
+      Ey  (       -0.54507       -1.01016        0.05442 )
+      Ez  (       -0.36949       -0.16298       -1.67336 )
+           atom   39  O     Mean Z*:       -1.09035
+      Ex  (       -0.59938        0.15435       -0.28035 )
+      Ey  (        0.11766       -0.70037       -0.21955 )
+      Ez  (       -0.29807       -0.16516       -1.97129 )
+           atom   40  O     Mean Z*:       -1.09035
+      Ex  (       -0.59938       -0.15435       -0.28035 )
+      Ey  (       -0.11766       -0.70037        0.21955 )
+      Ez  (       -0.29807        0.16516       -1.97129 )
+           atom   41  N     Mean Z*:       -1.26200
+      Ex  (       -0.89274        0.10626       -0.29849 )
+      Ey  (        0.09235       -1.17010        0.43068 )
+      Ez  (       -0.20243        0.15503       -1.72315 )
+           atom   42  N     Mean Z*:       -1.26200
+      Ex  (       -0.89274       -0.10626       -0.29849 )
+      Ey  (       -0.09235       -1.17010       -0.43068 )
+      Ez  (       -0.20243       -0.15503       -1.72315 )
+           atom   43  H     Mean Z*:        0.52166
+      Ex  (        0.50131        0.15592        0.29531 )
+      Ey  (        0.03422        0.43634        0.16897 )
+      Ez  (        0.51235        0.48262        0.62734 )
+           atom   44  H     Mean Z*:        0.52166
+      Ex  (        0.50131       -0.15592        0.29531 )
+      Ey  (       -0.03422        0.43634       -0.16897 )
+      Ez  (        0.51235       -0.48262        0.62734 )
+           atom   45  H     Mean Z*:        0.44983
+      Ex  (        0.33349        0.04408       -0.06045 )
+      Ey  (        0.15759        0.62404       -0.24543 )
+      Ez  (       -0.22443       -0.27368        0.39195 )
+           atom   46  H     Mean Z*:        0.44983
+      Ex  (        0.33349       -0.04408       -0.06045 )
+      Ey  (       -0.15759        0.62404        0.24543 )
+      Ez  (       -0.22443        0.27368        0.39195 )
+           atom   47  O     Mean Z*:       -1.31242
+      Ex  (       -2.16560       -0.10658        0.21960 )
+      Ey  (        0.20163       -0.93938        0.08274 )
+      Ez  (        0.20452        0.11362       -0.83227 )
+           atom   48  O     Mean Z*:       -1.31242
+      Ex  (       -2.16560        0.10658        0.21960 )
+      Ey  (       -0.20163       -0.93938       -0.08274 )
+      Ez  (        0.20452       -0.11362       -0.83227 )
+
+          Effective charges Sum: Mean:        0.05447
+              0.05484       -0.00000        0.00254
+             -0.00000        0.05473       -0.00000
+              0.00238        0.00000        0.05383
+
+          Effective charges (d Force / dE) in cartesian axis with asr applied: 
+           atom    1  C     Mean Z*:        0.46169
+      E*x (        0.38684       -0.50349        0.20537 )
+      E*y (       -0.46164        0.91386       -0.15102 )
+      E*z (        0.25113       -0.18077        0.08437 )
+           atom    2  C     Mean Z*:        0.46169
+      E*x (        0.38684        0.50349        0.20537 )
+      E*y (        0.46164        0.91386        0.15102 )
+      E*z (        0.25113        0.18077        0.08437 )
+           atom    3  C     Mean Z*:       -0.30619
+      E*x (       -0.20719        0.07244       -0.00536 )
+      E*y (        0.03928       -0.38291        0.04023 )
+      E*z (        0.03078        0.03599       -0.32848 )
+           atom    4  C     Mean Z*:       -0.30619
+      E*x (       -0.20719       -0.07244       -0.00536 )
+      E*y (       -0.03928       -0.38291       -0.04023 )
+      E*z (        0.03078       -0.03599       -0.32848 )
+           atom    5  C     Mean Z*:       -0.15773
+      E*x (       -0.07630        0.01931        0.02791 )
+      E*y (        0.05357       -0.34402       -0.01334 )
+      E*z (        0.03056       -0.01748       -0.05288 )
+           atom    6  C     Mean Z*:       -0.15773
+      E*x (       -0.07630       -0.01931        0.02791 )
+      E*y (       -0.05357       -0.34402        0.01334 )
+      E*z (        0.03056        0.01748       -0.05288 )
+           atom    7  H     Mean Z*:        0.18429
+      E*x (        0.19266        0.07109       -0.01116 )
+      E*y (        0.08813        0.17245       -0.02454 )
+      E*z (        0.01468       -0.01959        0.18775 )
+           atom    8  H     Mean Z*:        0.18429
+      E*x (        0.19266       -0.07109       -0.01116 )
+      E*y (       -0.08813        0.17245        0.02454 )
+      E*z (        0.01468        0.01959        0.18775 )
+           atom    9  C     Mean Z*:       -0.12420
+      E*x (       -0.17368        0.13570       -0.01992 )
+      E*y (        0.11362       -0.07725        0.07138 )
+      E*z (       -0.04308        0.08880       -0.12167 )
+           atom   10  C     Mean Z*:       -0.12420
+      E*x (       -0.17368       -0.13570       -0.01992 )
+      E*y (       -0.11362       -0.07725       -0.07138 )
+      E*z (       -0.04308       -0.08880       -0.12167 )
+           atom   11  H     Mean Z*:        0.12553
+      E*x (        0.15418        0.02518       -0.04995 )
+      E*y (        0.02324        0.06981       -0.06761 )
+      E*z (       -0.05133       -0.06319        0.15261 )
+           atom   12  H     Mean Z*:        0.12553
+      E*x (        0.15418       -0.02518       -0.04995 )
+      E*y (       -0.02324        0.06981        0.06761 )
+      E*z (       -0.05133        0.06319        0.15261 )
+           atom   13  C     Mean Z*:       -0.07247
+      E*x (       -0.07341        0.17642        0.06729 )
+      E*y (       -0.12724       -0.08487       -0.06674 )
+      E*z (       -0.00385        0.12536       -0.05915 )
+           atom   14  C     Mean Z*:       -0.07247
+      E*x (       -0.07341       -0.17642        0.06729 )
+      E*y (        0.12724       -0.08487        0.06674 )
+      E*z (       -0.00385       -0.12536       -0.05915 )
+           atom   15  H     Mean Z*:        0.15472
+      E*x (        0.20320        0.02733       -0.02429 )
+      E*y (        0.03957        0.13164       -0.03834 )
+      E*z (       -0.05462       -0.05767        0.12932 )
+           atom   16  H     Mean Z*:        0.15472
+      E*x (        0.20320       -0.02733       -0.02429 )
+      E*y (       -0.03957        0.13164        0.03834 )
+      E*z (       -0.05462        0.05767        0.12932 )
+           atom   17  C     Mean Z*:       -0.08210
+      E*x (       -0.06725       -0.06204        0.00422 )
+      E*y (        0.15850       -0.12526        0.11596 )
+      E*z (        0.08761       -0.01373       -0.05378 )
+           atom   18  C     Mean Z*:       -0.08210
+      E*x (       -0.06725        0.06204        0.00422 )
+      E*y (       -0.15850       -0.12526       -0.11596 )
+      E*z (        0.08761        0.01373       -0.05378 )
+           atom   19  H     Mean Z*:        0.15425
+      E*x (        0.11930        0.02244       -0.02408 )
+      E*y (        0.01467        0.13169       -0.02379 )
+      E*z (       -0.01880       -0.04798        0.21175 )
+           atom   20  H     Mean Z*:        0.15425
+      E*x (        0.11930       -0.02244       -0.02408 )
+      E*y (       -0.01467        0.13169        0.02379 )
+      E*z (       -0.01880        0.04798        0.21175 )
+           atom   21  N     Mean Z*:       -0.80593
+      E*x (       -0.58747        0.34763       -0.03796 )
+      E*y (        0.17266       -0.97993        0.26433 )
+      E*z (        0.11455        0.27209       -0.85038 )
+           atom   22  N     Mean Z*:       -0.80593
+      E*x (       -0.58747       -0.34763       -0.03796 )
+      E*y (       -0.17266       -0.97993       -0.26433 )
+      E*z (        0.11455       -0.27209       -0.85038 )
+           atom   23  H     Mean Z*:        0.54429
+      E*x (        0.34599       -0.22388       -0.19866 )
+      E*y (       -0.07695        0.93910        0.38604 )
+      E*z (       -0.09579        0.24773        0.34778 )
+           atom   24  H     Mean Z*:        0.54429
+      E*x (        0.34599        0.22388       -0.19866 )
+      E*y (        0.07695        0.93910       -0.38604 )
+      E*z (       -0.09579       -0.24773        0.34778 )
+           atom   25  H     Mean Z*:        0.70601
+      E*x (        0.17834        0.01058        0.08855 )
+      E*y (        0.18456        0.42501       -0.56152 )
+      E*z (       -0.30141       -0.39645        1.51468 )
+           atom   26  H     Mean Z*:        0.70601
+      E*x (        0.17834       -0.01058        0.08855 )
+      E*y (       -0.18456        0.42501        0.56152 )
+      E*z (       -0.30141        0.39645        1.51468 )
+           atom   27  H     Mean Z*:        0.53438
+      E*x (        1.06200        0.16558       -0.17076 )
+      E*y (       -0.04298        0.20896       -0.07139 )
+      E*z (       -0.14299       -0.00691        0.33218 )
+           atom   28  H     Mean Z*:        0.53438
+      E*x (        1.06200       -0.16558       -0.17076 )
+      E*y (        0.04298        0.20896        0.07139 )
+      E*z (       -0.14299        0.00691        0.33218 )
+           atom   29  N     Mean Z*:        1.76668
+      E*x (        1.31695       -1.07081        0.55902 )
+      E*y (       -0.95721        1.25704        0.17667 )
+      E*z (        0.48199        0.20487        2.72606 )
+           atom   30  N     Mean Z*:        1.76668
+      E*x (        1.31695        1.07081        0.55902 )
+      E*y (        0.95721        1.25704       -0.17667 )
+      E*z (        0.48199       -0.20487        2.72606 )
+           atom   31  O     Mean Z*:       -1.28047
+      E*x (       -0.94948       -0.10925       -0.10615 )
+      E*y (       -0.24986       -1.75020       -0.49153 )
+      E*z (       -0.21794       -0.49934       -1.14174 )
+           atom   32  O     Mean Z*:       -1.28047
+      E*x (       -0.94948        0.10925       -0.10615 )
+      E*y (        0.24986       -1.75020        0.49153 )
+      E*z (       -0.21794        0.49934       -1.14174 )
+           atom   33  S     Mean Z*:        3.01726
+      E*x (        2.83929       -0.27867        0.25425 )
+      E*y (       -0.22155        3.24306       -0.18147 )
+      E*z (        0.18366       -0.04355        2.96943 )
+           atom   34  S     Mean Z*:        3.01726
+      E*x (        2.83929        0.27867        0.25425 )
+      E*y (        0.22155        3.24306        0.18147 )
+      E*z (        0.18366        0.04355        2.96943 )
+           atom   35  O     Mean Z*:       -0.89974
+      E*x (       -0.85716        0.48694        0.10289 )
+      E*y (        0.50803       -0.98173       -0.28661 )
+      E*z (        0.11274       -0.33157       -0.86032 )
+           atom   36  O     Mean Z*:       -0.89974
+      E*x (       -0.85716       -0.48694        0.10289 )
+      E*y (       -0.50803       -0.98173        0.28661 )
+      E*z (        0.11274        0.33157       -0.86032 )
+           atom   37  O     Mean Z*:       -1.22132
+      E*x (       -0.97818        0.55644       -0.53657 )
+      E*y (        0.54507       -1.01130       -0.05442 )
+      E*z (       -0.36955        0.16298       -1.67448 )
+           atom   38  O     Mean Z*:       -1.22132
+      E*x (       -0.97818       -0.55644       -0.53657 )
+      E*y (       -0.54507       -1.01130        0.05442 )
+      E*z (       -0.36955       -0.16298       -1.67448 )
+           atom   39  O     Mean Z*:       -1.09148
+      E*x (       -0.60052        0.15435       -0.28040 )
+      E*y (        0.11766       -0.70151       -0.21955 )
+      E*z (       -0.29813       -0.16516       -1.97242 )
+           atom   40  O     Mean Z*:       -1.09148
+      E*x (       -0.60052       -0.15435       -0.28040 )
+      E*y (       -0.11766       -0.70151        0.21955 )
+      E*z (       -0.29813        0.16516       -1.97242 )
+           atom   41  N     Mean Z*:       -1.26313
+      E*x (       -0.89388        0.10626       -0.29854 )
+      E*y (        0.09235       -1.17124        0.43068 )
+      E*z (       -0.20248        0.15503       -1.72427 )
+           atom   42  N     Mean Z*:       -1.26313
+      E*x (       -0.89388       -0.10626       -0.29854 )
+      E*y (       -0.09235       -1.17124       -0.43068 )
+      E*z (       -0.20248       -0.15503       -1.72427 )
+           atom   43  H     Mean Z*:        0.52053
+      E*x (        0.50017        0.15592        0.29526 )
+      E*y (        0.03422        0.43520        0.16897 )
+      E*z (        0.51229        0.48262        0.62622 )
+           atom   44  H     Mean Z*:        0.52053
+      E*x (        0.50017       -0.15592        0.29526 )
+      E*y (       -0.03422        0.43520       -0.16897 )
+      E*z (        0.51229       -0.48262        0.62622 )
+           atom   45  H     Mean Z*:        0.44869
+      E*x (        0.33235        0.04408       -0.06050 )
+      E*y (        0.15759        0.62290       -0.24543 )
+      E*z (       -0.22448       -0.27368        0.39082 )
+           atom   46  H     Mean Z*:        0.44869
+      E*x (        0.33235       -0.04408       -0.06050 )
+      E*y (       -0.15759        0.62290        0.24543 )
+      E*z (       -0.22448        0.27368        0.39082 )
+           atom   47  O     Mean Z*:       -1.31355
+      E*x (       -2.16674       -0.10658        0.21955 )
+      E*y (        0.20163       -0.94052        0.08274 )
+      E*z (        0.20446        0.11362       -0.83339 )
+           atom   48  O     Mean Z*:       -1.31355
+      E*x (       -2.16674        0.10658        0.21955 )
+      E*y (       -0.20163       -0.94052       -0.08274 )
+      E*z (        0.20446       -0.11362       -0.83339 )
+
+
+     Representation #   1 mode #   1
+
+     Self-consistent Calculation
+
+      iter #   1 total cpu time : 22985.8 secs   av.it.:   3.0
+      thresh= 1.000E-02 alpha_mix =  0.700 |ddv_scf|^2 =  8.785E-10
+
+      iter #   2 total cpu time : 23201.8 secs   av.it.:  18.0
+      thresh= 2.964E-06 alpha_mix =  0.700 |ddv_scf|^2 =  1.288E-09
+
+      iter #   3 total cpu time : 23409.3 secs   av.it.:  17.0
+      thresh= 3.589E-06 alpha_mix =  0.700 |ddv_scf|^2 =  1.440E-10
+
+      iter #   4 total cpu time : 23611.8 secs   av.it.:  16.4
+      thresh= 1.200E-06 alpha_mix =  0.700 |ddv_scf|^2 =  9.526E-12
+
+      iter #   5 total cpu time : 23823.2 secs   av.it.:  17.4
+      thresh= 3.086E-07 alpha_mix =  0.700 |ddv_scf|^2 =  1.121E-12
+
+      iter #   6 total cpu time : 24035.3 secs   av.it.:  17.4
+      thresh= 1.059E-07 alpha_mix =  0.700 |ddv_scf|^2 =  3.223E-13
+
+      iter #   7 total cpu time : 24243.7 secs   av.it.:  17.0
+      thresh= 5.677E-08 alpha_mix =  0.700 |ddv_scf|^2 =  3.777E-14
+
+      iter #   8 total cpu time : 24457.1 secs   av.it.:  17.6
+      thresh= 1.943E-08 alpha_mix =  0.700 |ddv_scf|^2 =  1.606E-14
+
+      iter #   9 total cpu time : 24669.6 secs   av.it.:  17.4
+      thresh= 1.267E-08 alpha_mix =  0.700 |ddv_scf|^2 =  1.538E-14
+
+      iter #  10 total cpu time : 24873.3 secs   av.it.:  16.8
+      thresh= 1.240E-08 alpha_mix =  0.700 |ddv_scf|^2 =  1.010E-15
+
+      iter #  11 total cpu time : 25089.0 secs   av.it.:  18.0
+      thresh= 3.178E-09 alpha_mix =  0.700 |ddv_scf|^2 =  5.882E-16
+
+      iter #  12 total cpu time : 25300.7 secs   av.it.:  17.4
+      thresh= 2.425E-09 alpha_mix =  0.700 |ddv_scf|^2 =  1.122E-16
+
+      iter #  13 total cpu time : 25510.2 secs   av.it.:  17.0
+      thresh= 1.059E-09 alpha_mix =  0.700 |ddv_scf|^2 =  3.430E-17
+
+     End of self-consistent calculation
+
+     Convergence has been achieved 
+
+
+     Representation #   2 mode #   2
+
+     Self-consistent Calculation
+
+      iter #   1 total cpu time : 25585.4 secs   av.it.:   3.0
+      thresh= 1.000E-02 alpha_mix =  0.700 |ddv_scf|^2 =  2.753E-10
+
+      iter #   2 total cpu time : 25792.9 secs   av.it.:  17.0
+      thresh= 1.659E-06 alpha_mix =  0.700 |ddv_scf|^2 =  7.151E-11
+
+      iter #   3 total cpu time : 26005.6 secs   av.it.:  17.6
+      thresh= 8.456E-07 alpha_mix =  0.700 |ddv_scf|^2 =  2.849E-11
+
+      iter #   4 total cpu time : 26214.4 secs   av.it.:  17.0
+      thresh= 5.338E-07 alpha_mix =  0.700 |ddv_scf|^2 =  5.162E-12
+
+      iter #   5 total cpu time : 26420.2 secs   av.it.:  17.0
+      thresh= 2.272E-07 alpha_mix =  0.700 |ddv_scf|^2 =  3.018E-13
+
+      iter #   6 total cpu time : 26634.2 secs   av.it.:  17.9
+      thresh= 5.493E-08 alpha_mix =  0.700 |ddv_scf|^2 =  8.924E-14
+
+      iter #   7 total cpu time : 26847.3 secs   av.it.:  17.5
+      thresh= 2.987E-08 alpha_mix =  0.700 |ddv_scf|^2 =  3.576E-14
+
+      iter #   8 total cpu time : 27052.0 secs   av.it.:  16.9
+      thresh= 1.891E-08 alpha_mix =  0.700 |ddv_scf|^2 =  5.779E-15
+
+      iter #   9 total cpu time : 27264.6 secs   av.it.:  17.5
+      thresh= 7.602E-09 alpha_mix =  0.700 |ddv_scf|^2 =  1.585E-15
+
+      iter #  10 total cpu time : 27470.1 secs   av.it.:  17.0
+      thresh= 3.981E-09 alpha_mix =  0.700 |ddv_scf|^2 =  3.612E-16
+
+      iter #  11 total cpu time : 27677.9 secs   av.it.:  17.0
+      thresh= 1.900E-09 alpha_mix =  0.700 |ddv_scf|^2 =  1.284E-16
+
+      iter #  12 total cpu time : 27889.0 secs   av.it.:  17.1
+      thresh= 1.133E-09 alpha_mix =  0.700 |ddv_scf|^2 =  1.868E-17
+
+     End of self-consistent calculation
+
+     Convergence has been achieved 
+
+
+     Representation #   3 mode #   3
+
+     Self-consistent Calculation
+
+      iter #   1 total cpu time : 27994.6 secs   av.it.:   6.0
+      thresh= 1.000E-02 alpha_mix =  0.700 |ddv_scf|^2 =  3.129E-08
+
+      iter #   2 total cpu time : 28204.9 secs   av.it.:  17.4
+      thresh= 1.769E-05 alpha_mix =  0.700 |ddv_scf|^2 =  2.051E-08
+
+      iter #   3 total cpu time : 28413.7 secs   av.it.:  17.0
+      thresh= 1.432E-05 alpha_mix =  0.700 |ddv_scf|^2 =  4.591E-09
+
+      iter #   4 total cpu time : 28620.5 secs   av.it.:  17.0
+      thresh= 6.776E-06 alpha_mix =  0.700 |ddv_scf|^2 =  2.514E-10
+
+      iter #   5 total cpu time : 28825.0 secs   av.it.:  16.9
+      thresh= 1.585E-06 alpha_mix =  0.700 |ddv_scf|^2 =  3.098E-11
+
+      iter #   6 total cpu time : 29031.7 secs   av.it.:  17.0
+      thresh= 5.566E-07 alpha_mix =  0.700 |ddv_scf|^2 =  3.547E-12
+
+      iter #   7 total cpu time : 29237.2 secs   av.it.:  17.0
+      thresh= 1.883E-07 alpha_mix =  0.700 |ddv_scf|^2 =  4.937E-13
+
+      iter #   8 total cpu time : 29447.3 secs   av.it.:  17.0
+      thresh= 7.026E-08 alpha_mix =  0.700 |ddv_scf|^2 =  1.121E-13
+
+      iter #   9 total cpu time : 29653.3 secs   av.it.:  17.0
+      thresh= 3.348E-08 alpha_mix =  0.700 |ddv_scf|^2 =  6.031E-15
+
+      iter #  10 total cpu time : 29869.3 secs   av.it.:  18.0
+      thresh= 7.766E-09 alpha_mix =  0.700 |ddv_scf|^2 =  1.568E-15
+
+      iter #  11 total cpu time : 30088.7 secs   av.it.:  18.1
+      thresh= 3.960E-09 alpha_mix =  0.700 |ddv_scf|^2 =  1.230E-15
+
+      iter #  12 total cpu time : 30296.5 secs   av.it.:  17.0
+      thresh= 3.507E-09 alpha_mix =  0.700 |ddv_scf|^2 =  4.429E-16
+
+      iter #  13 total cpu time : 30507.1 secs   av.it.:  17.5
+      thresh= 2.105E-09 alpha_mix =  0.700 |ddv_scf|^2 =  1.123E-16
+
+      iter #  14 total cpu time : 30708.0 secs   av.it.:  16.8
+      thresh= 1.060E-09 alpha_mix =  0.700 |ddv_scf|^2 =  1.680E-17
+
+     End of self-consistent calculation
+
+     Convergence has been achieved 
+
+
+     Representation #   4 mode #   4
+
+     Self-consistent Calculation
+
+      iter #   1 total cpu time : 30787.8 secs   av.it.:   3.0
+      thresh= 1.000E-02 alpha_mix =  0.700 |ddv_scf|^2 =  1.523E-09
+
+      iter #   2 total cpu time : 30994.1 secs   av.it.:  17.0
+      thresh= 3.903E-06 alpha_mix =  0.700 |ddv_scf|^2 =  2.093E-09
+
+      iter #   3 total cpu time : 31189.0 secs   av.it.:  16.0
+      thresh= 4.575E-06 alpha_mix =  0.700 |ddv_scf|^2 =  4.195E-11
+
+      iter #   4 total cpu time : 31396.5 secs   av.it.:  17.0
+      thresh= 6.477E-07 alpha_mix =  0.700 |ddv_scf|^2 =  1.071E-11
+
+      iter #   5 total cpu time : 31604.6 secs   av.it.:  17.0
+      thresh= 3.273E-07 alpha_mix =  0.700 |ddv_scf|^2 =  1.863E-12
+
+      iter #   6 total cpu time : 31811.2 secs   av.it.:  17.0
+      thresh= 1.365E-07 alpha_mix =  0.700 |ddv_scf|^2 =  4.688E-13
+
+      iter #   7 total cpu time : 32016.6 secs   av.it.:  17.0
+      thresh= 6.847E-08 alpha_mix =  0.700 |ddv_scf|^2 =  3.393E-14
+
+      iter #   8 total cpu time : 32233.1 secs   av.it.:  18.0
+      thresh= 1.842E-08 alpha_mix =  0.700 |ddv_scf|^2 =  1.213E-14
+
+      iter #   9 total cpu time : 32440.9 secs   av.it.:  17.0
+      thresh= 1.101E-08 alpha_mix =  0.700 |ddv_scf|^2 =  1.676E-15
+
+      iter #  10 total cpu time : 32651.8 secs   av.it.:  17.6
+      thresh= 4.094E-09 alpha_mix =  0.700 |ddv_scf|^2 =  5.293E-16
+
+      iter #  11 total cpu time : 32860.1 secs   av.it.:  17.0
+      thresh= 2.301E-09 alpha_mix =  0.700 |ddv_scf|^2 =  1.824E-16
+
+      iter #  12 total cpu time : 33068.9 secs   av.it.:  17.0
+      thresh= 1.351E-09 alpha_mix =  0.700 |ddv_scf|^2 =  9.007E-17
+
+     End of self-consistent calculation
+
+     Convergence has been achieved 
+
+
+     Representation #   5 mode #   5
+
+     Self-consistent Calculation
+
+      iter #   1 total cpu time : 33183.7 secs   av.it.:   6.9
+      thresh= 1.000E-02 alpha_mix =  0.700 |ddv_scf|^2 =  6.314E-08
+
+      iter #   2 total cpu time : 33399.0 secs   av.it.:  18.0
+      thresh= 2.513E-05 alpha_mix =  0.700 |ddv_scf|^2 =  7.719E-08
+
+      iter #   3 total cpu time : 33606.5 secs   av.it.:  17.0
+      thresh= 2.778E-05 alpha_mix =  0.700 |ddv_scf|^2 =  8.923E-09
+
+      iter #   4 total cpu time : 33808.8 secs   av.it.:  16.4
+      thresh= 9.446E-06 alpha_mix =  0.700 |ddv_scf|^2 =  5.656E-10
+
+      iter #   5 total cpu time : 34016.5 secs   av.it.:  17.0
+      thresh= 2.378E-06 alpha_mix =  0.700 |ddv_scf|^2 =  5.244E-11
+
+      iter #   6 total cpu time : 34226.8 secs   av.it.:  17.0
+      thresh= 7.241E-07 alpha_mix =  0.700 |ddv_scf|^2 =  1.987E-11
+
+      iter #   7 total cpu time : 34429.5 secs   av.it.:  16.5
+      thresh= 4.458E-07 alpha_mix =  0.700 |ddv_scf|^2 =  1.749E-12
+
+      iter #   8 total cpu time : 34638.1 secs   av.it.:  17.0
+      thresh= 1.322E-07 alpha_mix =  0.700 |ddv_scf|^2 =  2.491E-13
+
+      iter #   9 total cpu time : 34852.2 secs   av.it.:  17.9
+      thresh= 4.991E-08 alpha_mix =  0.700 |ddv_scf|^2 =  1.433E-13
+
+      iter #  10 total cpu time : 35057.8 secs   av.it.:  17.0
+      thresh= 3.785E-08 alpha_mix =  0.700 |ddv_scf|^2 =  2.030E-14
+
+      iter #  11 total cpu time : 35270.5 secs   av.it.:  17.6
+      thresh= 1.425E-08 alpha_mix =  0.700 |ddv_scf|^2 =  1.176E-14
+
+      iter #  12 total cpu time : 35478.5 secs   av.it.:  17.0
+      thresh= 1.084E-08 alpha_mix =  0.700 |ddv_scf|^2 =  3.141E-15
+
+      iter #  13 total cpu time : 35686.4 secs   av.it.:  17.0
+      thresh= 5.604E-09 alpha_mix =  0.700 |ddv_scf|^2 =  1.422E-15
+
+      iter #  14 total cpu time : 35890.9 secs   av.it.:  17.0
+      thresh= 3.771E-09 alpha_mix =  0.700 |ddv_scf|^2 =  1.023E-16
+
+      iter #  15 total cpu time : 36098.0 secs   av.it.:  17.0
+      thresh= 1.012E-09 alpha_mix =  0.700 |ddv_scf|^2 =  2.113E-17
+
+     End of self-consistent calculation
+
+     Convergence has been achieved 
+
+
+     Representation #   6 mode #   6
+
+     Self-consistent Calculation
+
+      iter #   1 total cpu time : 36178.7 secs   av.it.:   3.0
+      thresh= 1.000E-02 alpha_mix =  0.700 |ddv_scf|^2 =  5.626E-10
+
+      iter #   2 total cpu time : 36391.6 secs   av.it.:  17.8
+      thresh= 2.372E-06 alpha_mix =  0.700 |ddv_scf|^2 =  3.021E-10
+
+      iter #   3 total cpu time : 36602.8 secs   av.it.:  17.0
+      thresh= 1.738E-06 alpha_mix =  0.700 |ddv_scf|^2 =  4.619E-11
+
+      iter #   4 total cpu time : 36807.4 secs   av.it.:  16.9
+      thresh= 6.797E-07 alpha_mix =  0.700 |ddv_scf|^2 =  7.714E-12
+
+      iter #   5 total cpu time : 37014.8 secs   av.it.:  17.0
+      thresh= 2.777E-07 alpha_mix =  0.700 |ddv_scf|^2 =  5.121E-13
+
+      iter #   6 total cpu time : 37229.2 secs   av.it.:  17.9
+      thresh= 7.156E-08 alpha_mix =  0.700 |ddv_scf|^2 =  1.850E-13
+
+      iter #   7 total cpu time : 37441.4 secs   av.it.:  17.4
+      thresh= 4.301E-08 alpha_mix =  0.700 |ddv_scf|^2 =  4.874E-14
+
+      iter #   8 total cpu time : 37650.0 secs   av.it.:  17.0
+      thresh= 2.208E-08 alpha_mix =  0.700 |ddv_scf|^2 =  8.392E-15
+
+      iter #   9 total cpu time : 37864.1 secs   av.it.:  17.8
+      thresh= 9.161E-09 alpha_mix =  0.700 |ddv_scf|^2 =  2.024E-15
+
+      iter #  10 total cpu time : 38076.4 secs   av.it.:  17.5
+      thresh= 4.499E-09 alpha_mix =  0.700 |ddv_scf|^2 =  7.274E-16
+
+      iter #  11 total cpu time : 38286.6 secs   av.it.:  17.0
+      thresh= 2.697E-09 alpha_mix =  0.700 |ddv_scf|^2 =  2.295E-16
+
+      iter #  12 total cpu time : 38492.7 secs   av.it.:  17.0
+      thresh= 1.515E-09 alpha_mix =  0.700 |ddv_scf|^2 =  2.991E-17
+
+     End of self-consistent calculation
+
+     Convergence has been achieved 
+
+
+     Representation #   7 mode #   7
+
+     Self-consistent Calculation
+
+      iter #   1 total cpu time : 38569.4 secs   av.it.:   3.0
+      thresh= 1.000E-02 alpha_mix =  0.700 |ddv_scf|^2 =  4.072E-10
+
+      iter #   2 total cpu time : 38778.1 secs   av.it.:  17.0
+      thresh= 2.018E-06 alpha_mix =  0.700 |ddv_scf|^2 =  2.242E-10
+
+      iter #   3 total cpu time : 38988.0 secs   av.it.:  17.0
+      thresh= 1.497E-06 alpha_mix =  0.700 |ddv_scf|^2 =  7.434E-11
+
+      iter #   4 total cpu time : 39194.0 secs   av.it.:  17.0
+      thresh= 8.622E-07 alpha_mix =  0.700 |ddv_scf|^2 =  5.610E-12
+
+      iter #   5 total cpu time : 39401.8 secs   av.it.:  17.0
+      thresh= 2.369E-07 alpha_mix =  0.700 |ddv_scf|^2 =  1.007E-12
+
+      iter #   6 total cpu time : 39608.9 secs   av.it.:  17.0
+      thresh= 1.003E-07 alpha_mix =  0.700 |ddv_scf|^2 =  8.111E-14
+
+      iter #   7 total cpu time : 39826.0 secs   av.it.:  18.0
+      thresh= 2.848E-08 alpha_mix =  0.700 |ddv_scf|^2 =  3.559E-14
+
+      iter #   8 total cpu time : 40039.4 secs   av.it.:  17.6
+      thresh= 1.887E-08 alpha_mix =  0.700 |ddv_scf|^2 =  8.930E-15
+
+      iter #   9 total cpu time : 40247.4 secs   av.it.:  17.0
+      thresh= 9.450E-09 alpha_mix =  0.700 |ddv_scf|^2 =  2.912E-15
+
+      iter #  10 total cpu time : 40455.4 secs   av.it.:  17.0
+      thresh= 5.396E-09 alpha_mix =  0.700 |ddv_scf|^2 =  1.079E-15
+
+      iter #  11 total cpu time : 40664.1 secs   av.it.:  17.0
+      thresh= 3.285E-09 alpha_mix =  0.700 |ddv_scf|^2 =  2.732E-16
+
+      iter #  12 total cpu time : 40873.2 secs   av.it.:  17.0
+      thresh= 1.653E-09 alpha_mix =  0.700 |ddv_scf|^2 =  4.265E-17
+
+     End of self-consistent calculation
+
+     Convergence has been achieved 
+
+
+     Representation #   8 mode #   8
+
+     Self-consistent Calculation
+
+      iter #   1 total cpu time : 40978.7 secs   av.it.:   6.0
+      thresh= 1.000E-02 alpha_mix =  0.700 |ddv_scf|^2 =  3.343E-08
+
+      iter #   2 total cpu time : 41191.6 secs   av.it.:  17.7
+      thresh= 1.828E-05 alpha_mix =  0.700 |ddv_scf|^2 =  6.424E-08
+
+      iter #   3 total cpu time : 41390.8 secs   av.it.:  16.0
+      thresh= 2.534E-05 alpha_mix =  0.700 |ddv_scf|^2 =  1.022E-09
+
+      iter #   4 total cpu time : 41601.8 secs   av.it.:  17.0
+      thresh= 3.197E-06 alpha_mix =  0.700 |ddv_scf|^2 =  2.289E-10
+
+      iter #   5 total cpu time : 41809.9 secs   av.it.:  17.0
+      thresh= 1.513E-06 alpha_mix =  0.700 |ddv_scf|^2 =  2.877E-11
+
+      iter #   6 total cpu time : 42016.6 secs   av.it.:  17.0
+      thresh= 5.364E-07 alpha_mix =  0.700 |ddv_scf|^2 =  3.665E-12
+
+      iter #   7 total cpu time : 42227.1 secs   av.it.:  17.0
+      thresh= 1.914E-07 alpha_mix =  0.700 |ddv_scf|^2 =  1.260E-12
+
+      iter #   8 total cpu time : 42435.5 secs   av.it.:  17.0
+      thresh= 1.122E-07 alpha_mix =  0.700 |ddv_scf|^2 =  3.505E-13
+
+      iter #   9 total cpu time : 42644.0 secs   av.it.:  17.0
+      thresh= 5.921E-08 alpha_mix =  0.700 |ddv_scf|^2 =  1.397E-13
+
+      iter #  10 total cpu time : 42849.4 secs   av.it.:  17.0
+      thresh= 3.737E-08 alpha_mix =  0.700 |ddv_scf|^2 =  2.056E-14
+
+      iter #  11 total cpu time : 43065.6 secs   av.it.:  18.0
+      thresh= 1.434E-08 alpha_mix =  0.700 |ddv_scf|^2 =  1.323E-14
+
+      iter #  12 total cpu time : 43271.7 secs   av.it.:  17.0
+      thresh= 1.150E-08 alpha_mix =  0.700 |ddv_scf|^2 =  1.352E-15
+
+      iter #  13 total cpu time : 43479.5 secs   av.it.:  17.0
+      thresh= 3.676E-09 alpha_mix =  0.700 |ddv_scf|^2 =  3.306E-16
+
+      iter #  14 total cpu time : 43687.6 secs   av.it.:  17.0
+      thresh= 1.818E-09 alpha_mix =  0.700 |ddv_scf|^2 =  1.536E-16
+
+      iter #  15 total cpu time : 43894.4 secs   av.it.:  17.0
+      thresh= 1.239E-09 alpha_mix =  0.700 |ddv_scf|^2 =  3.780E-17
+
+     End of self-consistent calculation
+
+     Convergence has been achieved 
+
+
+     Representation #   9 mode #   9
+
+     Self-consistent Calculation
+
+      iter #   1 total cpu time : 43974.6 secs   av.it.:   3.0
+      thresh= 1.000E-02 alpha_mix =  0.700 |ddv_scf|^2 =  7.878E-10
+
+      iter #   2 total cpu time : 44186.9 secs   av.it.:  17.9
+      thresh= 2.807E-06 alpha_mix =  0.700 |ddv_scf|^2 =  7.898E-10
+
+      iter #   3 total cpu time : 44394.4 secs   av.it.:  17.0
+      thresh= 2.810E-06 alpha_mix =  0.700 |ddv_scf|^2 =  1.702E-10
+
+      iter #   4 total cpu time : 44595.0 secs   av.it.:  16.3
+      thresh= 1.304E-06 alpha_mix =  0.700 |ddv_scf|^2 =  6.440E-12
+
+      iter #   5 total cpu time : 44806.6 secs   av.it.:  17.8
+      thresh= 2.538E-07 alpha_mix =  0.700 |ddv_scf|^2 =  1.069E-12
+
+      iter #   6 total cpu time : 45015.9 secs   av.it.:  17.0
+      thresh= 1.034E-07 alpha_mix =  0.700 |ddv_scf|^2 =  2.386E-13
+
+      iter #   7 total cpu time : 45223.7 secs   av.it.:  17.0
+      thresh= 4.884E-08 alpha_mix =  0.700 |ddv_scf|^2 =  2.501E-14
+
+      iter #   8 total cpu time : 45433.4 secs   av.it.:  17.0
+      thresh= 1.581E-08 alpha_mix =  0.700 |ddv_scf|^2 =  2.488E-15
+
+      iter #   9 total cpu time : 45653.6 secs   av.it.:  18.4
+      thresh= 4.988E-09 alpha_mix =  0.700 |ddv_scf|^2 =  2.888E-15
+
+      iter #  10 total cpu time : 45860.9 secs   av.it.:  17.0
+      thresh= 5.374E-09 alpha_mix =  0.700 |ddv_scf|^2 =  3.514E-16
+
+      iter #  11 total cpu time : 46075.7 secs   av.it.:  18.0
+      thresh= 1.874E-09 alpha_mix =  0.700 |ddv_scf|^2 =  1.655E-16
+
+      iter #  12 total cpu time : 46281.8 secs   av.it.:  17.0
+      thresh= 1.286E-09 alpha_mix =  0.700 |ddv_scf|^2 =  2.229E-17
+
+     End of self-consistent calculation
+
+     Convergence has been achieved 
+
+
+     Representation #  10 mode #  10
+
+     Self-consistent Calculation
+
+      iter #   1 total cpu time : 46360.5 secs   av.it.:   3.0
+      thresh= 1.000E-02 alpha_mix =  0.700 |ddv_scf|^2 =  1.040E-09
+
+      iter #   2 total cpu time : 46569.9 secs   av.it.:  17.0
+      thresh= 3.224E-06 alpha_mix =  0.700 |ddv_scf|^2 =  1.549E-09
+
+      iter #   3 total cpu time : 46767.9 secs   av.it.:  16.0
+      thresh= 3.936E-06 alpha_mix =  0.700 |ddv_scf|^2 =  8.324E-11
+
+      iter #   4 total cpu time : 46974.0 secs   av.it.:  17.0
+      thresh= 9.124E-07 alpha_mix =  0.700 |ddv_scf|^2 =  1.148E-11
+
+      iter #   5 total cpu time : 47184.0 secs   av.it.:  17.0
+      thresh= 3.388E-07 alpha_mix =  0.700 |ddv_scf|^2 =  3.020E-12
+
+      iter #   6 total cpu time : 47386.8 secs   av.it.:  16.6
+      thresh= 1.738E-07 alpha_mix =  0.700 |ddv_scf|^2 =  2.949E-13
+
+      iter #   7 total cpu time : 47597.2 secs   av.it.:  17.1
+      thresh= 5.431E-08 alpha_mix =  0.700 |ddv_scf|^2 =  4.578E-14
+
+      iter #   8 total cpu time : 47808.3 secs   av.it.:  17.1
+      thresh= 2.140E-08 alpha_mix =  0.700 |ddv_scf|^2 =  1.695E-14
+
+      iter #   9 total cpu time : 48019.3 secs   av.it.:  17.3
+      thresh= 1.302E-08 alpha_mix =  0.700 |ddv_scf|^2 =  2.661E-15
+
+      iter #  10 total cpu time : 48236.0 secs   av.it.:  18.0
+      thresh= 5.158E-09 alpha_mix =  0.700 |ddv_scf|^2 =  8.814E-16
+
+      iter #  11 total cpu time : 48449.5 secs   av.it.:  17.8
+      thresh= 2.969E-09 alpha_mix =  0.700 |ddv_scf|^2 =  3.401E-16
+
+      iter #  12 total cpu time : 48655.9 secs   av.it.:  17.0
+      thresh= 1.844E-09 alpha_mix =  0.700 |ddv_scf|^2 =  8.621E-17
+
+     End of self-consistent calculation
+
+     Convergence has been achieved 
+
+
+     Representation #  11 mode #  11
+
+     Self-consistent Calculation
+
+      iter #   1 total cpu time : 48765.3 secs   av.it.:   6.0
+      thresh= 1.000E-02 alpha_mix =  0.700 |ddv_scf|^2 =  4.766E-08
+
+      iter #   2 total cpu time : 48978.3 secs   av.it.:  17.7
+      thresh= 2.183E-05 alpha_mix =  0.700 |ddv_scf|^2 =  6.747E-08
+
+      iter #   3 total cpu time : 49181.7 secs   av.it.:  16.9
+      thresh= 2.597E-05 alpha_mix =  0.700 |ddv_scf|^2 =  5.946E-09
+
+      iter #   4 total cpu time : 49387.2 secs   av.it.:  17.0
+      thresh= 7.711E-06 alpha_mix =  0.700 |ddv_scf|^2 =  8.580E-10
+
+      iter #   5 total cpu time : 49590.3 secs   av.it.:  16.5
+      thresh= 2.929E-06 alpha_mix =  0.700 |ddv_scf|^2 =  3.453E-11
+
+      iter #   6 total cpu time : 49800.7 secs   av.it.:  17.0
+      thresh= 5.876E-07 alpha_mix =  0.700 |ddv_scf|^2 =  8.447E-12
+
+      iter #   7 total cpu time : 50005.1 secs   av.it.:  16.9
+      thresh= 2.906E-07 alpha_mix =  0.700 |ddv_scf|^2 =  3.882E-13
+
+      iter #   8 total cpu time : 50219.3 secs   av.it.:  17.9
+      thresh= 6.230E-08 alpha_mix =  0.700 |ddv_scf|^2 =  1.810E-13
+
+      iter #   9 total cpu time : 50425.0 secs   av.it.:  17.0
+      thresh= 4.254E-08 alpha_mix =  0.700 |ddv_scf|^2 =  1.184E-14
+
+      iter #  10 total cpu time : 50641.8 secs   av.it.:  18.0
+      thresh= 1.088E-08 alpha_mix =  0.700 |ddv_scf|^2 =  4.672E-15
+
+      iter #  11 total cpu time : 50852.6 secs   av.it.:  17.3
+      thresh= 6.836E-09 alpha_mix =  0.700 |ddv_scf|^2 =  7.306E-16
+
+      iter #  12 total cpu time : 51064.0 secs   av.it.:  17.3
+      thresh= 2.703E-09 alpha_mix =  0.700 |ddv_scf|^2 =  2.127E-16
+
+      iter #  13 total cpu time : 51276.9 secs   av.it.:  17.5
+      thresh= 1.459E-09 alpha_mix =  0.700 |ddv_scf|^2 =  1.576E-16
+
+      iter #  14 total cpu time : 51484.2 secs   av.it.:  17.0
+      thresh= 1.256E-09 alpha_mix =  0.700 |ddv_scf|^2 =  1.243E-17
+
+     End of self-consistent calculation
+
+     Convergence has been achieved 
+
+
+     Representation #  12 mode #  12
+
+     Self-consistent Calculation
+
+      iter #   1 total cpu time : 51599.3 secs   av.it.:   6.8
+      thresh= 1.000E-02 alpha_mix =  0.700 |ddv_scf|^2 =  4.361E-08
+
+      iter #   2 total cpu time : 51812.7 secs   av.it.:  17.7
+      thresh= 2.088E-05 alpha_mix =  0.700 |ddv_scf|^2 =  2.389E-08
+
+      iter #   3 total cpu time : 52022.8 secs   av.it.:  17.0
+      thresh= 1.546E-05 alpha_mix =  0.700 |ddv_scf|^2 =  5.801E-09
+
+      iter #   4 total cpu time : 52229.2 secs   av.it.:  17.0
+      thresh= 7.616E-06 alpha_mix =  0.700 |ddv_scf|^2 =  6.128E-10
+
+      iter #   5 total cpu time : 52434.4 secs   av.it.:  16.9
+      thresh= 2.476E-06 alpha_mix =  0.700 |ddv_scf|^2 =  5.973E-11
+
+      iter #   6 total cpu time : 52643.7 secs   av.it.:  17.0
+      thresh= 7.729E-07 alpha_mix =  0.700 |ddv_scf|^2 =  5.334E-12
+
+      iter #   7 total cpu time : 52857.6 secs   av.it.:  17.8
+      thresh= 2.310E-07 alpha_mix =  0.700 |ddv_scf|^2 =  1.888E-12
+
+      iter #   8 total cpu time : 53068.9 secs   av.it.:  17.0
+      thresh= 1.374E-07 alpha_mix =  0.700 |ddv_scf|^2 =  5.277E-13
+
+      iter #   9 total cpu time : 53279.3 secs   av.it.:  17.0
+      thresh= 7.265E-08 alpha_mix =  0.700 |ddv_scf|^2 =  9.258E-14
+
+      iter #  10 total cpu time : 53494.2 secs   av.it.:  17.9
+      thresh= 3.043E-08 alpha_mix =  0.700 |ddv_scf|^2 =  4.847E-14
+
+      iter #  11 total cpu time : 53701.4 secs   av.it.:  17.0
+      thresh= 2.202E-08 alpha_mix =  0.700 |ddv_scf|^2 =  1.879E-14
+
+      iter #  12 total cpu time : 53908.6 secs   av.it.:  17.0
+      thresh= 1.371E-08 alpha_mix =  0.700 |ddv_scf|^2 =  1.957E-15
+
+      iter #  13 total cpu time : 54122.2 secs   av.it.:  17.7
+      thresh= 4.424E-09 alpha_mix =  0.700 |ddv_scf|^2 =  5.577E-16
+
+      iter #  14 total cpu time : 54333.7 secs   av.it.:  17.2
+      thresh= 2.362E-09 alpha_mix =  0.700 |ddv_scf|^2 =  9.422E-17
+
+     End of self-consistent calculation
+
+     Convergence has been achieved 
+
+
+     Representation #  13 mode #  13
+
+     Self-consistent Calculation
+
+      iter #   1 total cpu time : 54435.7 secs   av.it.:   5.0
+      thresh= 1.000E-02 alpha_mix =  0.700 |ddv_scf|^2 =  2.101E-08
+
+      iter #   2 total cpu time : 54646.0 secs   av.it.:  17.0
+      thresh= 1.450E-05 alpha_mix =  0.700 |ddv_scf|^2 =  1.732E-08
+
+      iter #   3 total cpu time : 54848.9 secs   av.it.:  16.9
+      thresh= 1.316E-05 alpha_mix =  0.700 |ddv_scf|^2 =  6.241E-10
+
+      iter #   4 total cpu time : 55059.2 secs   av.it.:  17.0
+      thresh= 2.498E-06 alpha_mix =  0.700 |ddv_scf|^2 =  1.971E-10
+
+      iter #   5 total cpu time : 55262.7 secs   av.it.:  16.9
+      thresh= 1.404E-06 alpha_mix =  0.700 |ddv_scf|^2 =  2.078E-11
+
+      iter #   6 total cpu time : 55472.0 secs   av.it.:  17.0
+      thresh= 4.558E-07 alpha_mix =  0.700 |ddv_scf|^2 =  8.490E-12
+
+      iter #   7 total cpu time : 55677.0 secs   av.it.:  16.9
+      thresh= 2.914E-07 alpha_mix =  0.700 |ddv_scf|^2 =  4.147E-13
+
+      iter #   8 total cpu time : 55895.4 secs   av.it.:  18.0
+      thresh= 6.440E-08 alpha_mix =  0.700 |ddv_scf|^2 =  2.166E-13
+
+      iter #   9 total cpu time : 56111.4 secs   av.it.:  18.0
+      thresh= 4.654E-08 alpha_mix =  0.700 |ddv_scf|^2 =  6.287E-14
+
+      iter #  10 total cpu time : 56318.4 secs   av.it.:  17.0
+      thresh= 2.507E-08 alpha_mix =  0.700 |ddv_scf|^2 =  7.051E-15
+
+      iter #  11 total cpu time : 56536.4 secs   av.it.:  18.0
+      thresh= 8.397E-09 alpha_mix =  0.700 |ddv_scf|^2 =  3.903E-15
+
+      iter #  12 total cpu time : 56746.7 secs   av.it.:  17.0
+      thresh= 6.248E-09 alpha_mix =  0.700 |ddv_scf|^2 =  9.506E-16
+
+      iter #  13 total cpu time : 56952.2 secs   av.it.:  17.0
+      thresh= 3.083E-09 alpha_mix =  0.700 |ddv_scf|^2 =  1.944E-16
+
+      iter #  14 total cpu time : 57160.2 secs   av.it.:  17.0
+      thresh= 1.394E-09 alpha_mix =  0.700 |ddv_scf|^2 =  2.094E-17
+
+     End of self-consistent calculation
+
+     Convergence has been achieved 
+
+
+     Representation #  14 mode #  14
+
+     Self-consistent Calculation
+
+      iter #   1 total cpu time : 57271.1 secs   av.it.:   6.0
+      thresh= 1.000E-02 alpha_mix =  0.700 |ddv_scf|^2 =  7.005E-08
+
+      iter #   2 total cpu time : 57484.1 secs   av.it.:  17.9
+      thresh= 2.647E-05 alpha_mix =  0.700 |ddv_scf|^2 =  9.523E-08
+
+      iter #   3 total cpu time : 57688.2 secs   av.it.:  16.9
+      thresh= 3.086E-05 alpha_mix =  0.700 |ddv_scf|^2 =  7.097E-09
+
+      iter #   4 total cpu time : 57895.8 secs   av.it.:  17.0
+      thresh= 8.424E-06 alpha_mix =  0.700 |ddv_scf|^2 =  1.113E-09
+
+      iter #   5 total cpu time : 58099.4 secs   av.it.:  16.8
+      thresh= 3.337E-06 alpha_mix =  0.700 |ddv_scf|^2 =  8.388E-11
+
+      iter #   6 total cpu time : 58307.4 secs   av.it.:  17.0
+      thresh= 9.158E-07 alpha_mix =  0.700 |ddv_scf|^2 =  6.222E-12
+
+      iter #   7 total cpu time : 58522.1 secs   av.it.:  18.0
+      thresh= 2.494E-07 alpha_mix =  0.700 |ddv_scf|^2 =  1.879E-12
+
+      iter #   8 total cpu time : 58733.2 secs   av.it.:  17.4
+      thresh= 1.371E-07 alpha_mix =  0.700 |ddv_scf|^2 =  6.930E-13
+
+      iter #   9 total cpu time : 58943.5 secs   av.it.:  17.0
+      thresh= 8.324E-08 alpha_mix =  0.700 |ddv_scf|^2 =  1.269E-13
+
+      iter #  10 total cpu time : 59153.0 secs   av.it.:  17.0
+      thresh= 3.562E-08 alpha_mix =  0.700 |ddv_scf|^2 =  3.085E-14
+
+      iter #  11 total cpu time : 59367.2 secs   av.it.:  17.9
+      thresh= 1.756E-08 alpha_mix =  0.700 |ddv_scf|^2 =  2.911E-14
+
+      iter #  12 total cpu time : 59572.4 secs   av.it.:  16.9
+      thresh= 1.706E-08 alpha_mix =  0.700 |ddv_scf|^2 =  1.787E-15
+
+      iter #  13 total cpu time : 59785.6 secs   av.it.:  17.7
+      thresh= 4.228E-09 alpha_mix =  0.700 |ddv_scf|^2 =  4.227E-16
+
+      iter #  14 total cpu time : 59996.8 secs   av.it.:  17.1
+      thresh= 2.056E-09 alpha_mix =  0.700 |ddv_scf|^2 =  1.393E-16
+
+      iter #  15 total cpu time : 60207.7 secs   av.it.:  17.0
+      thresh= 1.180E-09 alpha_mix =  0.700 |ddv_scf|^2 =  3.817E-17
+
+     End of self-consistent calculation
+
+     Convergence has been achieved 
+
+
+     Representation #  15 mode #  15
+
+     Self-consistent Calculation
+
+      iter #   1 total cpu time : 60292.6 secs   av.it.:   4.0
+      thresh= 1.000E-02 alpha_mix =  0.700 |ddv_scf|^2 =  6.939E-10
+
+      iter #   2 total cpu time : 60510.3 secs   av.it.:  18.0
+      thresh= 2.634E-06 alpha_mix =  0.700 |ddv_scf|^2 =  8.124E-10
+
+      iter #   3 total cpu time : 60719.7 secs   av.it.:  17.0
+      thresh= 2.850E-06 alpha_mix =  0.700 |ddv_scf|^2 =  1.173E-10
+
+      iter #   4 total cpu time : 60920.9 secs   av.it.:  16.0
+      thresh= 1.083E-06 alpha_mix =  0.700 |ddv_scf|^2 =  4.807E-12
+
+      iter #   5 total cpu time : 61130.9 secs   av.it.:  17.0
+      thresh= 2.193E-07 alpha_mix =  0.700 |ddv_scf|^2 =  1.611E-12
+
+      iter #   6 total cpu time : 61340.8 secs   av.it.:  17.0
+      thresh= 1.269E-07 alpha_mix =  0.700 |ddv_scf|^2 =  1.284E-13
+
+      iter #   7 total cpu time : 61555.7 secs   av.it.:  17.9
+      thresh= 3.584E-08 alpha_mix =  0.700 |ddv_scf|^2 =  8.952E-14
+
+      iter #   8 total cpu time : 61762.1 secs   av.it.:  17.0
+      thresh= 2.992E-08 alpha_mix =  0.700 |ddv_scf|^2 =  8.982E-15
+
+      iter #   9 total cpu time : 61973.4 secs   av.it.:  17.3
+      thresh= 9.478E-09 alpha_mix =  0.700 |ddv_scf|^2 =  1.184E-15
+
+      iter #  10 total cpu time : 62192.6 secs   av.it.:  18.0
+      thresh= 3.441E-09 alpha_mix =  0.700 |ddv_scf|^2 =  6.349E-16
+
+      iter #  11 total cpu time : 62403.6 secs   av.it.:  17.0
+      thresh= 2.520E-09 alpha_mix =  0.700 |ddv_scf|^2 =  4.240E-16
+
+      iter #  12 total cpu time : 62611.7 secs   av.it.:  17.0
+      thresh= 2.059E-09 alpha_mix =  0.700 |ddv_scf|^2 =  5.321E-17
+
+     End of self-consistent calculation
+
+     Convergence has been achieved 
+
+
+     Representation #  16 mode #  16
+
+     Self-consistent Calculation
+
+      iter #   1 total cpu time : 62726.2 secs   av.it.:   6.8
+      thresh= 1.000E-02 alpha_mix =  0.700 |ddv_scf|^2 =  5.935E-08
+
+      iter #   2 total cpu time : 62939.2 secs   av.it.:  18.0
+      thresh= 2.436E-05 alpha_mix =  0.700 |ddv_scf|^2 =  6.770E-08
+
+      iter #   3 total cpu time : 63145.4 secs   av.it.:  17.0
+      thresh= 2.602E-05 alpha_mix =  0.700 |ddv_scf|^2 =  7.693E-09
+
+      iter #   4 total cpu time : 63346.3 secs   av.it.:  16.5
+      thresh= 8.771E-06 alpha_mix =  0.700 |ddv_scf|^2 =  6.366E-10
+
+      iter #   5 total cpu time : 63551.8 secs   av.it.:  17.0
+      thresh= 2.523E-06 alpha_mix =  0.700 |ddv_scf|^2 =  5.797E-11
+
+      iter #   6 total cpu time : 63761.9 secs   av.it.:  17.0
+      thresh= 7.614E-07 alpha_mix =  0.700 |ddv_scf|^2 =  1.201E-11
+
+      iter #   7 total cpu time : 63968.9 secs   av.it.:  17.0
+      thresh= 3.466E-07 alpha_mix =  0.700 |ddv_scf|^2 =  2.560E-12
+
+      iter #   8 total cpu time : 64174.2 secs   av.it.:  17.0
+      thresh= 1.600E-07 alpha_mix =  0.700 |ddv_scf|^2 =  1.717E-13
+
+      iter #   9 total cpu time : 64389.5 secs   av.it.:  18.0
+      thresh= 4.144E-08 alpha_mix =  0.700 |ddv_scf|^2 =  8.603E-14
+
+      iter #  10 total cpu time : 64600.8 secs   av.it.:  17.6
+      thresh= 2.933E-08 alpha_mix =  0.700 |ddv_scf|^2 =  1.765E-14
+
+      iter #  11 total cpu time : 64812.4 secs   av.it.:  17.7
+      thresh= 1.329E-08 alpha_mix =  0.700 |ddv_scf|^2 =  1.154E-14
+
+      iter #  12 total cpu time : 65018.0 secs   av.it.:  17.0
+      thresh= 1.074E-08 alpha_mix =  0.700 |ddv_scf|^2 =  3.538E-15
+
+      iter #  13 total cpu time : 65220.8 secs   av.it.:  16.9
+      thresh= 5.949E-09 alpha_mix =  0.700 |ddv_scf|^2 =  4.366E-16
+
+      iter #  14 total cpu time : 65428.9 secs   av.it.:  17.0
+      thresh= 2.089E-09 alpha_mix =  0.700 |ddv_scf|^2 =  6.699E-17
+
+     End of self-consistent calculation
+
+     Convergence has been achieved 
+
+     Stopping because representation   17 is not done
+
+     PHONON       :     17h54m CPU     18h10m WALL
+
+     INITIALIZATION: 
+     phq_setup    :      0.92s CPU      1.05s WALL (       1 calls)
+     phq_init     :   2754.59s CPU   2770.62s WALL (       1 calls)
+
+     phq_init     :   2754.59s CPU   2770.62s WALL (       1 calls)
+     set_drhoc    :      0.03s CPU      0.03s WALL (       3 calls)
+     init_vloc    :      0.17s CPU      0.17s WALL (       1 calls)
+     init_us_1    :      0.21s CPU      0.21s WALL (       1 calls)
+     init_us_2    :     75.86s CPU     76.55s WALL (    2700 calls)
+     newd         :      1.06s CPU      1.51s WALL (       1 calls)
+     dvanqq       :   1123.72s CPU   1125.90s WALL (       1 calls)
+     drho         :   1550.64s CPU   1563.44s WALL (       1 calls)
+     drhous       :    855.86s CPU    863.76s WALL (       1 calls)
+     nldyntot     :     10.83s CPU     10.83s WALL (       1 calls)
+     cmpt_qdipol  :      0.00s CPU      0.00s WALL (       1 calls)
+
+     DIELECTRIC CONSTANT AND EFFECTIVE CHARGES:
+     solve_e      :  12206.60s CPU  12397.50s WALL (       1 calls)
+     dielec       :      0.25s CPU      1.07s WALL (       1 calls)
+     zstar_eu     :   7644.14s CPU   7741.31s WALL (       1 calls)
+
+     DYNAMICAL MATRIX:
+     dynmat0      :     77.29s CPU     78.30s WALL (       1 calls)
+     dynmat_us    :     10.05s CPU     10.35s WALL (       1 calls)
+     addusdynmat  :      0.01s CPU      0.02s WALL (       1 calls)
+     d2ionq       :     46.90s CPU     46.98s WALL (       1 calls)
+     dynmatcc     :      1.42s CPU      1.47s WALL (       1 calls)
+     phqscf       :  41878.96s CPU  42524.64s WALL (       1 calls)
+     dynmatrix    :      0.00s CPU      0.05s WALL (       1 calls)
+
+     phqscf       :  41878.96s CPU  42524.64s WALL (       1 calls)
+     solve_linter :  41802.85s CPU  42446.56s WALL (      16 calls)
+     dfpt_kernel  :  52572.70s CPU  53359.14s WALL (      17 calls)
+     sth_kernel   :  49895.38s CPU  50630.16s WALL (     229 calls)
+     h_prec       :     10.64s CPU     10.68s WALL (    2320 calls)
+     apply_dpot_b :   1494.03s CPU   1523.37s WALL (    2440 calls)
+     ortho        :    425.18s CPU    426.00s WALL (    2660 calls)
+     cgsolve      :  46182.47s CPU  46812.85s WALL (    2660 calls)
+     incdrhoscf   :   2182.13s CPU   2217.76s WALL (    2660 calls)
+                                        0.00s GPU  (    2660 calls)
+     addusddens   :   1651.79s CPU   1662.48s WALL (     356 calls)
+     dv_of_drho   :     79.79s CPU     94.99s WALL (     266 calls)
+     mix_pot      :     11.37s CPU     25.33s WALL (     229 calls)
+     drhodv       :     75.79s CPU     77.47s WALL (      16 calls)
+     psymdvscf    :     21.90s CPU     25.06s WALL (     230 calls)
+     newdq        :   1038.36s CPU   1044.67s WALL (     229 calls)
+     adddvscf     :    705.75s CPU    706.66s WALL (    2440 calls)
+     com_dvloc    :     37.57s CPU     39.05s WALL (    4048 calls)
+                                        0.00s GPU  (    4048 calls)
+     addcore      :     76.79s CPU     79.74s WALL (    2768 calls)
+                                        0.00s GPU  (    2768 calls)
+     drhodvus     :      3.73s CPU     27.05s WALL (      16 calls)
+
+     dvqpsi_us    :   1575.95s CPU   1594.03s WALL (    1600 calls)
+                                        0.00s GPU  (    1600 calls)
+     dvqpsi_us_on :    605.45s CPU    606.48s WALL (    1600 calls)
+
+     add_vuspsi   :   2835.34s CPU   2839.18s WALL (   73715 calls)
+     addusdbec    :    245.73s CPU    246.27s WALL (    4100 calls)
+
+     drhodvus     :      3.73s CPU     27.05s WALL (      16 calls)
+
+      General routines
+     calbec       :   8333.61s CPU   8355.94s WALL (  189550 calls)
+     fft          :    181.23s CPU    194.42s WALL (   10650 calls)
+     ffts         :     24.17s CPU     25.76s WALL (    4722 calls)
+     fftw         :  23988.13s CPU  24435.19s WALL ( 9029470 calls)
+     davcio       :      7.18s CPU    144.91s WALL (   28724 calls)
+     write_rec    :      1.18s CPU      5.48s WALL (     245 calls)
+
+      Additional routines
+     ch_psi       :  44866.05s CPU  45429.64s WALL (   73715 calls)
+     last         :   8423.39s CPU   8440.23s WALL (   73715 calls)
+     Hesh         :    256.90s CPU    257.53s WALL (   73715 calls)
+     ch_psi_all_k :   8166.00s CPU   8182.35s WALL (   73715 calls)
+                                        0.00s GPU  (   73715 calls)
+     ch_psi_calbe :   2907.00s CPU   2913.58s WALL (   73715 calls)
+                                        0.00s GPU  (   73715 calls)
+     h_psi_bgrp   :  32961.56s CPU  33478.53s WALL (   73715 calls)
+     h_psi        :  32961.37s CPU  33478.42s WALL (   73715 calls)
+     h_psi:pot    :  32755.36s CPU  33271.81s WALL (   73715 calls)
+     h_psi:calbec :   2912.84s CPU   2921.18s WALL (   73715 calls)
+     s_psi_bgrp   :   6244.88s CPU   6253.78s WALL (  150120 calls)
+     s_psi        :   5821.26s CPU   5828.89s WALL (  150120 calls)
+
+
+     PHONON       :     17h54m CPU     18h10m WALL
+
+
+   This run was terminated on:  10:19:15  25Nov2026            
+
+=------------------------------------------------------------------------------=
+   JOB DONE.
+=------------------------------------------------------------------------------=

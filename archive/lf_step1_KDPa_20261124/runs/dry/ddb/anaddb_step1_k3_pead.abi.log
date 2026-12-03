@@ -1,0 +1,95 @@
+
+.Version 10.0.3 of ANADDB, released Apr 2024.
+.(MPI version, prepared for a x86_64_linux_gnu13.3 computer) 
+
+.Copyright (C) 1998-2024 ABINIT group . 
+ ANADDB comes with ABSOLUTELY NO WARRANTY.
+ It is free software, and you are welcome to redistribute it
+ under certain conditions (GNU General Public License,
+ see ~abinit/COPYING or http://www.gnu.org/copyleft/gpl.txt).
+
+ ABINIT is a project of the Universite Catholique de Louvain,
+ Corning Inc. and other collaborators, see ~abinit/doc/developers/contributors.txt .
+ Please read https://docs.abinit.org/theory/acknowledgments for suggested
+ acknowledgments of the ABINIT effort.
+ For more information, see https://www.abinit.org .
+
+.Starting date : Fri 20 Nov 2026.
+- ( at 04h07 )
+  
+- The starting date is more than 2 years after the initial release
+- of this version of ABINIT, namely Apr 2024.
+- Note that the use beyond 3 years after the release will not be supported.
+- Action: please, switch to a more recent version of ABINIT.
+
+-instrng: 8 lines of input have been read from file anaddb_step1_k3_pead.abi
+
+- Name for formatted output file: anaddb_step1_k3_pead.abo
+- Input derivative database: step1_k3_pead.ddb
+- Root name for output files set to: anaddb_step1_k3_pead
+ Opening DDB file: step1_k3_pead.ddb
+-instrng: 8 lines of input have been read from file anaddb_step1_k3_pead.abi
+
+
+================================================================================
+
+ -outvars_anaddb: echo values of input variables ----------------------
+
+ Flags :
+      nlflag         3
+ Non-linear response information :
+      alphon         0
+      prtmbm         0
+     ramansr         0
+
+================================================================================
+
+ read the DDB information and perform some checks
+
+
+  ==== Info on the Cryst% object ====
+ Real(R)+Recip(G) space primitive vectors, cartesian coordinates (Bohr,Bohr^-1):
+ R(1)=  0.0000000  9.8643757  6.5195498  G(1)= -0.0502543  0.0506874  0.0766924
+ R(2)=  9.9494032  0.0000000  6.5195498  G(2)=  0.0502543 -0.0506874  0.0766924
+ R(3)=  9.9494032  9.8643757  0.0000000  G(3)=  0.0502543  0.0506874 -0.0766924
+ Unit cell volume ucvol=  1.2797179E+03 bohr^3
+ Angles (23,13,12)=  5.35605204E+01  5.40292750E+01  7.24102046E+01 degrees
+ Time-reversal symmetry is present
+ Reduced atomic positions [iatom, xred, symbol]:
+    1)    0.9969336  0.9969336  0.0030664   P
+    2)    0.7469336  0.7469336  0.7530664   P
+    3)    0.0541218  0.2157313  0.0164281   O
+    4)    0.2157313  0.0541218  0.7137188   O
+    5)    0.0362812  0.7335719  0.5342687   O
+    6)    0.7335719  0.0362812  0.6958782   O
+    7)    0.0318973  0.7241589  0.2060130   O
+    8)    0.7241589  0.0318973  0.0379308   O
+    9)    0.7120692  0.5439870  0.0258411   O
+   10)    0.5439870  0.7120692  0.7181027   O
+   11)    0.9074574  0.3556169  0.0199268   H
+   12)    0.3556169  0.9074574  0.7169989   H
+   13)    0.0330011  0.7300732  0.3943831   H
+   14)    0.7300732  0.0330011  0.8425426   H
+   15)    0.5120828  0.5120828  0.4879172   K
+   16)    0.2620828  0.2620828  0.2379172   K
+
+ DDB file with 2 blocks has been read.
+- Creating HDf5 file with MPI-IO support: anaddb_step1_k3_pead_anaddb.nc
+ Dielectric Tensor     2.415064E+00   -4.186365E-16   -0.000000E+00   -0.000000E+00    2.445252E+00   -2.790910E-16   -0.000000E+00   -2.093182E-16    2.300294E+00
+ Proc.   0 individual time (sec): cpu=          0.2  wall=          0.2
+
+================================================================================
+
++Total cpu time      0.247  and wall time      0.247 sec
+
+ anaddb : the run completed succesfully.
+--- !FinalSummary
+program: anaddb
+version: 10.0.3
+start_datetime: Fri Nov 20 04:07:56 2026
+end_datetime: Fri Nov 20 04:07:56 2026
+overall_cpu_time:           0.2
+overall_wall_time:           0.2
+mpi_procs: 1
+omp_threads: 1
+...

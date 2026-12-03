@@ -1,0 +1,17 @@
+== SA_Cl  optic_hse_minus300meV  (/data/runs/v4_reruns/SA_Cl_ana_20261127/data/msi/run/optic_hse_minus300meV)
+Frame: Cartesian frame of the conventional cell as read from the input: x || a, y in the a-b plane (y || b for orthorhombic and b-unique monoclinic cells), z = x cross y. Every QE CELL_PARAMETERS and ABINIT rprim (calculation cell) is written in this frame, so tensors from optic/DFPT/ph.x are in this frame.
+  conventional lattice vectors in this frame (A): 7.4608 0.0000 0.0000; 0.0000 7.7278 0.0000; 0.0000 0.0000 31.6940
+  (frame source: stage_v4/nb6/SA_Cl/system_info.json)
+Settings: ecut 42.0 Ha, k [5, 4, 1], nband 1796 (converged 1632), nband_sum 1632, broadening 0.002 Ha, scissor 0.0402442 Ha
+Symmetry: point group mmm (Pccn) from stage_v4/nb6/SA_Cl/03_abinit_optics/gs.abi
+Units: column 3 of ChiTotRe/ChiTotIm = chi(2)(-2w;w,w) in 1e-12 m/V = pm/V: file header '# eV *10^-7 esu *10^-12 m/V SI units' and ABINIT 10.0.3 (f77dbb1) src/67_common/m_optic_tools.F90 nlinopt: write(fout2,'(f15.6,2es15.6)') ene,totre,totre*4._dp*pi*(1._dp/30000._dp)*(1._dp/1.d-5) with totre = Re chi_esu/1.d-7 (chi_SI = 4 pi/3e4 chi_esu); column 1 = hbar omega (fundamental) in eV; column3/column2 = 4 pi/0.3 checked in every file
+SHG route: R (chi_scale 1.0; optic 10.8.3; do_antiresonant absent (ABINIT default .TRUE.) in data/msi/run/optic_hse_minus300meV/optic_hse_minus300meV.in)
+Linear eps: computed xx yy zz yz xz xy (calculation frame)
+  1064 nm (1.16527 eV): Re eps xx=3.26653 yy=2.53288 zz=3.14815 yz=0.00000 xz=0.00000 xy=0.00000; max Im eps_ii 4.5e-03
+    principal n = 1.59150 1.77430 1.80735; Delta n = 0.21585
+  532 nm (2.33053 eV): Re eps xx=3.42746 yy=2.59232 zz=3.30264 yz=0.00000 xz=0.00000 xy=0.00000; max Im eps_ii 1.1e-02
+    principal n = 1.61007 1.81732 1.85134; Delta n = 0.24127
+  546 nm (2.27077 eV): Re eps xx=3.41536 yy=2.58804 zz=3.29098 yz=0.00000 xz=0.00000 xy=0.00000; max Im eps_ii 1.1e-02
+    principal n = 1.60874 1.81410 1.84807; Delta n = 0.23933
+  lowest omega (eps_inf) (0.00816 eV): Re eps xx=3.22027 yy=2.51477 zz=3.10396 yz=0.00000 xz=0.00000 xy=0.00000; max Im eps_ii 2.9e-05
+    principal n = 1.58580 1.76181 1.79451; Delta n = 0.20871

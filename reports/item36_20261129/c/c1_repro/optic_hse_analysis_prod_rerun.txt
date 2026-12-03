@@ -1,0 +1,48 @@
+== SA_NO3  optic_hse  (/data/runs/item36_c/c1/repo/results/stage3/SA_NO3/production_ar1083)
+Frame: Cartesian frame of the conventional cell as read from the input: x || a, y in the a-b plane (y || b for orthorhombic and b-unique monoclinic cells), z = x cross y. Every QE CELL_PARAMETERS and ABINIT rprim (calculation cell) is written in this frame, so tensors from optic/DFPT/ph.x are in this frame.
+  conventional lattice vectors in this frame (A): 14.1524 0.0000 0.0000; 0.0000 8.1924 0.0000; -2.5489 0.0000 8.3168
+  (frame source: systems/SA_NO3/system_info.json)
+Settings: ecut 42.0 Ha, k [5, 5, 4], nband 1020 (converged 924), nband_sum 924, broadening 0.002 Ha, scissor 0.0597507 Ha
+Symmetry: point group m (Cc) from systems/SA_NO3/03_abinit_optics/gs.abi
+Units: column 3 of ChiTotRe/ChiTotIm = chi(2)(-2w;w,w) in 1e-12 m/V = pm/V: file header '# eV *10^-7 esu *10^-12 m/V SI units' and ABINIT 10.0.3 (f77dbb1) src/67_common/m_optic_tools.F90 nlinopt: write(fout2,'(f15.6,2es15.6)') ene,totre,totre*4._dp*pi*(1._dp/30000._dp)*(1._dp/1.d-5) with totre = Re chi_esu/1.d-7 (chi_SI = 4 pi/3e4 chi_esu); column 1 = hbar omega (fundamental) in eV; column3/column2 = 4 pi/0.3 checked in every file
+SHG route: (R+AR)/2 (chi_scale 0.5; optic 10.8.3; do_antiresonant .FALSE. in results/stage3/SA_NO3/production_ar1083/optic_hse.in)
+  ChiTot files vs OPTIC.nc shg_chi2full: xxx 2.5e-07, xxz 2.9e-07, xyy 3.0e-07, xzz 2.2e-07, yxy 2.8e-07, yyz 2.3e-07, zxx 3.3e-07, zxz 4.1e-07, zyy 2.7e-07, zzz 3.2e-07
+chi(2): computed 10 components (xxx xyy xzz xxz yyz yxy zxx zyy zzz zxz); Im read: True
+  1064 nm (hbar w = 1.16527 eV), d_il = chi_ijk/2 in pm/V, calculation frame:
+    d11= -0.9577 -1.6e-02i   d12=  0.7682 +1.1e-02i   d13= -0.4032 -9.4e-03i   d14=  0.0000*  d15= -0.5916 -1.5e-02i   d16=  0.0000*
+    d21=  0.0000*  d22=  0.0000*  d23=  0.0000*  d24= -0.4388 -1.2e-02i   d25=  0.0000*  d26=  0.6412 +1.0e-02i 
+    d31= -0.5692 -1.4e-02i   d32= -0.4746 -1.3e-02i   d33=  0.9431 +1.7e-02i   d34=  0.0000*  d35= -0.5565 -1.1e-02i   d36=  0.0000*
+    (* = not computed: fixed by the point group from the computed components)
+    max |d| = 0.9578 pm/V (d11; modulus of the complex d)
+    symmetry: 10 independent; forbidden components computed: max 0.0e+00 of max |chi|; inferred from symmetry: xyz xxy yxx yyy yzz yxz zyz zxy; missing: none
+  1550 nm (hbar w = 0.79990 eV), d_il = chi_ijk/2 in pm/V, calculation frame:
+    d11= -0.8922 -1.2e-02i   d12=  0.7261 +8.5e-03i   d13= -0.3635 -6.7e-03i   d14=  0.0000*  d15= -0.5257 -1.1e-02i   d16=  0.0000*
+    d21=  0.0000*  d22=  0.0000*  d23=  0.0000*  d24= -0.3874 -8.2e-03i   d25=  0.0000*  d26=  0.6020 +7.7e-03i 
+    d31= -0.5081 -9.9e-03i   d32= -0.4159 -9.1e-03i   d33=  0.8729 +1.3e-02i   d34=  0.0000*  d35= -0.5095 -8.1e-03i   d36=  0.0000*
+    (* = not computed: fixed by the point group from the computed components)
+    max |d| = 0.8923 pm/V (d11; modulus of the complex d)
+    symmetry: 10 independent; forbidden components computed: max 0.0e+00 of max |chi|; inferred from symmetry: xyz xxy yxx yyy yzz yxz zyz zxy; missing: none
+  lowest omega (near-static) (hbar w = 0.00816 eV), d_il = chi_ijk/2 in pm/V, calculation frame:
+    d11= -0.8407 -7.1e-03i   d12=  0.6919 +5.4e-03i   d13= -0.3328 -3.6e-03i   d14=  0.0000*  d15= -0.4755 -5.5e-03i   d16=  0.0000*
+    d21=  0.0000*  d22=  0.0000*  d23=  0.0000*  d24= -0.3485 -4.2e-03i   d25=  0.0000*  d26=  0.5704 +4.8e-03i 
+    d31= -0.4616 -5.2e-03i   d32= -0.3718 -4.5e-03i   d33=  0.8178 +7.2e-03i   d34=  0.0000*  d35= -0.4730 -4.6e-03i   d36=  0.0000*
+    (* = not computed: fixed by the point group from the computed components)
+    max |d| = 0.8408 pm/V (d11; modulus of the complex d)
+    symmetry: 10 independent; forbidden components computed: max 0.0e+00 of max |chi|; inferred from symmetry: xyz xxy yxx yyy yzz yxz zyz zxy; missing: none
+  Kleinman sets at the lowest omega (0.008163 eV, Re chi):
+    xxy/yxx      zero by point-group symmetry
+    xxz/zxx      (d15/d31): Re chi = -9.5110e-01, -9.2330e-01 pm/V; ratios 1.000, 0.971; spread 2.9 % (size 0.57 of max)
+    xyy/yxy      (d12/d26): Re chi = 1.3839e+00, 1.1408e+00 pm/V; ratios 1.000, 0.824; spread 17.6 % (size 0.82 of max)
+    yyz/zyy      (d24/d32): Re chi = -6.9700e-01, -7.4366e-01 pm/V; ratios 1.000, 1.067; spread 6.3 % (size 0.44 of max)
+    xzz/zxz      (d13/d35): Re chi = -6.6561e-01, -9.4594e-01 pm/V; ratios 1.000, 1.421; spread 29.6 % (size 0.56 of max)
+    yzz/zyz      zero by point-group symmetry
+    xyz/yxz/zxy  zero by point-group symmetry
+Linear eps: computed xx yy zz yz xz xy (calculation frame)
+  1064 nm (1.16527 eV): Re eps xx=2.78060 yy=3.03440 zz=2.77552 yz=0.00000 xz=0.31256 xy=0.00000; max Im eps_ii 3.3e-03
+    principal n = 1.57019 1.74195 1.75802; Delta n = 0.18783
+  532 nm (2.33053 eV): Re eps xx=2.86571 yy=3.15218 zz=2.85824 yz=0.00000 xz=0.34613 xy=0.00000; max Im eps_ii 8.1e-03
+    principal n = 1.58614 1.77544 1.79112; Delta n = 0.20499
+  546 nm (2.27077 eV): Re eps xx=2.85950 yy=3.14351 zz=2.85222 yz=0.00000 xz=0.34363 xy=0.00000; max Im eps_ii 7.7e-03
+    principal n = 1.58500 1.77299 1.78872; Delta n = 0.20372
+  lowest omega (eps_inf) (0.00816 eV): Re eps xx=2.75511 yy=2.99960 zz=2.75067 yz=0.00000 xz=0.30285 xy=0.00000; max Im eps_ii 2.2e-05
+    principal n = 1.56526 1.73194 1.74807; Delta n = 0.18281

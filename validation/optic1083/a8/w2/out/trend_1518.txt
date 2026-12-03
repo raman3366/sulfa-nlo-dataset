@@ -1,0 +1,51 @@
+SA_ClO4 A8 band trend 1012 / 1518 / 2024 (hse, scissor 0.0440294 Ha, SHG route (R+AR)/2; d in pm/V, calculation frame x||a, y||b, z = x cross y, point group 2); INSIDE = min(1012, 2024) <= 1518 <= max(1012, 2024)
+  nbs1012: ref/w1/optic_hse_nbs1012_analysis.json (md5 c21db3b42e8aada525cfcab92027f6d9; nan_gate not recorded (optic_analysis.py before f0726aba))
+  nbs1518: results/stage3/SA_ClO4/a8_ar1083/optic_hse_nbs1518_analysis.json (md5 f27155e5245f2b3fbfe78d0a989f65cc; nan_gate PASS)
+  nbs2024: ref/w1/optic_hse_nbs2024_analysis.json (md5 ae795c508b81b16c3b86f76f0c9f9b65; nan_gate not recorded (optic_analysis.py before f0726aba))
+quantity                      1012        1518        2024        t  verdict
+-- TRIGGER (DECISION_SHG_REPORTING.md): max|d| at static, 1550 nm, 1064 nm
+max|d| static              0.19024     0.21571     0.22987    0.643  INSIDE
+max|d| 1550                0.18688     0.21321     0.22794    0.641  INSIDE
+max|d| 1064                0.18072     0.20808     0.22352    0.639  INSIDE
+-- information: Re d_il, Delta n and principal n (n at 1550 nm: N/A, not evaluated by optic_analysis.py)
+Re d14 static             -0.06011    -0.05902    -0.05763    0.440  INSIDE
+Re d16 static             -0.11845    -0.11842    -0.11628    0.011  INSIDE
+Re d21 static             -0.05079    -0.08555    -0.10114    0.691  INSIDE
+Re d22 static             -0.19024    -0.21571    -0.22987    0.643  INSIDE
+Re d23 static              0.08548     0.06790     0.05625    0.602  INSIDE
+Re d25 static             -0.03522    -0.03219    -0.03133    0.780  INSIDE
+Re d34 static             -0.00813    -0.00286    -0.00437    1.404  OUTSIDE by 0.00152 (34.72 % of |v2024|)
+Re d36 static             -0.08773    -0.07693    -0.07723    1.029  OUTSIDE by 0.000309 (0.40 % of |v2024|)
+Re d14 1550               -0.06382    -0.06274    -0.06124    0.418  INSIDE
+Re d16 1550               -0.12142    -0.12163    -0.11942   -0.107  OUTSIDE by 0.000214 (0.18 % of |v2024|)
+Re d21 1550               -0.05812    -0.09394    -0.11015    0.688  INSIDE
+Re d22 1550               -0.18688    -0.21321    -0.22794    0.641  INSIDE
+Re d23 1550                0.10821     0.09018     0.07796    0.596  INSIDE
+Re d25 1550               -0.03959    -0.03644    -0.03558    0.785  INSIDE
+Re d34 1550                0.01301     0.01780     0.01592    1.648  OUTSIDE by 0.00188 (11.83 % of |v2024|)
+Re d36 1550               -0.10118    -0.08967    -0.08999    1.029  OUTSIDE by 0.000326 (0.36 % of |v2024|)
+Re d14 1064               -0.06784    -0.06678    -0.06513    0.391  INSIDE
+Re d16 1064               -0.12478    -0.12532    -0.12302   -0.307  OUTSIDE by 0.000539 (0.44 % of |v2024|)
+Re d21 1064               -0.06907    -0.10619    -0.12321    0.686  INSIDE
+Re d22 1064               -0.18072    -0.20808    -0.22352    0.639  INSIDE
+Re d23 1064                0.13736     0.11878     0.10579    0.589  INSIDE
+Re d25 1064               -0.04481    -0.04151    -0.04063    0.791  INSIDE
+Re d34 1064                0.04362     0.04765     0.04526    2.455  OUTSIDE by 0.00239 (5.28 % of |v2024|)
+Re d36 1064               -0.11942    -0.10697    -0.10732    1.029  OUTSIDE by 0.00035 (0.33 % of |v2024|)
+Delta n 1064               0.13038     0.13035     0.13034    0.837  INSIDE
+n1 1064                    1.66650     1.66706     1.66723    0.768  INSIDE
+n2 1064                    1.69600     1.69655     1.69671    0.767  INSIDE
+n3 1064                    1.79688     1.79740     1.79757    0.764  INSIDE
+Delta n 532                0.14797     0.14794     0.14793    0.827  INSIDE
+n1 532                     1.68917     1.68972     1.68989    0.768  INSIDE
+n2 532                     1.72113     1.72167     1.72183    0.767  INSIDE
+n3 532                     1.83714     1.83766     1.83782    0.764  INSIDE
+Delta n 546                0.14663     0.14660     0.14659    0.827  INSIDE
+n1 546                     1.68753     1.68808     1.68825    0.768  INSIDE
+n2 546                     1.71931     1.71985     1.72001    0.767  INSIDE
+n3 546                     1.83416     1.83468     1.83484    0.764  INSIDE
+Delta n lowest_omega       0.12543     0.12540     0.12539    0.840  INSIDE
+n1 lowest_omega            1.65962     1.66019     1.66036    0.768  INSIDE
+n2 lowest_omega            1.68841     1.68895     1.68912    0.767  INSIDE
+n3 lowest_omega            1.78505     1.78558     1.78575    0.764  INSIDE
+TREND_1518 trigger INSIDE; all quantities OUTSIDE (8 of 43 outside)

@@ -1,0 +1,58 @@
+
+.Version 10.0.3 of ABINIT, released Apr 2024.
+.(MPI version, prepared for a x86_64_linux_gnu13.3 computer) 
+
+.Copyright (C) 1998-2024 ABINIT group . 
+ ABINIT comes with ABSOLUTELY NO WARRANTY.
+ It is free software, and you are welcome to redistribute it
+ under certain conditions (GNU General Public License,
+ see ~abinit/COPYING or http://www.gnu.org/copyleft/gpl.txt).
+
+ ABINIT is a project of the Universite Catholique de Louvain,
+ Corning Inc. and other collaborators, see ~abinit/doc/developers/contributors.txt .
+ Please read https://docs.abinit.org/theory/acknowledgments for suggested
+ acknowledgments of the ABINIT effort.
+ For more information, see https://www.abinit.org .
+
+.Starting date : Thu 19 Nov 2026.
+- ( at 09h02 )
+  
+- The starting date is more than 2 years after the initial release
+- of this version of ABINIT, namely Apr 2024.
+- Note that the use beyond 3 years after the release will not be supported.
+- Action: please, switch to a more recent version of ABINIT.
+
+- input  file    -> ddk_x.abi
+- output file    -> ddk_x.abo
+- root for input  files -> ddk_xi
+- root for output files -> ddk_xo
+
+ Symmetries : space group P2_1 2_1 2_1 (# 19); Bravais oP (primitive ortho.)
+================================================================================
+ Values of the parameters that define the memory need of the present run (RF).
+     intxc =       0      iscf =      -3    lmnmax =       6     lnmax =       6
+     mgfft =      90  mpssoang =       3    mqgrid =    4109     natom =      32
+  nloc_mem =       1    nspden =       1   nspinor =       1    nsppol =       1
+      nsym =       4    n1xccc =    2501    ntypat =       4    occopt =       1
+   xclevel =       2
+-    mband =         968        mffmem =           1         mkmem =          63
+-   mkqmem =          63        mk1mem =          63           mpw =       34009
+      nfft =      648000          nkpt =         125
+================================================================================
+P This job should need less than                   96961.598 Mbytes of memory.
+  Rough estimation (10% accuracy) of disk space for files :
+_ WF disk file :   1351.277 Mbytes ; DEN or POT disk file :      4.946 Mbytes.
+================================================================================
+
+
+--- !MemanaError
+src_file: m_memeval.F90
+src_line: 1712
+mpi_rank: 0
+message: |
+    Test failed to allocate   96961.598 Mbytes
+    It is not worth to continue 
+    Action: modify input variables or submission parameters to fit the available memory,
+    increase limit on available memory or set mem_test to 0 to disable this test.
+...
+

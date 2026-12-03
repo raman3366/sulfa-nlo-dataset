@@ -1,0 +1,38 @@
+&CONTROL
+  calculation = 'scf'
+  prefix = 'KCl_ph'
+  outdir = './tmp'
+  restart_mode = 'from_scratch'
+  max_seconds = 28000
+  tprnfor = .true.
+  tstress = .false.
+/
+&SYSTEM
+  ibrav = 0
+  nat = 2
+  ntyp = 2
+  ecutwfc = 70
+  ecutrho = 560
+  occupations = 'fixed'
+  vdw_corr = 'dft-d3'
+  dftd3_version = 4
+  dftd3_threebody = .false.
+  nosym = .true.
+/
+&ELECTRONS
+  conv_thr = 1d-12
+  mixing_beta = 0.4
+  electron_maxstep = 200
+/
+ATOMIC_SPECIES
+  K  39.09830 K.pbe-spn-kjpaw_psl.1.0.0.UPF
+  Cl  35.45000 cl_pbe_v1.4.uspp.F.UPF
+CELL_PARAMETERS angstrom
+      0.0000000000     3.1450000000     3.1450000000
+      3.1450000000     0.0000000000     3.1450000000
+      3.1450000000     3.1450000000     0.0000000000
+ATOMIC_POSITIONS crystal
+  K       0.0000000000     0.0000000000     0.0000000000
+  Cl      0.5000000000     0.5000000000     0.5000000000
+K_POINTS automatic
+  2 2 2 0 0 0

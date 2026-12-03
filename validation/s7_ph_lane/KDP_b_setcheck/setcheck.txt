@@ -1,0 +1,11 @@
+ph_gamma.in md5 c126f4faa64da68b7963c706cd752d52 (work copy /data/runs/KDP_b_ice/04_phonons); SCF /data/runs/KDP_b_ice/04_phonons/tmp/KDP_b_ice_ph.save copied 2026-11-18T15:04:09Z
+layout: mpirun -np 4 --map-by core --bind-to core ph.x -nk 1; limit 300 s or the start of DFPT iteration 2
+SETCHECK PASS (KDP_b_ice ph_gamma.in): ph.x ran 300 s (rc 124; stopped by the 300-s limit); FFT-grid warnings 0; error blocks 0; set-up summary lines 1; iteration-1 lines 0
+     Number and degeneracy of irreps per q-point
+       N         xq(1)         xq(2)         xq(3)   N irreps
+       1   0.000000000   0.000000000   0.000000000      96
+     No degeneracy
+     Mode symmetry, D_2  (222)  point group:
+     There are   96 irreducible representations
+representations listed: 96
+measured peak ph.x RSS sum 1186384 kB; min MemAvailable 13980428 kB; largest rank  kB

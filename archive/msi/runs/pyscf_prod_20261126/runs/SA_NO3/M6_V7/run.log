@@ -1,0 +1,50 @@
+[2026-11-27 14:50:11 +      0s] start {"label": "M6_V7", "versions": {"pyscf": "2.14.0", "numpy": "2.5.4", "python": "3.12.16", "pyscf_properties": "0.1.0 (pip --no-deps, venv /data/venvs/pyscfprop_20261120)", "polarizability_module": "/data/venvs/pyscfprop_20261120/lib/python3.12/site-packages/pyscf/prop/polarizability/rhf.py"}, "omp_threads": 4}
+[2026-11-27 14:50:11 +      0s] args {"cluster": "/data/runs/pyscf_prod_20261126/inputs/gate/cluster_rc15.json", "outdir": "/data/runs/pyscf_prod_20261126/runs/SA_NO3/M6_V7", "basis": "def2-svp", "xc": "wb97xd", "grid_level": 3, "embed": "pc", "pcm_eps": 0.0, "uniform_field": "0,0,0", "ff": true, "cpks_fd": true, "axial_steps": "0.0005,0.001,0.002", "pair_steps": "0.001,0.002", "fd_steps": "0.001,0.002", "conv_tol": 1e-12, "conv_tol_grad": 1e-08, "cphf_tol": 1e-10, "cphf_max_cycle": 100, "max_memory": 4500, "label": "M6_V7"}
+[2026-11-27 14:50:11 +      0s] mol: natm 20 nao 203 nelec 90 charge 1; embed pc (1348 point charges); xc wb97xd; basis def2-svp
+[2026-11-27 14:50:37 +     26s] SCF0 {"e_tot": -891.5230420963985, "converged": true, "cycles": 22, "sec": 25.8, "mu0_au_about_nuclear_charge_centre": [4.513734494133956, -7.4720267026205285, -0.42422212219609434], "homo_eV": -8.116974048828988, "lumo_eV": 1.7159298407605854, "nao": 203, "grid_points": 247832, "auxbasis_naux": 1048, "auxbasis": "def2-svp-jkfit"}
+[2026-11-27 14:53:39 +    208s] CPKS alpha iso 91.758738 au; |beta_A_vec| 359.2807 au; |beta_A0_vec| 370.1558 au; resid 3.90e-09; own-vs-pkg 7.11e-14; sec {'alpha_pkg': 57.3, 'own_cpks': 61.0, 'beta_pkg': 61.6, 'kxc': 2.0}
+[2026-11-27 14:53:39 +    208s] 42 field points (42 to run)
+[2026-11-27 14:54:01 +    230s] point 1/42 ax_0_+1_0.0005 conv True cycles 20 scf 21.7 s
+[2026-11-27 14:54:21 +    249s] point 2/42 ax_0_-1_0.0005 conv True cycles 18 scf 19.7 s
+[2026-11-27 14:54:39 +    268s] point 3/42 ax_1_+1_0.0005 conv True cycles 17 scf 18.7 s
+[2026-11-27 14:54:57 +    286s] point 4/42 ax_1_-1_0.0005 conv True cycles 16 scf 17.7 s
+[2026-11-27 14:55:17 +    306s] point 5/42 ax_2_+1_0.0005 conv True cycles 18 scf 19.7 s
+[2026-11-27 14:55:34 +    322s] point 6/42 ax_2_-1_0.0005 conv True cycles 15 scf 16.8 s
+[2026-11-27 14:56:58 +    406s] point 7/42 ax_0_+1_0.001 conv True cycles 21 scf 22.8 s cpks 61.0 s resid 4.0e-09
+[2026-11-27 14:58:24 +    492s] point 8/42 ax_0_-1_0.001 conv True cycles 22 scf 23.8 s cpks 62.4 s resid 3.3e-09
+[2026-11-27 14:59:44 +    572s] point 9/42 ax_1_+1_0.001 conv True cycles 17 scf 18.8 s cpks 61.0 s resid 4.1e-09
+[2026-11-27 15:01:04 +    653s] point 10/42 ax_1_-1_0.001 conv True cycles 18 scf 19.8 s cpks 61.1 s resid 3.7e-09
+[2026-11-27 15:02:28 +    737s] point 11/42 ax_2_+1_0.001 conv True cycles 21 scf 22.8 s cpks 61.0 s resid 4.0e-09
+[2026-11-27 15:03:49 +    817s] point 12/42 ax_2_-1_0.001 conv True cycles 18 scf 19.7 s cpks 61.0 s resid 3.8e-09
+[2026-11-27 15:05:09 +    897s] point 13/42 ax_0_+1_0.002 conv True cycles 17 scf 18.8 s cpks 60.9 s resid 4.1e-09
+[2026-11-27 15:06:33 +    982s] point 14/42 ax_0_-1_0.002 conv True cycles 20 scf 21.7 s cpks 62.6 s resid 3.1e-09
+[2026-11-27 15:07:55 +   1063s] point 15/42 ax_1_+1_0.002 conv True cycles 19 scf 20.8 s cpks 61.0 s resid 4.2e-09
+[2026-11-27 15:09:16 +   1145s] point 16/42 ax_1_-1_0.002 conv True cycles 19 scf 20.7 s cpks 61.0 s resid 3.6e-09
+[2026-11-27 15:10:38 +   1227s] point 17/42 ax_2_+1_0.002 conv True cycles 19 scf 20.7 s cpks 61.1 s resid 4.1e-09
+[2026-11-27 15:11:58 +   1307s] point 18/42 ax_2_-1_0.002 conv True cycles 17 scf 18.8 s cpks 61.0 s resid 3.8e-09
+[2026-11-27 15:12:19 +   1327s] point 19/42 pr_01_+1+1_0.001 conv True cycles 19 scf 20.7 s
+[2026-11-27 15:12:40 +   1349s] point 20/42 pr_01_+1-1_0.001 conv True cycles 20 scf 21.7 s
+[2026-11-27 15:12:58 +   1367s] point 21/42 pr_01_-1+1_0.001 conv True cycles 16 scf 17.8 s
+[2026-11-27 15:13:15 +   1384s] point 22/42 pr_01_-1-1_0.001 conv True cycles 15 scf 16.8 s
+[2026-11-27 15:13:33 +   1402s] point 23/42 pr_02_+1+1_0.001 conv True cycles 16 scf 17.8 s
+[2026-11-27 15:13:51 +   1419s] point 24/42 pr_02_+1-1_0.001 conv True cycles 16 scf 17.8 s
+[2026-11-27 15:14:09 +   1438s] point 25/42 pr_02_-1+1_0.001 conv True cycles 17 scf 18.8 s
+[2026-11-27 15:14:28 +   1457s] point 26/42 pr_02_-1-1_0.001 conv True cycles 17 scf 18.8 s
+[2026-11-27 15:14:47 +   1476s] point 27/42 pr_12_+1+1_0.001 conv True cycles 17 scf 18.8 s
+[2026-11-27 15:15:11 +   1499s] point 28/42 pr_12_+1-1_0.001 conv True cycles 22 scf 23.8 s
+[2026-11-27 15:15:33 +   1521s] point 29/42 pr_12_-1+1_0.001 conv True cycles 20 scf 21.8 s
+[2026-11-27 15:15:50 +   1539s] point 30/42 pr_12_-1-1_0.001 conv True cycles 16 scf 17.8 s
+[2026-11-27 15:16:11 +   1560s] point 31/42 pr_01_+1+1_0.002 conv True cycles 19 scf 20.7 s
+[2026-11-27 15:16:37 +   1585s] point 32/42 pr_01_+1-1_0.002 conv True cycles 24 scf 25.7 s
+[2026-11-27 15:16:56 +   1604s] point 33/42 pr_01_-1+1_0.002 conv True cycles 17 scf 18.9 s
+[2026-11-27 15:17:14 +   1623s] point 34/42 pr_01_-1-1_0.002 conv True cycles 17 scf 18.7 s
+[2026-11-27 15:17:36 +   1645s] point 35/42 pr_02_+1+1_0.002 conv True cycles 20 scf 21.8 s
+[2026-11-27 15:17:56 +   1665s] point 36/42 pr_02_+1-1_0.002 conv True cycles 18 scf 19.8 s
+[2026-11-27 15:18:17 +   1685s] point 37/42 pr_02_-1+1_0.002 conv True cycles 19 scf 20.7 s
+[2026-11-27 15:18:37 +   1705s] point 38/42 pr_02_-1-1_0.002 conv True cycles 18 scf 19.8 s
+[2026-11-27 15:18:56 +   1725s] point 39/42 pr_12_+1+1_0.002 conv True cycles 18 scf 19.8 s
+[2026-11-27 15:19:17 +   1746s] point 40/42 pr_12_+1-1_0.002 conv True cycles 19 scf 20.8 s
+[2026-11-27 15:19:37 +   1766s] point 41/42 pr_12_-1+1_0.002 conv True cycles 18 scf 19.8 s
+[2026-11-27 15:19:57 +   1785s] point 42/42 pr_12_-1-1_0.002 conv True cycles 18 scf 19.7 s
+[2026-11-27 15:19:57 +   1785s] VERDICT PASS A (analytic 2n+1 incl. k_xc) {"G0": true, "G1": {"diag_rel_max": 5.663250910910545e-08, "iso_rel": 3.133160623432495e-08, "all_abs_max_over_max_ref": 7.801657967518419e-08, "pass": true}, "G2A": {"frob_rel": 0.0001986301522628246, "beta_vec_norm_rel": 0.00013828113886917785, "beta_vec_comp_max_over_norm": 0.00010685622038350955, "n_key_components": 20, "key_rel_max": 0.0006012397742418713, "other_abs_max_over_max_ref": 7.186502667777347e-05, "pass": true}, "G2B": {"frob_rel": 0.00019855905014224694, "beta_vec_norm_rel": 0.0001382666387021749, "beta_vec_comp_max_over_norm": 0.00010683423133474861, "n_key_components": 20, "key_rel_max": 0.0006006989467139797, "other_abs_max_over_max_ref": 7.184978260825662e-05, "pass": true, "perm_asym_ik_max_over_max": 2.7782620646685676e-07}, "A0(info)": {"frob_rel": 0.030088169335715766, "beta_vec_norm_rel": 0.030126731510872813, "beta_vec_comp_max_over_norm": 0.024476045282496858, "n_key_components": 20, "key_rel_max": 0.037996781758801945, "other_abs_max_over_max_ref": 0.006677835688175015, "pass": false}}
+[2026-11-27 15:19:57 +   1785s] done; wall 1785.3 s -> /data/runs/pyscf_prod_20261126/runs/SA_NO3/M6_V7/results.json

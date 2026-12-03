@@ -1,0 +1,58 @@
+{
+ "ref": "ref_us_hse_gap.in",
+ "out": "hse_nc_e90.in",
+ "mode": "as reference (hse)",
+ "ecutwfc": 90.0,
+ "ecutrho": 360.0,
+ "counts": {
+  "K": 2,
+  "P": 2,
+  "O": 8,
+  "H": 4
+ },
+ "z_us": {
+  "H": 1.0,
+  "O": 6.0,
+  "P": 5.0,
+  "K": 9.0
+ },
+ "z_nc": {
+  "H": 1.0,
+  "O": 6.0,
+  "P": 5.0,
+  "K": 9.0
+ },
+ "nelec_us": 80.0,
+ "nelec_nc": 80.0,
+ "nbnd_change": 0,
+ "changes": [
+  [
+   "prefix = 'KDP_c_midH_hse'",
+   "prefix = 'KDP_c_midH_nchse90'"
+  ],
+  [
+   "ecutwfc = 70",
+   "ecutwfc = 90"
+  ],
+  [
+   "ecutrho = 560",
+   "ecutrho = 360"
+  ],
+  [
+   "H  1.00800 H.pbe-rrkjus_psl.1.0.0.UPF",
+   "H  1.00800 H.upf"
+  ],
+  [
+   "O  15.99900 O.pbe-n-kjpaw_psl.0.1.UPF",
+   "O  15.99900 O.upf"
+  ],
+  [
+   "P  30.97376 P.pbe-n-rrkjus_psl.1.0.0.UPF",
+   "P  30.97376 P.upf"
+  ],
+  [
+   "K  39.09830 K.pbe-spn-kjpaw_psl.1.0.0.UPF",
+   "K  39.09830 K.upf"
+  ]
+ ]
+}

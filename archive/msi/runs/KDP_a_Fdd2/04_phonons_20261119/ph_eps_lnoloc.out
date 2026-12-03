@@ -1,0 +1,410 @@
+
+     Program PHONON v.7.5 starts on 19Nov2026 at 10:32:11 
+
+     This program is part of the open-source Quantum ESPRESSO suite
+     for quantum simulation of materials; please cite
+         "P. Giannozzi et al., J. Phys.:Condens. Matter 21 395502 (2009);
+         "P. Giannozzi et al., J. Phys.:Condens. Matter 29 465901 (2017);
+         "P. Giannozzi et al., J. Chem. Phys. 152 154105 (2020);
+          URL http://www.quantum-espresso.org", 
+     in publications or presentations arising from this work. More details at
+     http://www.quantum-espresso.org/quote
+
+     Parallel version (MPI & OpenMP), running on       2 processor cores
+     Number of MPI processes:                 2
+     Threads/MPI process:                     1
+
+     MPI processes distributed on     1 nodes
+     5770 MiB available memory on the printing compute node when the environment starts
+
+     Reading input from ph_eps_lnoloc.in
+
+     Reading xml data from directory:
+
+     ./tmp/KDP_a_Fdd2_ph.save/
+
+     R & G space division:  proc/nbgrp/npool/nimage =       2
+     Subspace diagonalization in iterative solution of the eigenvalue problem:
+     a serial algorithm will be used
+
+     file O.pbe-n-kjpaw_psl.0.1.UPF: wavefunction(s)  2P renormalized
+     file K.pbe-spn-kjpaw_psl.1.0.0.UPF: wavefunction(s)  3S renormalized
+
+     IMPORTANT: XC functional enforced from input :
+     Exchange-correlation= PBE
+                           (   1   4   3   4   0   0   0)
+     Any further DFT definition will be discarded
+     Please, verify this is what you really want
+
+
+     Parallelization info
+     --------------------
+     sticks:   dense  smooth     PW     G-vecs:    dense   smooth      PW
+     Min        2986    1492    426               143192    50643    7803
+     Max        2987    1493    427               143193    50644    7804
+     Sum        5973    2985    853               286385   101287   15607
+
+     Using Slab Decomposition
+
+
+     Check: negative core charge=   -0.000001
+     Reading collected, re-writing distributed wavefunctions in ./tmp/
+
+     Number and degeneracy of irreps per q-point
+       N         xq(1)         xq(2)         xq(3)   N irreps
+       1   0.000000000   0.000000000   0.000000000      48
+     No degeneracy
+
+     Calculation of q =    0.0000000   0.0000000   0.0000000
+
+     KDP_a_Fdd2 eps_inf without local fields                                    
+
+     bravais-lattice index     =            0
+     lattice parameter (alat)  =      11.8241  a.u.
+     unit-cell volume          =    1279.7179 (a.u.)^3
+     number of atoms/cell      =           16
+     number of atomic types    =            4
+     kinetic-energy cut-off    =      70.0000  Ry
+     charge density cut-off    =     560.0000  Ry
+     convergence threshold     =      1.0E-16
+     beta                      =       0.7000
+     number of iterations used =            4
+     Exchange-correlation= PBE
+                           (   1   4   3   4   0   0   0)
+
+
+     celldm(1)=   11.82415  celldm(2)=    0.00000  celldm(3)=    0.00000
+     celldm(4)=    0.00000  celldm(5)=    0.00000  celldm(6)=    0.00000
+
+     crystal axes: (cart. coord. in units of alat)
+               a(1) = (  0.0000  0.8343  0.5514 )  
+               a(2) = (  0.8414  0.0000  0.5514 )  
+               a(3) = (  0.8414  0.8343  0.0000 )  
+
+     reciprocal axes: (cart. coord. in units 2 pi/alat)
+               b(1) = ( -0.5942  0.5993  0.9068 )  
+               b(2) = (  0.5942 -0.5993  0.9068 )  
+               b(3) = (  0.5942  0.5993 -0.9068 )  
+
+
+     Atoms inside the unit cell: 
+
+     Cartesian axes
+
+     site n.  atom      mass           positions (alat units)
+        1  P      30.9738   tau(    1) = (    0.84145    0.83426    1.09937  )
+        2  P      30.9738   tau(    2) = (    1.26217    1.25139    0.82368  )
+        3  O      15.9990   tau(    3) = (    0.19535    0.05886    0.14879  )
+        4  O      15.9990   tau(    4) = (    0.64610    0.77540    0.14879  )
+        5  O      15.9990   tau(    5) = (    1.06682    0.47599    0.42448  )
+        6  O      15.9990   tau(    6) = (    0.61607    1.19253    0.42448  )
+        7  O      15.9990   tau(    7) = (    0.78269    0.19848    0.41687  )
+        8  O      15.9990   tau(    8) = (    0.05876    0.63578    0.41687  )
+        9  O      15.9990   tau(    9) = (    0.47948    0.61561    0.69256  )
+       10  O      15.9990   tau(   10) = (    1.20342    1.05291    0.69256  )
+       11  H       1.0080   tau(   11) = (    0.31600    0.77368    0.69643  )
+       12  H       1.0080   tau(   12) = (    1.36690    0.89484    0.69643  )
+       13  H       1.0080   tau(   13) = (    0.94617    0.35655    0.42074  )
+       14  H       1.0080   tau(   14) = (    0.73672    1.31197    0.42074  )
+       15  K      39.0983   tau(   15) = (    0.84145    0.83426    0.56470  )
+       16  K      39.0983   tau(   16) = (    0.42072    0.41713    0.28901  )
+
+     Computing dynamical matrix for 
+                    q = (   0.0000000   0.0000000   0.0000000 )
+
+      2 Sym.Ops. (with q -> -q+G )
+
+
+     G cutoff = 1983.2062  ( 143193 G-vectors)     FFT grid: ( 90, 90,108)
+     G cutoff =  991.6031  (  50644 G-vectors)  smooth grid: ( 64, 64, 75)
+     number of k points=    36
+                       cart. coord. in units 2pi/alat
+        k(    1) = (   0.0000000   0.0000000   0.0000000), wk =   0.0312500
+        k(    2) = (   0.1485535   0.1498339  -0.2267056), wk =   0.0625000
+        k(    3) = (  -0.2971069  -0.2996679   0.4534112), wk =   0.0312500
+        k(    4) = (   0.1485535  -0.1498339   0.2267056), wk =   0.0625000
+        k(    5) = (   0.2971069   0.0000000   0.0000000), wk =   0.0625000
+        k(    6) = (  -0.1485535  -0.4495018   0.6801167), wk =   0.0625000
+        k(    7) = (   0.0000000  -0.2996679   0.4534112), wk =   0.0625000
+        k(    8) = (  -0.2971069   0.2996679  -0.4534112), wk =   0.0312500
+        k(    9) = (  -0.1485535   0.4495018  -0.6801167), wk =   0.0625000
+        k(   10) = (  -0.5942139   0.0000000   0.0000000), wk =   0.0312500
+        k(   11) = (  -0.1485535   0.1498339   0.2267056), wk =   0.0625000
+        k(   12) = (   0.0000000   0.2996679   0.0000000), wk =   0.0625000
+        k(   13) = (  -0.4456604  -0.1498339   0.6801167), wk =   0.0625000
+        k(   14) = (  -0.2971069   0.0000000   0.4534112), wk =   0.0625000
+        k(   15) = (   0.0000000   0.0000000   0.4534112), wk =   0.0625000
+        k(   16) = (   0.1485535   0.1498339   0.2267056), wk =   0.0625000
+        k(   17) = (  -0.2971069  -0.2996679   0.9068223), wk =   0.0625000
+        k(   18) = (  -0.1485535  -0.1498339   0.6801167), wk =   0.0625000
+        k(   19) = (  -0.4456604   0.4495018  -0.2267056), wk =   0.0625000
+        k(   20) = (  -0.2971069   0.5993358  -0.4534112), wk =   0.0625000
+        k(   21) = (  -0.7427673   0.1498339   0.2267056), wk =   0.0625000
+        k(   22) = (  -0.5942139   0.2996679   0.0000000), wk =   0.0625000
+        k(   23) = (  -0.2971069   0.2996679   0.0000000), wk =   0.0625000
+        k(   24) = (  -0.1485535   0.4495018  -0.2267056), wk =   0.0625000
+        k(   25) = (  -0.5942139   0.0000000   0.4534112), wk =   0.0625000
+        k(   26) = (  -0.4456604   0.1498339   0.2267056), wk =   0.0625000
+        k(   27) = (   0.2971069  -0.2996679  -0.4534112), wk =   0.0312500
+        k(   28) = (   0.4456604  -0.1498339  -0.6801167), wk =   0.0625000
+        k(   29) = (   0.0000000  -0.5993358   0.0000000), wk =   0.0312500
+        k(   30) = (   0.4456604  -0.4495018  -0.2267056), wk =   0.0625000
+        k(   31) = (   0.5942139  -0.2996679  -0.4534112), wk =   0.0625000
+        k(   32) = (   0.1485535  -0.7491697   0.2267056), wk =   0.0625000
+        k(   33) = (   0.2971069  -0.5993358   0.0000000), wk =   0.0625000
+        k(   34) = (   0.0000000   0.0000000  -0.9068223), wk =   0.0312500
+        k(   35) = (   0.1485535   0.1498339  -1.1335279), wk =   0.0625000
+        k(   36) = (  -0.2971069  -0.2996679  -0.4534112), wk =   0.0312500
+
+     PseudoPot. # 1 for H  read from file:
+     /data/pseudo/sssp/H.pbe-rrkjus_psl.1.0.0.UPF
+     MD5 check sum: f52b6d4d1c606e5624b1dc7b2218f220
+     Pseudo is Ultrasoft, Zval =  1.0
+     Generated using "atomic" code by A. Dal Corso  v.5.1
+     Using radial grid of  929 points,  2 beta functions with: 
+                l(1) =   0
+                l(2) =   0
+     Q(r) pseudized with 0 coefficients 
+
+
+     PseudoPot. # 2 for O  read from file:
+     /data/pseudo/sssp/O.pbe-n-kjpaw_psl.0.1.UPF
+     MD5 check sum: 0234752ac141de4415c5fc33072bef88
+     Pseudo is Projector augmented-wave + core cor, Zval =  6.0
+     Generated using "atomic" code by A. Dal Corso  v.5.0.99 svn rev. 10869
+     Shape of augmentation charge: BESSEL
+     Using radial grid of 1095 points,  4 beta functions with: 
+                l(1) =   0
+                l(2) =   0
+                l(3) =   1
+                l(4) =   1
+     Q(r) pseudized with 0 coefficients 
+
+
+     PseudoPot. # 3 for P  read from file:
+     /data/pseudo/sssp/P.pbe-n-rrkjus_psl.1.0.0.UPF
+     MD5 check sum: 8b930f418f0a4573dca56cd030ffe088
+     Pseudo is Ultrasoft + core correction, Zval =  5.0
+     Generated using "atomic" code by A. Dal Corso  v.5.1
+     Using radial grid of 1147 points,  6 beta functions with: 
+                l(1) =   0
+                l(2) =   0
+                l(3) =   1
+                l(4) =   1
+                l(5) =   2
+                l(6) =   2
+     Q(r) pseudized with 0 coefficients 
+
+
+     PseudoPot. # 4 for K  read from file:
+     /data/pseudo/sssp/K.pbe-spn-kjpaw_psl.1.0.0.UPF
+     MD5 check sum: 7d58810084cac21f60fbe77ea2b688fd
+     Pseudo is Projector augmented-wave + core cor, Zval =  9.0
+     Generated using "atomic" code by A. Dal Corso  v.5.1
+     Shape of augmentation charge: PSQ
+     Using radial grid of 1165 points,  6 beta functions with: 
+                l(1) =   0
+                l(2) =   0
+                l(3) =   1
+                l(4) =   1
+                l(5) =   2
+                l(6) =   2
+     Q(r) pseudized with 0 coefficients 
+
+
+     Mode symmetry, C_1 (1)     point group:
+
+
+     Electric field:
+     Dielectric constant
+
+
+     Atomic displacements:
+     There are   48 irreducible representations
+
+     Representation     1      1 modes -  To be done
+
+     Representation     2      1 modes -  To be done
+
+     Representation     3      1 modes -  To be done
+
+     Representation     4      1 modes -  To be done
+
+     Representation     5      1 modes -  To be done
+
+     Representation     6      1 modes -  To be done
+
+     Representation     7      1 modes -  To be done
+
+     Representation     8      1 modes -  To be done
+
+     Representation     9      1 modes -  To be done
+
+     Representation    10      1 modes -  To be done
+
+     Representation    11      1 modes -  To be done
+
+     Representation    12      1 modes -  To be done
+
+     Representation    13      1 modes -  To be done
+
+     Representation    14      1 modes -  To be done
+
+     Representation    15      1 modes -  To be done
+
+     Representation    16      1 modes -  To be done
+
+     Representation    17      1 modes -  To be done
+
+     Representation    18      1 modes -  To be done
+
+     Representation    19      1 modes -  To be done
+
+     Representation    20      1 modes -  To be done
+
+     Representation    21      1 modes -  To be done
+
+     Representation    22      1 modes -  To be done
+
+     Representation    23      1 modes -  To be done
+
+     Representation    24      1 modes -  To be done
+
+     Representation    25      1 modes -  To be done
+
+     Representation    26      1 modes -  To be done
+
+     Representation    27      1 modes -  To be done
+
+     Representation    28      1 modes -  To be done
+
+     Representation    29      1 modes -  To be done
+
+     Representation    30      1 modes -  To be done
+
+     Representation    31      1 modes -  To be done
+
+     Representation    32      1 modes -  To be done
+
+     Representation    33      1 modes -  To be done
+
+     Representation    34      1 modes -  To be done
+
+     Representation    35      1 modes -  To be done
+
+     Representation    36      1 modes -  To be done
+
+     Representation    37      1 modes -  To be done
+
+     Representation    38      1 modes -  To be done
+
+     Representation    39      1 modes -  To be done
+
+     Representation    40      1 modes -  To be done
+
+     Representation    41      1 modes -  To be done
+
+     Representation    42      1 modes -  To be done
+
+     Representation    43      1 modes -  To be done
+
+     Representation    44      1 modes -  To be done
+
+     Representation    45      1 modes -  To be done
+
+     Representation    46      1 modes -  To be done
+
+     Representation    47      1 modes -  To be done
+
+     Representation    48      1 modes -  To be done
+
+
+     PHONON       :   5m16.84s CPU   5m20.84s WALL
+
+
+     Electric Fields Calculation
+
+      iter #   1 total cpu time :   827.4 secs   av.it.:   7.0
+      thresh= 1.000E-02 alpha_mix =  0.700 |ddv_scf|^2 =  2.965E-11
+
+      iter #   2 total cpu time :  1050.2 secs   av.it.:  15.2
+      thresh= 5.445E-07 alpha_mix =  0.700 |ddv_scf|^2 =  2.548E-12
+
+      iter #   3 total cpu time :  1268.8 secs   av.it.:  14.8
+      thresh= 1.596E-07 alpha_mix =  0.700 |ddv_scf|^2 =  2.156E-14
+
+      iter #   4 total cpu time :  1485.7 secs   av.it.:  14.8
+      thresh= 1.468E-08 alpha_mix =  0.700 |ddv_scf|^2 =  1.480E-17
+
+     End of electric fields calculation
+
+          Dielectric constant in cartesian axis (DV_Hxc=0)
+
+          (       2.589934162      -0.000000548      -0.000000881 )
+          (      -0.000000552       2.654606158      -0.000002532 )
+          (      -0.000000884      -0.000002532       2.466549522 )
+
+     PHONON       :  24m14.29s CPU  24m46.24s WALL
+
+     INITIALIZATION: 
+     phq_setup    :      0.45s CPU      0.51s WALL (       1 calls)
+     phq_init     :    314.31s CPU    317.75s WALL (       1 calls)
+
+     phq_init     :    314.31s CPU    317.75s WALL (       1 calls)
+     set_drhoc    :      0.00s CPU      0.00s WALL (       1 calls)
+     init_vloc    :      0.14s CPU      0.14s WALL (       1 calls)
+     init_us_1    :      0.22s CPU      0.23s WALL (       1 calls)
+     init_us_2    :      1.67s CPU      1.74s WALL (     324 calls)
+     newd         :      0.52s CPU      0.77s WALL (       1 calls)
+     dvanqq       :    109.29s CPU    109.53s WALL (       1 calls)
+     drho         :    203.79s CPU    206.97s WALL (       1 calls)
+     drhous       :    131.55s CPU    134.43s WALL (       1 calls)
+     nldyntot     :      1.36s CPU      1.36s WALL (       1 calls)
+     cmpt_qdipol  :      0.00s CPU      0.00s WALL (       1 calls)
+
+     DIELECTRIC CONSTANT AND EFFECTIVE CHARGES:
+     solve_e      :   1137.26s CPU   1164.91s WALL (       1 calls)
+     dielec       :      0.19s CPU      0.43s WALL (       1 calls)
+     psymdvscf    :      0.06s CPU      0.08s WALL (       4 calls)
+     newdq        :     15.07s CPU     15.07s WALL (       4 calls)
+     adddvscf     :      4.05s CPU      4.06s WALL (     324 calls)
+     com_dvloc    :      0.11s CPU      0.11s WALL (      48 calls)
+                                        0.00s GPU  (      48 calls)
+
+
+     add_vuspsi   :     55.05s CPU     55.16s WALL (   11813 calls)
+     addusdbec    :     13.14s CPU     13.21s WALL (    2160 calls)
+
+
+      General routines
+     calbec       :    132.49s CPU    133.48s WALL (   26686 calls)
+     fft          :      1.45s CPU      1.55s WALL (     161 calls)
+     ffts         :      0.34s CPU      0.35s WALL (     121 calls)
+     fftw         :    567.14s CPU    588.69s WALL (  838092 calls)
+     davcio       :      0.43s CPU      1.71s WALL (    2260 calls)
+     write_rec    :      0.00s CPU      0.04s WALL (       4 calls)
+
+      Additional routines
+     ch_psi       :    952.46s CPU    976.42s WALL (   11813 calls)
+     last         :    176.26s CPU    176.99s WALL (   11813 calls)
+     Hesh         :      8.91s CPU      8.97s WALL (   11813 calls)
+     ch_psi_all_k :    167.28s CPU    167.98s WALL (   11813 calls)
+                                        0.00s GPU  (   11813 calls)
+     ch_psi_calbe :     56.03s CPU     56.28s WALL (   11813 calls)
+                                        0.00s GPU  (   11813 calls)
+     h_psi_bgrp   :    699.16s CPU    722.18s WALL (   11813 calls)
+     h_psi        :    699.13s CPU    722.16s WALL (   11813 calls)
+     h_psi:pot    :    690.88s CPU    713.87s WALL (   11813 calls)
+     h_psi:calbec :     57.51s CPU     58.12s WALL (   11813 calls)
+     s_psi_bgrp   :    127.98s CPU    128.32s WALL (   24274 calls)
+     s_psi        :    113.84s CPU    114.09s WALL (   24274 calls)
+
+
+     PHONON       :  24m14.29s CPU  24m46.25s WALL
+
+
+   This run was terminated on:  10:56:58  19Nov2026            
+
+=------------------------------------------------------------------------------=
+   JOB DONE.
+=------------------------------------------------------------------------------=

@@ -1,0 +1,288 @@
+{
+ "made_by": "validation/b5_own_hw_20261124/make_b5_ownhw.py",
+ "machine": "piserver",
+ "target_h": 24.0,
+ "draft": false,
+ "speed": {
+  "lo": 2.5,
+  "hi": 3.5,
+  "max": 4.5,
+  "basis": "ESTIMATE (no same-input QE run on piserver): ABINIT optic per rank 2.0 x msi (optic1083/RESULT_piserver_arm64.md), msi core ~ s7 core (pw.x above), DGEMM 20.1 GFLOP/s on 4 cores (27 W stress test) for the ~35 % BLAS3 share of the s7 ph.x clock (calbec+s_psi+add_vuspsi); graphite ph.x 0.5 x msi is a small-cell upper bound"
+ },
+ "tools": {
+  "stage_rescue.sh": "35a946d707a9be7fec19d9b325d3d491",
+  "check_fresh.py": "a3b6df5d4137e41f62ebfea7775698d5",
+  "assemble_collect.py": "1bced6f99ef4188a96253125fb747bf1",
+  "check_irr0.py": "ee371d3eb1e6ec274ce96260d70b6d6f",
+  "check_head_parity.py": "44e29e8d6d24f07629e453064b359ab8"
+ },
+ "runner_config": {
+  "file": "piserver_sulfa-runner.json",
+  "md5": "9e6f67f2d530db708361ed03f081268f"
+ },
+ "systems": {
+  "SA_H2PO4": {
+   "nirr": 161,
+   "modes": 162,
+   "multi_mode_irreps": [
+    131
+   ],
+   "patterns": "refs/piserver/SA_H2PO4_patterns.1.xml",
+   "patterns_md5": "a4b16803ace0654578e927520b43c454",
+   "patterns_assumed": false,
+   "s7_patterns_md5": "9e168fa60060fe7e2c60eeaf6b68fe22",
+   "same_as_s7": false,
+   "chunks": [
+    {
+     "job": "SA_H2PO4-b5_c01",
+     "tag": "c01",
+     "irr": [
+      1,
+      4
+     ],
+     "epsil": true,
+     "modes": 4,
+     "lo_h": 15.94,
+     "hi_h": 23.37,
+     "max_h": 35.51,
+     "timeout_h": 54.0
+    },
+    {
+     "job": "SA_H2PO4-b5_c02",
+     "tag": "c02",
+     "irr": [
+      5,
+      15
+     ],
+     "epsil": false,
+     "modes": 11,
+     "lo_h": 15.51,
+     "hi_h": 24.61,
+     "max_h": 46.66,
+     "timeout_h": 70.0
+    },
+    {
+     "job": "SA_H2PO4-b5_c03",
+     "tag": "c03",
+     "irr": [
+      16,
+      25
+     ],
+     "epsil": false,
+     "modes": 10,
+     "lo_h": 14.22,
+     "hi_h": 22.55,
+     "max_h": 42.64,
+     "timeout_h": 64.0
+    },
+    {
+     "job": "SA_H2PO4-b5_c04",
+     "tag": "c04",
+     "irr": [
+      26,
+      36
+     ],
+     "epsil": false,
+     "modes": 11,
+     "lo_h": 15.51,
+     "hi_h": 24.61,
+     "max_h": 46.66,
+     "timeout_h": 70.0
+    },
+    {
+     "job": "SA_H2PO4-b5_c05",
+     "tag": "c05",
+     "irr": [
+      37,
+      46
+     ],
+     "epsil": false,
+     "modes": 10,
+     "lo_h": 14.22,
+     "hi_h": 22.55,
+     "max_h": 42.64,
+     "timeout_h": 64.0
+    },
+    {
+     "job": "SA_H2PO4-b5_c06",
+     "tag": "c06",
+     "irr": [
+      47,
+      57
+     ],
+     "epsil": false,
+     "modes": 11,
+     "lo_h": 15.51,
+     "hi_h": 24.61,
+     "max_h": 46.66,
+     "timeout_h": 70.0
+    },
+    {
+     "job": "SA_H2PO4-b5_c07",
+     "tag": "c07",
+     "irr": [
+      58,
+      67
+     ],
+     "epsil": false,
+     "modes": 10,
+     "lo_h": 14.22,
+     "hi_h": 22.55,
+     "max_h": 42.64,
+     "timeout_h": 64.0
+    },
+    {
+     "job": "SA_H2PO4-b5_c08",
+     "tag": "c08",
+     "irr": [
+      68,
+      78
+     ],
+     "epsil": false,
+     "modes": 11,
+     "lo_h": 15.51,
+     "hi_h": 24.61,
+     "max_h": 46.66,
+     "timeout_h": 70.0
+    },
+    {
+     "job": "SA_H2PO4-b5_c09",
+     "tag": "c09",
+     "irr": [
+      79,
+      88
+     ],
+     "epsil": false,
+     "modes": 10,
+     "lo_h": 14.22,
+     "hi_h": 22.55,
+     "max_h": 42.64,
+     "timeout_h": 64.0
+    },
+    {
+     "job": "SA_H2PO4-b5_c10",
+     "tag": "c10",
+     "irr": [
+      89,
+      99
+     ],
+     "epsil": false,
+     "modes": 11,
+     "lo_h": 15.51,
+     "hi_h": 24.61,
+     "max_h": 46.66,
+     "timeout_h": 70.0
+    },
+    {
+     "job": "SA_H2PO4-b5_c11",
+     "tag": "c11",
+     "irr": [
+      100,
+      109
+     ],
+     "epsil": false,
+     "modes": 10,
+     "lo_h": 14.22,
+     "hi_h": 22.55,
+     "max_h": 42.64,
+     "timeout_h": 64.0
+    },
+    {
+     "job": "SA_H2PO4-b5_c12",
+     "tag": "c12",
+     "irr": [
+      110,
+      120
+     ],
+     "epsil": false,
+     "modes": 11,
+     "lo_h": 15.51,
+     "hi_h": 24.61,
+     "max_h": 46.66,
+     "timeout_h": 70.0
+    },
+    {
+     "job": "SA_H2PO4-b5_c13",
+     "tag": "c13",
+     "irr": [
+      121,
+      130
+     ],
+     "epsil": false,
+     "modes": 10,
+     "lo_h": 14.22,
+     "hi_h": 22.55,
+     "max_h": 42.64,
+     "timeout_h": 64.0
+    },
+    {
+     "job": "SA_H2PO4-b5_c14",
+     "tag": "c14",
+     "irr": [
+      131,
+      140
+     ],
+     "epsil": false,
+     "modes": 11,
+     "lo_h": 15.51,
+     "hi_h": 24.61,
+     "max_h": 46.66,
+     "timeout_h": 70.0
+    },
+    {
+     "job": "SA_H2PO4-b5_c15",
+     "tag": "c15",
+     "irr": [
+      141,
+      150
+     ],
+     "epsil": false,
+     "modes": 10,
+     "lo_h": 14.22,
+     "hi_h": 22.55,
+     "max_h": 42.64,
+     "timeout_h": 64.0
+    },
+    {
+     "job": "SA_H2PO4-b5_c16",
+     "tag": "c16",
+     "irr": [
+      151,
+      161
+     ],
+     "epsil": false,
+     "modes": 11,
+     "lo_h": 15.51,
+     "hi_h": 24.61,
+     "max_h": 46.66,
+     "timeout_h": 70.0
+    }
+   ],
+   "total_h": {
+    "lo_h": 239.6,
+    "hi_h": 378.1,
+    "max_h": 707.3
+   },
+   "inputs": {
+    "ph_rescue_c01.in": "b77097e4d159c19763d4aa6c234eec4c",
+    "ph_rescue_c02.in": "6d06c95894910961e06fa2b64b14049a",
+    "ph_rescue_c03.in": "0d6a1686bb366fa9f6434f3c9e77716d",
+    "ph_rescue_c04.in": "aee0e93c51ad07e9eefc9eab26d7e021",
+    "ph_rescue_c05.in": "34a1c675eec25f28fd2beb9f0720365e",
+    "ph_rescue_c06.in": "cf7a45d415a2efb11d7bcd5250fdc0b9",
+    "ph_rescue_c07.in": "b1059e7d8e7b547e6873daacd818b87f",
+    "ph_rescue_c08.in": "6ed1a22bf0137d844285053859408b44",
+    "ph_rescue_c09.in": "b6567ed12f0ce61ca461fd6fab2b4ba3",
+    "ph_rescue_c10.in": "3d145112571b6ed0cc3842165990b5e6",
+    "ph_rescue_c11.in": "686330dd730277fffedc0993f2e131da",
+    "ph_rescue_c12.in": "e6bf606a6edd0986c41a0e07c88ec119",
+    "ph_rescue_c13.in": "971231e01fd396ad46fdea81f1e7028d",
+    "ph_rescue_c14.in": "a26cb8d0193d6e2000244dbca048d165",
+    "ph_rescue_c15.in": "8f2b5c525cd235980f70b35d75470dba",
+    "ph_rescue_c16.in": "b928cfba66ecf31095749d9b3427aa5a",
+    "ph_collect.in": "6597f3e6120b960c0044573d59fe5be6"
+   },
+   "input_of_record_md5": "19a8f677f8e002247f13d086b2953f09"
+  }
+ }
+}

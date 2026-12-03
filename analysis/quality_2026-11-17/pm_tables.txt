@@ -1,0 +1,257 @@
+Phase-matching tables at 1064 nm (lane 1b, 17 Nov 2026; INFORMATION ONLY, PLAN 6.6 criterion unchanged)
+IPA indices (no local fields) and d(1064) of the (R+AR)/2 production optic runs; biaxial eigenmodes at w and 2w (axis dispersion included); d_eff with unit E vectors (Roberts 1992); walk-off rho = angle(E, D) of each wave
+angles: theta from Z, phi from X toward Y, in each crystal's own 1064-nm principal axes (n_X < n_Y < n_Z); s = propagation unit vector in the stated calculation frame
+self-test (san_phase_matched): KDP Zernike type I theta 41.21 deg, type II 59.13 deg, J max dev 4.7e-06 PASS; regression vs san_phase_matched.json max 0.0e+00; non-PM ratios vs the recorded san_powder_benchmark*.json values (SA_NO3 production; -/+0.3 eV like-for-like and sample-only) max 0.0e+00
+ratios: LIKE-FOR-LIKE = sample / KDP_a run of the same protocol (SA_NO3 -/+0.3 eV vs KDP_a optic_hse_minus300meV / plus300meV); SAMPLE-ONLY = only the sample changed (vs production KDP_a), labelled where given
+numerics: Fibonacci 2000000, meridian nphi 2880; principal planes 0.005-deg scan + 48 bisections; 309.2 s on msi
+
+== SA_NO3: production: scissor 0.0597507 Ha, nband_sum 924
+   frame: calculation frame x || a, y || b, z = x cross y (Cc, point group m); n(1064) X/Y/Z 1.5702, 1.7420, 1.7580; n(532) 1.5861, 1.7754, 1.7911; dn(1064) 0.1878; 2V_X 31.4 deg; axes X [-0.70423, 0.0, 0.70997] Y [-0.0, -1.0, -0.0] Z [0.70997, -0.0, 0.70423]
+   type I: max|d_eff| on locus 0.6595 pm/V at theta 76.8, phi 15.7 (s [-0.49774, -0.26303, 0.82648]; walk-off w_slow 1.28, SH_fast 4.58 deg); locus d_PM rms 0.3742, min|d_eff| 0.0002; acceptance A 2.580; J 6.7379e-02
+      XY: theta  90.00 phi  16.30  |d_eff| 0.2137 pm/V  walk-off w_slow 0.00, SH_fast 3.82 deg  n 1.7580/1.7580
+      XY: theta  90.00 phi 163.70  |d_eff| 0.2137 pm/V  walk-off w_slow 0.00, SH_fast 3.82 deg  n 1.7580/1.7580
+      XZ: theta  62.79 phi   0.00  |d_eff| 0.6580 pm/V  walk-off w_slow 0.00, SH_fast 6.03 deg  n 1.7420/1.7420
+      XZ: theta 117.06 phi   0.00  |d_eff| 0.3024 pm/V  walk-off w_slow 0.00, SH_fast 6.03 deg  n 1.7420/1.7420
+   type II: max|d_eff| on locus 0.9491 pm/V at theta 62.9, phi 340.9 (s [-0.26914, 0.29149, 0.91793]; walk-off w_slow 0.94, w_fast 5.91, SH_fast 6.40 deg); locus d_PM rms 0.5359, min|d_eff| 0.0000; acceptance A 5.122; J 2.8825e-01
+      XY: theta  90.00 phi  27.56  |d_eff| 0.2050 pm/V  walk-off w_slow 0.00, w_fast 5.15, SH_fast 5.62 deg  n 1.7580/1.7005/1.7292
+      XY: theta  90.00 phi 152.44  |d_eff| 0.2050 pm/V  walk-off w_slow 0.00, w_fast 5.15, SH_fast 5.62 deg  n 1.7580/1.7005/1.7292
+      XZ: theta  55.02 phi   0.00  |d_eff| 0.0000 pm/V  walk-off w_slow 0.00, w_fast 6.27, SH_fast 6.76 deg  n 1.7420/1.6890/1.7155
+      XZ: theta 124.70 phi   0.00  |d_eff| 0.0000 pm/V  walk-off w_slow 0.00, w_fast 6.26, SH_fast 6.75 deg  n 1.7420/1.6899/1.7159
+   S_PM = 3/8 J_I + 1/2 J_II = 1.6939e-01
+   PM range of the fundamental (interval containing 1064 nm): type I 496.0 nm (absorption-limited; SH 248.0 nm) to 2000.0 nm (scan range); type II 521.6 nm (index-limited; SH 260.8 nm) to 2000.0 nm (scan range); absorption limit (max Im eps(2w) >= 0.1): fundamental 495.0 nm
+
+== SA_H2PO4: production (band check pending): scissor 0.044926 Ha, nband_sum 1012
+   frame: calculation frame x || a, y || b, z = x cross y (Pc, point group m); n(1064) X/Y/Z 1.6049, 1.6992, 1.7479; n(532) 1.6238, 1.7313, 1.7800; dn(1064) 0.1430; 2V_X 68.0 deg; axes X [0.77634, 0.0, -0.63031] Y [-0.0, 1.0, -0.0] Z [0.63031, 0.0, 0.77634]
+   type I: max|d_eff| on locus 0.3663 pm/V at theta 46.5, phi 180.0 (s [-0.12968, 0.0, 0.99156]; walk-off w_slow 0.00, SH_fast 5.25 deg); locus d_PM rms 0.1386, min|d_eff| 0.0000; acceptance A 3.256; J 1.2634e-02
+      XZ: theta  45.43 phi   0.00  |d_eff| 0.2518 pm/V  walk-off w_slow 0.00, SH_fast 5.25 deg  n 1.6992/1.6992
+      XZ: theta  71.20 phi   0.00  |d_eff| 0.0000 pm/V  walk-off w_slow 3.19, SH_fast 0.00 deg  n 1.7313/1.7313
+      XZ: theta 108.80 phi   0.00  |d_eff| 0.0000 pm/V  walk-off w_slow 3.19, SH_fast 0.00 deg  n 1.7313/1.7313
+      XZ: theta 133.48 phi   0.00  |d_eff| 0.3663 pm/V  walk-off w_slow 0.00, SH_fast 5.25 deg  n 1.6992/1.6992
+   type II: max|d_eff| on locus 0.4622 pm/V at theta 51.1, phi 155.9 (s [-0.15528, 0.31833, 0.93518]; walk-off w_slow 2.22, w_fast 4.10, SH_fast 4.55 deg); locus d_PM rms 0.1916, min|d_eff| 0.0000; acceptance A 10.611; J 8.0571e-02
+      XY: theta  90.00 phi  19.95  |d_eff| 0.0014 pm/V  walk-off w_slow 0.00, w_fast 2.19, SH_fast 2.47 deg  n 1.7479/1.6874/1.7176
+      XY: theta  90.00 phi 160.05  |d_eff| 0.0014 pm/V  walk-off w_slow 0.00, w_fast 2.19, SH_fast 2.47 deg  n 1.7479/1.6874/1.7176
+      XZ: theta  36.25 phi   0.00  |d_eff| 0.0000 pm/V  walk-off w_slow 0.00, w_fast 4.53, SH_fast 4.90 deg  n 1.6992/1.6508/1.6750
+      XZ: theta 141.73 phi   0.00  |d_eff| 0.0000 pm/V  walk-off w_slow 0.00, w_fast 4.64, SH_fast 4.95 deg  n 1.6992/1.6555/1.6773
+   S_PM = 3/8 J_I + 1/2 J_II = 4.5023e-02
+   PM range of the fundamental (interval containing 1064 nm): type I 514.2 nm (index-limited; SH 257.1 nm) to 2000.0 nm (scan range); type II 618.9 nm (index-limited; SH 309.4 nm) to 2000.0 nm (scan range); absorption limit (max Im eps(2w) >= 0.1): fundamental 513.0 nm
+
+== SA_ClO4: nband_sum 1012; band check FAILED (-33 %): scissor 0.0440294 Ha, nband_sum 1012
+   frame: calculation frame x || a, y || b, z = x cross y (P2_1, point group 2); n(1064) X/Y/Z 1.6665, 1.6960, 1.7969; n(532) 1.6892, 1.7211, 1.8371; dn(1064) 0.1304; 2V_X 120.4 deg; axes X [-0.89305, 0.0, -0.44995] Y [0.0, 1.0, 0.0] Z [0.44995, 0.0, -0.89305]
+   type I: max|d_eff| on locus 0.0641 pm/V at theta 138.1, phi 0.0 (s [-0.93158, -0.0, 0.36353]; walk-off w_slow 4.24, SH_fast 0.00 deg); locus d_PM rms 0.0270, min|d_eff| 0.0000; acceptance A 5.049; J 7.2779e-04
+      XZ: theta  13.87 phi   0.00  |d_eff| 0.0000 pm/V  walk-off w_slow 0.00, SH_fast 1.98 deg  n 1.6960/1.6960
+      XZ: theta  41.94 phi   0.00  |d_eff| 0.0449 pm/V  walk-off w_slow 4.24, SH_fast 0.00 deg  n 1.7211/1.7211
+      XZ: theta 138.06 phi   0.00  |d_eff| 0.0641 pm/V  walk-off w_slow 4.24, SH_fast 0.00 deg  n 1.7211/1.7211
+      XZ: theta 167.50 phi   0.00  |d_eff| 0.0000 pm/V  walk-off w_slow 0.00, SH_fast 1.98 deg  n 1.6960/1.6960
+   type II: max|d_eff| on locus 0.1545 pm/V at theta 155.4, phi 84.0 (s [-0.44775, 0.4143, 0.79238]; walk-off w_slow 2.41, w_fast 0.23, SH_fast 0.31 deg); locus d_PM rms 0.1038, min|d_eff| 0.0000; acceptance A 13.158; J 2.9153e-02
+      XZ: theta  53.03 phi   0.00  |d_eff| 0.0000 pm/V  walk-off w_slow 4.22, w_fast 0.00, SH_fast 0.00 deg  n 1.7463/1.6960/1.7211
+      XZ: theta 126.97 phi   0.00  |d_eff| 0.0000 pm/V  walk-off w_slow 4.22, w_fast 0.00, SH_fast 0.00 deg  n 1.7463/1.6960/1.7211
+      YZ: theta  24.28 phi  90.00  |d_eff| 0.1541 pm/V  walk-off w_slow 2.39, w_fast 0.00, SH_fast 0.06 deg  n 1.7119/1.6665/1.6892
+      YZ: theta 155.72 phi  90.00  |d_eff| 0.1541 pm/V  walk-off w_slow 2.39, w_fast 0.00, SH_fast 0.06 deg  n 1.7119/1.6665/1.6892
+   S_PM = 3/8 J_I + 1/2 J_II = 1.4850e-02
+   PM range of the fundamental (interval containing 1064 nm): type I 545.3 nm (index-limited; SH 272.6 nm) to 2000.0 nm (scan range); type II 679.6 nm (index-limited; SH 339.8 nm) to 2000.0 nm (scan range); absorption limit (max Im eps(2w) >= 0.1): fundamental 530.0 nm
+
+== SA_NO3_minus300meV: sensitivity: scissor -0.3 eV: scissor 0.0487259 Ha, nband_sum 924
+   frame: calculation frame x || a, y || b, z = x cross y (Cc, point group m); n(1064) X/Y/Z 1.5821, 1.7614, 1.7776; n(532) 1.5999, 1.7997, 1.8153; dn(1064) 0.1955; 2V_X 30.8 deg; axes X [-0.70397, 0.0, 0.71023] Y [-0.0, -1.0, -0.0] Z [0.71023, -0.0, 0.70397]
+   type I: max|d_eff| on locus 0.7518 pm/V at theta 76.9, phi 16.9 (s [-0.49564, -0.28389, 0.82082]; walk-off w_slow 1.20, SH_fast 4.97 deg); locus d_PM rms 0.4376, min|d_eff| 0.0001; acceptance A 2.430; J 8.3940e-02
+      XY: theta  90.00 phi  17.87  |d_eff| 0.2726 pm/V  walk-off w_slow 0.00, SH_fast 4.33 deg  n 1.7776/1.7776
+      XY: theta  90.00 phi 162.13  |d_eff| 0.2726 pm/V  walk-off w_slow 0.00, SH_fast 4.33 deg  n 1.7776/1.7776
+      XZ: theta  62.20 phi   0.00  |d_eff| 0.7454 pm/V  walk-off w_slow 0.00, SH_fast 6.36 deg  n 1.7614/1.7614
+      XZ: theta 117.62 phi   0.00  |d_eff| 0.3916 pm/V  walk-off w_slow 0.00, SH_fast 6.36 deg  n 1.7614/1.7614
+   type II: max|d_eff| on locus 1.0778 pm/V at theta 62.3, phi 20.3 (s [-0.25501, -0.30731, 0.91681]; walk-off w_slow 0.91, w_fast 6.19, SH_fast 6.76 deg); locus d_PM rms 0.6258, min|d_eff| 0.0000; acceptance A 4.896; J 3.6530e-01
+      XY: theta  90.00 phi  29.19  |d_eff| 0.2347 pm/V  walk-off w_slow 0.00, w_fast 5.51, SH_fast 6.07 deg  n 1.7776/1.7133/1.7454
+      XY: theta  90.00 phi 150.81  |d_eff| 0.2347 pm/V  walk-off w_slow 0.00, w_fast 5.51, SH_fast 6.07 deg  n 1.7776/1.7133/1.7454
+      XZ: theta  54.03 phi   0.00  |d_eff| 0.0000 pm/V  walk-off w_slow 0.00, w_fast 6.53, SH_fast 7.08 deg  n 1.7614/1.7022/1.7318
+      XZ: theta 125.65 phi   0.00  |d_eff| 0.0000 pm/V  walk-off w_slow 0.00, w_fast 6.51, SH_fast 7.07 deg  n 1.7614/1.7033/1.7323
+   S_PM = 3/8 J_I + 1/2 J_II = 2.1413e-01
+
+== SA_NO3_plus300meV: sensitivity: scissor +0.3 eV: scissor 0.0707755 Ha, nband_sum 924
+   frame: calculation frame x || a, y || b, z = x cross y (Cc, point group m); n(1064) X/Y/Z 1.5589, 1.7239, 1.7398; n(532) 1.5733, 1.7534, 1.7691; dn(1064) 0.1808; 2V_X 31.9 deg; axes X [-0.70446, 0.0, 0.70974] Y [0.0, -1.0, 0.0] Z [0.70974, 0.0, 0.70446]
+   type I: max|d_eff| on locus 0.5891 pm/V at theta 116.7, phi 180.0 (s [0.31031, 0.0, -0.95063]; walk-off w_slow 0.00, SH_fast 5.74 deg); locus d_PM rms 0.3235, min|d_eff| 0.0004; acceptance A 2.743; J 5.5242e-02
+      XY: theta  90.00 phi  14.77  |d_eff| 0.1676 pm/V  walk-off w_slow 0.00, SH_fast 3.36 deg  n 1.7398/1.7398
+      XY: theta  90.00 phi 165.23  |d_eff| 0.1676 pm/V  walk-off w_slow 0.00, SH_fast 3.36 deg  n 1.7398/1.7398
+      XZ: theta  63.29 phi   0.00  |d_eff| 0.5891 pm/V  walk-off w_slow 0.00, SH_fast 5.74 deg  n 1.7239/1.7239
+      XZ: theta 116.58 phi   0.00  |d_eff| 0.2316 pm/V  walk-off w_slow 0.00, SH_fast 5.74 deg  n 1.7239/1.7239
+   type II: max|d_eff| on locus 0.8394 pm/V at theta 63.4, phi 18.0 (s [-0.28075, -0.27606, 0.91922]; walk-off w_slow 0.96, w_fast 5.66, SH_fast 6.09 deg); locus d_PM rms 0.4620, min|d_eff| 0.0000; acceptance A 5.351; J 2.3003e-01
+      XY: theta  90.00 phi  26.04  |d_eff| 0.1858 pm/V  walk-off w_slow 0.00, w_fast 4.82, SH_fast 5.21 deg  n 1.7398/1.6880/1.7139
+      XY: theta  90.00 phi 153.96  |d_eff| 0.1858 pm/V  walk-off w_slow 0.00, w_fast 4.82, SH_fast 5.21 deg  n 1.7398/1.6880/1.7139
+      XZ: theta  55.89 phi   0.00  |d_eff| 0.0000 pm/V  walk-off w_slow 0.00, w_fast 6.04, SH_fast 6.46 deg  n 1.7239/1.6763/1.7001
+      XZ: theta 123.86 phi   0.00  |d_eff| 0.0000 pm/V  walk-off w_slow 0.00, w_fast 6.02, SH_fast 6.45 deg  n 1.7239/1.6770/1.7004
+   S_PM = 3/8 J_I + 1/2 J_II = 1.3573e-01
+
+== SA_NO3_nbs462: sensitivity: nband_sum 462: scissor 0.0597507 Ha, nband_sum 462
+   frame: calculation frame x || a, y || b, z = x cross y (Cc, point group m); n(1064) X/Y/Z 1.5662, 1.7386, 1.7548; n(532) 1.5821, 1.7721, 1.7880; dn(1064) 0.1887; 2V_X 31.5 deg; axes X [-0.7043, 0.0, 0.7099] Y [0.0, -1.0, 0.0] Z [0.7099, 0.0, 0.7043]
+   type I: max|d_eff| on locus 0.8064 pm/V at theta 117.2, phi 180.0 (s [0.30169, 0.0, -0.9534]; walk-off w_slow 0.00, SH_fast 6.07 deg); locus d_PM rms 0.4033, min|d_eff| 0.0004; acceptance A 2.571; J 7.8540e-02
+      XY: theta  90.00 phi  16.19  |d_eff| 0.1671 pm/V  walk-off w_slow 0.00, SH_fast 3.82 deg  n 1.7548/1.7548
+      XY: theta  90.00 phi 163.81  |d_eff| 0.1671 pm/V  walk-off w_slow 0.00, SH_fast 3.82 deg  n 1.7548/1.7548
+      XZ: theta  62.79 phi   0.00  |d_eff| 0.8064 pm/V  walk-off w_slow 0.00, SH_fast 6.07 deg  n 1.7386/1.7386
+      XZ: theta 117.06 phi   0.00  |d_eff| 0.3421 pm/V  walk-off w_slow 0.00, SH_fast 6.07 deg  n 1.7386/1.7386
+   type II: max|d_eff| on locus 0.9931 pm/V at theta 62.7, phi 341.2 (s [-0.26648, 0.28676, 0.92019]; walk-off w_slow 0.95, w_fast 5.96, SH_fast 6.45 deg); locus d_PM rms 0.5615, min|d_eff| 0.0000; acceptance A 5.098; J 3.1674e-01
+      XY: theta  90.00 phi  27.47  |d_eff| 0.2648 pm/V  walk-off w_slow 0.00, w_fast 5.18, SH_fast 5.65 deg  n 1.7548/1.6971/1.7260
+      XY: theta  90.00 phi 152.53  |d_eff| 0.2648 pm/V  walk-off w_slow 0.00, w_fast 5.18, SH_fast 5.65 deg  n 1.7548/1.6971/1.7260
+      XZ: theta  55.04 phi   0.00  |d_eff| 0.0000 pm/V  walk-off w_slow 0.00, w_fast 6.32, SH_fast 6.80 deg  n 1.7386/1.6856/1.7121
+      XZ: theta 124.68 phi   0.00  |d_eff| 0.0000 pm/V  walk-off w_slow 0.00, w_fast 6.30, SH_fast 6.79 deg  n 1.7386/1.6865/1.7125
+   S_PM = 3/8 J_I + 1/2 J_II = 1.8782e-01
+
+== SA_ClO4_nbs506: band range: nband_sum 506: scissor 0.0440294 Ha, nband_sum 506
+   frame: calculation frame x || a, y || b, z = x cross y (P2_1, point group 2); n(1064) X/Y/Z 1.6629, 1.6925, 1.7936; n(532) 1.6857, 1.7177, 1.8339; dn(1064) 0.1306; 2V_X 120.4 deg; axes X [0.8927, 0.0, 0.45065] Y [0.0, -1.0, -0.0] Z [0.45065, 0.0, -0.8927]
+   type I: max|d_eff| on locus 0.1849 pm/V at theta 42.0, phi 0.0 (s [0.93203, 0.0, -0.36238]; walk-off w_slow 4.26, SH_fast 0.00 deg); locus d_PM rms 0.0992, min|d_eff| 0.0000; acceptance A 5.033; J 9.9079e-03
+      XZ: theta  12.53 phi   0.00  |d_eff| 0.0000 pm/V  walk-off w_slow 0.00, SH_fast 1.99 deg  n 1.6925/1.6925
+      XZ: theta  41.97 phi   0.00  |d_eff| 0.1849 pm/V  walk-off w_slow 4.26, SH_fast 0.00 deg  n 1.7177/1.7177
+      XZ: theta 138.03 phi   0.00  |d_eff| 0.0688 pm/V  walk-off w_slow 4.26, SH_fast 0.00 deg  n 1.7177/1.7177
+      XZ: theta 166.09 phi   0.00  |d_eff| 0.0000 pm/V  walk-off w_slow 0.00, SH_fast 1.99 deg  n 1.6925/1.6925
+   type II: max|d_eff| on locus 0.1809 pm/V at theta 24.3, phi 90.4 (s [0.40863, -0.41072, -0.81507]; walk-off w_slow 2.39, w_fast 0.01, SH_fast 0.05 deg); locus d_PM rms 0.1173, min|d_eff| 0.0000; acceptance A 13.144; J 3.7461e-02
+      XZ: theta  53.05 phi   0.00  |d_eff| 0.0000 pm/V  walk-off w_slow 4.24, w_fast 0.00, SH_fast 0.00 deg  n 1.7429/1.6925/1.7177
+      XZ: theta 126.95 phi   0.00  |d_eff| 0.0000 pm/V  walk-off w_slow 4.24, w_fast 0.00, SH_fast 0.00 deg  n 1.7429/1.6925/1.7177
+      YZ: theta  24.26 phi  90.00  |d_eff| 0.1809 pm/V  walk-off w_slow 2.39, w_fast 0.00, SH_fast 0.06 deg  n 1.7084/1.6629/1.6857
+      YZ: theta 155.74 phi  90.00  |d_eff| 0.1809 pm/V  walk-off w_slow 2.39, w_fast 0.00, SH_fast 0.06 deg  n 1.7084/1.6629/1.6857
+   S_PM = 3/8 J_I + 1/2 J_II = 2.2446e-02
+
+== SA_ClO4_nbs759: band range: nband_sum 759: scissor 0.0440294 Ha, nband_sum 759
+   frame: calculation frame x || a, y || b, z = x cross y (P2_1, point group 2); n(1064) X/Y/Z 1.6657, 1.6952, 1.7961; n(532) 1.6884, 1.7203, 1.8364; dn(1064) 0.1304; 2V_X 120.4 deg; axes X [-0.89299, 0.0, -0.45007] Y [0.0, 1.0, 0.0] Z [0.45007, 0.0, -0.89299]
+   type I: max|d_eff| on locus 0.1103 pm/V at theta 138.1, phi 0.0 (s [-0.93165, -0.0, 0.36335]; walk-off w_slow 4.25, SH_fast 0.00 deg); locus d_PM rms 0.0519, min|d_eff| 0.0000; acceptance A 5.046; J 2.7101e-03
+      XZ: theta  13.87 phi   0.00  |d_eff| 0.0000 pm/V  walk-off w_slow 0.00, SH_fast 1.98 deg  n 1.6952/1.6952
+      XZ: theta  41.95 phi   0.00  |d_eff| 0.0006 pm/V  walk-off w_slow 4.25, SH_fast 0.00 deg  n 1.7203/1.7203
+      XZ: theta 138.05 phi   0.00  |d_eff| 0.1103 pm/V  walk-off w_slow 4.25, SH_fast 0.00 deg  n 1.7203/1.7203
+      XZ: theta 167.50 phi   0.00  |d_eff| 0.0000 pm/V  walk-off w_slow 0.00, SH_fast 1.98 deg  n 1.6952/1.6952
+   type II: max|d_eff| on locus 0.1705 pm/V at theta 155.6, phi 86.7 (s [-0.43119, 0.41259, 0.8024]; walk-off w_slow 2.40, w_fast 0.13, SH_fast 0.20 deg); locus d_PM rms 0.1126, min|d_eff| 0.0000; acceptance A 13.153; J 3.4385e-02
+      XZ: theta  53.03 phi   0.00  |d_eff| 0.0000 pm/V  walk-off w_slow 4.22, w_fast 0.00, SH_fast 0.00 deg  n 1.7455/1.6952/1.7203
+      XZ: theta 126.97 phi   0.00  |d_eff| 0.0000 pm/V  walk-off w_slow 4.22, w_fast 0.00, SH_fast 0.00 deg  n 1.7455/1.6952/1.7203
+      YZ: theta  24.27 phi  90.00  |d_eff| 0.1701 pm/V  walk-off w_slow 2.39, w_fast 0.00, SH_fast 0.06 deg  n 1.7111/1.6657/1.6884
+      YZ: theta 155.73 phi  90.00  |d_eff| 0.1701 pm/V  walk-off w_slow 2.39, w_fast 0.00, SH_fast 0.06 deg  n 1.7111/1.6657/1.6884
+   S_PM = 3/8 J_I + 1/2 J_II = 1.8209e-02
+
+== KDP_a_Fdd2: as computed: mm2, biaxial n, full d incl. ordering components
+   frame: Fdd2 calculation frame x || a_o, y || b_o, z || c; n(1064) X/Y/Z 1.5172, 1.5506, 1.5685; n(532) 1.5255, 1.5595, 1.5781; dn(1064) 0.0513; 2V_X 71.0 deg; axes X [0.0, 0.0, 1.0] Y [1.0, 0.0, 0.0] Z [0.0, 1.0, 0.0]
+   type I: max|d_eff| on locus 0.2838 pm/V at theta 59.7, phi 191.1 (s [-0.16659, 0.5052, -0.84677]; walk-off w_slow 1.33, SH_fast 1.04 deg); locus d_PM rms 0.1924, min|d_eff| 0.0000; acceptance A 7.762; J 7.6361e-02
+      angle of the PM directions from c (frame z): 24.23, 45.59 deg (Zernike KDP type I: 41.21, type II: 59.13)
+      XZ: theta  44.41 phi   0.00  |d_eff| 0.2471 pm/V  walk-off w_slow 0.00, SH_fast 1.94 deg  n 1.5506/1.5506
+      XZ: theta  65.77 phi   0.00  |d_eff| 0.0000 pm/V  walk-off w_slow 1.46, SH_fast 0.00 deg  n 1.5595/1.5595
+      XZ: theta 114.23 phi   0.00  |d_eff| 0.0000 pm/V  walk-off w_slow 1.46, SH_fast 0.00 deg  n 1.5595/1.5595
+      XZ: theta 135.59 phi   0.00  |d_eff| 0.2471 pm/V  walk-off w_slow 0.00, SH_fast 1.94 deg  n 1.5506/1.5506
+   type II: max|d_eff| on locus 0.3845 pm/V at theta 48.5, phi 335.4 (s [-0.31241, 0.6624, 0.6809]; walk-off w_slow 0.85, w_fast 1.61, SH_fast 1.63 deg); locus d_PM rms 0.1728, min|d_eff| 0.0000; acceptance A 52.900; J 4.2674e-01
+      angle of the PM directions from c (frame z): 2.91, 55.43 deg (Zernike KDP type I: 41.21, type II: 59.13)
+      XZ: theta  34.57 phi   0.00  |d_eff| 0.0000 pm/V  walk-off w_slow 0.00, w_fast 1.76, SH_fast 1.79 deg  n 1.5506/1.5332/1.5419
+      XZ: theta  87.09 phi   0.00  |d_eff| 0.0169 pm/V  walk-off w_slow 0.20, w_fast 0.00, SH_fast 0.00 deg  n 1.5683/1.5506/1.5595
+      XZ: theta  92.91 phi   0.00  |d_eff| 0.0169 pm/V  walk-off w_slow 0.20, w_fast 0.00, SH_fast 0.00 deg  n 1.5683/1.5506/1.5595
+      XZ: theta 145.43 phi   0.00  |d_eff| 0.0000 pm/V  walk-off w_slow 0.00, w_fast 1.76, SH_fast 1.79 deg  n 1.5506/1.5332/1.5419
+   S_PM = 3/8 J_I + 1/2 J_II = 2.4200e-01
+   PM range of the fundamental (interval containing 1064 nm): type I 464.2 nm (index-limited; SH 232.1 nm) to 2000.0 nm (scan range); type II 626.3 nm (index-limited; SH 313.1 nm) to 2000.0 nm (scan range); absorption limit (max Im eps(2w) >= 0.1): fundamental 304.0 nm
+
+== KDP_a_42m: KDP_a projected on -42m: eps_o = (eps_xx+eps_yy)/2, eps_e = eps_zz; d36_t, d14_t = d25_t only
+   frame: KDP tetragonal frame x_t || a_t, y_t || b_t, z || c; n(1064) X/Y/Z 1.5172, 1.5596, 1.5596; n(532) 1.5255, 1.5688, 1.5688; dn(1064) 0.0424; 2V_X 0.0 deg; axes X [0.0, 0.0, 1.0] Y [0.0, 1.0, 0.0] Z [-1.0, 0.0, 0.0]
+   type I: max|d_eff| on locus 0.1904 pm/V at theta 108.8, phi 19.8 (s [0.32152, 0.32152, 0.89065]; walk-off w_slow 0.00, SH_fast 1.32 deg); locus d_PM rms 0.1346, min|d_eff| 0.0000; acceptance A 12.659; J 6.0491e-02
+      angle of the PM directions from c (frame z): 27.05 deg (Zernike KDP type I: 41.21, type II: 59.13)
+      XY: theta  90.00 phi  27.05  |d_eff| 0.0000 pm/V  walk-off w_slow 0.00, SH_fast 1.32 deg  n 1.5596/1.5596
+      XY: theta  90.00 phi 152.95  |d_eff| 0.0000 pm/V  walk-off w_slow 0.00, SH_fast 1.32 deg  n 1.5596/1.5596
+      XZ: theta  62.95 phi   0.00  |d_eff| 0.0000 pm/V  walk-off w_slow 0.00, SH_fast 1.32 deg  n 1.5596/1.5596
+      XZ: theta 117.05 phi   0.00  |d_eff| 0.0000 pm/V  walk-off w_slow 0.00, SH_fast 1.32 deg  n 1.5596/1.5596
+   type II: max|d_eff| on locus 0.3923 pm/V at theta 90.0, phi 140.3 (s [0.0, 0.63891, -0.76928]; walk-off w_slow 0.00, w_fast 1.56, SH_fast 1.58 deg); locus d_PM rms 0.2774, min|d_eff| 0.0000; acceptance A 29.194; J 6.0236e-01
+      angle of the PM directions from c (frame z): 39.71 deg (Zernike KDP type I: 41.21, type II: 59.13)
+      XY: theta  90.00 phi  39.71  |d_eff| 0.3923 pm/V  walk-off w_slow 0.00, w_fast 1.56, SH_fast 1.58 deg  n 1.5596/1.5418/1.5507
+      XY: theta  90.00 phi 140.29  |d_eff| 0.3923 pm/V  walk-off w_slow 0.00, w_fast 1.56, SH_fast 1.58 deg  n 1.5596/1.5418/1.5507
+      XZ: theta  50.29 phi   0.00  |d_eff| 0.3923 pm/V  walk-off w_slow 0.00, w_fast 1.56, SH_fast 1.58 deg  n 1.5596/1.5418/1.5507
+      XZ: theta 129.71 phi   0.00  |d_eff| 0.3923 pm/V  walk-off w_slow 0.00, w_fast 1.56, SH_fast 1.58 deg  n 1.5596/1.5418/1.5507
+   S_PM = 3/8 J_I + 1/2 J_II = 3.2387e-01
+   PM range of the fundamental (interval containing 1064 nm): type I 503.2 nm (index-limited; SH 251.6 nm) to 2000.0 nm (scan range); type II 684.1 nm (index-limited; SH 342.1 nm) to 2000.0 nm (scan range); absorption limit (max Im eps(2w) >= 0.1): fundamental 304.0 nm
+
+== KDP_a_Fdd2_minus300meV: as computed: mm2, biaxial n, full d incl. ordering components; NC scissor -0.3 eV (matched reference): optic_hse_minus300meV, scissor 0.0555246 Ha, nband_sum 440
+   frame: Fdd2 calculation frame x || a_o, y || b_o, z || c; n(1064) X/Y/Z 1.5258, 1.5597, 1.5781; n(532) 1.5347, 1.5692, 1.5884; dn(1064) 0.0524; 2V_X 71.3 deg; axes X [0.0, 0.0, 1.0] Y [1.0, 0.0, 0.0] Z [0.0, 1.0, 0.0]
+   type I: max|d_eff| on locus 0.3105 pm/V at theta 120.5, phi 191.8 (s [-0.17583, -0.50704, -0.8438]; walk-off w_slow 1.34, SH_fast 1.08 deg); locus d_PM rms 0.2106, min|d_eff| 0.0000; acceptance A 7.973; J 9.2242e-02
+      angle of the PM directions from c (frame z): 23.83, 46.21 deg (Zernike KDP type I: 41.21, type II: 59.13)
+      XZ: theta  43.79 phi   0.00  |d_eff| 0.2724 pm/V  walk-off w_slow 0.00, SH_fast 1.97 deg  n 1.5597/1.5597
+      XZ: theta  66.17 phi   0.00  |d_eff| 0.0000 pm/V  walk-off w_slow 1.46, SH_fast 0.00 deg  n 1.5692/1.5692
+      XZ: theta 113.83 phi   0.00  |d_eff| 0.0000 pm/V  walk-off w_slow 1.46, SH_fast 0.00 deg  n 1.5692/1.5692
+      XZ: theta 136.21 phi   0.00  |d_eff| 0.2724 pm/V  walk-off w_slow 0.00, SH_fast 1.97 deg  n 1.5597/1.5597
+   type II: max|d_eff| on locus 0.4207 pm/V at theta 131.6, phi 334.0 (s [-0.3275, -0.66411, 0.67209]; walk-off w_slow 0.86, w_fast 1.62, SH_fast 1.64 deg); locus d_PM rms 0.1948, min|d_eff| 0.0000; acceptance A 51.004; J 5.1402e-01
+      angle of the PM directions from c (frame z): 56.57, 7.15 deg (Zernike KDP type I: 41.21, type II: 59.13)
+      XY: theta  90.00 phi   7.15  |d_eff| 0.0000 pm/V  walk-off w_slow 0.00, w_fast 0.32, SH_fast 0.32 deg  n 1.5781/1.5592/1.5687
+      XY: theta  90.00 phi 172.85  |d_eff| 0.0000 pm/V  walk-off w_slow 0.00, w_fast 0.32, SH_fast 0.32 deg  n 1.5781/1.5592/1.5687
+      XZ: theta  33.43 phi   0.00  |d_eff| 0.0000 pm/V  walk-off w_slow 0.00, w_fast 1.75, SH_fast 1.79 deg  n 1.5597/1.5411/1.5504
+      XZ: theta 146.57 phi   0.00  |d_eff| 0.0000 pm/V  walk-off w_slow 0.00, w_fast 1.75, SH_fast 1.79 deg  n 1.5597/1.5411/1.5504
+   S_PM = 3/8 J_I + 1/2 J_II = 2.9160e-01
+
+== KDP_a_42m_minus300meV: KDP_a projected on -42m: eps_o = (eps_xx+eps_yy)/2, eps_e = eps_zz; d36_t, d14_t = d25_t only; NC scissor -0.3 eV (matched reference): optic_hse_minus300meV, scissor 0.0555246 Ha, nband_sum 440
+   frame: KDP tetragonal frame x_t || a_t, y_t || b_t, z || c; n(1064) X/Y/Z 1.5258, 1.5690, 1.5690; n(532) 1.5347, 1.5789, 1.5789; dn(1064) 0.0432; 2V_X 0.0 deg; axes X [0.0, 0.0, 1.0] Y [0.0, 1.0, 0.0] Z [-1.0, 0.0, 0.0]
+   type I: max|d_eff| on locus 0.2136 pm/V at theta 109.2, phi 159.6 (s [0.32925, 0.32925, -0.88498]; walk-off w_slow 0.00, SH_fast 1.36 deg); locus d_PM rms 0.1511, min|d_eff| 0.0000; acceptance A 12.489; J 7.3802e-02
+      angle of the PM directions from c (frame z): 27.75 deg (Zernike KDP type I: 41.21, type II: 59.13)
+      XY: theta  90.00 phi  27.75  |d_eff| 0.0000 pm/V  walk-off w_slow 0.00, SH_fast 1.36 deg  n 1.5690/1.5690
+      XY: theta  90.00 phi 152.25  |d_eff| 0.0000 pm/V  walk-off w_slow 0.00, SH_fast 1.36 deg  n 1.5690/1.5690
+      XZ: theta  62.25 phi   0.00  |d_eff| 0.0000 pm/V  walk-off w_slow 0.00, SH_fast 1.36 deg  n 1.5690/1.5690
+      XZ: theta 117.75 phi   0.00  |d_eff| 0.0000 pm/V  walk-off w_slow 0.00, SH_fast 1.36 deg  n 1.5690/1.5690
+   type II: max|d_eff| on locus 0.4318 pm/V at theta 90.0, phi 139.1 (s [0.0, 0.65411, -0.7564]; walk-off w_slow 0.00, w_fast 1.59, SH_fast 1.61 deg); locus d_PM rms 0.3053, min|d_eff| 0.0000; acceptance A 29.107; J 7.1539e-01
+      angle of the PM directions from c (frame z): 40.85 deg (Zernike KDP type I: 41.21, type II: 59.13)
+      XY: theta  90.00 phi  40.85  |d_eff| 0.4318 pm/V  walk-off w_slow 0.00, w_fast 1.59, SH_fast 1.61 deg  n 1.5690/1.5500/1.5595
+      XY: theta  90.00 phi 139.15  |d_eff| 0.4318 pm/V  walk-off w_slow 0.00, w_fast 1.59, SH_fast 1.61 deg  n 1.5690/1.5500/1.5595
+      XZ: theta  49.15 phi   0.00  |d_eff| 0.4318 pm/V  walk-off w_slow 0.00, w_fast 1.59, SH_fast 1.61 deg  n 1.5690/1.5500/1.5595
+      XZ: theta 130.85 phi   0.00  |d_eff| 0.4318 pm/V  walk-off w_slow 0.00, w_fast 1.59, SH_fast 1.61 deg  n 1.5690/1.5500/1.5595
+   S_PM = 3/8 J_I + 1/2 J_II = 3.8537e-01
+
+== KDP_a_Fdd2_plus300meV: as computed: mm2, biaxial n, full d incl. ordering components; NC scissor +0.3 eV (matched reference): optic_hse_plus300meV, scissor 0.0775741 Ha, nband_sum 440
+   frame: Fdd2 calculation frame x || a_o, y || b_o, z || c; n(1064) X/Y/Z 1.5090, 1.5418, 1.5592; n(532) 1.5168, 1.5501, 1.5682; dn(1064) 0.0502; 2V_X 70.7 deg; axes X [0.0, 0.0, 1.0] Y [1.0, 0.0, 0.0] Z [0.0, 1.0, 0.0]
+   type I: max|d_eff| on locus 0.2603 pm/V at theta 59.5, phi 190.7 (s [-0.16, 0.50746, -0.84669]; walk-off w_slow 1.32, SH_fast 1.03 deg); locus d_PM rms 0.1763, min|d_eff| 0.0000; acceptance A 7.570; J 6.3639e-02
+      angle of the PM directions from c (frame z): 24.59, 45.01 deg (Zernike KDP type I: 41.21, type II: 59.13)
+      XZ: theta  44.99 phi   0.00  |d_eff| 0.2249 pm/V  walk-off w_slow 0.00, SH_fast 1.91 deg  n 1.5418/1.5418
+      XZ: theta  65.41 phi   0.00  |d_eff| 0.0000 pm/V  walk-off w_slow 1.45, SH_fast 0.00 deg  n 1.5501/1.5501
+      XZ: theta 114.59 phi   0.00  |d_eff| 0.0000 pm/V  walk-off w_slow 1.45, SH_fast 0.00 deg  n 1.5501/1.5501
+      XZ: theta 135.01 phi   0.00  |d_eff| 0.2249 pm/V  walk-off w_slow 0.00, SH_fast 1.91 deg  n 1.5418/1.5418
+   type II: max|d_eff| on locus 0.3522 pm/V at theta 48.7, phi 203.4 (s [-0.29894, 0.65977, -0.68945]; walk-off w_slow 0.83, w_fast 1.59, SH_fast 1.61 deg); locus d_PM rms 0.1640, min|d_eff| 0.0000; acceptance A 48.282; J 3.5651e-01
+      angle of the PM directions from c (frame z): 54.38, 6.87 deg (Zernike KDP type I: 41.21, type II: 59.13)
+      XZ: theta  35.62 phi   0.00  |d_eff| 0.0000 pm/V  walk-off w_slow 0.00, w_fast 1.76, SH_fast 1.79 deg  n 1.5418/1.5255/1.5336
+      XZ: theta  83.13 phi   0.00  |d_eff| 0.0365 pm/V  walk-off w_slow 0.46, w_fast 0.00, SH_fast 0.00 deg  n 1.5584/1.5418/1.5501
+      XZ: theta  96.87 phi   0.00  |d_eff| 0.0365 pm/V  walk-off w_slow 0.46, w_fast 0.00, SH_fast 0.00 deg  n 1.5584/1.5418/1.5501
+      XZ: theta 144.38 phi   0.00  |d_eff| 0.0000 pm/V  walk-off w_slow 0.00, w_fast 1.76, SH_fast 1.79 deg  n 1.5418/1.5255/1.5336
+   S_PM = 3/8 J_I + 1/2 J_II = 2.0212e-01
+
+== KDP_a_42m_plus300meV: KDP_a projected on -42m: eps_o = (eps_xx+eps_yy)/2, eps_e = eps_zz; d36_t, d14_t = d25_t only; NC scissor +0.3 eV (matched reference): optic_hse_plus300meV, scissor 0.0775741 Ha, nband_sum 440
+   frame: KDP tetragonal frame x_t || a_t, y_t || b_t, z || c; n(1064) X/Y/Z 1.5090, 1.5505, 1.5505; n(532) 1.5168, 1.5592, 1.5592; dn(1064) 0.0416; 2V_X 0.0 deg; axes X [0.0, 0.0, 1.0] Y [0.0, 1.0, 0.0] Z [-1.0, 0.0, 0.0]
+   type I: max|d_eff| on locus 0.1704 pm/V at theta 71.7, phi 199.3 (s [-0.31422, -0.31422, -0.89584]; walk-off w_slow 0.00, SH_fast 1.28 deg); locus d_PM rms 0.1205, min|d_eff| 0.0000; acceptance A 12.834; J 4.9985e-02
+      angle of the PM directions from c (frame z): 26.38 deg (Zernike KDP type I: 41.21, type II: 59.13)
+      XY: theta  90.00 phi  26.38  |d_eff| 0.0000 pm/V  walk-off w_slow 0.00, SH_fast 1.28 deg  n 1.5505/1.5505
+      XY: theta  90.00 phi 153.62  |d_eff| 0.0000 pm/V  walk-off w_slow 0.00, SH_fast 1.28 deg  n 1.5505/1.5505
+      XZ: theta  63.62 phi   0.00  |d_eff| 0.0000 pm/V  walk-off w_slow 0.00, SH_fast 1.28 deg  n 1.5505/1.5505
+      XZ: theta 116.38 phi   0.00  |d_eff| 0.0000 pm/V  walk-off w_slow 0.00, SH_fast 1.28 deg  n 1.5505/1.5505
+   type II: max|d_eff| on locus 0.3570 pm/V at theta 90.0, phi 38.6 (s [0.0, 0.62455, 0.78098]; walk-off w_slow 0.00, w_fast 1.53, SH_fast 1.55 deg); locus d_PM rms 0.2525, min|d_eff| 0.0000; acceptance A 29.321; J 5.0946e-01
+      angle of the PM directions from c (frame z): 38.65 deg (Zernike KDP type I: 41.21, type II: 59.13)
+      XY: theta  90.00 phi  38.65  |d_eff| 0.3570 pm/V  walk-off w_slow 0.00, w_fast 1.53, SH_fast 1.55 deg  n 1.5505/1.5339/1.5422
+      XY: theta  90.00 phi 141.35  |d_eff| 0.3570 pm/V  walk-off w_slow 0.00, w_fast 1.53, SH_fast 1.55 deg  n 1.5505/1.5339/1.5422
+      XZ: theta  51.35 phi   0.00  |d_eff| 0.3570 pm/V  walk-off w_slow 0.00, w_fast 1.53, SH_fast 1.55 deg  n 1.5505/1.5339/1.5422
+      XZ: theta 128.65 phi   0.00  |d_eff| 0.3570 pm/V  walk-off w_slow 0.00, w_fast 1.53, SH_fast 1.55 deg  n 1.5505/1.5339/1.5422
+   S_PM = 3/8 J_I + 1/2 J_II = 2.7347e-01
+
+== KDP_exp: experimental: d36 = d14 = 0.39 pm/V (Shoji 1997), Zernike n
+   frame: KDP tetragonal frame; n(1064) X/Y/Z 1.4599, 1.4938, 1.4938; n(532) 1.4705, 1.5124, 1.5124; dn(1064) 0.0339; 2V_X 0.0 deg; axes X [0.0, 0.0, 1.0] Y [0.0, 1.0, 0.0] Z [-1.0, 0.0, 0.0]
+   type I: max|d_eff| on locus 0.2650 pm/V at theta 62.2, phi 148.2 (s [-0.46583, 0.46583, -0.75233]; walk-off w_slow 0.00, SH_fast 1.60 deg); locus d_PM rms 0.1874, min|d_eff| 0.0000; acceptance A 15.761; J 1.6608e-01
+      angle of the PM directions from c (frame z): 41.21 deg (Zernike KDP type I: 41.21, type II: 59.13)
+      XY: theta  90.00 phi  41.21  |d_eff| 0.0000 pm/V  walk-off w_slow 0.00, SH_fast 1.60 deg  n 1.4938/1.4938
+      XY: theta  90.00 phi 138.79  |d_eff| 0.0000 pm/V  walk-off w_slow 0.00, SH_fast 1.60 deg  n 1.4938/1.4938
+      XZ: theta  48.79 phi   0.00  |d_eff| 0.0000 pm/V  walk-off w_slow 0.00, SH_fast 1.60 deg  n 1.4938/1.4938
+      XZ: theta 131.21 phi   0.00  |d_eff| 0.0000 pm/V  walk-off w_slow 0.00, SH_fast 1.60 deg  n 1.4938/1.4938
+   type II: max|d_eff| on locus 0.3350 pm/V at theta 90.0, phi 59.1 (s [0.0, 0.85833, 0.5131]; walk-off w_slow 0.00, w_fast 1.15, SH_fast 1.40 deg); locus d_PM rms 0.2369, min|d_eff| 0.0000; acceptance A 39.886; J 6.8871e-01
+      angle of the PM directions from c (frame z): 59.13 deg (Zernike KDP type I: 41.21, type II: 59.13)
+      XY: theta  90.00 phi  59.13  |d_eff| 0.3350 pm/V  walk-off w_slow 0.00, w_fast 1.15, SH_fast 1.40 deg  n 1.4938/1.4686/1.4812
+      XY: theta  90.00 phi 120.87  |d_eff| 0.3350 pm/V  walk-off w_slow 0.00, w_fast 1.15, SH_fast 1.40 deg  n 1.4938/1.4686/1.4812
+      XZ: theta  30.87 phi   0.00  |d_eff| 0.3350 pm/V  walk-off w_slow 0.00, w_fast 1.15, SH_fast 1.40 deg  n 1.4938/1.4686/1.4812
+      XZ: theta 149.13 phi   0.00  |d_eff| 0.3350 pm/V  walk-off w_slow 0.00, w_fast 1.15, SH_fast 1.40 deg  n 1.4938/1.4686/1.4812
+   S_PM = 3/8 J_I + 1/2 J_II = 4.0663e-01
+   PM range of the fundamental (interval containing 1064 nm): type I 517.4 nm (index-limited; SH 258.7 nm) to 1975.6 nm (index; extrapolated: 1975.6 nm lies beyond the Zernike 1964 Sellmeier fit range (0.2-1.5 um)); type II 731.8 nm (index-limited; SH 365.9 nm) to 1720.5 nm (index; extrapolated: 1720.5 nm lies beyond the Zernike 1964 Sellmeier fit range (0.2-1.5 um))
+
+PM powder ratios S_PM(sample)/S_PM(KDP ref) (large-particle limit; information only) and non-PM <d_par^2> ratio to KDP_a (context); each line names its basis and KDP_a reference
+  SA_NO3               [like-for-like (production vs production KDP_a, NC scissor each); ref KDP_a_Fdd2 optic_hse (scissor 0.0665493 Ha, production (NC scissor))]
+                         vs KDP_a_Fdd2 0.700, vs KDP_a_42m 0.523, vs KDP_exp 0.417 (experimental KDP reference); type-I share 0.15; non-PM <d_par^2> ratio 5.999 (vs KDP_a_Fdd2)
+  SA_H2PO4             [like-for-like (production vs production KDP_a, NC scissor each); ref KDP_a_Fdd2 optic_hse (scissor 0.0665493 Ha, production (NC scissor))]
+                         vs KDP_a_Fdd2 0.186, vs KDP_a_42m 0.139, vs KDP_exp 0.111 (experimental KDP reference); type-I share 0.11; non-PM <d_par^2> ratio 2.341 (vs KDP_a_Fdd2)
+  SA_ClO4              [like-for-like protocol (production vs production KDP_a); SA_ClO4 bands not converged; ref KDP_a_Fdd2 optic_hse (scissor 0.0665493 Ha, production (NC scissor))]
+                         vs KDP_a_Fdd2 0.061, vs KDP_a_42m 0.046, vs KDP_exp 0.037 (experimental KDP reference); type-I share 0.02; non-PM <d_par^2> ratio 0.171 (vs KDP_a_Fdd2)
+  SA_NO3_minus300meV   [like-for-like (both scissor -0.3 eV: vs KDP_a optic_hse_minus300meV); ref KDP_a_Fdd2 optic_hse_minus300meV (scissor 0.0555246 Ha, NC scissor -0.3 eV (matched reference))]
+                         vs KDP_a_Fdd2_minus300meV 0.734, vs KDP_a_42m_minus300meV 0.556, vs KDP_exp 0.527 (SAMPLE-ONLY (experimental KDP has no scissor/band setting; only the sample changed)); type-I share 0.15; non-PM <d_par^2> ratio 6.716 (vs KDP_a_Fdd2_minus300meV)
+                         SAMPLE-ONLY, vs production KDP_a (sample-only scissor shift; NOT like-for-like): vs KDP_a_Fdd2 0.885, vs KDP_a_42m 0.661; non-PM 8.105
+  SA_NO3_plus300meV    [like-for-like (both scissor +0.3 eV: vs KDP_a optic_hse_plus300meV); ref KDP_a_Fdd2 optic_hse_plus300meV (scissor 0.0775741 Ha, NC scissor +0.3 eV (matched reference))]
+                         vs KDP_a_Fdd2_plus300meV 0.672, vs KDP_a_42m_plus300meV 0.496, vs KDP_exp 0.334 (SAMPLE-ONLY (experimental KDP has no scissor/band setting; only the sample changed)); type-I share 0.15; non-PM <d_par^2> ratio 5.420 (vs KDP_a_Fdd2_plus300meV)
+                         SAMPLE-ONLY, vs production KDP_a (sample-only scissor shift; NOT like-for-like): vs KDP_a_Fdd2 0.561, vs KDP_a_42m 0.419; non-PM 4.519
+  SA_NO3_nbs462        [SAMPLE-ONLY (nband_sum 462 vs production KDP_a; no matched KDP_a band run); ref KDP_a_Fdd2 optic_hse (scissor 0.0665493 Ha, production (NC scissor))]
+                         vs KDP_a_Fdd2 0.776, vs KDP_a_42m 0.580, vs KDP_exp 0.462 (SAMPLE-ONLY (experimental KDP has no scissor/band setting; only the sample changed)); type-I share 0.16; non-PM <d_par^2> ratio 5.931 (vs KDP_a_Fdd2)
+  SA_ClO4_nbs506       [SAMPLE-ONLY (nband_sum 506 vs production KDP_a; no matched KDP_a band run); ref KDP_a_Fdd2 optic_hse (scissor 0.0665493 Ha, production (NC scissor))]
+                         vs KDP_a_Fdd2 0.093, vs KDP_a_42m 0.069, vs KDP_exp 0.055 (SAMPLE-ONLY (experimental KDP has no scissor/band setting; only the sample changed)); type-I share 0.17; non-PM <d_par^2> ratio 0.086 (vs KDP_a_Fdd2)
+  SA_ClO4_nbs759       [SAMPLE-ONLY (nband_sum 759 vs production KDP_a; no matched KDP_a band run); ref KDP_a_Fdd2 optic_hse (scissor 0.0665493 Ha, production (NC scissor))]
+                         vs KDP_a_Fdd2 0.075, vs KDP_a_42m 0.056, vs KDP_exp 0.045 (SAMPLE-ONLY (experimental KDP has no scissor/band setting; only the sample changed)); type-I share 0.06; non-PM <d_par^2> ratio 0.132 (vs KDP_a_Fdd2)
+  non-PM regressions (1064 nm): SA_NO3 (like-for-like) 5.9995 = san_powder_benchmark.json 5.9995; SA_NO3_minus300meV (like-for-like) 6.7160 = san_powder_benchmark_minus300meV_vs_KDP_a_minus300meV.json 6.7160; SA_NO3_plus300meV (like-for-like) 5.4201 = san_powder_benchmark_plus300meV_vs_KDP_a_plus300meV.json 5.4201; SA_NO3_minus300meV (sample-only) 8.1049 = san_powder_benchmark_minus300meV.json 8.1049; SA_NO3_plus300meV (sample-only) 4.5195 = san_powder_benchmark_plus300meV.json 4.5195

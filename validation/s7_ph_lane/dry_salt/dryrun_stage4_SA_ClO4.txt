@@ -1,0 +1,140 @@
+[submit_system] dry run: would copy 0 new and replace 0 input(s) in /data/runs/SA_ClO4
+[submit_system] dry run: 6 job(s); dependencies outside this submission (must be queue jobs or --assume-done): none; at most 432 core-h (cores x timeout_h)
+### /data/runs/SA_ClO4/_jobs/SA_ClO4-ph_scf.json
+{
+ "job_id": "SA_ClO4-ph_scf",
+ "env": "qe",
+ "timeout_h": 24.0,
+ "workdir": "/data/runs/SA_ClO4/04_phonons",
+ "depends_on": [],
+ "cores": 4,
+ "ranks": 4,
+ "threads": 1,
+ "commands": [
+  "$MPIRUN pw.x -nk 1 -in scf_ph.in > scf_ph.seg$SULFA_SEGMENT.out; rc=$?; cp -f scf_ph.seg$SULFA_SEGMENT.out scf_ph.out; exit $rc"
+ ],
+ "qe": {
+  "outdir": "tmp",
+  "prefix": "SA_ClO4_ph"
+ },
+ "restartable": true,
+ "restart_command": "$MPIRUN pw.x -nk 1 -in scf_ph.restart.in > scf_ph.seg$SULFA_SEGMENT.out; rc=$?; cp -f scf_ph.seg$SULFA_SEGMENT.out scf_ph.out; exit $rc",
+ "continue_if": "grep -qE 'Maximum CPU time exceeded|Program stopped by user request' scf_ph.seg$SULFA_SEGMENT.out && ! { grep -q 'convergence has been achieved' scf_ph.seg$SULFA_SEGMENT.out && grep -q 'JOB DONE.' scf_ph.seg$SULFA_SEGMENT.out; }",
+ "success_if": "grep -q 'convergence has been achieved' scf_ph.seg$SULFA_SEGMENT.out && grep -q 'JOB DONE.' scf_ph.seg$SULFA_SEGMENT.out",
+ "checkpoint_cmd": "c=tmp.ckpt_SA_ClO4_ph; t=${c}A; [ \"$(readlink \"$c\")\" = \"${c}A\" ] && t=${c}B; mkdir -p \"$t\" && rsync -a --ignore-times --delete --exclude='/SA_ClO4_ph.EXIT' --include='/SA_ClO4_ph.*' --include='/SA_ClO4_ph.*/***' --exclude='*' tmp/ \"$t\"/ && sync -f \"$t\" && ln -sfn \"$t\" \"$c.new\" && mv -T \"$c.new\" \"$c\" && sync .",
+ "restore_cmd": "test -d tmp.ckpt_SA_ClO4_ph/ && mkdir -p tmp && rsync -a --ignore-times --delete --exclude='/SA_ClO4_ph.EXIT' --include='/SA_ClO4_ph.*' --include='/SA_ClO4_ph.*/***' --exclude='*' tmp.ckpt_SA_ClO4_ph/ tmp/",
+ "note": "SA_ClO4 ph_scf: pw.x 04_phonons/scf_ph.in (md5 abef2d7d0124732047594ef08ceef600); stage 4; restart: pw.x scf: scf_ph.restart.in after a clean stop; snapshot of tmp/SA_ClO4_ph.*; vm/submit_system.py"
+}
+### /data/runs/SA_ClO4/_jobs/SA_ClO4-ph_d3hess.json
+{
+ "job_id": "SA_ClO4-ph_d3hess",
+ "env": "qe",
+ "timeout_h": 24.0,
+ "workdir": "/data/runs/SA_ClO4/04_phonons",
+ "depends_on": [
+  "SA_ClO4-ph_scf"
+ ],
+ "cores": 1,
+ "ranks": 1,
+ "threads": 1,
+ "commands": [
+  "$MPIRUN d3hess.x < d3hess.in > d3hess.seg$SULFA_SEGMENT.out; rc=$?; cp -f d3hess.seg$SULFA_SEGMENT.out d3hess.out; exit $rc"
+ ],
+ "rerun_on_interrupt": true,
+ "success_if": "grep -q 'JOB DONE.' d3hess.seg$SULFA_SEGMENT.out",
+ "note": "SA_ClO4 ph_d3hess: d3hess.x 04_phonons/d3hess.in (md5 e5fb34ead5b8248af934426b38daaf58); stage 4; restart: rerun; vm/submit_system.py"
+}
+### /data/runs/SA_ClO4/_jobs/SA_ClO4-ph_gamma.json
+{
+ "job_id": "SA_ClO4-ph_gamma",
+ "env": "qe",
+ "timeout_h": 24.0,
+ "workdir": "/data/runs/SA_ClO4/04_phonons",
+ "depends_on": [
+  "SA_ClO4-ph_d3hess"
+ ],
+ "cores": 4,
+ "ranks": 4,
+ "threads": 1,
+ "commands": [
+  "$MPIRUN ph.x -nk 1 -in ph_gamma.in > ph_gamma.seg$SULFA_SEGMENT.out; rc=$?; cp -f ph_gamma.seg$SULFA_SEGMENT.out ph_gamma.out; exit $rc"
+ ],
+ "restartable": true,
+ "qe": {
+  "outdir": "tmp",
+  "prefix": "SA_ClO4_ph"
+ },
+ "restart_command": "$MPIRUN ph.x -nk 1 -in ph_gamma_recover.in > ph_gamma.seg$SULFA_SEGMENT.out; rc=$?; cp -f ph_gamma.seg$SULFA_SEGMENT.out ph_gamma.out; exit $rc",
+ "continue_if": "grep -qE 'Maximum CPU time exceeded|Program stopped by user request' ph_gamma.seg$SULFA_SEGMENT.out && ! { grep -q 'Diagonalizing the dynamical matrix' ph_gamma.seg$SULFA_SEGMENT.out && grep -q 'JOB DONE.' ph_gamma.seg$SULFA_SEGMENT.out; }",
+ "success_if": "grep -q 'Diagonalizing the dynamical matrix' ph_gamma.seg$SULFA_SEGMENT.out && grep -q 'JOB DONE.' ph_gamma.seg$SULFA_SEGMENT.out",
+ "note": "SA_ClO4 ph_gamma: ph.x 04_phonons/ph_gamma.in (md5 17706955cc2de9defc25ce406ca167d6); stage 4; restart: ph.x: ph_gamma_recover.in after a clean stop; unclean: rerun; vm/submit_system.py"
+}
+### /data/runs/SA_ClO4/_jobs/SA_ClO4-ph_dynmat.json
+{
+ "job_id": "SA_ClO4-ph_dynmat",
+ "env": "qe",
+ "timeout_h": 24.0,
+ "workdir": "/data/runs/SA_ClO4/04_phonons",
+ "depends_on": [
+  "SA_ClO4-ph_gamma"
+ ],
+ "cores": 1,
+ "ranks": 1,
+ "threads": 1,
+ "commands": [
+  "$MPIRUN dynmat.x < dynmat.in > dynmat.seg$SULFA_SEGMENT.out; rc=$?; cp -f dynmat.seg$SULFA_SEGMENT.out dynmat.out; exit $rc"
+ ],
+ "rerun_on_interrupt": true,
+ "success_if": "grep -q 'JOB DONE.' dynmat.seg$SULFA_SEGMENT.out",
+ "note": "SA_ClO4 ph_dynmat: dynmat.x 04_phonons/dynmat.in (md5 476b4d7ac979656987fbd65680de6850); stage 4; restart: rerun; vm/submit_system.py"
+}
+### /data/runs/SA_ClO4/_jobs/SA_ClO4-ph_eps_lrpa.json
+{
+ "job_id": "SA_ClO4-ph_eps_lrpa",
+ "env": "qe",
+ "timeout_h": 24.0,
+ "workdir": "/data/runs/SA_ClO4/04_phonons",
+ "depends_on": [
+  "SA_ClO4-ph_dynmat"
+ ],
+ "cores": 4,
+ "ranks": 4,
+ "threads": 1,
+ "commands": [
+  "$MPIRUN ph.x -nk 1 -in ph_eps_lrpa.in > ph_eps_lrpa.seg$SULFA_SEGMENT.out; rc=$?; cp -f ph_eps_lrpa.seg$SULFA_SEGMENT.out ph_eps_lrpa.out; exit $rc"
+ ],
+ "restartable": true,
+ "qe": {
+  "outdir": "tmp",
+  "prefix": "SA_ClO4_ph"
+ },
+ "restart_command": "$MPIRUN ph.x -nk 1 -in ph_eps_lrpa_recover.in > ph_eps_lrpa.seg$SULFA_SEGMENT.out; rc=$?; cp -f ph_eps_lrpa.seg$SULFA_SEGMENT.out ph_eps_lrpa.out; exit $rc",
+ "continue_if": "grep -qE 'Maximum CPU time exceeded|Program stopped by user request' ph_eps_lrpa.seg$SULFA_SEGMENT.out && ! { grep -q 'Dielectric constant in cartesian axis' ph_eps_lrpa.seg$SULFA_SEGMENT.out && grep -q 'JOB DONE.' ph_eps_lrpa.seg$SULFA_SEGMENT.out; }",
+ "success_if": "grep -q 'Dielectric constant in cartesian axis' ph_eps_lrpa.seg$SULFA_SEGMENT.out && grep -q 'JOB DONE.' ph_eps_lrpa.seg$SULFA_SEGMENT.out",
+ "note": "SA_ClO4 ph_eps_lrpa: ph.x 04_phonons/ph_eps_lrpa.in (md5 942a0daff49db617801d6bda43266370); stage 4; restart: ph.x: ph_eps_lrpa_recover.in after a clean stop; unclean: rerun; vm/submit_system.py"
+}
+### /data/runs/SA_ClO4/_jobs/SA_ClO4-ph_eps_lnoloc.json
+{
+ "job_id": "SA_ClO4-ph_eps_lnoloc",
+ "env": "qe",
+ "timeout_h": 24.0,
+ "workdir": "/data/runs/SA_ClO4/04_phonons",
+ "depends_on": [
+  "SA_ClO4-ph_eps_lrpa"
+ ],
+ "cores": 4,
+ "ranks": 4,
+ "threads": 1,
+ "commands": [
+  "$MPIRUN ph.x -nk 1 -in ph_eps_lnoloc.in > ph_eps_lnoloc.seg$SULFA_SEGMENT.out; rc=$?; cp -f ph_eps_lnoloc.seg$SULFA_SEGMENT.out ph_eps_lnoloc.out; exit $rc"
+ ],
+ "restartable": true,
+ "qe": {
+  "outdir": "tmp",
+  "prefix": "SA_ClO4_ph"
+ },
+ "restart_command": "$MPIRUN ph.x -nk 1 -in ph_eps_lnoloc_recover.in > ph_eps_lnoloc.seg$SULFA_SEGMENT.out; rc=$?; cp -f ph_eps_lnoloc.seg$SULFA_SEGMENT.out ph_eps_lnoloc.out; exit $rc",
+ "continue_if": "grep -qE 'Maximum CPU time exceeded|Program stopped by user request' ph_eps_lnoloc.seg$SULFA_SEGMENT.out && ! { grep -q 'Dielectric constant in cartesian axis' ph_eps_lnoloc.seg$SULFA_SEGMENT.out && grep -q 'JOB DONE.' ph_eps_lnoloc.seg$SULFA_SEGMENT.out; }",
+ "success_if": "grep -q 'Dielectric constant in cartesian axis' ph_eps_lnoloc.seg$SULFA_SEGMENT.out && grep -q 'JOB DONE.' ph_eps_lnoloc.seg$SULFA_SEGMENT.out",
+ "note": "SA_ClO4 ph_eps_lnoloc: ph.x 04_phonons/ph_eps_lnoloc.in (md5 cd7a6c6b2d255fb5c40614a2649e9354); stage 4; restart: ph.x: ph_eps_lnoloc_recover.in after a clean stop; unclean: rerun; vm/submit_system.py"
+}

@@ -1,0 +1,989 @@
+{
+ "generated": "2026-10-28",
+ "script": "scripts/build_kdp_models.py",
+ "inputs": {
+  "rt": {
+   "file": "structures/raw/9010000.cif",
+   "md5": "d0c9c8bb49e49f698decc5300c144b52",
+   "cod_id": "9010000",
+   "url": "https://www.crystallography.net/cod/9010000.cif",
+   "authors": [
+    "Nelmes, R. J.",
+    "Meyer, G. M.",
+    "Tibballs, J. E."
+   ],
+   "journal": "Journal of Physics C: Solid State Physics",
+   "volume": "15",
+   "page": "59",
+   "year": "1982",
+   "doi": "10.1088/0022-3719/15/1/005",
+   "T_K": "295",
+   "title": "The crystal structure of tetragonal KH2PO4  and KD2PO4 as a function of temperature  Sample: T = 295 K"
+  },
+  "fe": {
+   "file": "structures/raw/1008193.cif",
+   "md5": "bbdc427163a379947a8e54d9ccb73fa0",
+   "cod_id": "1008193",
+   "url": "https://www.crystallography.net/cod/1008193.cif",
+   "authors": [
+    "Peterson, S W",
+    "Levy, H A",
+    "Simonsen, S H"
+   ],
+   "journal": "Physical Review (1,1893-132,1963/141,1966-188,1969)",
+   "volume": "93",
+   "page": "1120",
+   "year": "1954",
+   "doi": null,
+   "T_K": null,
+   "title": "Neutron diffraction study of the ferroelectric modification of potassium dihydrogen phosphate"
+  }
+ },
+ "models": {
+  "KDP_a_Fdd2": {
+   "name": "KDP_a_Fdd2",
+   "conventional": {
+    "natoms": 64,
+    "formula": "H16K8O32P8",
+    "cellpar": [
+     10.53,
+     10.44,
+     6.9,
+     90.0,
+     90.0,
+     90.0
+    ],
+    "lattice_vectors_A": [
+     [
+      10.53,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      10.44,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      6.9
+     ]
+    ],
+    "volume_A3": 758.5391,
+    "spacegroup": "Fdd2",
+    "number": 43,
+    "spacegroup_symprec_1em2": "Fdd2",
+    "pointgroup": "mm2",
+    "hall": "F 2 -2d",
+    "wyckoffs": "ab"
+   },
+   "frame": "Cartesian x||a_o, y||b_o, z||c of the Fdd2 cell (a_o, b_o along the tetragonal [110], [-110])",
+   "rotation_to_tetragonal_frame": {
+    "R": [
+     [
+      0.7071067811865476,
+      -0.7071067811865475,
+      0.0
+     ],
+     [
+      0.7071067811865475,
+      0.7071067811865476,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "theta_deg": -45.0,
+    "note": "R rows = tetragonal x_t, y_t, z_t axes written in the Fdd2 Cartesian frame (x||a_o, y||b_o, z||c); vectors v_t = R v_o, rank-3 tensors d_t[i,j,k] = R[i,l] R[j,m] R[k,n] d_o[l,m,n]. Candidates whose heavy-atom RMSD is small differ only by proper operations of -42m (E, C2x, C2y, C2z), which leave d14 and d36 unchanged"
+   },
+   "chemistry": {
+    "formula": "H16K8O32P8",
+    "natoms": 64,
+    "P_O": [
+     1.525,
+     1.562
+    ],
+    "K_O_min": 2.78,
+    "O_O_min": 2.499,
+    "min_distance": 1.068,
+    "O_O_hbond": [
+     2.499
+    ],
+    "n_hbond": 16,
+    "O_H": [
+     1.068
+    ],
+    "H_O_acceptor": [
+     1.432
+    ],
+    "H_H_min": 3.398,
+    "H_per_PO4": [
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2
+    ],
+    "H_per_bond": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "ice_rules": true,
+    "sane": true
+   },
+   "files": {
+    "structures/ordered/KDP_a_Fdd2.cif": {
+     "ok": true,
+     "max_cell_dev": 0.0,
+     "max_pos_dev_A": 2.3381296898605795e-15
+    },
+    "structures/ordered/KDP_a_Fdd2.extxyz": {
+     "ok": true,
+     "max_cell_dev": 0.0,
+     "max_pos_dev_A": 2.3381296898605795e-15
+    },
+    "structures/ordered/KDP_a_Fdd2_primitive.extxyz": {
+     "ok": true,
+     "max_cell_dev": 0.0,
+     "max_pos_dev_A": 2.8966412601860728e-15
+    }
+   },
+   "primitive": {
+    "natoms": 16,
+    "formula": "H4K2O8P2",
+    "lattice_vectors_A": [
+     [
+      0.0,
+      5.22,
+      3.45
+     ],
+     [
+      5.265,
+      0.0,
+      3.45
+     ],
+     [
+      5.265,
+      5.22,
+      0.0
+     ]
+    ],
+    "transformation_rows_in_conventional_basis": [
+     [
+      0.0,
+      0.5,
+      0.5
+     ],
+     [
+      0.5,
+      0.0,
+      0.5
+     ],
+     [
+      0.5,
+      0.5,
+      0.0
+     ]
+    ],
+    "spacegroup": "Fdd2",
+    "number": 43,
+    "same_spacegroup": true,
+    "spglib_find_primitive_natoms": 16
+   }
+  },
+  "KDP_b_ice": {
+   "name": "KDP_b_ice",
+   "conventional": {
+    "natoms": 32,
+    "formula": "H8K4O16P4",
+    "cellpar": [
+     7.4521,
+     7.4521,
+     6.974,
+     90.0,
+     90.0,
+     90.0
+    ],
+    "lattice_vectors_A": [
+     [
+      7.4521,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      7.4521,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      6.974
+     ]
+    ],
+    "volume_A3": 387.2927,
+    "spacegroup": "P2_12_12_1",
+    "number": 19,
+    "spacegroup_symprec_1em2": "P2_12_12_1",
+    "pointgroup": "222",
+    "hall": "P 2ac 2ab",
+    "wyckoffs": "a"
+   },
+   "frame": "Cartesian x||a, y||b, z||c of the tetragonal cell",
+   "rotation_to_tetragonal_frame": {
+    "R": [
+     [
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      1.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "theta_deg": 0.0
+   },
+   "chemistry": {
+    "formula": "H8K4O16P4",
+    "natoms": 32,
+    "P_O": [
+     1.54
+    ],
+    "K_O_min": 2.827,
+    "O_O_min": 2.494,
+    "min_distance": 1.066,
+    "O_O_hbond": [
+     2.494
+    ],
+    "n_hbond": 8,
+    "O_H": [
+     1.066
+    ],
+    "H_O_acceptor": [
+     1.429
+    ],
+    "H_H_min": 3.309,
+    "H_per_PO4": [
+     2,
+     2,
+     2,
+     2
+    ],
+    "H_per_bond": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "ice_rules": true,
+    "sane": true
+   },
+   "files": {
+    "structures/ordered/KDP_b_ice.cif": {
+     "ok": true,
+     "max_cell_dev": 0.0,
+     "max_pos_dev_A": 1.5485390747471684e-15
+    },
+    "structures/ordered/KDP_b_ice.extxyz": {
+     "ok": true,
+     "max_cell_dev": 0.0,
+     "max_pos_dev_A": 4.000000553872063e-09
+    }
+   },
+   "primitive": {
+    "natoms": 32,
+    "note": "lattice not centred: the conventional cell is primitive",
+    "spglib_find_primitive_natoms": 32
+   }
+  },
+  "KDP_c_midH": {
+   "name": "KDP_c_midH",
+   "conventional": {
+    "natoms": 32,
+    "formula": "H8K4O16P4",
+    "cellpar": [
+     7.4521,
+     7.4521,
+     6.974,
+     90.0,
+     90.0,
+     90.0
+    ],
+    "lattice_vectors_A": [
+     [
+      7.4521,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      7.4521,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      6.974
+     ]
+    ],
+    "volume_A3": 387.2927,
+    "spacegroup": "I-42d",
+    "number": 122,
+    "spacegroup_symprec_1em2": "I-42d",
+    "pointgroup": "-42m",
+    "hall": "I -4 2bw",
+    "wyckoffs": "abde"
+   },
+   "frame": "Cartesian x||a, y||b, z||c of the tetragonal cell",
+   "rotation_to_tetragonal_frame": {
+    "R": [
+     [
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      1.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "theta_deg": 0.0
+   },
+   "chemistry": {
+    "formula": "H8K4O16P4",
+    "natoms": 32,
+    "P_O": [
+     1.54
+    ],
+    "K_O_min": 2.827,
+    "O_O_min": 2.494,
+    "min_distance": 1.247,
+    "O_O_hbond": [
+     2.494
+    ],
+    "n_hbond": 8,
+    "O_H": [
+     1.247
+    ],
+    "H_O_acceptor": [
+     1.247
+    ],
+    "H_H_min": 3.525,
+    "sane": true
+   },
+   "files": {
+    "structures/ordered/KDP_c_midH.cif": {
+     "ok": true,
+     "max_cell_dev": 0.0,
+     "max_pos_dev_A": 1.5485390747471684e-15
+    },
+    "structures/ordered/KDP_c_midH.extxyz": {
+     "ok": true,
+     "max_cell_dev": 0.0,
+     "max_pos_dev_A": 4.000000553872063e-09
+    },
+    "structures/ordered/KDP_c_midH_primitive.extxyz": {
+     "ok": true,
+     "max_cell_dev": 0.0,
+     "max_pos_dev_A": 4.0000005797267284e-09
+    }
+   },
+   "primitive": {
+    "natoms": 16,
+    "formula": "H4K2O8P2",
+    "lattice_vectors_A": [
+     [
+      -3.72605,
+      3.72605,
+      3.487
+     ],
+     [
+      3.72605,
+      -3.72605,
+      3.487
+     ],
+     [
+      3.72605,
+      3.72605,
+      -3.487
+     ]
+    ],
+    "transformation_rows_in_conventional_basis": [
+     [
+      -0.5,
+      0.5,
+      0.5
+     ],
+     [
+      0.5,
+      -0.5,
+      0.5
+     ],
+     [
+      0.5,
+      0.5,
+      -0.5
+     ]
+    ],
+    "spacegroup": "I-42d",
+    "number": 122,
+    "same_spacegroup": true,
+    "spglib_find_primitive_natoms": 16
+   }
+  }
+ },
+ "rt_expansion": {
+  "own_sites": 40,
+  "gemmi_get_all_unit_cell_sites": 32,
+  "n_H_half_sites": 16,
+  "n_bonds": 8,
+  "half_site_separation_A": [
+   0.3669,
+   0.3669
+  ],
+  "O_H_half_site_A": 1.0657
+ },
+ "ice_rule_enumeration": {
+  "n_choices": 256,
+  "n_ice_rule": 18,
+  "classes": [
+   {
+    "spacegroup": "Cc",
+    "number": 9,
+    "pointgroup": "m",
+    "polar": true,
+    "n_configs": 4,
+    "configs": [
+     "00000011",
+     "00110000",
+     "11001111",
+     "11111100"
+    ],
+    "PO4_proton_pairs": {
+     "lateral": 4
+    },
+    "dipole_proxy_of_first_config": [
+     -1.599,
+     1.599,
+     0.0
+    ]
+   },
+   {
+    "spacegroup": "Fdd2",
+    "number": 43,
+    "pointgroup": "mm2",
+    "polar": true,
+    "n_configs": 2,
+    "configs": [
+     "00001100",
+     "11110011"
+    ],
+    "PO4_proton_pairs": {
+     "polar": 4
+    },
+    "dipole_proxy_of_first_config": [
+     -0.0,
+     -0.0,
+     4.558
+    ]
+   },
+   {
+    "spacegroup": "P2_1",
+    "number": 4,
+    "pointgroup": "2",
+    "polar": true,
+    "n_configs": 8,
+    "configs": [
+     "00010010",
+     "00100001",
+     "01000111",
+     "01110100",
+     "10001011",
+     "10111000",
+     "11011110",
+     "11101101"
+    ],
+    "PO4_proton_pairs": {
+     "lateral": 4
+    },
+    "dipole_proxy_of_first_config": [
+     -0.0,
+     1.599,
+     0.0
+    ]
+   },
+   {
+    "spacegroup": "P2_12_12_1",
+    "number": 19,
+    "pointgroup": "222",
+    "polar": false,
+    "n_configs": 4,
+    "configs": [
+     "01010110",
+     "01100101",
+     "10011010",
+     "10101001"
+    ],
+    "PO4_proton_pairs": {
+     "lateral": 4
+    },
+    "dipole_proxy_of_first_config": [
+     -0.0,
+     0.0,
+     0.0
+    ]
+   }
+  ],
+  "note": "bits: per O-H...O bond (order of REPORT pairs), which of the two half-occupied H sites is kept; classes = orbits under the 16 symmetry operations of I-42d (domain states of one ordering)",
+  "selected": {
+   "bits": "01010110",
+   "spacegroup": "P2_12_12_1",
+   "rule": "ice rules; non-polar point group (like the real paraelectric phase); highest point-group order among non-polar classes; first configuration of that class in enumeration order (the others are domain states)"
+  }
+ },
+ "model_c_construction": {
+  "H_position": "midpoint of the two O atoms of each O-H...O bond",
+  "half_site_mean_to_OO_midpoint_A": 0.006111,
+  "note": "both points lie on the 2-fold axis through the bond (Wyckoff 8d); the experimental O-H...O bond is slightly bent",
+  "H_wyckoff": [
+   "d"
+  ]
+ },
+ "model_a_frame": {
+  "candidates": [
+   {
+    "k90": 1,
+    "polar_axis_reversed": false,
+    "heavy_RMSD_A": 0.0436,
+    "heavy_max_A": 0.0837,
+    "origin_shift": [
+     0.0,
+     0.5,
+     0.25
+    ],
+    "H_to_nearest_half_site_max_A": 0.0993,
+    "matched_half_sites": [
+     4,
+     5,
+     6,
+     7,
+     12,
+     13,
+     14,
+     15
+    ],
+    "theta_deg": 135.246,
+    "R_exact": [
+     [
+      -0.7101350339474117,
+      0.704065503742733,
+      0.0
+     ],
+     [
+      -0.704065503742733,
+      -0.7101350339474117,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "k90": 1,
+    "polar_axis_reversed": true,
+    "heavy_RMSD_A": 0.0436,
+    "heavy_max_A": 0.0837,
+    "origin_shift": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "H_to_nearest_half_site_max_A": 0.0993,
+    "matched_half_sites": [
+     8,
+     9,
+     10,
+     11,
+     16,
+     17,
+     18,
+     19
+    ],
+    "theta_deg": 135.246,
+    "R_exact": [
+     [
+      -0.7101350339474117,
+      0.704065503742733,
+      0.0
+     ],
+     [
+      0.704065503742733,
+      0.7101350339474117,
+      -0.0
+     ],
+     [
+      -0.0,
+      -0.0,
+      -1.0
+     ]
+    ]
+   },
+   {
+    "k90": 3,
+    "polar_axis_reversed": false,
+    "heavy_RMSD_A": 0.0436,
+    "heavy_max_A": 0.0837,
+    "origin_shift": [
+     0.0,
+     0.5,
+     0.25
+    ],
+    "H_to_nearest_half_site_max_A": 0.0993,
+    "matched_half_sites": [
+     4,
+     5,
+     6,
+     7,
+     12,
+     13,
+     14,
+     15
+    ],
+    "theta_deg": -44.754,
+    "R_exact": [
+     [
+      0.7101350339474117,
+      -0.704065503742733,
+      0.0
+     ],
+     [
+      0.704065503742733,
+      0.7101350339474117,
+      -0.0
+     ],
+     [
+      0.0,
+      0.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "k90": 3,
+    "polar_axis_reversed": true,
+    "heavy_RMSD_A": 0.0436,
+    "heavy_max_A": 0.0837,
+    "origin_shift": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "H_to_nearest_half_site_max_A": 0.0993,
+    "matched_half_sites": [
+     8,
+     9,
+     10,
+     11,
+     16,
+     17,
+     18,
+     19
+    ],
+    "theta_deg": -44.754,
+    "R_exact": [
+     [
+      0.7101350339474117,
+      -0.704065503742733,
+      0.0
+     ],
+     [
+      -0.704065503742733,
+      -0.7101350339474117,
+      0.0
+     ],
+     [
+      -0.0,
+      -0.0,
+      -1.0
+     ]
+    ]
+   },
+   {
+    "k90": 0,
+    "polar_axis_reversed": false,
+    "heavy_RMSD_A": 0.9997,
+    "heavy_max_A": 1.2238,
+    "origin_shift": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "H_to_nearest_half_site_max_A": 1.9661,
+    "matched_half_sites": [
+     8,
+     9,
+     10,
+     11,
+     16,
+     17,
+     18,
+     19
+    ],
+    "theta_deg": 44.754,
+    "R_exact": [
+     [
+      0.7101350339474117,
+      0.704065503742733,
+      0.0
+     ],
+     [
+      -0.704065503742733,
+      0.7101350339474117,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "k90": 0,
+    "polar_axis_reversed": true,
+    "heavy_RMSD_A": 0.9997,
+    "heavy_max_A": 1.2238,
+    "origin_shift": [
+     0.5,
+     0.0,
+     0.75
+    ],
+    "H_to_nearest_half_site_max_A": 1.9661,
+    "matched_half_sites": [
+     4,
+     5,
+     6,
+     7,
+     12,
+     13,
+     14,
+     15
+    ],
+    "theta_deg": 44.754,
+    "R_exact": [
+     [
+      0.7101350339474117,
+      0.704065503742733,
+      0.0
+     ],
+     [
+      0.704065503742733,
+      -0.7101350339474117,
+      0.0
+     ],
+     [
+      -0.0,
+      -0.0,
+      -1.0
+     ]
+    ]
+   },
+   {
+    "k90": 2,
+    "polar_axis_reversed": false,
+    "heavy_RMSD_A": 0.9997,
+    "heavy_max_A": 1.2238,
+    "origin_shift": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "H_to_nearest_half_site_max_A": 1.9661,
+    "matched_half_sites": [
+     8,
+     9,
+     10,
+     11,
+     16,
+     17,
+     18,
+     19
+    ],
+    "theta_deg": -135.246,
+    "R_exact": [
+     [
+      -0.7101350339474117,
+      -0.704065503742733,
+      -0.0
+     ],
+     [
+      0.704065503742733,
+      -0.7101350339474117,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "k90": 2,
+    "polar_axis_reversed": true,
+    "heavy_RMSD_A": 0.9997,
+    "heavy_max_A": 1.2238,
+    "origin_shift": [
+     0.5,
+     0.0,
+     0.75
+    ],
+    "H_to_nearest_half_site_max_A": 1.9661,
+    "matched_half_sites": [
+     4,
+     5,
+     6,
+     7,
+     12,
+     13,
+     14,
+     15
+    ],
+    "theta_deg": -135.246,
+    "R_exact": [
+     [
+      -0.7101350339474117,
+      -0.704065503742733,
+      -0.0
+     ],
+     [
+      -0.704065503742733,
+      0.7101350339474117,
+      0.0
+     ],
+     [
+      -0.0,
+      -0.0,
+      -1.0
+     ]
+    ]
+   }
+  ],
+  "chosen": {
+   "k90": 3,
+   "polar_axis_reversed": false,
+   "heavy_RMSD_A": 0.0436,
+   "theta_exact_deg": -44.754,
+   "theta_used_deg": -45.0,
+   "R": [
+    [
+     0.7071067811865476,
+     -0.7071067811865475,
+     0.0
+    ],
+    [
+     0.7071067811865475,
+     0.7071067811865476,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ]
+  },
+  "angle_A1_A2_deg": 90.492,
+  "H_pattern_matches_ice_config": "00001100 (Fdd2)",
+  "note": "R rows = tetragonal x_t, y_t, z_t axes written in the Fdd2 Cartesian frame (x||a_o, y||b_o, z||c); vectors v_t = R v_o, rank-3 tensors d_t[i,j,k] = R[i,l] R[j,m] R[k,n] d_o[l,m,n]. Candidates whose heavy-atom RMSD is small differ only by proper operations of -42m (E, C2x, C2y, C2z), which leave d14 and d36 unchanged"
+ },
+ "pairs": [
+  [
+   4,
+   18
+  ],
+  [
+   5,
+   19
+  ],
+  [
+   6,
+   8
+  ],
+  [
+   7,
+   9
+  ],
+  [
+   10,
+   12
+  ],
+  [
+   11,
+   13
+  ],
+  [
+   14,
+   16
+  ],
+  [
+   15,
+   17
+  ]
+ ],
+ "checks": {
+  "a_spacegroup_Fdd2": true,
+  "a_chemistry_and_ice_rules": true,
+  "a_frame_unique_match": true,
+  "a_H_pattern_is_ferroelectric_ice_config": true,
+  "b_chemistry_and_ice_rules": true,
+  "b_nonpolar": true,
+  "c_spacegroup_I-42d": true,
+  "c_chemistry": true,
+  "c_H_on_8d_and_symmetric": true,
+  "files_roundtrip": true,
+  "primitive_same_spacegroup": true,
+  "primitive_count_matches_spglib": true
+ }
+}

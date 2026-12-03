@@ -1,0 +1,70 @@
+{
+ "note": "29 Nov 2026 (sciss0), 30 Nov 2026 (hse added): stage-5 DFPT eps_inf (local fields included, static) vs the IPA optic eps at its lowest frequency (0.00816 eV), same scissor, for SA_Cl from the rit-hpc Q2 chain, cases sciss0 (dfpt_sciss 0) and hse (NC HSE scissor 0.051269 Ha, results/stage2/SA_Cl/scissor_nc.json); scripts/dfpt_eps_lf.py unchanged (313ea5b5). SA_ClO4 is the control, copied unchanged from results/stage5/dfpt_eps_lf_config_KDP_b_20261119.json (must reproduce its committed rows). The SA_Cl sciss0 IPA reference carries the optic scissor guard 1e-10 Ha in place of 0 (owner's NaN rule, 26 Nov 2026: effect <= 1.3e-8 relative, validation/v4/SA_Cl/diag_sc1e-10/NAN_GUARD.md); the script's scissor check (|scissor - ipa_sciss_Ha| <= 5e-8) takes ipa_sciss_Ha = 1e-10 as given, so no script change is needed. Run dates in dfpt_settings are UTC. Static eps_inf only.",
+ "systems": {
+  "SA_ClO4": {
+   "frame": "calculation frame x||a, y||b, z = x cross y (P2_1, point group 2)",
+   "dfpt_settings": "ABINIT 10.0.3 DFPT (PBE), k 7x3x4 Gamma-centred half (kptopt 2), nband nocc (92), ecut 42 Ha; snlo-s2 (gcp-skdt-1); CONTROL: committed rows 0d359c1",
+   "out": "results/stage5/SA_ClO4/eps_inf_lf_vs_ipa",
+   "cases": [
+    {
+     "case": "sciss0",
+     "emacro": "results/stage5/SA_ClO4/emacro_cart.txt",
+     "section": "sciss0",
+     "anaddb_nc": "results/stage5/SA_ClO4/anaddb_eps_sciss0_anaddb.nc",
+     "ddb": "results/stage5/SA_ClO4/eps_sciss0_DDB",
+     "expect_sciss_Ha": 0.0,
+     "ipa": "results/stage3/SA_ClO4/production/optic_pbe_analysis.json",
+     "ipa_sciss_Ha": 0.0,
+     "ipa_label": "ABINIT 10.0.3 optic PBE, no scissor",
+     "control_delta_n": 0.1469
+    },
+    {
+     "case": "hse",
+     "emacro": "results/stage5/SA_ClO4/emacro_cart.txt",
+     "section": "hse",
+     "anaddb_nc": "results/stage5/SA_ClO4/anaddb_eps_hse_anaddb.nc",
+     "ddb": "results/stage5/SA_ClO4/eps_hse_DDB",
+     "expect_sciss_Ha": 0.0440294,
+     "scissor_note": "(NC HSE scissor, results/stage2/SA_ClO4/scissor_nc.json)",
+     "ipa": "results/stage3/SA_ClO4/production_ar1083/optic_hse_analysis.json",
+     "ipa_sciss_Ha": 0.0440294,
+     "ipa_label": "ABINIT 10.8.3 optic, NC scissor",
+     "control_delta_n": 0.12807
+    }
+   ]
+  },
+  "SA_Cl": {
+   "frame": "calculation frame x||a (7.4608 A), y||b (7.7278 A), z||c (31.694 A) of the orthorhombic Pbnb (Pccn) cell (point group mmm, eps diagonal)",
+   "dfpt_settings": "ABINIT 10.0.3 DFPT (PBE), k 5x4x1 Gamma-centred half (kptopt 2, 11 k), nband nocc (272), ecut 42 Ha, tolvrs 1e-12 (E-field; DDK and NSCF tolwfr 1e-22); PBE+D3(BJ) fixed-cell geometry at the X-ray cell (= the V4 optics input); GS = s3's V4 gso (gso_DEN 999ba893, gso_WFK 6af15525), NSCF half rerun on rit-hpc (eigenvalues = s6's to 3.4e-15 Ha); rit-hpc (own hardware), ABINIT 10.0.3 be6b0e90 (mrgddb 9f1212fb, anaddb c5e8dae4), 11 ranks (DDK, E-field), 26-29 Nov 2026",
+   "out": "results/stage5/SA_Cl/eps_inf_lf_vs_ipa",
+   "cases": [
+    {
+     "case": "sciss0",
+     "emacro": "results/stage5/SA_Cl/emacro_cart.txt",
+     "section": "sciss0",
+     "anaddb_nc": "results/stage5/SA_Cl/anaddb_eps_sciss0_anaddb.nc",
+     "ddb": "results/stage5/SA_Cl/eps_sciss0_DDB",
+     "expect_sciss_Ha": 0.0,
+     "ipa": "results/stage3/SA_Cl/msi_reruns_ar1083/optic_pbe_analysis.json",
+     "ipa_sciss_Ha": 1e-10,
+     "ipa_label": "ABINIT 10.8.3 optic PBE, scissor 1e-10 Ha guard (0 of record; owner's NaN rule 26 Nov), nband_sum 1632 (6 x nocc); V4 A3 route on the s3 production IBZ WFK; msi rerun, archive /root/sulfa-nlo-archive/msi/v4_reruns/SA_Cl/run/optic_pbe",
+     "source": "rit-hpc:/data/runs/q2_SA_Cl/SA_Cl/05_abinit_dfpt_eps (main copy: nscf_half, mrgddb, anaddb; DDK and E-field lanes rit-hpc:/data/runs/q2_SA_Cl/lanes/dfpt_<step>/SA_Cl/05_abinit_dfpt_eps); archive /root/sulfa-nlo-archive/rit-hpc/autobackup/SA_Cl-dfpt_anaddb_sciss0/work (keeper copy, md5 both ends, MD5SUMS 8bb66847)"
+    },
+    {
+     "case": "hse",
+     "emacro": "results/stage5/SA_Cl/emacro_cart.txt",
+     "section": "hse",
+     "anaddb_nc": "results/stage5/SA_Cl/anaddb_eps_hse_anaddb.nc",
+     "ddb": "results/stage5/SA_Cl/eps_hse_DDB",
+     "expect_sciss_Ha": 0.051269,
+     "scissor_note": "(NC HSE scissor, results/stage2/SA_Cl/scissor_nc.json)",
+     "scissor_check": "dfpt_sciss and optic scissor equal the NC HSE scissor of record exactly (as written: E-field inputs dfpt_sciss 0.0512690000; merged DDB title 0.0512690000; DDB header dfpt_sciss 0.51269000000000D-01; optic_hse.in scissor 0.0512690000; optic_hse_analysis.json scissor 0.051269; results/stage2/SA_Cl/scissor_nc.json scissor_Ha 0.051269; all parse to the same double, |difference| 0 Ha; results/stage2/SA_Cl/scissor_nc.json also gives scissor_eV 1.3951; summary.csv row SA_Cl scissor_NC cites results/stage2/SA_Cl/scissor_nc.json)",
+     "ipa": "results/stage3/SA_Cl/msi_reruns_ar1083/optic_hse_analysis.json",
+     "ipa_sciss_Ha": 0.051269,
+     "ipa_label": "ABINIT 10.8.3 optic, NC scissor 0.051269 Ha, nband_sum 1632 (6 x nocc); V4 A3 route on the s3 production IBZ WFK; msi rerun, archive /root/sulfa-nlo-archive/msi/v4_reruns/SA_Cl/run/optic_hse",
+     "source": "rit-hpc:/data/runs/q2_SA_Cl/SA_Cl/05_abinit_dfpt_eps (main copy: nscf_half, mrgddb, anaddb; DDK and E-field lanes rit-hpc:/data/runs/q2_SA_Cl/lanes/dfpt_<step>/SA_Cl/05_abinit_dfpt_eps); archive /root/sulfa-nlo-archive/rit-hpc/autobackup/SA_Cl-dfpt_anaddb_hse/work (keeper copy, md5 both ends, MD5SUMS 9a09dfa0)"
+    }
+   ]
+  }
+ }
+}

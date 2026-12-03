@@ -1,0 +1,1523 @@
+{
+ "checks": [
+  {
+   "check": "T = R_LF(SA_NO3)/R_LF(KDP_a) vs RESULT_q3 T_KP",
+   "expected": 0.7513565202184069,
+   "got": 0.7513565202184069,
+   "kind": "rel",
+   "pass": true,
+   "tol": 1e-14
+  },
+  {
+   "check": "T vs derived2",
+   "expected": 0.7513565202184069,
+   "got": 0.7513565202184069,
+   "kind": "rel",
+   "pass": true,
+   "tol": 1e-14
+  },
+  {
+   "check": "T^2 vs derived2",
+   "expected": 0.5645366204747133,
+   "got": 0.5645366204747133,
+   "kind": "rel",
+   "pass": true,
+   "tol": 1e-14
+  },
+  {
+   "check": "exact-sum SA_NO3/KDP_a powder ratio vs san_powder_benchmark.json (Fibonacci)",
+   "expected": 5.999489885942104,
+   "got": 5.999490267028662,
+   "kind": "rel",
+   "pass": true,
+   "tol": 2e-06
+  },
+  {
+   "check": "exact-sum SA_NO3/KDP_b powder ratio vs kdpb_benchmarks.json (Fibonacci)",
+   "expected": 6.380749005144776,
+   "got": 6.3807494344083935,
+   "kind": "rel",
+   "pass": true,
+   "tol": 2e-06
+  },
+  {
+   "check": "L188 measured",
+   "expected": 2.5,
+   "got": 2.5,
+   "kind": "eq",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "T^2-scaled estimate vs derived2",
+   "expected": 3.386931744781979,
+   "got": 3.386931744781979,
+   "kind": "rel",
+   "pass": true,
+   "tol": 1e-14
+  },
+  {
+   "check": "T^2-scaled estimate with the exact-sum ratio (2 decimals)",
+   "expected": "3.39",
+   "got": "3.39",
+   "kind": "eq",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "R7 this_system change_rel xx = R1_hse/R1_sciss0 - 1",
+   "expected": -0.0396155172947954,
+   "got": -0.0396155172947954,
+   "kind": "rel",
+   "pass": true,
+   "tol": 1e-12
+  },
+  {
+   "check": "R7 KDP_a change_rel xx = R1_hse/R1_sciss0 - 1",
+   "expected": -0.00630376466193816,
+   "got": -0.00630376466193816,
+   "kind": "rel",
+   "pass": true,
+   "tol": 1e-12
+  },
+  {
+   "check": "R7 this_system change_rel yy = R1_hse/R1_sciss0 - 1",
+   "expected": -0.04566894776341446,
+   "got": -0.04566894776341446,
+   "kind": "rel",
+   "pass": true,
+   "tol": 1e-12
+  },
+  {
+   "check": "R7 KDP_a change_rel yy = R1_hse/R1_sciss0 - 1",
+   "expected": -0.008947069920751005,
+   "got": -0.008947069920751005,
+   "kind": "rel",
+   "pass": true,
+   "tol": 1e-12
+  },
+  {
+   "check": "R7 this_system change_rel zz = R1_hse/R1_sciss0 - 1",
+   "expected": -0.03682127643450417,
+   "got": -0.03682127643450417,
+   "kind": "rel",
+   "pass": true,
+   "tol": 1e-12
+  },
+  {
+   "check": "R7 KDP_a change_rel zz = R1_hse/R1_sciss0 - 1",
+   "expected": -0.0077867986221275,
+   "got": -0.0077867986221275,
+   "kind": "rel",
+   "pass": true,
+   "tol": 1e-12
+  },
+  {
+   "check": "R1 > 1 on both sides and at both scissors (IPA over local-field)",
+   "expected": true,
+   "got": true,
+   "kind": "eq",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "R1 falls from scissor 0 to the HSE scissor (SA_NO3 and KDP_a, every axis label)",
+   "expected": true,
+   "got": true,
+   "kind": "eq",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "T_lin change xx vs derived2",
+   "expected": 3.4685850545007613,
+   "got": 3.4685850545007613,
+   "kind": "abs",
+   "pass": true,
+   "tol": 1e-12
+  },
+  {
+   "check": "R7 bound xx vs derived2",
+   "expected": -3.331175263285724,
+   "got": -3.331175263285724,
+   "kind": "abs",
+   "pass": true,
+   "tol": 1e-12
+  },
+  {
+   "check": "T_lin change yy vs derived2",
+   "expected": 3.847918157603858,
+   "got": 3.847918157603858,
+   "kind": "abs",
+   "pass": true,
+   "tol": 1e-12
+  },
+  {
+   "check": "R7 bound yy vs derived2",
+   "expected": -3.6721877842663453,
+   "got": -3.6721877842663453,
+   "kind": "abs",
+   "pass": true,
+   "tol": 1e-12
+  },
+  {
+   "check": "T_lin change zz vs derived2",
+   "expected": 3.0144434363019057,
+   "got": 3.0144434363019057,
+   "kind": "abs",
+   "pass": true,
+   "tol": 1e-12
+  },
+  {
+   "check": "R7 bound zz vs derived2",
+   "expected": -2.903447781237667,
+   "got": -2.903447781237667,
+   "kind": "abs",
+   "pass": true,
+   "tol": 1e-12
+  },
+  {
+   "check": "T_lin rises at the HSE scissor (every axis label)",
+   "expected": true,
+   "got": true,
+   "kind": "eq",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "static-point powder ratio = d_par2 ratio (san_powder_benchmark.json)",
+   "expected": 5.022435270100664,
+   "got": 5.022435270100664,
+   "kind": "rel",
+   "pass": true,
+   "tol": 1e-12
+  },
+  {
+   "check": "static-point variant vs derived2",
+   "expected": 2.835348633935633,
+   "got": 2.835348633935633,
+   "kind": "rel",
+   "pass": true,
+   "tol": 1e-12
+  },
+  {
+   "check": "L187 note prints the lowest-omega ratio",
+   "expected": "lowest omega 5.02 (x2.01",
+   "got": "(text)",
+   "kind": "in",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "L619 note prints T^2",
+   "expected": "T^2 = 0.5645",
+   "got": "(text)",
+   "kind": "in",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "L619 note prints the R7 bound",
+   "expected": "R7 indicative gap bound on T (linear evidence, xx/yy/zz): -3.33/-3.67/-2.90 %",
+   "got": "(text)",
+   "kind": "in",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "L619 note prints T at matched band fractions",
+   "expected": "0.7514/0.7304/0.7720",
+   "got": "(text)",
+   "kind": "in",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "L619 note prints T with both PEAD numerators",
+   "expected": "T with both PEAD numerators 0.7502",
+   "got": "(text)",
+   "kind": "in",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "L187 note prints computed / measured",
+   "expected": "computed / measured = 2.40",
+   "got": "(text)",
+   "kind": "in",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "GONOGO prints IPA vs KDP_a / measured",
+   "expected": "| 6.00 x KDP | 2.40 x measured |",
+   "got": "(text)",
+   "kind": "in",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "GONOGO prints IPA vs KDP_b / measured",
+   "expected": "| 6.38 x KDP | 2.55 x measured |",
+   "got": "(text)",
+   "kind": "in",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "GONOGO prints the KDP_a intensity factor R_LF^2",
+   "expected": "its square, 0.490",
+   "got": "(text)",
+   "kind": "in",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "L187 value",
+   "expected": "6.00",
+   "got": "6.00",
+   "kind": "eq",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "L203 value",
+   "expected": "6.38",
+   "got": "6.38",
+   "kind": "eq",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "L618 value",
+   "expected": "0.5259",
+   "got": "0.5259",
+   "kind": "eq",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "L520 value",
+   "expected": "0.6999",
+   "got": "0.6999",
+   "kind": "eq",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "L619 value",
+   "expected": "0.7514",
+   "got": "0.7514",
+   "kind": "eq",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "L1082 is SA_NO3 d11_1064nm_calc_Zhang2026",
+   "expected": "SA_NO3|d11_1064nm_calc_Zhang2026|pm/V",
+   "got": "SA_NO3|d11_1064nm_calc_Zhang2026|pm/V",
+   "kind": "eq",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "L1083 is SA_NO3 d12_1064nm_calc_Zhang2026",
+   "expected": "SA_NO3|d12_1064nm_calc_Zhang2026|pm/V",
+   "got": "SA_NO3|d12_1064nm_calc_Zhang2026|pm/V",
+   "kind": "eq",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "L1084 is SA_NO3 d13_1064nm_calc_Zhang2026",
+   "expected": "SA_NO3|d13_1064nm_calc_Zhang2026|pm/V",
+   "got": "SA_NO3|d13_1064nm_calc_Zhang2026|pm/V",
+   "kind": "eq",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "L1085 is SA_NO3 d15_1064nm_calc_Zhang2026",
+   "expected": "SA_NO3|d15_1064nm_calc_Zhang2026|pm/V",
+   "got": "SA_NO3|d15_1064nm_calc_Zhang2026|pm/V",
+   "kind": "eq",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "L1086 is SA_NO3 d24_1064nm_calc_Zhang2026",
+   "expected": "SA_NO3|d24_1064nm_calc_Zhang2026|pm/V",
+   "got": "SA_NO3|d24_1064nm_calc_Zhang2026|pm/V",
+   "kind": "eq",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "L1087 is SA_NO3 d33_1064nm_calc_Zhang2026",
+   "expected": "SA_NO3|d33_1064nm_calc_Zhang2026|pm/V",
+   "got": "SA_NO3|d33_1064nm_calc_Zhang2026|pm/V",
+   "kind": "eq",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "Zhang components (as printed)",
+   "expected": {
+    "d11": -1.87,
+    "d12": 0.66,
+    "d13": -0.08,
+    "d15": 0.14,
+    "d24": -0.72,
+    "d33": -0.07
+   },
+   "got": {
+    "d11": -1.87,
+    "d12": 0.66,
+    "d13": -0.08,
+    "d15": 0.14,
+    "d24": -0.72,
+    "d33": -0.07
+   },
+   "kind": "eq",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "Zhang powder: general vs explicit m formula",
+   "expected": 0.5469542857142857,
+   "got": 0.5469542857142857,
+   "kind": "rel",
+   "pass": true,
+   "tol": 1e-13
+  },
+  {
+   "check": "Zhang vector: general vs explicit m formula",
+   "expected": 1.1189101840630462,
+   "got": 1.1189101840630462,
+   "kind": "rel",
+   "pass": true,
+   "tol": 1e-13
+  },
+  {
+   "check": "Zhang septor: general vs explicit m formula",
+   "expected": 2.2781220336057504,
+   "got": 2.2781220336057504,
+   "kind": "rel",
+   "pass": true,
+   "tol": 1e-13
+  },
+  {
+   "check": "Zhang powder vs derived2 (exact)",
+   "expected": 0.5469542857142858,
+   "got": 0.5469542857142857,
+   "kind": "rel",
+   "pass": true,
+   "tol": 1e-13
+  },
+  {
+   "check": "Zhang powder vs derived2 (Fibonacci)",
+   "expected": 0.5469542859057628,
+   "got": 0.5469542857142857,
+   "kind": "rel",
+   "pass": true,
+   "tol": 1e-06
+  },
+  {
+   "check": "Zhang vector vs derived2",
+   "expected": 1.1189101840630464,
+   "got": 1.1189101840630462,
+   "kind": "rel",
+   "pass": true,
+   "tol": 1e-13
+  },
+  {
+   "check": "Zhang septor vs derived2",
+   "expected": 2.278122033605751,
+   "got": 2.2781220336057504,
+   "kind": "rel",
+   "pass": true,
+   "tol": 1e-13
+  },
+  {
+   "check": "ours powder: general vs explicit m formula",
+   "expected": 0.3732461111885676,
+   "got": 0.3732461111885676,
+   "kind": "rel",
+   "pass": true,
+   "tol": 1e-13
+  },
+  {
+   "check": "ours vector: general vs explicit m formula",
+   "expected": 0.6079770844590722,
+   "got": 0.6079770844590722,
+   "kind": "rel",
+   "pass": true,
+   "tol": 1e-13
+  },
+  {
+   "check": "ours septor: general vs explicit m formula",
+   "expected": 2.288685315307501,
+   "got": 2.288685315307501,
+   "kind": "rel",
+   "pass": true,
+   "tol": 1e-13
+  },
+  {
+   "check": "ours powder vs shg_values.json exact",
+   "expected": 0.37324611118856765,
+   "got": 0.3732461111885676,
+   "kind": "rel",
+   "pass": true,
+   "tol": 1e-13
+  },
+  {
+   "check": "ours vector vs shg_values.json",
+   "expected": 0.6079770844590723,
+   "got": 0.6079770844590722,
+   "kind": "rel",
+   "pass": true,
+   "tol": 1e-13
+  },
+  {
+   "check": "ours septor vs shg_values.json",
+   "expected": 2.288685315307501,
+   "got": 2.288685315307501,
+   "kind": "rel",
+   "pass": true,
+   "tol": 1e-13
+  },
+  {
+   "check": "L694 value",
+   "expected": "0.37325",
+   "got": "0.37325",
+   "kind": "eq",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "L695 value",
+   "expected": "0.6080",
+   "got": "0.6080",
+   "kind": "eq",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "L696 value",
+   "expected": "2.2887",
+   "got": "2.2887",
+   "kind": "eq",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "L635 value",
+   "expected": "0.6109",
+   "got": "0.6109",
+   "kind": "eq",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "ours first-member variant powder vs shg_values.json",
+   "expected": 0.3560322644555173,
+   "got": 0.35603226445551717,
+   "kind": "rel",
+   "pass": true,
+   "tol": 1e-13
+  },
+  {
+   "check": "ours first-member variant vector vs shg_values.json",
+   "expected": 0.4640065245780048,
+   "got": 0.46400652457800473,
+   "kind": "rel",
+   "pass": true,
+   "tol": 1e-13
+  },
+  {
+   "check": "ours first-member variant septor vs shg_values.json",
+   "expected": 2.340300714864053,
+   "got": 2.3403007148640524,
+   "kind": "rel",
+   "pass": true,
+   "tol": 1e-13
+  },
+  {
+   "check": "ours second-member variant powder vs shg_values.json",
+   "expected": 0.38715474266874733,
+   "got": 0.38715474266874733,
+   "kind": "rel",
+   "pass": true,
+   "tol": 1e-13
+  },
+  {
+   "check": "ours second-member variant vector vs shg_values.json",
+   "expected": 0.6806701044753624,
+   "got": 0.6806701044753624,
+   "kind": "rel",
+   "pass": true,
+   "tol": 1e-13
+  },
+  {
+   "check": "ours second-member variant septor vs shg_values.json",
+   "expected": 2.270157864061512,
+   "got": 2.270157864061512,
+   "kind": "rel",
+   "pass": true,
+   "tol": 1e-13
+  },
+  {
+   "check": "max |d_par| (1-D reduction) vs derived2 (Fibonacci + Nelder-Mead)",
+   "expected": 1.4992318373173485,
+   "got": 1.4992318373173472,
+   "kind": "rel",
+   "pass": true,
+   "tol": 1e-09
+  },
+  {
+   "check": "max |d_par|: direct 27-term evaluation at the maximising direction",
+   "expected": 1.4992318373173472,
+   "got": 1.4992318373173474,
+   "kind": "rel",
+   "pass": true,
+   "tol": 1e-12
+  },
+  {
+   "check": "max |d_par| direction vs derived2 (|n_x|, |n_y|, |n_z| within 1e-5)",
+   "expected": true,
+   "got": true,
+   "kind": "eq",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "Zhang |d11| (L1082) exceeds our max |d_par| over all directions",
+   "expected": true,
+   "got": true,
+   "kind": "eq",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "max |d_par| >= our largest |Re d_il| along an axis-type component (d11, d33)",
+   "expected": true,
+   "got": true,
+   "kind": "eq",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "Zhang powder rounding range within the first-order bound (+5 % slack)",
+   "expected": true,
+   "got": true,
+   "kind": "eq",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "Zhang vector rounding range within the first-order bound (+5 % slack)",
+   "expected": true,
+   "got": true,
+   "kind": "eq",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "Zhang septor rounding range within the first-order bound (+5 % slack)",
+   "expected": true,
+   "got": true,
+   "kind": "eq",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "NO3/KDP_a max|d|/d36 -0.3 change vs derived2",
+   "expected": 3.8733753060093523,
+   "got": 3.8733753060093523,
+   "kind": "abs",
+   "pass": true,
+   "tol": 1e-10
+  },
+  {
+   "check": "NO3/KDP_a max|d|/d36 +0.3 change vs derived2",
+   "expected": -3.7144767238631693,
+   "got": -3.7144767238631693,
+   "kind": "abs",
+   "pass": true,
+   "tol": 1e-10
+  },
+  {
+   "check": "NO3/KDP_a powder -0.3 change vs derived2 (exact vs Fibonacci)",
+   "expected": 11.942452387147306,
+   "got": 11.942452335230968,
+   "kind": "abs",
+   "pass": true,
+   "tol": 0.0002
+  },
+  {
+   "check": "NO3/KDP_a powder +0.3 change vs derived2 (exact vs Fibonacci)",
+   "expected": -9.65732653176865,
+   "got": -9.657326472256923,
+   "kind": "abs",
+   "pass": true,
+   "tol": 0.0002
+  },
+  {
+   "check": "L192 note prints the like-for-like powder changes (order +0.3/-0.3)",
+   "expected": "-9.7/+11.9 % like-for-like",
+   "got": "(text)",
+   "kind": "in",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "L189 note prints the like-for-like powder ratios vs KDP_a",
+   "expected": "shifted by the same -/+0.3 eV 6.716 / 5.999 / 5.420",
+   "got": "(text)",
+   "kind": "in",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "NO3/KDP_b max|d|/d36 -0.3 change vs derived2",
+   "expected": 3.8541610717278463,
+   "got": 3.8541610717278463,
+   "kind": "abs",
+   "pass": true,
+   "tol": 1e-10
+  },
+  {
+   "check": "NO3/KDP_b max|d|/d36 +0.3 change vs derived2",
+   "expected": -3.5659835395625783,
+   "got": -3.5659835395625783,
+   "kind": "abs",
+   "pass": true,
+   "tol": 1e-10
+  },
+  {
+   "check": "NO3/KDP_b powder -0.3 change vs derived2 (exact vs Fibonacci)",
+   "expected": 12.32415305639365,
+   "got": 12.324153011163919,
+   "kind": "abs",
+   "pass": true,
+   "tol": 0.0002
+  },
+  {
+   "check": "NO3/KDP_b powder +0.3 change vs derived2 (exact vs Fibonacci)",
+   "expected": -9.810652120141118,
+   "got": -9.810652065508584,
+   "kind": "abs",
+   "pass": true,
+   "tol": 0.0002
+  },
+  {
+   "check": "L204 note prints the like-for-like max|d|/d36 pair",
+   "expected": "like-for-like (both shifted) 2.376 / 2.206",
+   "got": "(text)",
+   "kind": "in",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "L203 note prints the like-for-like powder pair",
+   "expected": "like-for-like (both shifted) 7.167 / 5.755",
+   "got": "(text)",
+   "kind": "in",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "H2PO4/KDP_a max|d|/d36 -0.3 change vs derived2",
+   "expected": 1.4536014641100214,
+   "got": 1.4536014641100214,
+   "kind": "abs",
+   "pass": true,
+   "tol": 1e-10
+  },
+  {
+   "check": "H2PO4/KDP_a max|d|/d36 +0.3 change vs derived2",
+   "expected": -1.13331638308658,
+   "got": -1.13331638308658,
+   "kind": "abs",
+   "pass": true,
+   "tol": 1e-10
+  },
+  {
+   "check": "H2PO4/KDP_a powder -0.3 change vs derived2 (exact vs Fibonacci)",
+   "expected": 3.247475490351026,
+   "got": 3.2474759858567293,
+   "kind": "abs",
+   "pass": true,
+   "tol": 0.0002
+  },
+  {
+   "check": "H2PO4/KDP_a powder +0.3 change vs derived2 (exact vs Fibonacci)",
+   "expected": -2.52838412764661,
+   "got": -2.5283845090851464,
+   "kind": "abs",
+   "pass": true,
+   "tol": 0.0002
+  },
+  {
+   "check": "H2PO4/KDP_b max|d|/d36 -0.3 change vs derived2",
+   "expected": 1.4348348334744854,
+   "got": 1.4348348334744854,
+   "kind": "abs",
+   "pass": true,
+   "tol": 1e-10
+  },
+  {
+   "check": "H2PO4/KDP_b max|d|/d36 +0.3 change vs derived2",
+   "expected": -0.9808424890681566,
+   "got": -0.9808424890681566,
+   "kind": "abs",
+   "pass": true,
+   "tol": 1e-10
+  },
+  {
+   "check": "H2PO4/KDP_b powder -0.3 change vs derived2 (exact vs Fibonacci)",
+   "expected": 3.5995280821270903,
+   "got": 3.599528585652867,
+   "kind": "abs",
+   "pass": true,
+   "tol": 0.0002
+  },
+  {
+   "check": "H2PO4/KDP_b powder +0.3 change vs derived2 (exact vs Fibonacci)",
+   "expected": -2.6938086416609996,
+   "got": -2.6938090276073967,
+   "kind": "abs",
+   "pass": true,
+   "tol": 0.0002
+  },
+  {
+   "check": "L205 note prints the like-for-like max|d|/d36 pair",
+   "expected": "like-for-like (both shifted) 2.065 / 2.016",
+   "got": "(text)",
+   "kind": "in",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "ClO4/KDP_a max|d|/d36 -0.3 change vs derived2",
+   "expected": -6.6498710262379745,
+   "got": -6.6498710262379745,
+   "kind": "abs",
+   "pass": true,
+   "tol": 1e-10
+  },
+  {
+   "check": "ClO4/KDP_a max|d|/d36 +0.3 change vs derived2",
+   "expected": 5.149096046132229,
+   "got": 5.149096046132229,
+   "kind": "abs",
+   "pass": true,
+   "tol": 1e-10
+  },
+  {
+   "check": "ClO4/KDP_a powder -0.3 change vs derived2 (exact vs Fibonacci)",
+   "expected": -6.450818431603345,
+   "got": -6.4508183324586525,
+   "kind": "abs",
+   "pass": true,
+   "tol": 0.0002
+  },
+  {
+   "check": "ClO4/KDP_a powder +0.3 change vs derived2 (exact vs Fibonacci)",
+   "expected": 10.147446248792358,
+   "got": 10.147446201809007,
+   "kind": "abs",
+   "pass": true,
+   "tol": 0.0002
+  },
+  {
+   "check": "ClO4/KDP_b max|d|/d36 -0.3 change vs derived2",
+   "expected": -6.667138697024888,
+   "got": -6.667138697024888,
+   "kind": "abs",
+   "pass": true,
+   "tol": 1e-10
+  },
+  {
+   "check": "ClO4/KDP_b max|d|/d36 +0.3 change vs derived2",
+   "expected": 5.311258784277606,
+   "got": 5.311258784277606,
+   "kind": "abs",
+   "pass": true,
+   "tol": 1e-10
+  },
+  {
+   "check": "ClO4/KDP_b powder -0.3 change vs derived2 (exact vs Fibonacci)",
+   "expected": -6.131835021372067,
+   "got": -6.131834916153456,
+   "kind": "abs",
+   "pass": true,
+   "tol": 0.0002
+  },
+  {
+   "check": "ClO4/KDP_b powder +0.3 change vs derived2 (exact vs Fibonacci)",
+   "expected": 9.960508876280795,
+   "got": 9.960508823551528,
+   "kind": "abs",
+   "pass": true,
+   "tol": 0.0002
+  },
+  {
+   "check": "L189 note prints -0.3 / 0 / +0.3 values",
+   "expected": "1.0902 / 0.9578 / 0.8446",
+   "got": "(text)",
+   "kind": "in",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "L195 note prints -0.3 / 0 / +0.3 values",
+   "expected": "0.9474 / 0.8522 / 0.7717",
+   "got": "(text)",
+   "kind": "in",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "L330 note prints -0.3 / 0 / +0.3 values",
+   "expected": "0.2286 (d22) / 0.2235 (d22) / 0.2153 (d22)",
+   "got": "(text)",
+   "kind": "in",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "L190 note prints -0.3 / 0 / +0.3 values",
+   "expected": "0.4391 / 0.4008 / 0.3670",
+   "got": "(text)",
+   "kind": "in",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "L202 note prints -0.3 / 0 / +0.3 values",
+   "expected": "0.4588 / 0.4186 / 0.3828",
+   "got": "(text)",
+   "kind": "in",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "L625 value reproduced",
+   "expected": "2.390",
+   "got": "2.390",
+   "kind": "eq",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "L204 value reproduced",
+   "expected": "2.288",
+   "got": "2.288",
+   "kind": "eq",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "L626 value reproduced",
+   "expected": "2.126",
+   "got": "2.126",
+   "kind": "eq",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "L205 value reproduced",
+   "expected": "2.036",
+   "got": "2.036",
+   "kind": "eq",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "L627 value reproduced",
+   "expected": "0.558",
+   "got": "0.558",
+   "kind": "eq",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "L628 value reproduced",
+   "expected": "0.534",
+   "got": "0.534",
+   "kind": "eq",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "L629 value reproduced",
+   "expected": "2.341",
+   "got": "2.341",
+   "kind": "eq",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "L630 value reproduced",
+   "expected": "2.490",
+   "got": "2.490",
+   "kind": "eq",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "L631 value reproduced",
+   "expected": "0.236",
+   "got": "0.236",
+   "kind": "eq",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "L632 value reproduced",
+   "expected": "0.251",
+   "got": "0.251",
+   "kind": "eq",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "L164 value",
+   "expected": "0.4008",
+   "got": "0.4008",
+   "kind": "eq",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "L197 value",
+   "expected": "0.4186",
+   "got": "0.4186",
+   "kind": "eq",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "L633 value",
+   "expected": "0.2494",
+   "got": "0.2494",
+   "kind": "eq",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "L634 value",
+   "expected": "0.2419",
+   "got": "0.2419",
+   "kind": "eq",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "KDP spread max|d| salt-independent (NO3)",
+   "expected": -4.269017110513252,
+   "got": -4.269017110513252,
+   "kind": "abs",
+   "pass": true,
+   "tol": 1e-10
+  },
+  {
+   "check": "KDP spread powder salt-independent (NO3)",
+   "expected": 6.3548593365508665,
+   "got": 6.3548593365508665,
+   "kind": "abs",
+   "pass": true,
+   "tol": 1e-10
+  },
+  {
+   "check": "KDP spread max|d| salt-independent (H2PO4)",
+   "expected": -4.269017110513252,
+   "got": -4.269017110513262,
+   "kind": "abs",
+   "pass": true,
+   "tol": 1e-10
+  },
+  {
+   "check": "KDP spread powder salt-independent (H2PO4)",
+   "expected": 6.3548593365508665,
+   "got": 6.3548593365508665,
+   "kind": "abs",
+   "pass": true,
+   "tol": 1e-10
+  },
+  {
+   "check": "KDP spread max|d| salt-independent (ClO4)",
+   "expected": -4.269017110513252,
+   "got": -4.269017110513262,
+   "kind": "abs",
+   "pass": true,
+   "tol": 1e-10
+  },
+  {
+   "check": "KDP spread powder salt-independent (ClO4)",
+   "expected": 6.3548593365508665,
+   "got": 6.3548593365508665,
+   "kind": "abs",
+   "pass": true,
+   "tol": 1e-10
+  },
+  {
+   "check": "KDP spread max|d| vs derived2",
+   "expected": -4.269017110513252,
+   "got": -4.269017110513252,
+   "kind": "abs",
+   "pass": true,
+   "tol": 1e-10
+  },
+  {
+   "check": "KDP spread powder vs derived2 (exact vs Fibonacci)",
+   "expected": 6.354858937191166,
+   "got": 6.3548593365508665,
+   "kind": "abs",
+   "pass": true,
+   "tol": 0.0002
+  },
+  {
+   "check": "KDP spread from rows L204/L625 (3-decimal rows)",
+   "expected": "-4.3",
+   "got": "-4.3",
+   "kind": "eq",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "band 506->1012 vs derived2",
+   "expected": 3.3437695164689325,
+   "got": 3.343767125475023,
+   "kind": "abs",
+   "pass": true,
+   "tol": 0.0002
+  },
+  {
+   "check": "band 759->1012 vs derived2",
+   "expected": 3.478443408706494,
+   "got": 3.4784425695304,
+   "kind": "abs",
+   "pass": true,
+   "tol": 0.0002
+  },
+  {
+   "check": "band 506->1012 identical against KDP_b",
+   "expected": 3.343767125475023,
+   "got": 3.3437671254750203,
+   "kind": "abs",
+   "pass": true,
+   "tol": 1e-10
+  },
+  {
+   "check": "H2PO4_506 nband_sum",
+   "expected": 506,
+   "got": 506,
+   "kind": "eq",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "H2PO4_759 nband_sum",
+   "expected": 759,
+   "got": 759,
+   "kind": "eq",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "H2PO4 nband_sum",
+   "expected": 1012,
+   "got": 1012,
+   "kind": "eq",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "L196 value (max|d| 506 -> 1012)",
+   "expected": "4.05",
+   "got": "4.05",
+   "kind": "eq",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "nb14 1012 tensor equals the production 1012 tensor (1064 nm, every component, Re and Im)",
+   "expected": true,
+   "got": true,
+   "kind": "eq",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "H2PO4_nb14_1012 nband_sum, scissor, route, version",
+   "expected": "1012|0.044926|(R+AR)/2|10.8.3|False",
+   "got": "1012|0.044926|(R+AR)/2|10.8.3|False",
+   "kind": "eq",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "H2PO4_nb14_1288 nband_sum, scissor, route, version",
+   "expected": "1288|0.044926|(R+AR)/2|10.8.3|False",
+   "got": "1288|0.044926|(R+AR)/2|10.8.3|False",
+   "kind": "eq",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "band nb14 1012->1288 vs derived2",
+   "expected": 2.6747121791548873,
+   "got": 2.6747118713332587,
+   "kind": "abs",
+   "pass": true,
+   "tol": 0.0002
+  },
+  {
+   "check": "band nb14 1012->1288 identical against KDP_b",
+   "expected": 2.6747118713332587,
+   "got": 2.674711871333262,
+   "kind": "abs",
+   "pass": true,
+   "tol": 1e-10
+  },
+  {
+   "check": "L242 value (max|d| nb14 1012 -> 1288)",
+   "expected": "-1.04",
+   "got": "-1.04",
+   "kind": "eq",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "k-mesh d31 change vs derived2",
+   "expected": 14.63238066777754,
+   "got": 14.63238066777754,
+   "kind": "abs",
+   "pass": true,
+   "tol": 1e-10
+  },
+  {
+   "check": "L67 note prints d31 0.2862 -> 0.3281 (+14.6 %; 17 % of max)",
+   "expected": "d31 0.2862 -> 0.3281 pm/V (+14.6 %; 17 % of max)",
+   "got": "(text)",
+   "kind": "in",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "L67 value (max|d| change)",
+   "expected": "0.46",
+   "got": "0.46",
+   "kind": "eq",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "KDP_a_Fdd2 QE/ABINIT rows",
+   "expected": "KDP_a_Fdd2|Delta_n_static_QE_ph_LF_change|KDP_a_Fdd2|Delta_n_static_DFPT_sciss0_LF_change",
+   "got": "KDP_a_Fdd2|Delta_n_static_QE_ph_LF_change|KDP_a_Fdd2|Delta_n_static_DFPT_sciss0_LF_change",
+   "kind": "eq",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "KDP_a_Fdd2 QE - ABINIT from the 2-decimal rows (within 0.01)",
+   "expected": 0.970425541,
+   "got": 0.9700000000000006,
+   "kind": "abs",
+   "pass": true,
+   "tol": 0.0100001
+  },
+  {
+   "check": "KDP_b_ice QE/ABINIT rows",
+   "expected": "KDP_b_ice|Delta_n_static_QE_ph_LF_change|KDP_b_ice|Delta_n_static_DFPT_sciss0_LF_change",
+   "got": "KDP_b_ice|Delta_n_static_QE_ph_LF_change|KDP_b_ice|Delta_n_static_DFPT_sciss0_LF_change",
+   "kind": "eq",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "KDP_b_ice QE - ABINIT from the 2-decimal rows (within 0.01)",
+   "expected": -1.219897464,
+   "got": -1.2200000000000002,
+   "kind": "abs",
+   "pass": true,
+   "tol": 0.0100001
+  },
+  {
+   "check": "KDP_c_midH QE/ABINIT rows",
+   "expected": "KDP_c_midH|Delta_n_static_QE_ph_LF_change|KDP_c_midH|Delta_n_static_DFPT_sciss0_LF_change",
+   "got": "KDP_c_midH|Delta_n_static_QE_ph_LF_change|KDP_c_midH|Delta_n_static_DFPT_sciss0_LF_change",
+   "kind": "eq",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "KDP_c_midH QE - ABINIT from the 2-decimal rows (within 0.01)",
+   "expected": -0.8281746151,
+   "got": -0.8300000000000001,
+   "kind": "abs",
+   "pass": true,
+   "tol": 0.0100001
+  },
+  {
+   "check": "SA_H2PO4 QE/ABINIT rows",
+   "expected": "SA_H2PO4|Delta_n_static_QE_ph_LF_change|SA_H2PO4|Delta_n_static_DFPT_sciss0_LF_change",
+   "got": "SA_H2PO4|Delta_n_static_QE_ph_LF_change|SA_H2PO4|Delta_n_static_DFPT_sciss0_LF_change",
+   "kind": "eq",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "SA_H2PO4 QE - ABINIT from the 2-decimal rows (within 0.01)",
+   "expected": 0.8698854008,
+   "got": 0.870000000000001,
+   "kind": "abs",
+   "pass": true,
+   "tol": 0.0100001
+  },
+  {
+   "check": "SA_ClO4 QE/ABINIT rows",
+   "expected": "SA_ClO4|Delta_n_static_QE_ph_LF_change|SA_ClO4|Delta_n_static_DFPT_sciss0_LF_change",
+   "got": "SA_ClO4|Delta_n_static_QE_ph_LF_change|SA_ClO4|Delta_n_static_DFPT_sciss0_LF_change",
+   "kind": "eq",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "SA_ClO4 QE - ABINIT from the 2-decimal rows (within 0.01)",
+   "expected": -0.2303263596,
+   "got": -0.2400000000000002,
+   "kind": "abs",
+   "pass": true,
+   "tol": 0.0100001
+  },
+  {
+   "check": "SA_NO3 QE/ABINIT rows",
+   "expected": "SA_NO3|Delta_n_static_QE_ph_LF_change|SA_NO3|Delta_n_static_DFPT_sciss0_LF_change",
+   "got": "SA_NO3|Delta_n_static_QE_ph_LF_change|SA_NO3|Delta_n_static_DFPT_sciss0_LF_change",
+   "kind": "eq",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "SA_NO3 QE - ABINIT from the 2-decimal rows (within 0.01)",
+   "expected": 0.2900012504,
+   "got": 0.2900000000000027,
+   "kind": "abs",
+   "pass": true,
+   "tol": 0.0100001
+  },
+  {
+   "check": "max |QE - ABINIT| system",
+   "expected": "KDP_b_ice",
+   "got": "KDP_b_ice",
+   "kind": "eq",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "max |QE - ABINIT| vs derived2",
+   "expected": 1.219897464,
+   "got": 1.219897464,
+   "kind": "abs",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "lf README prints 'within 1.22 percentage points (largest: KDP_b_ice)'",
+   "expected": "agree within 1.22 percentage points (largest: KDP_b_ice)",
+   "got": "(text)",
+   "kind": "in",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "L845 note prints QE - ABINIT",
+   "expected": "QE - ABINIT -1.22 percentage points",
+   "got": "(text)",
+   "kind": "in",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "max without KDP_c unchanged",
+   "expected": 1.219897464,
+   "got": 1.219897464,
+   "kind": "abs",
+   "pass": true,
+   "tol": 0.0
+  }
+ ],
+ "expected_row_values": {
+  "KDP_b_ice|Delta_n_static_LF_change_QE_ph_minus_ABINIT_DFPT_sciss0_max_abs_6_systems": "1.22",
+  "KDP_b_ice|salt_max_abs_d_over_d36_ratio_rel_change_KDP_b_vs_KDP_a_1064nm_production_ar1083": "-4.27",
+  "KDP_b_ice|salt_powder_SHG_ratio_rel_change_KDP_b_vs_KDP_a_1064nm_production_ar1083": "6.35",
+  "SA_ClO4|max_abs_d_over_KDP_a_d36_1064nm_scissor_sensitivity_like_for_like_a8_ar1083": "-6.6/+5.1",
+  "SA_ClO4|max_abs_d_over_KDP_b_d36_1064nm_scissor_sensitivity_like_for_like_a8_ar1083": "-6.7/+5.3",
+  "SA_ClO4|powder_SHG_x_KDP_1064nm_scissor_sensitivity_like_for_like_a8_ar1083": "-6.5/+10.1",
+  "SA_ClO4|powder_SHG_x_KDP_b_1064nm_scissor_sensitivity_like_for_like_a8_ar1083": "-6.1/+10.0",
+  "SA_H2PO4|conv_k_d31_rel_change_63_250": "14.63",
+  "SA_H2PO4|max_abs_d_over_KDP_a_d36_1064nm_scissor_sensitivity_like_for_like_production_ar1083": "+1.5/-1.1",
+  "SA_H2PO4|max_abs_d_over_KDP_b_d36_1064nm_scissor_sensitivity_like_for_like_production_ar1083": "+1.4/-1.0",
+  "SA_H2PO4|powder_SHG_x_KDP_1064nm_nband_sum_rel_change_nb14_1012_1288_ar1083": "2.67",
+  "SA_H2PO4|powder_SHG_x_KDP_1064nm_nband_sum_scan_rel_change_759_1012_ar1083": "3.48",
+  "SA_H2PO4|powder_SHG_x_KDP_1064nm_nband_sum_scan_rel_change_ar1083": "3.34",
+  "SA_H2PO4|powder_SHG_x_KDP_1064nm_scissor_sensitivity_like_for_like_production_ar1083": "+3.2/-2.5",
+  "SA_H2PO4|powder_SHG_x_KDP_b_1064nm_scissor_sensitivity_like_for_like_production_ar1083": "+3.6/-2.7",
+  "SA_NO3|R_LF_linear_PBE_ratio_T_lin_to_KDP_a_rel_change_sciss0_to_HSE_xx_yy_zz": "+3.47/+3.85/+3.01",
+  "SA_NO3|R_LF_static_LDA_KP_ratio_T_indicative_gap_bound_R1_xx_yy_zz": "-3.33/-3.67/-2.90",
+  "SA_NO3|R_LF_static_LDA_KP_ratio_T_squared_to_KDP_a": "0.5645",
+  "SA_NO3|d_Kleinman_sym_septor_part_norm_1064nm_calc_Zhang2026_Kleinman_completed": "2.2781",
+  "SA_NO3|d_Kleinman_sym_septor_part_norm_1064nm_ratio_Zhang2026_over_production_Kleinman_member_variants_ar1083": "0.973/1.004",
+  "SA_NO3|d_Kleinman_sym_septor_part_norm_1064nm_ratio_Zhang2026_over_production_ar1083": "0.995",
+  "SA_NO3|d_Kleinman_sym_vector_part_norm_1064nm_calc_Zhang2026_Kleinman_completed": "1.1189",
+  "SA_NO3|d_Kleinman_sym_vector_part_norm_1064nm_ratio_Zhang2026_over_production_Kleinman_member_variants_ar1083": "2.411/1.644",
+  "SA_NO3|d_Kleinman_sym_vector_part_norm_1064nm_ratio_Zhang2026_over_production_ar1083": "1.840",
+  "SA_NO3|d_Kleinman_sym_vector_to_septor_norm_ratio_1064nm_calc_Zhang2026_Kleinman_completed": "0.491",
+  "SA_NO3|d_Kleinman_sym_vector_to_septor_norm_ratio_1064nm_production_ar1083": "0.266",
+  "SA_NO3|d_eff_rms_par_powder_1064nm_calc_Zhang2026_Kleinman_completed": "0.7396",
+  "SA_NO3|d_par_sq_powder_1064nm_calc_Zhang2026_Kleinman_completed": "0.54695",
+  "SA_NO3|d_par_sq_powder_1064nm_ratio_Zhang2026_over_production_Kleinman_member_variants_ar1083": "1.536/1.413",
+  "SA_NO3|d_par_sq_powder_1064nm_ratio_Zhang2026_over_production_ar1083": "1.465",
+  "SA_NO3|max_abs_d_over_KDP_a_d36_1064nm_scissor_sensitivity_like_for_like_production_ar1083": "+3.9/-3.7",
+  "SA_NO3|max_abs_d_over_KDP_b_d36_1064nm_scissor_sensitivity_like_for_like_production_ar1083": "+3.9/-3.6",
+  "SA_NO3|max_abs_d_par_over_directions_1064nm_production_ar1083": "1.4992",
+  "SA_NO3|powder_SHG_x_KDP_1064nm_LF_static_T2_scaled_estimate_over_measured_production_ar1083": "1.35",
+  "SA_NO3|powder_SHG_x_KDP_1064nm_LF_static_T2_scaled_estimate_production_ar1083": "3.39",
+  "SA_NO3|powder_SHG_x_KDP_1064nm_over_measured_production_ar1083": "2.40",
+  "SA_NO3|powder_SHG_x_KDP_1064nm_scissor_sensitivity_like_for_like_production_ar1083": "+11.9/-9.7",
+  "SA_NO3|powder_SHG_x_KDP_b_1064nm_over_measured_production_ar1083": "2.55",
+  "SA_NO3|powder_SHG_x_KDP_b_1064nm_scissor_sensitivity_like_for_like_production_ar1083": "+12.3/-9.8"
+ },
+ "inputs": {
+  "ClO4": {
+   "md5": "ae795c508b81b16c3b86f76f0c9f9b65",
+   "path": "results/stage3/SA_ClO4/a8_ar1083/optic_hse_nbs2024_analysis.json"
+  },
+  "ClO4_m": {
+   "md5": "c1e3fbc51e6939d9ab1044fb41bfff29",
+   "path": "results/stage3/SA_ClO4/a8_ar1083/optic_hse_minus300meV_nbs2024_analysis.json"
+  },
+  "ClO4_p": {
+   "md5": "e43233dea57b777ba339ca9966b85253",
+   "path": "results/stage3/SA_ClO4/a8_ar1083/optic_hse_plus300meV_nbs2024_analysis.json"
+  },
+  "GONOGO": {
+   "md5": "2b52a6af3e825c5c59c5da2e2f8a7967",
+   "path": "reports/gonogo/GONOGO_TABLE.md"
+  },
+  "H2PO4": {
+   "md5": "0c13fb5e0abc66ad406da2b81caf1025",
+   "path": "results/stage3/SA_H2PO4/production_ar1083/optic_hse_analysis.json"
+  },
+  "H2PO4_506": {
+   "md5": "d43572db133bc6a4ae218af474031571",
+   "path": "results/stage3/SA_H2PO4/production_ar1083/optic_hse_nbs506_analysis.json"
+  },
+  "H2PO4_759": {
+   "md5": "06635efdaa7d05dd4f3a3bde8d299fef",
+   "path": "results/stage3/SA_H2PO4/production_ar1083/optic_hse_nbs759_analysis.json"
+  },
+  "H2PO4_m": {
+   "md5": "887628f391610d0493c79ce24f8d6d23",
+   "path": "results/stage3/SA_H2PO4/production_ar1083/optic_hse_minus300meV_analysis.json"
+  },
+  "H2PO4_nb14_1012": {
+   "md5": "35b8129435a333efd03a5b23c23430e6",
+   "path": "results/stage3/SA_H2PO4/nb14_ar1083/optic_hse_nbs1012_analysis.json"
+  },
+  "H2PO4_nb14_1288": {
+   "md5": "ec3120cacb955d8a399b891f1f87ae05",
+   "path": "results/stage3/SA_H2PO4/nb14_ar1083/optic_hse_nbs1288_analysis.json"
+  },
+  "H2PO4_p": {
+   "md5": "33eca53ada55173c29b9155399862545",
+   "path": "results/stage3/SA_H2PO4/production_ar1083/optic_hse_plus300meV_analysis.json"
+  },
+  "KCONV": {
+   "md5": "b2dfe6d770c5fff5a4fdadd29b815ef9",
+   "path": "results/conv/compare_SA_H2PO4_k.json"
+  },
+  "KDP_a": {
+   "md5": "6105ddfb9904e666df1650fbcf0dee54",
+   "path": "results/stage3/KDP_a_Fdd2/production_ar1083/optic_hse_analysis.json"
+  },
+  "KDP_a_m": {
+   "md5": "9cec87e9be99cb683cbadaa944e32541",
+   "path": "results/stage3/KDP_a_Fdd2/production_ar1083/optic_hse_minus300meV_analysis.json"
+  },
+  "KDP_a_p": {
+   "md5": "b68b66c7bd7bd043e8a5cf8af356e746",
+   "path": "results/stage3/KDP_a_Fdd2/production_ar1083/optic_hse_plus300meV_analysis.json"
+  },
+  "KDP_b": {
+   "md5": "eeae75c74237faaae119a87ee484a1a8",
+   "path": "results/stage3/KDP_b_ice/production_ar1083/optic_hse_analysis.json"
+  },
+  "KDP_b_m": {
+   "md5": "55aa42b894576f8b753a95f61cc344e4",
+   "path": "results/stage3/KDP_b_ice/production_ar1083/optic_hse_minus300meV_analysis.json"
+  },
+  "KDP_b_p": {
+   "md5": "f65264e60613b51a1ea462a7a149ed9b",
+   "path": "results/stage3/KDP_b_ice/production_ar1083/optic_hse_plus300meV_analysis.json"
+  },
+  "LFMAP": {
+   "md5": "8d5d6ec35e7e380fbfc89b5d302e047e",
+   "path": "analysis/s2_20261202/lf/candidate_rows_map.json"
+  },
+  "LFREADME": {
+   "md5": "ea39de689c930b7109b5a8dc020f45c9",
+   "path": "analysis/s2_20261202/lf/README.md"
+  },
+  "NO3": {
+   "md5": "81730d4eb02993f24fc9bddac0eae84f",
+   "path": "results/stage3/SA_NO3/production_ar1083/optic_hse_analysis.json"
+  },
+  "NO3_m": {
+   "md5": "3e10a96f4b2291659fcebb2f95b1f1b4",
+   "path": "results/stage3/SA_NO3/production_ar1083/optic_hse_minus300meV_analysis.json"
+  },
+  "NO3_p": {
+   "md5": "bc4fd850ee96b196f32cb2e2cff0a483",
+   "path": "results/stage3/SA_NO3/production_ar1083/optic_hse_plus300meV_analysis.json"
+  },
+  "P6": {
+   "md5": "e956cd44a205e2b4834f823a93d12dbd",
+   "path": "validation/optic1083/p6/kdpb_benchmarks.json"
+  },
+  "Q3": {
+   "md5": "f8b589f6a96d459c4442a0cc85629f72",
+   "path": "validation/lf_chi2_pilot/RESULT_q3_SA_NO3.json"
+  },
+  "S18": {
+   "md5": "9ae95f520d2955cc0169a3bd7a392928",
+   "path": "validation/optic1083/s18/san_powder_benchmark.json"
+  },
+  "SHGV": {
+   "md5": "011712e9deac5b467f58cac53534630b",
+   "path": "analysis/s2_20261202/shg/shg_values.json"
+  },
+  "STEP1": {
+   "md5": "fb2ee3c1f0116d9b43cf9a31767b94b9",
+   "path": "validation/lf_chi2_pilot/RESULT_step1_KDPa_mm2.json"
+  }
+ },
+ "n_checks": 167,
+ "n_fail": 0,
+ "n_pass": 167,
+ "near_ties_in_rounding": [],
+ "python": "3.12.3",
+ "script": "analysis/s2_20261203/derived2/independent_check.py",
+ "summary_csv": {
+  "lines": 1099,
+  "md5": "ee8449aa72250c9643583d74a4050959"
+ },
+ "values_file": {
+  "md5": "d45fe774ad843dec248926c065f593b6",
+  "path": "derived2_values.json"
+ }
+}

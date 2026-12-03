@@ -1,0 +1,1059 @@
+
+     Program PHONON v.7.5 starts on 20Nov2026 at  4:43: 8 
+
+     This program is part of the open-source Quantum ESPRESSO suite
+     for quantum simulation of materials; please cite
+         "P. Giannozzi et al., J. Phys.:Condens. Matter 21 395502 (2009);
+         "P. Giannozzi et al., J. Phys.:Condens. Matter 29 465901 (2017);
+         "P. Giannozzi et al., J. Chem. Phys. 152 154105 (2020);
+          URL http://www.quantum-espresso.org", 
+     in publications or presentations arising from this work. More details at
+     http://www.quantum-espresso.org/quote
+
+     Parallel version (MPI & OpenMP), running on       4 processor cores
+     Number of MPI processes:                 4
+     Threads/MPI process:                     1
+
+     MPI processes distributed on     1 nodes
+     4530 MiB available memory on the printing compute node when the environment starts
+
+     Reading input from ph_eps_full.in
+
+     Reading xml data from directory:
+
+     ./tmp/SA_NO3_ph.save/
+
+     R & G space division:  proc/nbgrp/npool/nimage =       4
+     Subspace diagonalization in iterative solution of the eigenvalue problem:
+     a serial algorithm will be used
+
+     file C.pbe-n-kjpaw_psl.1.0.0.UPF: wavefunction(s)  2S 2P renormalized
+     file O.pbe-n-kjpaw_psl.0.1.UPF: wavefunction(s)  2P renormalized
+
+     IMPORTANT: XC functional enforced from input :
+     Exchange-correlation= PBE
+                           (   1   4   3   4   0   0   0)
+     Any further DFT definition will be discarded
+     Please, verify this is what you really want
+
+
+     Parallelization info
+     --------------------
+     sticks:   dense  smooth     PW     G-vecs:    dense   smooth      PW
+     Min        2306    1155    309               182032    64328    8944
+     Max        2307    1156    310               182033    64331    8948
+     Sum        9227    4623   1237               728131   257321   35781
+
+     Using Slab Decomposition
+
+
+     Check: negative core charge=   -0.000002
+     Reading collected, re-writing distributed wavefunctions in ./tmp/
+
+     Number and degeneracy of irreps per q-point
+       N         xq(1)         xq(2)         xq(3)   N irreps
+       1   0.000000000   0.000000000   0.000000000     144
+     No degeneracy
+
+     Calculation of q =    0.0000000   0.0000000   0.0000000
+
+     SA_NO3 eps_inf with local fields and xc, E-field only (trans = .false.)    
+
+     bravais-lattice index     =            0
+     lattice parameter (alat)  =      15.4509  a.u.
+     unit-cell volume          =    3253.5911 (a.u.)^3
+     number of atoms/cell      =           48
+     number of atomic types    =            5
+     kinetic-energy cut-off    =      70.0000  Ry
+     charge density cut-off    =     560.0000  Ry
+     convergence threshold     =      1.0E-16
+     beta                      =       0.7000
+     number of iterations used =            4
+     Exchange-correlation= PBE
+                           (   1   4   3   4   0   0   0)
+
+
+     celldm(1)=   15.45091  celldm(2)=    0.00000  celldm(3)=    0.00000
+     celldm(4)=    0.00000  celldm(5)=    0.00000  celldm(6)=    0.00000
+
+     crystal axes: (cart. coord. in units of alat)
+               a(1) = (  0.8655 -0.5010  0.0000 )  
+               a(2) = (  0.8655  0.5010  0.0000 )  
+               a(3) = ( -0.3117  0.0000  1.0172 )  
+
+     reciprocal axes: (cart. coord. in units 2 pi/alat)
+               b(1) = (  0.5777 -0.9980  0.1771 )  
+               b(2) = (  0.5777  0.9980  0.1771 )  
+               b(3) = ( -0.0000  0.0000  0.9831 )  
+
+
+     Atoms inside the unit cell: 
+
+     Cartesian axes
+
+     site n.  atom      mass           positions (alat units)
+        1  C      12.0110   tau(    1) = (    0.55560   -0.15422    0.28189  )
+        2  C      12.0110   tau(    2) = (    0.39973    0.15422    0.79048  )
+        3  C      12.0110   tau(    3) = (    0.38805    0.13441    0.23593  )
+        4  C      12.0110   tau(    4) = (    0.23218   -0.13441    0.74452  )
+        5  C      12.0110   tau(    5) = (    0.60698   -0.01418    0.36442  )
+        6  C      12.0110   tau(    6) = (    0.45110    0.01418    0.87301  )
+        7  H       1.0080   tau(    7) = (    0.71233   -0.01886    0.44571  )
+        8  H       1.0080   tau(    8) = (    0.55645    0.01886    0.95431  )
+        9  C      12.0110   tau(    9) = (    0.42117   -0.15229    0.17718  )
+       10  C      12.0110   tau(   10) = (    0.26530    0.15229    0.68577  )
+       11  H       1.0080   tau(   11) = (    1.24614    0.23762    0.11581  )
+       12  H       1.0080   tau(   12) = (    1.09026   -0.23762    0.62440  )
+       13  C      12.0110   tau(   13) = (    0.52149    0.13146    0.34208  )
+       14  C      12.0110   tau(   14) = (    0.36562   -0.13146    0.85067  )
+       15  H       1.0080   tau(   15) = (    0.55941    0.24233    0.40512  )
+       16  H       1.0080   tau(   16) = (    0.40354   -0.24233    0.91372  )
+       17  C      12.0110   tau(   17) = (    0.33719   -0.00616    0.15300  )
+       18  C      12.0110   tau(   18) = (    0.18132    0.00616    0.66159  )
+       19  H       1.0080   tau(   19) = (    0.23392   -0.00247    0.06916  )
+       20  H       1.0080   tau(   20) = (    0.07805    0.00247    0.57775  )
+       21  N      14.0070   tau(   21) = (    0.64485   -0.30575    0.31007  )
+       22  N      14.0070   tau(   22) = (    0.48898    0.30575    0.81866  )
+       23  H       1.0080   tau(   23) = (    0.62865   -0.39550    0.22145  )
+       24  H       1.0080   tau(   24) = (    0.47278    0.39550    0.73004  )
+       25  H       1.0080   tau(   25) = (    0.61153   -0.35836    0.42464  )
+       26  H       1.0080   tau(   26) = (    0.45566    0.35836    0.93323  )
+       27  H       1.0080   tau(   27) = (    0.76952   -0.28304    0.31356  )
+       28  H       1.0080   tau(   28) = (    0.61365    0.28304    0.82216  )
+       29  N      14.0070   tau(   29) = (    0.81279    0.34732    0.20072  )
+       30  N      14.0070   tau(   30) = (    0.65692   -0.34732    0.70931  )
+       31  O      15.9990   tau(   31) = (    1.22385   -0.05376    0.30201  )
+       32  O      15.9990   tau(   32) = (    1.06798    0.05376    0.81060  )
+       33  S      32.0600   tau(   33) = (    1.14166   -0.18130    0.20851  )
+       34  S      32.0600   tau(   34) = (    0.98579    0.18130    0.71710  )
+       35  O      15.9990   tau(   35) = (    0.90155    0.23577    0.14766  )
+       36  O      15.9990   tau(   36) = (    0.74567   -0.23577    0.65625  )
+       37  O      15.9990   tau(   37) = (    0.71603    0.42428    0.10265  )
+       38  O      15.9990   tau(   38) = (    0.56016   -0.42428    0.61124  )
+       39  O      15.9990   tau(   39) = (    0.81401    0.38768    0.34943  )
+       40  O      15.9990   tau(   40) = (    0.65814   -0.38768    0.85802  )
+       41  N      14.0070   tau(   41) = (    1.14630   -0.13010    0.01713  )
+       42  N      14.0070   tau(   42) = (    0.99043    0.13010    0.52573  )
+       43  H       1.0080   tau(   43) = (    0.77958   -0.21453    0.95769  )
+       44  H       1.0080   tau(   44) = (    0.93545    0.21453    0.44910  )
+       45  H       1.0080   tau(   45) = (    0.94247   -0.08379    0.99086  )
+       46  H       1.0080   tau(   46) = (    1.09834    0.08379    0.48227  )
+       47  O      15.9990   tau(   47) = (    0.97157   -0.21992    0.24497  )
+       48  O      15.9990   tau(   48) = (    0.81570    0.21992    0.75356  )
+
+     Computing dynamical matrix for 
+                    q = (   0.0000000   0.0000000   0.0000000 )
+
+      3 Sym.Ops. (with q -> -q+G )
+
+
+     G cutoff = 3386.3873  ( 182033 G-vectors)     FFT grid: (120,120,128)
+     G cutoff = 1693.1936  (  64331 G-vectors)  smooth grid: ( 90, 90, 90)
+     number of k points=    10
+                       cart. coord. in units 2pi/alat
+        k(    1) = (   0.0000000   0.0000000   0.0000000), wk =   0.0740741
+        k(    2) = (   0.0000000   0.0000000   0.3277017), wk =   0.1481481
+        k(    3) = (   0.1925769   0.3326772   0.0590200), wk =   0.2962963
+        k(    4) = (   0.1925769   0.3326772   0.3867217), wk =   0.2962963
+        k(    5) = (   0.1925769   0.3326772  -0.2686816), wk =   0.2962963
+        k(    6) = (   0.3851537   0.0000000   0.1180401), wk =   0.1481481
+        k(    7) = (   0.3851537   0.0000000   0.4457417), wk =   0.1481481
+        k(    8) = (   0.3851537   0.0000000  -0.2096616), wk =   0.1481481
+        k(    9) = (  -0.0000000  -0.6653544  -0.0000000), wk =   0.1481481
+        k(   10) = (  -0.0000000  -0.6653544   0.3277017), wk =   0.2962963
+
+     PseudoPot. # 1 for H  read from file:
+     /data/pseudo/sssp/H.pbe-rrkjus_psl.1.0.0.UPF
+     MD5 check sum: f52b6d4d1c606e5624b1dc7b2218f220
+     Pseudo is Ultrasoft, Zval =  1.0
+     Generated using "atomic" code by A. Dal Corso  v.5.1
+     Using radial grid of  929 points,  2 beta functions with: 
+                l(1) =   0
+                l(2) =   0
+     Q(r) pseudized with 0 coefficients 
+
+
+     PseudoPot. # 2 for C  read from file:
+     /data/pseudo/sssp/C.pbe-n-kjpaw_psl.1.0.0.UPF
+     MD5 check sum: 5d2aebdfa2cae82b50a7e79e9516da0f
+     Pseudo is Projector augmented-wave + core cor, Zval =  4.0
+     Generated using "atomic" code by A. Dal Corso  v.5.1
+     Shape of augmentation charge: PSQ
+     Using radial grid of 1073 points,  4 beta functions with: 
+                l(1) =   0
+                l(2) =   0
+                l(3) =   1
+                l(4) =   1
+     Q(r) pseudized with 0 coefficients 
+
+
+     PseudoPot. # 3 for N  read from file:
+     /data/pseudo/sssp/N.pbe-n-radius_5.UPF
+     MD5 check sum: 16739722b17309cd8fe442a2ace49922
+     Pseudo is Ultrasoft + core correction, Zval =  5.0
+     Generated using "atomic" code by A. Dal Corso  v.5.1
+     Using radial grid of 1085 points,  4 beta functions with: 
+                l(1) =   0
+                l(2) =   0
+                l(3) =   1
+                l(4) =   1
+     Q(r) pseudized with 0 coefficients 
+
+
+     PseudoPot. # 4 for O  read from file:
+     /data/pseudo/sssp/O.pbe-n-kjpaw_psl.0.1.UPF
+     MD5 check sum: 0234752ac141de4415c5fc33072bef88
+     Pseudo is Projector augmented-wave + core cor, Zval =  6.0
+     Generated using "atomic" code by A. Dal Corso  v.5.0.99 svn rev. 10869
+     Shape of augmentation charge: BESSEL
+     Using radial grid of 1095 points,  4 beta functions with: 
+                l(1) =   0
+                l(2) =   0
+                l(3) =   1
+                l(4) =   1
+     Q(r) pseudized with 0 coefficients 
+
+
+     PseudoPot. # 5 for S  read from file:
+     /data/pseudo/sssp/s_pbe_v1.4.uspp.F.UPF
+     MD5 check sum: 88d86576ff6df21479756cfb9bdac1df
+     Pseudo is Ultrasoft + core correction, Zval =  6.0
+     Generated by new atomic code, or converted to UPF format
+     Using radial grid of  907 points,  6 beta functions with: 
+                l(1) =   0
+                l(2) =   0
+                l(3) =   1
+                l(4) =   1
+                l(5) =   2
+                l(6) =   2
+     Q(r) pseudized with  8 coefficients,  rinner =    1.300   1.300   1.300
+                                                       1.300   1.300
+
+     Mode symmetry, C_s (m)     point group:
+
+
+     Electric field:
+     Dielectric constant
+     Born effective charges as d Force / d E
+
+
+     Atomic displacements:
+     There are  144 irreducible representations
+
+     Representation     1      1 modes -  To be done
+
+     Representation     2      1 modes -  To be done
+
+     Representation     3      1 modes -  To be done
+
+     Representation     4      1 modes -  To be done
+
+     Representation     5      1 modes -  To be done
+
+     Representation     6      1 modes -  To be done
+
+     Representation     7      1 modes -  To be done
+
+     Representation     8      1 modes -  To be done
+
+     Representation     9      1 modes -  To be done
+
+     Representation    10      1 modes -  To be done
+
+     Representation    11      1 modes -  To be done
+
+     Representation    12      1 modes -  To be done
+
+     Representation    13      1 modes -  To be done
+
+     Representation    14      1 modes -  To be done
+
+     Representation    15      1 modes -  To be done
+
+     Representation    16      1 modes -  To be done
+
+     Representation    17      1 modes -  To be done
+
+     Representation    18      1 modes -  To be done
+
+     Representation    19      1 modes -  To be done
+
+     Representation    20      1 modes -  To be done
+
+     Representation    21      1 modes -  To be done
+
+     Representation    22      1 modes -  To be done
+
+     Representation    23      1 modes -  To be done
+
+     Representation    24      1 modes -  To be done
+
+     Representation    25      1 modes -  To be done
+
+     Representation    26      1 modes -  To be done
+
+     Representation    27      1 modes -  To be done
+
+     Representation    28      1 modes -  To be done
+
+     Representation    29      1 modes -  To be done
+
+     Representation    30      1 modes -  To be done
+
+     Representation    31      1 modes -  To be done
+
+     Representation    32      1 modes -  To be done
+
+     Representation    33      1 modes -  To be done
+
+     Representation    34      1 modes -  To be done
+
+     Representation    35      1 modes -  To be done
+
+     Representation    36      1 modes -  To be done
+
+     Representation    37      1 modes -  To be done
+
+     Representation    38      1 modes -  To be done
+
+     Representation    39      1 modes -  To be done
+
+     Representation    40      1 modes -  To be done
+
+     Representation    41      1 modes -  To be done
+
+     Representation    42      1 modes -  To be done
+
+     Representation    43      1 modes -  To be done
+
+     Representation    44      1 modes -  To be done
+
+     Representation    45      1 modes -  To be done
+
+     Representation    46      1 modes -  To be done
+
+     Representation    47      1 modes -  To be done
+
+     Representation    48      1 modes -  To be done
+
+     Representation    49      1 modes -  To be done
+
+     Representation    50      1 modes -  To be done
+
+     Representation    51      1 modes -  To be done
+
+     Representation    52      1 modes -  To be done
+
+     Representation    53      1 modes -  To be done
+
+     Representation    54      1 modes -  To be done
+
+     Representation    55      1 modes -  To be done
+
+     Representation    56      1 modes -  To be done
+
+     Representation    57      1 modes -  To be done
+
+     Representation    58      1 modes -  To be done
+
+     Representation    59      1 modes -  To be done
+
+     Representation    60      1 modes -  To be done
+
+     Representation    61      1 modes -  To be done
+
+     Representation    62      1 modes -  To be done
+
+     Representation    63      1 modes -  To be done
+
+     Representation    64      1 modes -  To be done
+
+     Representation    65      1 modes -  To be done
+
+     Representation    66      1 modes -  To be done
+
+     Representation    67      1 modes -  To be done
+
+     Representation    68      1 modes -  To be done
+
+     Representation    69      1 modes -  To be done
+
+     Representation    70      1 modes -  To be done
+
+     Representation    71      1 modes -  To be done
+
+     Representation    72      1 modes -  To be done
+
+     Representation    73      1 modes -  To be done
+
+     Representation    74      1 modes -  To be done
+
+     Representation    75      1 modes -  To be done
+
+     Representation    76      1 modes -  To be done
+
+     Representation    77      1 modes -  To be done
+
+     Representation    78      1 modes -  To be done
+
+     Representation    79      1 modes -  To be done
+
+     Representation    80      1 modes -  To be done
+
+     Representation    81      1 modes -  To be done
+
+     Representation    82      1 modes -  To be done
+
+     Representation    83      1 modes -  To be done
+
+     Representation    84      1 modes -  To be done
+
+     Representation    85      1 modes -  To be done
+
+     Representation    86      1 modes -  To be done
+
+     Representation    87      1 modes -  To be done
+
+     Representation    88      1 modes -  To be done
+
+     Representation    89      1 modes -  To be done
+
+     Representation    90      1 modes -  To be done
+
+     Representation    91      1 modes -  To be done
+
+     Representation    92      1 modes -  To be done
+
+     Representation    93      1 modes -  To be done
+
+     Representation    94      1 modes -  To be done
+
+     Representation    95      1 modes -  To be done
+
+     Representation    96      1 modes -  To be done
+
+     Representation    97      1 modes -  To be done
+
+     Representation    98      1 modes -  To be done
+
+     Representation    99      1 modes -  To be done
+
+     Representation   100      1 modes -  To be done
+
+     Representation   101      1 modes -  To be done
+
+     Representation   102      1 modes -  To be done
+
+     Representation   103      1 modes -  To be done
+
+     Representation   104      1 modes -  To be done
+
+     Representation   105      1 modes -  To be done
+
+     Representation   106      1 modes -  To be done
+
+     Representation   107      1 modes -  To be done
+
+     Representation   108      1 modes -  To be done
+
+     Representation   109      1 modes -  To be done
+
+     Representation   110      1 modes -  To be done
+
+     Representation   111      1 modes -  To be done
+
+     Representation   112      1 modes -  To be done
+
+     Representation   113      1 modes -  To be done
+
+     Representation   114      1 modes -  To be done
+
+     Representation   115      1 modes -  To be done
+
+     Representation   116      1 modes -  To be done
+
+     Representation   117      1 modes -  To be done
+
+     Representation   118      1 modes -  To be done
+
+     Representation   119      1 modes -  To be done
+
+     Representation   120      1 modes -  To be done
+
+     Representation   121      1 modes -  To be done
+
+     Representation   122      1 modes -  To be done
+
+     Representation   123      1 modes -  To be done
+
+     Representation   124      1 modes -  To be done
+
+     Representation   125      1 modes -  To be done
+
+     Representation   126      1 modes -  To be done
+
+     Representation   127      1 modes -  To be done
+
+     Representation   128      1 modes -  To be done
+
+     Representation   129      1 modes -  To be done
+
+     Representation   130      1 modes -  To be done
+
+     Representation   131      1 modes -  To be done
+
+     Representation   132      1 modes -  To be done
+
+     Representation   133      1 modes -  To be done
+
+     Representation   134      1 modes -  To be done
+
+     Representation   135      1 modes -  To be done
+
+     Representation   136      1 modes -  To be done
+
+     Representation   137      1 modes -  To be done
+
+     Representation   138      1 modes -  To be done
+
+     Representation   139      1 modes -  To be done
+
+     Representation   140      1 modes -  To be done
+
+     Representation   141      1 modes -  To be done
+
+     Representation   142      1 modes -  To be done
+
+     Representation   143      1 modes -  To be done
+
+     Representation   144      1 modes -  To be done
+
+
+     PHONON       :  19m 1.73s CPU  19m14.43s WALL
+
+
+     Electric Fields Calculation
+
+      iter #   1 total cpu time :  1838.3 secs   av.it.:   9.0
+      thresh= 1.000E-02 alpha_mix =  0.700 |ddv_scf|^2 =  4.967E-08
+
+      iter #   2 total cpu time :  2149.2 secs   av.it.:  20.0
+      thresh= 2.229E-05 alpha_mix =  0.700 |ddv_scf|^2 =  1.343E-07
+
+      iter #   3 total cpu time :  2441.0 secs   av.it.:  18.7
+      thresh= 3.665E-05 alpha_mix =  0.700 |ddv_scf|^2 =  4.304E-09
+
+      iter #   4 total cpu time :  2736.4 secs   av.it.:  19.0
+      thresh= 6.561E-06 alpha_mix =  0.700 |ddv_scf|^2 =  1.002E-09
+
+      iter #   5 total cpu time :  3033.6 secs   av.it.:  18.8
+      thresh= 3.165E-06 alpha_mix =  0.700 |ddv_scf|^2 =  9.709E-11
+
+      iter #   6 total cpu time :  3335.9 secs   av.it.:  19.5
+      thresh= 9.853E-07 alpha_mix =  0.700 |ddv_scf|^2 =  3.735E-11
+
+      iter #   7 total cpu time :  3633.1 secs   av.it.:  19.0
+      thresh= 6.112E-07 alpha_mix =  0.700 |ddv_scf|^2 =  1.084E-11
+
+      iter #   8 total cpu time :  3930.8 secs   av.it.:  19.0
+      thresh= 3.293E-07 alpha_mix =  0.700 |ddv_scf|^2 =  2.811E-12
+
+      iter #   9 total cpu time :  4226.4 secs   av.it.:  19.0
+      thresh= 1.677E-07 alpha_mix =  0.700 |ddv_scf|^2 =  5.256E-13
+
+      iter #  10 total cpu time :  4523.2 secs   av.it.:  19.0
+      thresh= 7.250E-08 alpha_mix =  0.700 |ddv_scf|^2 =  2.942E-13
+
+      iter #  11 total cpu time :  4816.3 secs   av.it.:  19.0
+      thresh= 5.424E-08 alpha_mix =  0.700 |ddv_scf|^2 =  5.400E-14
+
+      iter #  12 total cpu time :  5110.2 secs   av.it.:  18.7
+      thresh= 2.324E-08 alpha_mix =  0.700 |ddv_scf|^2 =  8.617E-15
+
+      iter #  13 total cpu time :  5410.1 secs   av.it.:  19.3
+      thresh= 9.283E-09 alpha_mix =  0.700 |ddv_scf|^2 =  5.875E-15
+
+      iter #  14 total cpu time :  5700.7 secs   av.it.:  18.7
+      thresh= 7.665E-09 alpha_mix =  0.700 |ddv_scf|^2 =  1.636E-15
+
+      iter #  15 total cpu time :  6000.0 secs   av.it.:  19.0
+      thresh= 4.045E-09 alpha_mix =  0.700 |ddv_scf|^2 =  5.286E-16
+
+      iter #  16 total cpu time :  6295.0 secs   av.it.:  19.0
+      thresh= 2.299E-09 alpha_mix =  0.700 |ddv_scf|^2 =  2.514E-16
+
+      iter #  17 total cpu time :  6587.8 secs   av.it.:  19.0
+      thresh= 1.585E-09 alpha_mix =  0.700 |ddv_scf|^2 =  6.641E-17
+
+     End of electric fields calculation
+
+          Dielectric constant in cartesian axis 
+
+          (       2.543400358       0.000000000       0.269702464 )
+          (       0.000000000       2.810140128       0.000000000 )
+          (       0.269702451       0.000000000       2.552097173 )
+
+          Effective charges (d Force / dE) in cartesian axis without acoustic sum rule applied (asr)
+
+           atom    1  C     Mean Z*:        0.46283
+      Ex  (        0.38799       -0.50349        0.20541 )
+      Ey  (       -0.46164        0.91500       -0.15102 )
+      Ez  (        0.25118       -0.18077        0.08549 )
+           atom    2  C     Mean Z*:        0.46283
+      Ex  (        0.38799        0.50349        0.20541 )
+      Ey  (        0.46164        0.91500        0.15102 )
+      Ez  (        0.25118        0.18077        0.08549 )
+           atom    3  C     Mean Z*:       -0.30506
+      Ex  (       -0.20605        0.07244       -0.00531 )
+      Ey  (        0.03928       -0.38177        0.04023 )
+      Ez  (        0.03083        0.03599       -0.32736 )
+           atom    4  C     Mean Z*:       -0.30506
+      Ex  (       -0.20605       -0.07244       -0.00531 )
+      Ey  (       -0.03928       -0.38177       -0.04023 )
+      Ez  (        0.03083       -0.03599       -0.32736 )
+           atom    5  C     Mean Z*:       -0.15660
+      Ex  (       -0.07516        0.01931        0.02796 )
+      Ey  (        0.05356       -0.34288       -0.01334 )
+      Ez  (        0.03061       -0.01748       -0.05176 )
+           atom    6  C     Mean Z*:       -0.15660
+      Ex  (       -0.07516       -0.01931        0.02796 )
+      Ey  (       -0.05356       -0.34288        0.01334 )
+      Ez  (        0.03061        0.01748       -0.05176 )
+           atom    7  H     Mean Z*:        0.18542
+      Ex  (        0.19381        0.07109       -0.01111 )
+      Ey  (        0.08813        0.17359       -0.02454 )
+      Ez  (        0.01474       -0.01959        0.18887 )
+           atom    8  H     Mean Z*:        0.18542
+      Ex  (        0.19381       -0.07109       -0.01111 )
+      Ey  (       -0.08813        0.17359        0.02454 )
+      Ez  (        0.01474        0.01959        0.18887 )
+           atom    9  C     Mean Z*:       -0.12306
+      Ex  (       -0.17253        0.13570       -0.01987 )
+      Ey  (        0.11362       -0.07610        0.07138 )
+      Ez  (       -0.04303        0.08880       -0.12055 )
+           atom   10  C     Mean Z*:       -0.12306
+      Ex  (       -0.17253       -0.13570       -0.01987 )
+      Ey  (       -0.11362       -0.07610       -0.07138 )
+      Ez  (       -0.04303       -0.08880       -0.12055 )
+           atom   11  H     Mean Z*:        0.12667
+      Ex  (        0.15532        0.02518       -0.04990 )
+      Ey  (        0.02324        0.07095       -0.06761 )
+      Ez  (       -0.05128       -0.06319        0.15373 )
+           atom   12  H     Mean Z*:        0.12667
+      Ex  (        0.15532       -0.02518       -0.04990 )
+      Ey  (       -0.02324        0.07095        0.06761 )
+      Ez  (       -0.05128        0.06319        0.15373 )
+           atom   13  C     Mean Z*:       -0.07134
+      Ex  (       -0.07226        0.17642        0.06734 )
+      Ey  (       -0.12724       -0.08373       -0.06674 )
+      Ez  (       -0.00379        0.12536       -0.05802 )
+           atom   14  C     Mean Z*:       -0.07134
+      Ex  (       -0.07226       -0.17642        0.06734 )
+      Ey  (        0.12724       -0.08373        0.06674 )
+      Ez  (       -0.00379       -0.12536       -0.05802 )
+           atom   15  H     Mean Z*:        0.15586
+      Ex  (        0.20435        0.02733       -0.02424 )
+      Ey  (        0.03957        0.13278       -0.03834 )
+      Ez  (       -0.05456       -0.05767        0.13044 )
+           atom   16  H     Mean Z*:        0.15586
+      Ex  (        0.20435       -0.02733       -0.02424 )
+      Ey  (       -0.03957        0.13278        0.03834 )
+      Ez  (       -0.05456        0.05767        0.13044 )
+           atom   17  C     Mean Z*:       -0.08097
+      Ex  (       -0.06611       -0.06204        0.00427 )
+      Ey  (        0.15850       -0.12412        0.11596 )
+      Ez  (        0.08766       -0.01373       -0.05266 )
+           atom   18  C     Mean Z*:       -0.08097
+      Ex  (       -0.06611        0.06204        0.00427 )
+      Ey  (       -0.15850       -0.12412       -0.11596 )
+      Ez  (        0.08766        0.01373       -0.05266 )
+           atom   19  H     Mean Z*:        0.15538
+      Ex  (        0.12044        0.02244       -0.02403 )
+      Ey  (        0.01467        0.13283       -0.02379 )
+      Ez  (       -0.01875       -0.04798        0.21287 )
+           atom   20  H     Mean Z*:        0.15538
+      Ex  (        0.12044       -0.02244       -0.02403 )
+      Ey  (       -0.01467        0.13283        0.02379 )
+      Ez  (       -0.01875        0.04798        0.21287 )
+           atom   21  N     Mean Z*:       -0.80479
+      Ex  (       -0.58633        0.34763       -0.03791 )
+      Ey  (        0.17266       -0.97879        0.26433 )
+      Ez  (        0.11461        0.27209       -0.84926 )
+           atom   22  N     Mean Z*:       -0.80479
+      Ex  (       -0.58633       -0.34763       -0.03791 )
+      Ey  (       -0.17266       -0.97879       -0.26433 )
+      Ez  (        0.11461       -0.27209       -0.84926 )
+           atom   23  H     Mean Z*:        0.54543
+      Ex  (        0.34713       -0.22388       -0.19861 )
+      Ey  (       -0.07695        0.94024        0.38604 )
+      Ez  (       -0.09574        0.24773        0.34890 )
+           atom   24  H     Mean Z*:        0.54543
+      Ex  (        0.34713        0.22388       -0.19861 )
+      Ey  (        0.07695        0.94024       -0.38604 )
+      Ez  (       -0.09574       -0.24773        0.34890 )
+           atom   25  H     Mean Z*:        0.70714
+      Ex  (        0.17948        0.01058        0.08860 )
+      Ey  (        0.18456        0.42615       -0.56152 )
+      Ez  (       -0.30136       -0.39645        1.51580 )
+           atom   26  H     Mean Z*:        0.70714
+      Ex  (        0.17948       -0.01058        0.08860 )
+      Ey  (       -0.18456        0.42615        0.56152 )
+      Ez  (       -0.30136        0.39645        1.51580 )
+           atom   27  H     Mean Z*:        0.53552
+      Ex  (        1.06314        0.16558       -0.17071 )
+      Ey  (       -0.04298        0.21010       -0.07139 )
+      Ez  (       -0.14294       -0.00691        0.33330 )
+           atom   28  H     Mean Z*:        0.53552
+      Ex  (        1.06314       -0.16558       -0.17071 )
+      Ey  (        0.04298        0.21010        0.07139 )
+      Ez  (       -0.14294        0.00691        0.33330 )
+           atom   29  N     Mean Z*:        1.76781
+      Ex  (        1.31809       -1.07081        0.55907 )
+      Ey  (       -0.95721        1.25818        0.17667 )
+      Ez  (        0.48204        0.20487        2.72718 )
+           atom   30  N     Mean Z*:        1.76781
+      Ex  (        1.31809        1.07081        0.55907 )
+      Ey  (        0.95721        1.25818       -0.17667 )
+      Ez  (        0.48204       -0.20487        2.72718 )
+           atom   31  O     Mean Z*:       -1.27934
+      Ex  (       -0.94834       -0.10925       -0.10610 )
+      Ey  (       -0.24986       -1.74905       -0.49153 )
+      Ez  (       -0.21789       -0.49934       -1.14061 )
+           atom   32  O     Mean Z*:       -1.27934
+      Ex  (       -0.94834        0.10925       -0.10610 )
+      Ey  (        0.24986       -1.74905        0.49153 )
+      Ez  (       -0.21789        0.49934       -1.14061 )
+           atom   33  S     Mean Z*:        3.01840
+      Ex  (        2.84043       -0.27867        0.25430 )
+      Ey  (       -0.22155        3.24420       -0.18147 )
+      Ez  (        0.18371       -0.04354        2.97055 )
+           atom   34  S     Mean Z*:        3.01840
+      Ex  (        2.84043        0.27867        0.25430 )
+      Ey  (        0.22155        3.24420        0.18147 )
+      Ez  (        0.18371        0.04354        2.97055 )
+           atom   35  O     Mean Z*:       -0.89860
+      Ex  (       -0.85601        0.48694        0.10294 )
+      Ey  (        0.50803       -0.98059       -0.28661 )
+      Ez  (        0.11279       -0.33157       -0.85920 )
+           atom   36  O     Mean Z*:       -0.89860
+      Ex  (       -0.85601       -0.48694        0.10294 )
+      Ey  (       -0.50803       -0.98059        0.28661 )
+      Ez  (        0.11279        0.33157       -0.85920 )
+           atom   37  O     Mean Z*:       -1.22018
+      Ex  (       -0.97704        0.55644       -0.53652 )
+      Ey  (        0.54507       -1.01016       -0.05442 )
+      Ez  (       -0.36949        0.16298       -1.67336 )
+           atom   38  O     Mean Z*:       -1.22018
+      Ex  (       -0.97704       -0.55644       -0.53652 )
+      Ey  (       -0.54507       -1.01016        0.05442 )
+      Ez  (       -0.36949       -0.16298       -1.67336 )
+           atom   39  O     Mean Z*:       -1.09035
+      Ex  (       -0.59938        0.15435       -0.28035 )
+      Ey  (        0.11766       -0.70037       -0.21955 )
+      Ez  (       -0.29807       -0.16516       -1.97129 )
+           atom   40  O     Mean Z*:       -1.09035
+      Ex  (       -0.59938       -0.15435       -0.28035 )
+      Ey  (       -0.11766       -0.70037        0.21955 )
+      Ez  (       -0.29807        0.16516       -1.97129 )
+           atom   41  N     Mean Z*:       -1.26200
+      Ex  (       -0.89274        0.10626       -0.29850 )
+      Ey  (        0.09235       -1.17010        0.43068 )
+      Ez  (       -0.20243        0.15503       -1.72315 )
+           atom   42  N     Mean Z*:       -1.26200
+      Ex  (       -0.89274       -0.10626       -0.29850 )
+      Ey  (       -0.09235       -1.17010       -0.43068 )
+      Ez  (       -0.20243       -0.15503       -1.72315 )
+           atom   43  H     Mean Z*:        0.52166
+      Ex  (        0.50131        0.15592        0.29531 )
+      Ey  (        0.03422        0.43634        0.16897 )
+      Ez  (        0.51235        0.48262        0.62734 )
+           atom   44  H     Mean Z*:        0.52166
+      Ex  (        0.50131       -0.15592        0.29531 )
+      Ey  (       -0.03422        0.43634       -0.16897 )
+      Ez  (        0.51235       -0.48262        0.62734 )
+           atom   45  H     Mean Z*:        0.44983
+      Ex  (        0.33349        0.04408       -0.06045 )
+      Ey  (        0.15759        0.62404       -0.24543 )
+      Ez  (       -0.22443       -0.27368        0.39195 )
+           atom   46  H     Mean Z*:        0.44983
+      Ex  (        0.33349       -0.04408       -0.06045 )
+      Ey  (       -0.15759        0.62404        0.24543 )
+      Ez  (       -0.22443        0.27368        0.39195 )
+           atom   47  O     Mean Z*:       -1.31242
+      Ex  (       -2.16560       -0.10658        0.21960 )
+      Ey  (        0.20163       -0.93938        0.08274 )
+      Ez  (        0.20452        0.11362       -0.83227 )
+           atom   48  O     Mean Z*:       -1.31242
+      Ex  (       -2.16560        0.10658        0.21960 )
+      Ey  (       -0.20163       -0.93938       -0.08274 )
+      Ez  (        0.20452       -0.11362       -0.83227 )
+
+          Effective charges Sum: Mean:        0.05447
+              0.05485       -0.00000        0.00255
+             -0.00000        0.05474       -0.00000
+              0.00238       -0.00000        0.05383
+
+          Effective charges (d Force / dE) in cartesian axis with asr applied: 
+           atom    1  C     Mean Z*:        0.46169
+      E*x (        0.38684       -0.50349        0.20537 )
+      E*y (       -0.46164        0.91386       -0.15102 )
+      E*z (        0.25113       -0.18077        0.08437 )
+           atom    2  C     Mean Z*:        0.46169
+      E*x (        0.38684        0.50349        0.20537 )
+      E*y (        0.46164        0.91386        0.15102 )
+      E*z (        0.25113        0.18077        0.08437 )
+           atom    3  C     Mean Z*:       -0.30620
+      E*x (       -0.20719        0.07244       -0.00536 )
+      E*y (        0.03928       -0.38291        0.04023 )
+      E*z (        0.03078        0.03599       -0.32848 )
+           atom    4  C     Mean Z*:       -0.30620
+      E*x (       -0.20719       -0.07244       -0.00536 )
+      E*y (       -0.03928       -0.38291       -0.04023 )
+      E*z (        0.03078       -0.03599       -0.32848 )
+           atom    5  C     Mean Z*:       -0.15773
+      E*x (       -0.07630        0.01931        0.02791 )
+      E*y (        0.05356       -0.34402       -0.01334 )
+      E*z (        0.03056       -0.01748       -0.05288 )
+           atom    6  C     Mean Z*:       -0.15773
+      E*x (       -0.07630       -0.01931        0.02791 )
+      E*y (       -0.05356       -0.34402        0.01334 )
+      E*z (        0.03056        0.01748       -0.05288 )
+           atom    7  H     Mean Z*:        0.18429
+      E*x (        0.19266        0.07109       -0.01116 )
+      E*y (        0.08813        0.17245       -0.02454 )
+      E*z (        0.01468       -0.01959        0.18775 )
+           atom    8  H     Mean Z*:        0.18429
+      E*x (        0.19266       -0.07109       -0.01116 )
+      E*y (       -0.08813        0.17245        0.02454 )
+      E*z (        0.01468        0.01959        0.18775 )
+           atom    9  C     Mean Z*:       -0.12420
+      E*x (       -0.17368        0.13570       -0.01992 )
+      E*y (        0.11362       -0.07724        0.07138 )
+      E*z (       -0.04308        0.08880       -0.12167 )
+           atom   10  C     Mean Z*:       -0.12420
+      E*x (       -0.17368       -0.13570       -0.01992 )
+      E*y (       -0.11362       -0.07724       -0.07138 )
+      E*z (       -0.04308       -0.08880       -0.12167 )
+           atom   11  H     Mean Z*:        0.12553
+      E*x (        0.15418        0.02518       -0.04995 )
+      E*y (        0.02324        0.06981       -0.06761 )
+      E*z (       -0.05133       -0.06319        0.15261 )
+           atom   12  H     Mean Z*:        0.12553
+      E*x (        0.15418       -0.02518       -0.04995 )
+      E*y (       -0.02324        0.06981        0.06761 )
+      E*z (       -0.05133        0.06319        0.15261 )
+           atom   13  C     Mean Z*:       -0.07247
+      E*x (       -0.07341        0.17642        0.06729 )
+      E*y (       -0.12724       -0.08487       -0.06674 )
+      E*z (       -0.00385        0.12536       -0.05915 )
+           atom   14  C     Mean Z*:       -0.07247
+      E*x (       -0.07341       -0.17642        0.06729 )
+      E*y (        0.12724       -0.08487        0.06674 )
+      E*z (       -0.00385       -0.12536       -0.05915 )
+           atom   15  H     Mean Z*:        0.15472
+      E*x (        0.20320        0.02733       -0.02429 )
+      E*y (        0.03957        0.13164       -0.03834 )
+      E*z (       -0.05462       -0.05767        0.12932 )
+           atom   16  H     Mean Z*:        0.15472
+      E*x (        0.20320       -0.02733       -0.02429 )
+      E*y (       -0.03957        0.13164        0.03834 )
+      E*z (       -0.05462        0.05767        0.12932 )
+           atom   17  C     Mean Z*:       -0.08210
+      E*x (       -0.06725       -0.06204        0.00422 )
+      E*y (        0.15850       -0.12526        0.11596 )
+      E*z (        0.08761       -0.01373       -0.05378 )
+           atom   18  C     Mean Z*:       -0.08210
+      E*x (       -0.06725        0.06204        0.00422 )
+      E*y (       -0.15850       -0.12526       -0.11596 )
+      E*z (        0.08761        0.01373       -0.05378 )
+           atom   19  H     Mean Z*:        0.15425
+      E*x (        0.11930        0.02244       -0.02408 )
+      E*y (        0.01467        0.13169       -0.02379 )
+      E*z (       -0.01880       -0.04798        0.21175 )
+           atom   20  H     Mean Z*:        0.15425
+      E*x (        0.11930       -0.02244       -0.02408 )
+      E*y (       -0.01467        0.13169        0.02379 )
+      E*z (       -0.01880        0.04798        0.21175 )
+           atom   21  N     Mean Z*:       -0.80593
+      E*x (       -0.58747        0.34763       -0.03796 )
+      E*y (        0.17266       -0.97993        0.26433 )
+      E*z (        0.11455        0.27209       -0.85038 )
+           atom   22  N     Mean Z*:       -0.80593
+      E*x (       -0.58747       -0.34763       -0.03796 )
+      E*y (       -0.17266       -0.97993       -0.26433 )
+      E*z (        0.11455       -0.27209       -0.85038 )
+           atom   23  H     Mean Z*:        0.54429
+      E*x (        0.34599       -0.22388       -0.19866 )
+      E*y (       -0.07695        0.93910        0.38604 )
+      E*z (       -0.09579        0.24773        0.34778 )
+           atom   24  H     Mean Z*:        0.54429
+      E*x (        0.34599        0.22388       -0.19866 )
+      E*y (        0.07695        0.93910       -0.38604 )
+      E*z (       -0.09579       -0.24773        0.34778 )
+           atom   25  H     Mean Z*:        0.70601
+      E*x (        0.17834        0.01058        0.08855 )
+      E*y (        0.18456        0.42501       -0.56152 )
+      E*z (       -0.30141       -0.39645        1.51468 )
+           atom   26  H     Mean Z*:        0.70601
+      E*x (        0.17834       -0.01058        0.08855 )
+      E*y (       -0.18456        0.42501        0.56152 )
+      E*z (       -0.30141        0.39645        1.51468 )
+           atom   27  H     Mean Z*:        0.53438
+      E*x (        1.06200        0.16558       -0.17076 )
+      E*y (       -0.04298        0.20896       -0.07139 )
+      E*z (       -0.14299       -0.00691        0.33218 )
+           atom   28  H     Mean Z*:        0.53438
+      E*x (        1.06200       -0.16558       -0.17076 )
+      E*y (        0.04298        0.20896        0.07139 )
+      E*z (       -0.14299        0.00691        0.33218 )
+           atom   29  N     Mean Z*:        1.76668
+      E*x (        1.31695       -1.07081        0.55902 )
+      E*y (       -0.95721        1.25704        0.17667 )
+      E*z (        0.48199        0.20487        2.72606 )
+           atom   30  N     Mean Z*:        1.76668
+      E*x (        1.31695        1.07081        0.55902 )
+      E*y (        0.95721        1.25704       -0.17667 )
+      E*z (        0.48199       -0.20487        2.72606 )
+           atom   31  O     Mean Z*:       -1.28047
+      E*x (       -0.94948       -0.10925       -0.10615 )
+      E*y (       -0.24986       -1.75019       -0.49153 )
+      E*z (       -0.21794       -0.49934       -1.14173 )
+           atom   32  O     Mean Z*:       -1.28047
+      E*x (       -0.94948        0.10925       -0.10615 )
+      E*y (        0.24986       -1.75019        0.49153 )
+      E*z (       -0.21794        0.49934       -1.14173 )
+           atom   33  S     Mean Z*:        3.01726
+      E*x (        2.83929       -0.27867        0.25425 )
+      E*y (       -0.22155        3.24306       -0.18147 )
+      E*z (        0.18366       -0.04354        2.96943 )
+           atom   34  S     Mean Z*:        3.01726
+      E*x (        2.83929        0.27867        0.25425 )
+      E*y (        0.22155        3.24306        0.18147 )
+      E*z (        0.18366        0.04354        2.96943 )
+           atom   35  O     Mean Z*:       -0.89974
+      E*x (       -0.85716        0.48694        0.10289 )
+      E*y (        0.50803       -0.98173       -0.28661 )
+      E*z (        0.11274       -0.33157       -0.86033 )
+           atom   36  O     Mean Z*:       -0.89974
+      E*x (       -0.85716       -0.48694        0.10289 )
+      E*y (       -0.50803       -0.98173        0.28661 )
+      E*z (        0.11274        0.33157       -0.86033 )
+           atom   37  O     Mean Z*:       -1.22132
+      E*x (       -0.97818        0.55644       -0.53657 )
+      E*y (        0.54507       -1.01130       -0.05442 )
+      E*z (       -0.36955        0.16298       -1.67448 )
+           atom   38  O     Mean Z*:       -1.22132
+      E*x (       -0.97818       -0.55644       -0.53657 )
+      E*y (       -0.54507       -1.01130        0.05442 )
+      E*z (       -0.36955       -0.16298       -1.67448 )
+           atom   39  O     Mean Z*:       -1.09148
+      E*x (       -0.60052        0.15435       -0.28040 )
+      E*y (        0.11766       -0.70151       -0.21955 )
+      E*z (       -0.29813       -0.16516       -1.97242 )
+           atom   40  O     Mean Z*:       -1.09148
+      E*x (       -0.60052       -0.15435       -0.28040 )
+      E*y (       -0.11766       -0.70151        0.21955 )
+      E*z (       -0.29813        0.16516       -1.97242 )
+           atom   41  N     Mean Z*:       -1.26313
+      E*x (       -0.89388        0.10626       -0.29854 )
+      E*y (        0.09235       -1.17124        0.43068 )
+      E*z (       -0.20248        0.15503       -1.72427 )
+           atom   42  N     Mean Z*:       -1.26313
+      E*x (       -0.89388       -0.10626       -0.29854 )
+      E*y (       -0.09235       -1.17124       -0.43068 )
+      E*z (       -0.20248       -0.15503       -1.72427 )
+           atom   43  H     Mean Z*:        0.52053
+      E*x (        0.50017        0.15592        0.29526 )
+      E*y (        0.03422        0.43520        0.16897 )
+      E*z (        0.51229        0.48262        0.62622 )
+           atom   44  H     Mean Z*:        0.52053
+      E*x (        0.50017       -0.15592        0.29526 )
+      E*y (       -0.03422        0.43520       -0.16897 )
+      E*z (        0.51229       -0.48262        0.62622 )
+           atom   45  H     Mean Z*:        0.44869
+      E*x (        0.33235        0.04408       -0.06050 )
+      E*y (        0.15759        0.62290       -0.24543 )
+      E*z (       -0.22448       -0.27368        0.39082 )
+           atom   46  H     Mean Z*:        0.44869
+      E*x (        0.33235       -0.04408       -0.06050 )
+      E*y (       -0.15759        0.62290        0.24543 )
+      E*z (       -0.22448        0.27368        0.39082 )
+           atom   47  O     Mean Z*:       -1.31355
+      E*x (       -2.16674       -0.10658        0.21955 )
+      E*y (        0.20163       -0.94052        0.08274 )
+      E*z (        0.20446        0.11362       -0.83340 )
+           atom   48  O     Mean Z*:       -1.31355
+      E*x (       -2.16674        0.10658        0.21955 )
+      E*y (       -0.20163       -0.94052       -0.08274 )
+      E*z (        0.20446       -0.11362       -0.83340 )
+
+     PHONON       :      2h45m CPU      2h49m WALL
+
+     INITIALIZATION: 
+     phq_setup    :      0.70s CPU      0.79s WALL (       1 calls)
+     phq_init     :   1138.50s CPU   1150.46s WALL (       1 calls)
+
+     phq_init     :   1138.50s CPU   1150.46s WALL (       1 calls)
+     set_drhoc    :      0.01s CPU      0.01s WALL (       1 calls)
+     init_vloc    :      0.06s CPU      0.06s WALL (       1 calls)
+     init_us_1    :      0.15s CPU      0.16s WALL (       1 calls)
+     init_us_2    :      2.91s CPU      2.96s WALL (     250 calls)
+     newd         :      0.72s CPU      1.17s WALL (       1 calls)
+     dvanqq       :    492.31s CPU    493.03s WALL (       1 calls)
+     drho         :    644.48s CPU    655.67s WALL (       1 calls)
+     drhous       :    362.10s CPU    369.65s WALL (       1 calls)
+     nldyntot     :      8.11s CPU      8.11s WALL (       1 calls)
+     cmpt_qdipol  :      0.00s CPU      0.00s WALL (       1 calls)
+
+     DIELECTRIC CONSTANT AND EFFECTIVE CHARGES:
+     solve_e      :   5277.22s CPU   5433.47s WALL (       1 calls)
+     dielec       :      0.15s CPU      0.36s WALL (       1 calls)
+     zstar_eu     :   3511.59s CPU   3606.66s WALL (       1 calls)
+     psymdvscf    :      4.29s CPU      6.04s WALL (      18 calls)
+     newdq        :     91.47s CPU     92.15s WALL (      17 calls)
+     adddvscf     :     52.44s CPU     52.47s WALL (     480 calls)
+     com_dvloc    :     11.01s CPU     11.47s WALL (    1584 calls)
+                                        0.00s GPU  (    1584 calls)
+     addcore      :      3.62s CPU      3.88s WALL (     432 calls)
+                                        0.00s GPU  (     432 calls)
+
+     dvqpsi_us    :    608.67s CPU    625.39s WALL (    1440 calls)
+                                        0.00s GPU  (    1440 calls)
+     dvqpsi_us_on :    309.11s CPU    309.66s WALL (    1440 calls)
+
+     add_vuspsi   :    390.74s CPU    391.01s WALL (   17237 calls)
+     addusdbec    :     71.63s CPU     71.94s WALL (    1980 calls)
+
+
+      General routines
+     calbec       :   2177.56s CPU   2187.38s WALL (   71654 calls)
+     fft          :     29.76s CPU     34.04s WALL (    4997 calls)
+     ffts         :      8.22s CPU      8.74s WALL (    1834 calls)
+     fftw         :   2479.15s CPU   2609.78s WALL ( 2354368 calls)
+     davcio       :      2.52s CPU     58.51s WALL (   15398 calls)
+     write_rec    :      0.06s CPU      0.56s WALL (      17 calls)
+
+      Additional routines
+     ch_psi       :   4555.38s CPU   4673.32s WALL (   17237 calls)
+     last         :   1140.74s CPU   1143.91s WALL (   17237 calls)
+     Hesh         :     24.99s CPU     25.13s WALL (   17237 calls)
+     ch_psi_all_k :   1115.55s CPU   1118.64s WALL (   17237 calls)
+                                        0.00s GPU  (   17237 calls)
+     ch_psi_calbe :    411.42s CPU    413.15s WALL (   17237 calls)
+                                        0.00s GPU  (   17237 calls)
+     h_psi_bgrp   :   2962.05s CPU   3072.02s WALL (   17237 calls)
+     h_psi        :   2961.96s CPU   3071.96s WALL (   17237 calls)
+     h_psi:pot    :   2938.82s CPU   3048.71s WALL (   17237 calls)
+     h_psi:calbec :    411.37s CPU    413.72s WALL (   17237 calls)
+     s_psi_bgrp   :    846.32s CPU    847.11s WALL (   35044 calls)
+     s_psi        :    803.64s CPU    804.09s WALL (   35044 calls)
+
+
+     PHONON       :      2h45m CPU      2h49m WALL
+
+
+   This run was terminated on:   7:33: 3  20Nov2026            
+
+=------------------------------------------------------------------------------=
+   JOB DONE.
+=------------------------------------------------------------------------------=

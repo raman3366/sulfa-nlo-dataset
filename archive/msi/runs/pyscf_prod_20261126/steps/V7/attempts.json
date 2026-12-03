@@ -1,0 +1,17 @@
+[
+ {
+  "start": "2026-11-27T15:19:57+0530",
+  "argv": [
+   "/data/venvs/pyscfprop_20261120/bin/python",
+   "-I",
+   "-c",
+   "import json,sys;v=json.load(open(sys.argv[1]));ok=v['gate']=='PASS' and bool(v['G2_beta_A_vs_ff']['pass']);json.dump({'pass':ok,'gate':v['gate'],'production_route':v['production_route'],'G2_beta_A_pass':v['G2_beta_A_vs_ff']['pass']},open(sys.argv[2],'w'),indent=1);print('V7','PASS' if ok else 'FAIL');sys.exit(0 if ok else 1)",
+   "/data/runs/pyscf_prod_20261126/runs/SA_NO3/M6_V7/verdict.json",
+   "/data/runs/pyscf_prod_20261126/v/V7.json"
+  ],
+  "end": "2026-11-27T15:19:57+0530",
+  "rc": 0,
+  "pass_": true,
+  "failure": null
+ }
+]

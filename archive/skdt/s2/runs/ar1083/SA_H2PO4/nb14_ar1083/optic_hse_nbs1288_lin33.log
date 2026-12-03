@@ -1,0 +1,145 @@
+
+.Version 10.8.3 of OPTIC. v10.8.2 released Aug 2026.
+.(MPI version, prepared for a x86_64_Linux_GNU_15.3.0 computer) 
+
+.Copyright (C) 1998-2026 ABINIT group . 
+ OPTIC comes with ABSOLUTELY NO WARRANTY.
+ It is free software, and you are welcome to redistribute it
+ under certain conditions (GNU General Public License,
+ see ~abinit/COPYING or http://www.gnu.org/copyleft/gpl.txt).
+
+ OPTIC has originally been developed by
+ Sangeeta Sharma and incorporated in ABINIT with the help of M. Verstraete.
+ Please refer to : 
+ S. Sharma, J. K. Dewhurst and C. Ambrosch-Draxl, Phys. Rev. B 67, 165332 (2003), and
+ S. Sharma and C. Ambrosch-Draxl, Physica Scripta T 109 (2004).
+- URLs and DOI at https://docs.abinit.org/theory/bibliography/#sharma2003
+- and https://docs.abinit.org/theory/bibliography/#sharma2004
+
+ ABINIT is a project of the Universite Catholique de Louvain,
+ Corning Inc. and other collaborators, see ~abinit/doc/developers/contributors.txt .
+ Please read https://docs.abinit.org/theory/acknowledgments for suggested
+ acknowledgments of the ABINIT effort.
+ For more information, see https://www.abinit.org .
+
+.Starting date : Wed 18 Nov 2026.
+- ( at 18h03 )
+  
+
+ rprimd(bohr)      =   9.07843   0.00000   0.00000
+                       0.00000  20.51562   0.00000
+                      -3.76755   0.00000  19.26207
+ natom             =      54
+ nkpt,mband        =      63    1420
+ ecut              =  42.00000 Ha
+ Top of valence:  -0.5285 (eV)
+ Bottom of conduction:   3.6020 (eV)
+ Fundamental gap:  4.1305 (eV)
+
+ Fermi level: 1.5368  (eV) 
+
+ fermie            =   0.05648 Ha   1.53677 eV
+ Scissor shift     =   0.04493 Ha
+ Tolerance on closeness to singularities     =   0.00200 Ha
+ Smearing factor      =   0.00200 Ha
+ Will not use the antiresonant approximation (only available for nlinopt, nonlin2 and linel components!) 
+ Will not perform the bands decomposition 
+ linear coeffs to be calculated : 
+ 33
+ non-linear coeffs to be calculated : 
+
+ electronic part of electro-optic coeffs to be calculated :
+
+ non-linear coeffs (V2) to be calculated :
+
+ linear optic matrix elements will be printed :0
+- Creating HDf5 file WITHOUT MPI-IO support: optic_hse_nbs1288_lin33_OPTIC.nc
+ optic : Call pmat2cart
+ optic : Call linopt
+  linopt            3           3
+ P-           0 :            1 of          63
+ P-           0 :            2 of          63
+ P-           0 :            3 of          63
+ P-           0 :            4 of          63
+ P-           0 :            5 of          63
+ P-           0 :            6 of          63
+ P-           0 :            7 of          63
+ P-           0 :            8 of          63
+ P-           0 :            9 of          63
+ P-           0 :           10 of          63
+ P-           0 :           11 of          63
+ P-           0 :           12 of          63
+ P-           0 :           13 of          63
+ P-           0 :           14 of          63
+ P-           0 :           15 of          63
+ P-           0 :           16 of          63
+ P-           0 :           17 of          63
+ P-           0 :           18 of          63
+ P-           0 :           19 of          63
+ P-           0 :           20 of          63
+ P-           0 :           21 of          63
+ P-           0 :           22 of          63
+ P-           0 :           23 of          63
+ P-           0 :           24 of          63
+ P-           0 :           25 of          63
+ P-           0 :           26 of          63
+ P-           0 :           27 of          63
+ P-           0 :           28 of          63
+ P-           0 :           29 of          63
+ P-           0 :           30 of          63
+ P-           0 :           31 of          63
+ P-           0 :           32 of          63
+ P-           0 :           33 of          63
+ P-           0 :           34 of          63
+ P-           0 :           35 of          63
+ P-           0 :           36 of          63
+ P-           0 :           37 of          63
+ P-           0 :           38 of          63
+ P-           0 :           39 of          63
+ P-           0 :           40 of          63
+ P-           0 :           41 of          63
+ P-           0 :           42 of          63
+ P-           0 :           43 of          63
+ P-           0 :           44 of          63
+ P-           0 :           45 of          63
+ P-           0 :           46 of          63
+ P-           0 :           47 of          63
+ P-           0 :           48 of          63
+ P-           0 :           49 of          63
+ P-           0 :           50 of          63
+ P-           0 :           51 of          63
+ P-           0 :           52 of          63
+ P-           0 :           53 of          63
+ P-           0 :           54 of          63
+ P-           0 :           55 of          63
+ P-           0 :           56 of          63
+ P-           0 :           57 of          63
+ P-           0 :           58 of          63
+ P-           0 :           59 of          63
+ P-           0 :           60 of          63
+ P-           0 :           61 of          63
+ P-           0 :           62 of          63
+ P-           0 :           63 of          63
+ calculated the component:           3           3   of dielectric function
+  with broadening:         (0.0000000000000000,2.00000000000000004E-003)
+ and scissors shift:   4.4926000000000001E-002
+ energy window:   117.69255373091030      eV   4.3251215747339211      Ha
+ optic : Call nlinopt
+ optic : Call linelop
+ optic : Call nonlinopt
+
+================================================================================
+
+ Calculation completed.
+-
+- Proc.   0 individual time (sec): cpu=        673.8  wall=        684.7
+--- !FinalSummary
+program: optic
+version: 10.8.3
+start_datetime: Wed Nov 18 18:03:33 2026
+end_datetime: Wed Nov 18 18:14:58 2026
+overall_cpu_time:         673.8
+overall_wall_time:         684.7
+mpi_procs: 1
+omp_threads: 1
+...

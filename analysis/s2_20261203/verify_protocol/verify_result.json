@@ -1,0 +1,651 @@
+{
+ "n_checks": 129,
+ "n_fail": 0,
+ "checks": [
+  {
+   "check": "summary.csv has 1333 physical lines",
+   "ok": true,
+   "detail": "1333"
+  },
+  {
+   "check": "summary.csv first 1333 lines md5 42d4c4f7",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "summary.csv: one csv record per physical line",
+   "ok": true,
+   "detail": "1333"
+  },
+  {
+   "check": "candidates ASCII",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "candidates CRLF everywhere (no bare LF)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "candidates header == summary.csv line 1",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "58 candidate rows",
+   "ok": true,
+   "detail": "58"
+  },
+  {
+   "check": "candidate keys unique",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "no candidate key in summary.csv",
+   "ok": true,
+   "detail": "set()"
+  },
+  {
+   "check": "no key collision with analysis/s2_20261202/descriptors/candidate_rows.csv",
+   "ok": true,
+   "detail": "set()"
+  },
+  {
+   "check": "no key collision with analysis/s2_20261202/lf/candidate_rows.csv",
+   "ok": true,
+   "detail": "set()"
+  },
+  {
+   "check": "no key collision with analysis/s2_20261202/linear/candidate_rows.csv",
+   "ok": true,
+   "detail": "set()"
+  },
+  {
+   "check": "no key collision with analysis/s2_20261202/literature/candidate_rows.csv",
+   "ok": true,
+   "detail": "set()"
+  },
+  {
+   "check": "no key collision with analysis/s2_20261202/pdos/candidate_rows.csv",
+   "ok": true,
+   "detail": "set()"
+  },
+  {
+   "check": "no key collision with analysis/s2_20261202/shg/candidate_rows.csv",
+   "ok": true,
+   "detail": "set()"
+  },
+  {
+   "check": "no key collision with analysis/s2_20261203/derived2/candidate_rows.csv",
+   "ok": true,
+   "detail": "set()"
+  },
+  {
+   "check": "no key collision with analysis/s2_20261203/derived3/candidate_rows.csv",
+   "ok": true,
+   "detail": "set()"
+  },
+  {
+   "check": "no key collision with analysis/s2_20261203/inputs/candidate_rows.csv",
+   "ok": true,
+   "detail": "set()"
+  },
+  {
+   "check": "no key collision with analysis/s2_20261203/literature2/candidate_rows.csv",
+   "ok": true,
+   "detail": "set()"
+  },
+  {
+   "check": "no key collision with analysis/s2_20261203/literature3/candidate_rows.csv",
+   "ok": true,
+   "detail": "set()"
+  },
+  {
+   "check": "no key collision with paper/figures/candidate_rows.csv",
+   "ok": true,
+   "detail": "set()"
+  },
+  {
+   "check": "md5 prefixes of 89 cited (path, md5) pairs",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "check": "pins.json: 269 files, full md5 equal",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "check": "Z SA_Cl: row 8 == CIF 8 == expected/ordered 8; relaxed cell 168 atoms, vol ratio 1.000000, counts x1 == Z x FU",
+   "ok": true,
+   "detail": "({'S': 8, 'O': 16, 'N': 16, 'H': 72, 'C': 48, 'Cl': 8}, {'C': 6, 'H': 9, 'Cl': 1, 'N': 2, 'O': 2, 'S': 1}, 0.999999996280138)"
+  },
+  {
+   "check": "Z SA_Cl: atoms_per_cell 168 == Z x atoms per FU",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "Z SA_SO4: row 4 == CIF 4 == expected/ordered 4; relaxed cell 180 atoms, vol ratio 1.000000, counts x1 == Z x FU",
+   "ok": true,
+   "detail": "({'C': 48, 'H': 72, 'N': 16, 'S': 12, 'O': 32}, {'C': 12, 'H': 18, 'N': 4, 'O': 8, 'S': 3}, 0.9999999991671135)"
+  },
+  {
+   "check": "Z SA_SO4: atoms_per_cell 180 == Z x atoms per FU",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "Z SA_NO3: row 4 == CIF 4 == expected/ordered 4; relaxed cell 48 atoms, vol ratio 2.000000, counts x2 == Z x FU",
+   "ok": true,
+   "detail": "({'C': 12, 'H': 18, 'N': 6, 'O': 10, 'S': 2}, {'C': 6, 'H': 9, 'N': 3, 'O': 5, 'S': 1}, 1.9999999939056394)"
+  },
+  {
+   "check": "Z SA_NO3: atoms_per_cell 96 == Z x atoms per FU",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "Z SA_H2PO4: row 2 == CIF 2 == expected/ordered 2; relaxed cell 54 atoms, vol ratio 1.000000, counts x1 == Z x FU",
+   "ok": true,
+   "detail": "({'C': 12, 'H': 22, 'N': 4, 'O': 12, 'P': 2, 'S': 2}, {'C': 6, 'H': 11, 'N': 2, 'O': 6, 'P': 1, 'S': 1}, 0.99999999195812)"
+  },
+  {
+   "check": "Z SA_H2PO4: atoms_per_cell 54 == Z x atoms per FU",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "Z SA_ClO4: row 2 == CIF 2 == expected/ordered 2; relaxed cell 50 atoms, vol ratio 1.000000, counts x1 == Z x FU",
+   "ok": true,
+   "detail": "({'C': 12, 'H': 18, 'N': 4, 'O': 12, 'Cl': 2, 'S': 2}, {'C': 6, 'H': 9, 'Cl': 1, 'N': 2, 'O': 6, 'S': 1}, 0.9999999970563568)"
+  },
+  {
+   "check": "Z SA_ClO4: atoms_per_cell 50 == Z x atoms per FU",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "Z KDP_a: expected_cells row KDP is the I-42d cell (Z 4) and 1008193 is listed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "Z KDP_a_Fdd2: row 8 == CIF 8 == expected/ordered 8; relaxed cell 16 atoms, vol ratio 4.000000, counts x4 == Z x FU",
+   "ok": true,
+   "detail": "({'P': 2, 'O': 8, 'H': 4, 'K': 2}, {'H': 2, 'K': 1, 'O': 4, 'P': 1}, 3.999999874243033)"
+  },
+  {
+   "check": "Z KDP_a_Fdd2: atoms_per_cell 32 == Z x atoms per FU",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "Z KDP_b_ice: row 4 == CIF 4 == expected/ordered 4; relaxed cell 32 atoms, vol ratio 1.000000, counts x1 == Z x FU",
+   "ok": true,
+   "detail": "({'K': 4, 'P': 4, 'O': 16, 'H': 8}, {'H': 2, 'K': 1, 'O': 4, 'P': 1}, 0.9999999873354127)"
+  },
+  {
+   "check": "Z KDP_b_ice: atoms_per_cell 32 == Z x atoms per FU",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "Z KDP_c_midH: row 4 == CIF 4 == expected/ordered 4; relaxed cell 16 atoms, vol ratio 2.000000, counts x2 == Z x FU",
+   "ok": true,
+   "detail": "({'K': 2, 'P': 2, 'O': 8, 'H': 4}, {'H': 2, 'K': 1, 'O': 4, 'P': 1}, 1.9999999746708255)"
+  },
+  {
+   "check": "Z KDP_c_midH: atoms_per_cell 32 == Z x atoms per FU",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "HANDOVER Stage 1: RMSD < 0.10 A, D...A within 0.05 A",
+   "ok": true,
+   "detail": "('0.10', '0.05')"
+  },
+  {
+   "check": "compare_to_xrd hbonds(): dHA < 2.6 and ang > 120",
+   "ok": true,
+   "detail": "('2.6', '120')"
+  },
+  {
+   "check": "stage1_summary_rows counts |dDA| <= 0.05 over bonds in both structures",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "RMSD >= 0.10 only SA_Cl, SA_ClO4, SA_SO4 (PBE+D3(BJ))",
+   "ok": true,
+   "detail": "['SA_Cl PBE+D3(BJ)', 'SA_ClO4 PBE+D3(BJ)', 'SA_SO4 PBE+D3(BJ)']"
+  },
+  {
+   "check": "only SA_H2PO4 has every D...A within 0.05 A among PBE+D3(BJ) salts",
+   "ok": true,
+   "detail": "['SA_H2PO4']"
+  },
+  {
+   "check": "D-9 constants 3.2 / 2.5 / 120",
+   "ok": true,
+   "detail": "('120.0', '3.2', '2.5')"
+  },
+  {
+   "check": "D-9 inclusive (theta < HB_ANGLE skipped; dha <= / dDA <=)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "match_published tolerance < 0.8 A",
+   "ok": true,
+   "detail": "('0.8',)"
+  },
+  {
+   "check": "descriptor json criteria.strict string",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "S2_DEFAULTS D-9 string",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "PDOS windows 0.2/0.5/1.0 (script and json)",
+   "ok": true,
+   "detail": "(['0.2', '0.5', '1.0'], [0.2, 0.5, 1.0])"
+  },
+  {
+   "check": "S2_DEFAULTS D-12 primary 0.5 eV",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "scissor.py D03_EV 0.3, NC_RULE_EV 0.0005",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "PLAN 16 Nov s1 rule |delta_NC| < 0.0005 eV",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "HANDOVER sensitivity 'scissor \u00b10.3 eV'",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "scissor step KDP_a_Fdd2: 1/1/1 inputs, (s+ - s) Ha and (s - s-) Ha = 0.3 eV within 1e-5 eV, = scissor_nc.json",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "scissor step KDP_b_ice: 9/9/9 inputs, (s+ - s) Ha and (s - s-) Ha = 0.3 eV within 1e-5 eV, = scissor_nc.json",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "scissor step KDP_c_midH: 1/1/1 inputs, (s+ - s) Ha and (s - s-) Ha = 0.3 eV within 1e-5 eV, = scissor_nc.json",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "scissor step SA_NO3: 1/1/1 inputs, (s+ - s) Ha and (s - s-) Ha = 0.3 eV within 1e-5 eV, = scissor_nc.json",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "scissor step SA_H2PO4: 1/1/1 inputs, (s+ - s) Ha and (s - s-) Ha = 0.3 eV within 1e-5 eV, = scissor_nc.json",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "scissor step SA_ClO4: 8/8/8 inputs, (s+ - s) Ha and (s - s-) Ha = 0.3 eV within 1e-5 eV, = scissor_nc.json",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "scissor step SA_Cl: 1/1/1 inputs, (s+ - s) Ha and (s - s-) Ha = 0.3 eV within 1e-5 eV, = scissor_nc.json",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "scissor step SA_SO4: 1/1/1 inputs, (s+ - s) Ha and (s - s-) Ha = 0.3 eV within 1e-5 eV, = scissor_nc.json",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "69 scissor inputs in total",
+   "ok": true,
+   "detail": "69"
+  },
+  {
+   "check": "scissor step row 0.3 eV",
+   "ok": true,
+   "detail": "2.630053855978698e-06"
+  },
+  {
+   "check": "delta_NC threshold row 0.0005 eV",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "delta_NC_raw KDP_a_Fdd2: row -0.000073 == json -7.3e-05 == gap_qe - gap_abinit (-0.000073); |.| < 0.0005; delta_nc_eV 0; LOT k set 'gamma', 1 k",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "delta_NC_raw KDP_b_ice: row 0.000057 == json 5.7e-05 == gap_qe - gap_abinit (0.000057); |.| < 0.0005; delta_nc_eV 0; LOT k set 'gamma', 1 k",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "delta_NC_raw KDP_c_midH: row -0.000024 == json -2.4e-05 == gap_qe - gap_abinit (-0.000024); |.| < 0.0005; delta_nc_eV 0; LOT k set 'sub2', 4 k",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "delta_NC_raw SA_NO3: row -0.000061 == json -6.1e-05 == gap_qe - gap_abinit (-0.000061); |.| < 0.0005; delta_nc_eV 0; LOT k set 'gamma', 1 k",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "delta_NC_raw SA_H2PO4: row -0.000021 == json -2.1e-05 == gap_qe - gap_abinit (-0.000021); |.| < 0.0005; delta_nc_eV 0; LOT k set 'gamma', 1 k",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "delta_NC_raw SA_ClO4: row -0.000112 == json -0.000112 == gap_qe - gap_abinit (-0.000112); |.| < 0.0005; delta_nc_eV 0; LOT k set 'gamma', 1 k",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "delta_NC_raw SA_Cl: row -0.000097 == json -9.7e-05 == gap_qe - gap_abinit (-0.000097); |.| < 0.0005; delta_nc_eV 0; LOT k set 'gamma', 1 k",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "delta_NC_raw SA_SO4: row -0.000096 == json -9.6e-05 == gap_qe - gap_abinit (-0.000096); |.| < 0.0005; delta_nc_eV 0; LOT k set 'gamma', 1 k",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "QE 7.5 INPUT_PW.def refetched == track copy (md5)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "QE 7.5 dft_setting_routines.f90 refetched == track copy (md5)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "QE 7.5 qe_dft_list.f90 refetched == track copy (md5)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "QE 7.5 input_parameters.f90 refetched == track copy (md5)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "QE 7.5 input.f90 refetched == track copy (md5)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "QE 7.5 qe_version.h refetched == track copy (md5)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "INPUT_PW.def screening_parameter default {0.106}",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "dft_setting_routines: HSE (igcx 12) -> 0.106",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "input_parameters sentinel -1.0; input.f90 sets only if >= 0",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "12 hse_nc_e90*.in: input_dft 'hse', no screening keyword",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "check": "8 HSE outputs: v7.5, HSE (1 4 12 4 0 0 0), EXX-fraction 0.25, no 'Screening parameter changed'",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "check": "screening row 0.106 bohr^-1",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "HANDOVER Stage 3: Re eps change < 1 %",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "ruling question 2 option A uses the brief's rule (~1.3x, Re eps < 1 %)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "PROGRESS 29 Nov 06:44 '1A + 2A'",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "linear rule row 1 %",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "linear rows L783/785/790/792/794 all < 1 % (max 0.497) and 'relative to the smaller' in L783/L785",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "L790/L792/L794 divide by the smaller count too",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "PLAN 6.3: max |d| at 1064 nm changes < 5 % over the last doubling",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "PLAN 16 Nov s7.2 (a) max|d| < 5 %",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "SHG rule row 5 %",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "L191 system SA_NO3, value 2.41",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "L196 system SA_H2PO4, value 4.05",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "L322 system SA_ClO4, value 19.15",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "L613 system SA_NO3, value 5.19",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "L683 system SA_NO3, value 0.56",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "SHG verdicts: L191 2.41, L196 4.05 < 5; L322 19.15 > 5; L613 5.19 > 5; L683 0.56 < 5",
+   "ok": true,
+   "detail": "['2.41', '4.05', '19.15', '5.19', '0.56']"
+  },
+  {
+   "check": "RERUN_CHECKS static limit 0.4 %",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "check_rerun.py limit=0.004",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "PLAN 16 Nov s3 'Every later rerun' 0.4 %",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "RAR row 0.4 %",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "wfk route limits (RESULT.md) == rows",
+   "ok": true,
+   "detail": "(['1e-6', '1e-5', '1e-5', '1e-4', '1e-4', '1e-10'], ['1e-6', '1e-5', '1e-5', '1e-4', '1e-4', '1e-10'])"
+  },
+  {
+   "check": "efficiencies.md carries the same six limits",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "wfk claims: A1 5.4e-9 Ha, Si 3.6e-6, A1/A4 9.46e-11 Ha, SHG 7.07e-6",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "build limits (PLAN 16 Nov s3 table) == rows",
+   "ok": true,
+   "detail": "(['1e-6', '2e-6', '1e-5', '0.5'], ['1e-6', '2e-6', '1e-5', '0.5'])"
+  },
+  {
+   "check": "x86 build: KDP_a d31 -0.59 % and linopt 1e-5 eV accepted as build-neutral",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "ARM64 verdict PASS",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "PLAN 6.5 '~20 %'",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "ruling R3: the 20 % test on the d ratio",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "L619 T 0.7514, note |T - 1| = 0.2486 > 0.20",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "LF row 20 %",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "route R KDP_c_midH: ngkpt ['9', '9', '9'] kptopt ['3']; abo nkpt ['729']",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "route R KDP_c_midH ecut48: archived ecut {'48'}, gs.abo echo ['4.80000000E+01']",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "route R KDP_c_midH ecut52: archived ecut {'52'}, gs.abo echo ['5.20000000E+01']",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "route R KDP_c_midH optic nband_sum {'96'} (scissor 0)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "route R SA_H2PO4: ngkpt ['10', '5', '5'] kptopt ['3']; abo nkpt ['250']",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "route R SA_H2PO4 ecut48: archived ecut {'48'}, gs.abo echo ['4.80000000E+01']",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "route R SA_H2PO4 ecut52: archived ecut {'52'}, gs.abo echo ['5.20000000E+01']",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "route R SA_H2PO4 optic nband_sum {'224'} (scissor 0)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "route R broadening KDP_c {'optic_pbe_b0p004.in': '0.004', 'optic_pbe.in': '0.002', 'optic_pbe_b0p001.in': '0.001'}",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "SA_ClO4 nbs1012: 8 inputs, nband_sum {'1012'}, repo == archive",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "SA_ClO4 nbs1518: 8 inputs, nband_sum {'1518'}, repo == archive",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "L1259 SA_ClO4 input_optic_nband_sum 2024 exists",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "1012 = half of 2024, 1518 = three quarters",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "note L-number spot checks",
+   "ok": true,
+   "detail": "[]"
+  }
+ ]
+}

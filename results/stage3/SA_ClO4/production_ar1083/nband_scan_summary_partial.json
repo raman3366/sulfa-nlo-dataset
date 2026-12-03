@@ -1,0 +1,67 @@
+{
+ "system": "SA_ClO4",
+ "dir": "results/stage3/SA_ClO4/production_ar1083",
+ "shg_route": {
+  "route": "(R+AR)/2",
+  "chi_scale": 0.5,
+  "text": "(R+AR)/2: ABINIT >= 10.4 nlinopt with the anti-resonant terms, chi_scale 0.5"
+ },
+ "runs": [
+  {
+   "nband_sum": 253,
+   "file": "optic_hse_nbs253_analysis.json",
+   "max_abs_d_1064": 0.331913400079243,
+   "comp_1064": "d21",
+   "max_abs_d_1550": 0.32676229537754414,
+   "delta_n_1064": 0.13408984035452853,
+   "kleinman": {
+    "d16/d21": 1.661739150065078,
+    "d23/d34": 0.08607738119121462,
+    "d14/d25/d36": 1.8713728249760668
+   },
+   "kleinman_worst": 1.8713728249760668,
+   "lowest_omega_eV": 0.008163
+  },
+  {
+   "nband_sum": 506,
+   "file": "optic_hse_nbs506_analysis.json",
+   "max_abs_d_1064": 0.24071803592031404,
+   "comp_1064": "d23",
+   "max_abs_d_1550": 0.20359743950309947,
+   "delta_n_1064": 0.13062029948987997,
+   "kleinman": {
+    "d16/d21": 1.3747553119604028,
+    "d23/d34": 1.0543343121543742,
+    "d14/d25/d36": 0.7683498982879498
+   },
+   "kleinman_worst": 1.3747553119604028,
+   "lowest_omega_eV": 0.008163
+  },
+  {
+   "nband_sum": 759,
+   "file": "optic_hse_nbs759_analysis.json",
+   "max_abs_d_1064": 0.18633526242457935,
+   "comp_1064": "d23",
+   "max_abs_d_1550": 0.1539840296733274,
+   "delta_n_1064": 0.13043776658250894,
+   "kleinman": {
+    "d16/d21": 0.9210936990560452,
+    "d23/d34": 1.2640659281376005,
+    "d14/d25/d36": 0.5760861826271473
+   },
+   "kleinman_worst": 1.2640659281376005,
+   "lowest_omega_eV": 0.008163
+  }
+ ],
+ "verdict": {
+  "last_doubling": [
+   253,
+   759
+  ],
+  "rel_change_max_abs_d_1064": -0.781269931200422,
+  "rel_change_delta_n_1064": -0.027998591724655596,
+  "max_d_criterion_5pct": false,
+  "kleinman_worst_at_top": 1.2640659281376005,
+  "kleinman_criterion_5pct": false
+ }
+}

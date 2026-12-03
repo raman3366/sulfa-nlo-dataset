@@ -1,0 +1,6434 @@
+{
+ "script": "band_check_linear.py",
+ "script_md5": "694d2e1fda0b67113b74e1cb3eb73b0f",
+ "nocc": 304,
+ "criterion_of_record": {
+  "source": "HANDOVER.md Stage 3 'Convergence' (nband ~1.3x: Re eps at 1064/532 nm < 1 %); the rule of Anantha's ruling 2A for SA_Cl (29 Nov 2026)",
+  "step": "1368->1824",
+  "ratio": 1.3333333333333333,
+  "limit_rel": 0.01,
+  "points": [
+   "1064",
+   "532"
+  ]
+ },
+ "limits_v4_draft_information": {
+  "ddn": 0.002,
+  "dn_i": 0.003,
+  "eps_rel": 0.005
+ },
+ "v4_draft_source": "reports/V4_PLAN_DRAFT_2026-11-17.md \u00a75 'Band convergence' (proposed there 'to be confirmed by Anantha', never confirmed; not adopted: ruling 2A uses the HANDOVER rule)",
+ "frame": "Cartesian frame of the conventional cell as read from the input: x || a, y in the a-b plane (y || b for orthorhombic and b-unique monoclinic cells), z = x cross y. Every QE CELL_PARAMETERS and ABINIT rprim (calculation cell) is written in this frame, so tensors from optic/DFPT/ph.x are in this frame.",
+ "frame_source": "stage_v4/nb6/SA_SO4/system_info.json",
+ "pointgroup": "mmm",
+ "spacegroup": "Pbcn",
+ "runs": {
+  "optic_A3prod_gsr": {
+   "stem": "optic_A3prod_gsr",
+   "analysis_json": "results/stage3/SA_SO4/msi_reruns_ar1083/optic_A3prod_gsr_analysis.json",
+   "analysis_md5": "e094933b5e6bd28ccff293c1a68ace83",
+   "lin1550_json": "results/stage3/SA_SO4/msi_reruns_ar1083/optic_A3prod_gsr_lin1550.json",
+   "lin1550_md5": "c31278a0327120d89d9cc5bc4c2e43cb",
+   "nband_sum": 456,
+   "scissor_Ha": 1e-10,
+   "broadening_Ha": 0.002,
+   "optic_version": "10.8.3",
+   "nan_gate": {
+    "tool": "tools/optic_nan_check.py",
+    "tool_md5": "e0d17c332e464418cdc17dec2a05d9d4",
+    "status": "PASS",
+    "n_checked": 7,
+    "n_text": 6,
+    "n_nc": 1,
+    "nc_not_checked": []
+   },
+   "pointgroup": "mmm",
+   "spacegroup": "Pbcn",
+   "frame": "Cartesian frame of the conventional cell as read from the input: x || a, y in the a-b plane (y || b for orthorhombic and b-unique monoclinic cells), z = x cross y. Every QE CELL_PARAMETERS and ABINIT rprim (calculation cell) is written in this frame, so tensors from optic/DFPT/ph.x are in this frame.",
+   "frame_source": "stage_v4/nb6/SA_SO4/system_info.json",
+   "system": {
+    "name": "SA_SO4",
+    "centrosymmetric": true,
+    "ecut_Ha": 42.0,
+    "k_optics": [
+     4,
+     4,
+     2
+    ],
+    "nocc": 304,
+    "nband_optics": 2008,
+    "nband_converged": 1824
+   }
+  },
+  "optic_hse": {
+   "stem": "optic_hse",
+   "analysis_json": "results/stage3/SA_SO4/msi_reruns_ar1083/optic_hse_analysis.json",
+   "analysis_md5": "c6a6cf8106af649fdc07a2a6e4be3913",
+   "lin1550_json": "results/stage3/SA_SO4/msi_reruns_ar1083/optic_hse_lin1550.json",
+   "lin1550_md5": "fdd0e08e8c4a55f6fc3220d4c8f1a7dd",
+   "nband_sum": 1824,
+   "scissor_Ha": 0.0512653,
+   "broadening_Ha": 0.002,
+   "optic_version": "10.8.3",
+   "nan_gate": {
+    "tool": "tools/optic_nan_check.py",
+    "tool_md5": "e0d17c332e464418cdc17dec2a05d9d4",
+    "status": "PASS",
+    "n_checked": 7,
+    "n_text": 6,
+    "n_nc": 1,
+    "nc_not_checked": []
+   },
+   "pointgroup": "mmm",
+   "spacegroup": "Pbcn",
+   "frame": "Cartesian frame of the conventional cell as read from the input: x || a, y in the a-b plane (y || b for orthorhombic and b-unique monoclinic cells), z = x cross y. Every QE CELL_PARAMETERS and ABINIT rprim (calculation cell) is written in this frame, so tensors from optic/DFPT/ph.x are in this frame.",
+   "frame_source": "stage_v4/nb6/SA_SO4/system_info.json",
+   "system": {
+    "name": "SA_SO4",
+    "centrosymmetric": true,
+    "ecut_Ha": 42.0,
+    "k_optics": [
+     4,
+     4,
+     2
+    ],
+    "nocc": 304,
+    "nband_optics": 2008,
+    "nband_converged": 1824
+   }
+  },
+  "optic_hse_minus300meV": {
+   "stem": "optic_hse_minus300meV",
+   "analysis_json": "results/stage3/SA_SO4/msi_reruns_ar1083/optic_hse_minus300meV_analysis.json",
+   "analysis_md5": "30f20eaf5ea9be3d11cae6d706179511",
+   "lin1550_json": "results/stage3/SA_SO4/msi_reruns_ar1083/optic_hse_minus300meV_lin1550.json",
+   "lin1550_md5": "241f1ac38d6cb1a042ce82251302bc7c",
+   "nband_sum": 1824,
+   "scissor_Ha": 0.0402405,
+   "broadening_Ha": 0.002,
+   "optic_version": "10.8.3",
+   "nan_gate": {
+    "tool": "tools/optic_nan_check.py",
+    "tool_md5": "e0d17c332e464418cdc17dec2a05d9d4",
+    "status": "PASS",
+    "n_checked": 7,
+    "n_text": 6,
+    "n_nc": 1,
+    "nc_not_checked": []
+   },
+   "pointgroup": "mmm",
+   "spacegroup": "Pbcn",
+   "frame": "Cartesian frame of the conventional cell as read from the input: x || a, y in the a-b plane (y || b for orthorhombic and b-unique monoclinic cells), z = x cross y. Every QE CELL_PARAMETERS and ABINIT rprim (calculation cell) is written in this frame, so tensors from optic/DFPT/ph.x are in this frame.",
+   "frame_source": "stage_v4/nb6/SA_SO4/system_info.json",
+   "system": {
+    "name": "SA_SO4",
+    "centrosymmetric": true,
+    "ecut_Ha": 42.0,
+    "k_optics": [
+     4,
+     4,
+     2
+    ],
+    "nocc": 304,
+    "nband_optics": 2008,
+    "nband_converged": 1824
+   }
+  },
+  "optic_hse_nbs1368": {
+   "stem": "optic_hse_nbs1368",
+   "analysis_json": "results/stage3/SA_SO4/msi_reruns_ar1083/optic_hse_nbs1368_analysis.json",
+   "analysis_md5": "da5f089399fe82b7108cf36ac10e4109",
+   "lin1550_json": "results/stage3/SA_SO4/msi_reruns_ar1083/optic_hse_nbs1368_lin1550.json",
+   "lin1550_md5": "15536c57035ee84932e5ea6e7909791d",
+   "nband_sum": 1368,
+   "scissor_Ha": 0.0512653,
+   "broadening_Ha": 0.002,
+   "optic_version": "10.8.3",
+   "nan_gate": {
+    "tool": "tools/optic_nan_check.py",
+    "tool_md5": "e0d17c332e464418cdc17dec2a05d9d4",
+    "status": "PASS",
+    "n_checked": 7,
+    "n_text": 6,
+    "n_nc": 1,
+    "nc_not_checked": []
+   },
+   "pointgroup": "mmm",
+   "spacegroup": "Pbcn",
+   "frame": "Cartesian frame of the conventional cell as read from the input: x || a, y in the a-b plane (y || b for orthorhombic and b-unique monoclinic cells), z = x cross y. Every QE CELL_PARAMETERS and ABINIT rprim (calculation cell) is written in this frame, so tensors from optic/DFPT/ph.x are in this frame.",
+   "frame_source": "stage_v4/nb6/SA_SO4/system_info.json",
+   "system": {
+    "name": "SA_SO4",
+    "centrosymmetric": true,
+    "ecut_Ha": 42.0,
+    "k_optics": [
+     4,
+     4,
+     2
+    ],
+    "nocc": 304,
+    "nband_optics": 2008,
+    "nband_converged": 1824
+   }
+  },
+  "optic_hse_nbs732": {
+   "stem": "optic_hse_nbs732",
+   "analysis_json": "results/stage3/SA_SO4/msi_reruns_ar1083/optic_hse_nbs732_analysis.json",
+   "analysis_md5": "3076df457cdae295323716af84d6ea8b",
+   "lin1550_json": "results/stage3/SA_SO4/msi_reruns_ar1083/optic_hse_nbs732_lin1550.json",
+   "lin1550_md5": "d4f8df667cba6e24f6bfd7d49c25b866",
+   "nband_sum": 732,
+   "scissor_Ha": 0.0512653,
+   "broadening_Ha": 0.002,
+   "optic_version": "10.8.3",
+   "nan_gate": {
+    "tool": "tools/optic_nan_check.py",
+    "tool_md5": "e0d17c332e464418cdc17dec2a05d9d4",
+    "status": "PASS",
+    "n_checked": 7,
+    "n_text": 6,
+    "n_nc": 1,
+    "nc_not_checked": []
+   },
+   "pointgroup": "mmm",
+   "spacegroup": "Pbcn",
+   "frame": "Cartesian frame of the conventional cell as read from the input: x || a, y in the a-b plane (y || b for orthorhombic and b-unique monoclinic cells), z = x cross y. Every QE CELL_PARAMETERS and ABINIT rprim (calculation cell) is written in this frame, so tensors from optic/DFPT/ph.x are in this frame.",
+   "frame_source": "stage_v4/nb6/SA_SO4/system_info.json",
+   "system": {
+    "name": "SA_SO4",
+    "centrosymmetric": true,
+    "ecut_Ha": 42.0,
+    "k_optics": [
+     4,
+     4,
+     2
+    ],
+    "nocc": 304,
+    "nband_optics": 2008,
+    "nband_converged": 1824
+   }
+  },
+  "optic_hse_nbs912": {
+   "stem": "optic_hse_nbs912",
+   "analysis_json": "results/stage3/SA_SO4/msi_reruns_ar1083/optic_hse_nbs912_analysis.json",
+   "analysis_md5": "db71b5cfcb14fd2dc975ed7e54e52c84",
+   "lin1550_json": "results/stage3/SA_SO4/msi_reruns_ar1083/optic_hse_nbs912_lin1550.json",
+   "lin1550_md5": "4aee62f885a522e72856707db6888855",
+   "nband_sum": 912,
+   "scissor_Ha": 0.0512653,
+   "broadening_Ha": 0.002,
+   "optic_version": "10.8.3",
+   "nan_gate": {
+    "tool": "tools/optic_nan_check.py",
+    "tool_md5": "e0d17c332e464418cdc17dec2a05d9d4",
+    "status": "PASS",
+    "n_checked": 7,
+    "n_text": 6,
+    "n_nc": 1,
+    "nc_not_checked": []
+   },
+   "pointgroup": "mmm",
+   "spacegroup": "Pbcn",
+   "frame": "Cartesian frame of the conventional cell as read from the input: x || a, y in the a-b plane (y || b for orthorhombic and b-unique monoclinic cells), z = x cross y. Every QE CELL_PARAMETERS and ABINIT rprim (calculation cell) is written in this frame, so tensors from optic/DFPT/ph.x are in this frame.",
+   "frame_source": "stage_v4/nb6/SA_SO4/system_info.json",
+   "system": {
+    "name": "SA_SO4",
+    "centrosymmetric": true,
+    "ecut_Ha": 42.0,
+    "k_optics": [
+     4,
+     4,
+     2
+    ],
+    "nocc": 304,
+    "nband_optics": 2008,
+    "nband_converged": 1824
+   }
+  },
+  "optic_hse_plus300meV": {
+   "stem": "optic_hse_plus300meV",
+   "analysis_json": "results/stage3/SA_SO4/msi_reruns_ar1083/optic_hse_plus300meV_analysis.json",
+   "analysis_md5": "457f68b521a3ff44eedb88b06cae8ddf",
+   "lin1550_json": "results/stage3/SA_SO4/msi_reruns_ar1083/optic_hse_plus300meV_lin1550.json",
+   "lin1550_md5": "4b7453ee79934ced8ae10147575b26cc",
+   "nband_sum": 1824,
+   "scissor_Ha": 0.0622901,
+   "broadening_Ha": 0.002,
+   "optic_version": "10.8.3",
+   "nan_gate": {
+    "tool": "tools/optic_nan_check.py",
+    "tool_md5": "e0d17c332e464418cdc17dec2a05d9d4",
+    "status": "PASS",
+    "n_checked": 7,
+    "n_text": 6,
+    "n_nc": 1,
+    "nc_not_checked": []
+   },
+   "pointgroup": "mmm",
+   "spacegroup": "Pbcn",
+   "frame": "Cartesian frame of the conventional cell as read from the input: x || a, y in the a-b plane (y || b for orthorhombic and b-unique monoclinic cells), z = x cross y. Every QE CELL_PARAMETERS and ABINIT rprim (calculation cell) is written in this frame, so tensors from optic/DFPT/ph.x are in this frame.",
+   "frame_source": "stage_v4/nb6/SA_SO4/system_info.json",
+   "system": {
+    "name": "SA_SO4",
+    "centrosymmetric": true,
+    "ecut_Ha": 42.0,
+    "k_optics": [
+     4,
+     4,
+     2
+    ],
+    "nocc": 304,
+    "nband_optics": 2008,
+    "nband_converged": 1824
+   }
+  },
+  "optic_pbe": {
+   "stem": "optic_pbe",
+   "analysis_json": "results/stage3/SA_SO4/msi_reruns_ar1083/optic_pbe_analysis.json",
+   "analysis_md5": "12a159e4fe59754f6db58a4280f57a16",
+   "lin1550_json": "results/stage3/SA_SO4/msi_reruns_ar1083/optic_pbe_lin1550.json",
+   "lin1550_md5": "88f134800a008b4de22e5f6d214f80eb",
+   "nband_sum": 1824,
+   "scissor_Ha": 1e-10,
+   "broadening_Ha": 0.002,
+   "optic_version": "10.8.3",
+   "nan_gate": {
+    "tool": "tools/optic_nan_check.py",
+    "tool_md5": "e0d17c332e464418cdc17dec2a05d9d4",
+    "status": "PASS",
+    "n_checked": 7,
+    "n_text": 6,
+    "n_nc": 1,
+    "nc_not_checked": []
+   },
+   "pointgroup": "mmm",
+   "spacegroup": "Pbcn",
+   "frame": "Cartesian frame of the conventional cell as read from the input: x || a, y in the a-b plane (y || b for orthorhombic and b-unique monoclinic cells), z = x cross y. Every QE CELL_PARAMETERS and ABINIT rprim (calculation cell) is written in this frame, so tensors from optic/DFPT/ph.x are in this frame.",
+   "frame_source": "stage_v4/nb6/SA_SO4/system_info.json",
+   "system": {
+    "name": "SA_SO4",
+    "centrosymmetric": true,
+    "ecut_Ha": 42.0,
+    "k_optics": [
+     4,
+     4,
+     2
+    ],
+    "nocc": 304,
+    "nband_optics": 2008,
+    "nband_converged": 1824
+   }
+  },
+  "optic_pbe_nbs1368": {
+   "stem": "optic_pbe_nbs1368",
+   "analysis_json": "results/stage3/SA_SO4/msi_reruns_ar1083/optic_pbe_nbs1368_analysis.json",
+   "analysis_md5": "777281f1a288b6b0eb1e798d9d2903c9",
+   "lin1550_json": "results/stage3/SA_SO4/msi_reruns_ar1083/optic_pbe_nbs1368_lin1550.json",
+   "lin1550_md5": "08d88c35edccac990d7216c7f24ce876",
+   "nband_sum": 1368,
+   "scissor_Ha": 1e-10,
+   "broadening_Ha": 0.002,
+   "optic_version": "10.8.3",
+   "nan_gate": {
+    "tool": "tools/optic_nan_check.py",
+    "tool_md5": "e0d17c332e464418cdc17dec2a05d9d4",
+    "status": "PASS",
+    "n_checked": 7,
+    "n_text": 6,
+    "n_nc": 1,
+    "nc_not_checked": []
+   },
+   "pointgroup": "mmm",
+   "spacegroup": "Pbcn",
+   "frame": "Cartesian frame of the conventional cell as read from the input: x || a, y in the a-b plane (y || b for orthorhombic and b-unique monoclinic cells), z = x cross y. Every QE CELL_PARAMETERS and ABINIT rprim (calculation cell) is written in this frame, so tensors from optic/DFPT/ph.x are in this frame.",
+   "frame_source": "stage_v4/nb6/SA_SO4/system_info.json",
+   "system": {
+    "name": "SA_SO4",
+    "centrosymmetric": true,
+    "ecut_Ha": 42.0,
+    "k_optics": [
+     4,
+     4,
+     2
+    ],
+    "nocc": 304,
+    "nband_optics": 2008,
+    "nband_converged": 1824
+   }
+  },
+  "optic_pbe_nbs732": {
+   "stem": "optic_pbe_nbs732",
+   "analysis_json": "results/stage3/SA_SO4/msi_reruns_ar1083/optic_pbe_nbs732_analysis.json",
+   "analysis_md5": "03d6af58fc5d51d152cdff97aafcfee2",
+   "lin1550_json": "results/stage3/SA_SO4/msi_reruns_ar1083/optic_pbe_nbs732_lin1550.json",
+   "lin1550_md5": "dcdbf0fb1d6383e51d78c8e937887568",
+   "nband_sum": 732,
+   "scissor_Ha": 1e-10,
+   "broadening_Ha": 0.002,
+   "optic_version": "10.8.3",
+   "nan_gate": {
+    "tool": "tools/optic_nan_check.py",
+    "tool_md5": "e0d17c332e464418cdc17dec2a05d9d4",
+    "status": "PASS",
+    "n_checked": 7,
+    "n_text": 6,
+    "n_nc": 1,
+    "nc_not_checked": []
+   },
+   "pointgroup": "mmm",
+   "spacegroup": "Pbcn",
+   "frame": "Cartesian frame of the conventional cell as read from the input: x || a, y in the a-b plane (y || b for orthorhombic and b-unique monoclinic cells), z = x cross y. Every QE CELL_PARAMETERS and ABINIT rprim (calculation cell) is written in this frame, so tensors from optic/DFPT/ph.x are in this frame.",
+   "frame_source": "stage_v4/nb6/SA_SO4/system_info.json",
+   "system": {
+    "name": "SA_SO4",
+    "centrosymmetric": true,
+    "ecut_Ha": 42.0,
+    "k_optics": [
+     4,
+     4,
+     2
+    ],
+    "nocc": 304,
+    "nband_optics": 2008,
+    "nband_converged": 1824
+   }
+  },
+  "optic_pbe_nbs912": {
+   "stem": "optic_pbe_nbs912",
+   "analysis_json": "results/stage3/SA_SO4/msi_reruns_ar1083/optic_pbe_nbs912_analysis.json",
+   "analysis_md5": "64976c62f90143786af5678f9cb3c812",
+   "lin1550_json": "results/stage3/SA_SO4/msi_reruns_ar1083/optic_pbe_nbs912_lin1550.json",
+   "lin1550_md5": "febf2ffab09a4c2328d37b021e170791",
+   "nband_sum": 912,
+   "scissor_Ha": 1e-10,
+   "broadening_Ha": 0.002,
+   "optic_version": "10.8.3",
+   "nan_gate": {
+    "tool": "tools/optic_nan_check.py",
+    "tool_md5": "e0d17c332e464418cdc17dec2a05d9d4",
+    "status": "PASS",
+    "n_checked": 7,
+    "n_text": 6,
+    "n_nc": 1,
+    "nc_not_checked": []
+   },
+   "pointgroup": "mmm",
+   "spacegroup": "Pbcn",
+   "frame": "Cartesian frame of the conventional cell as read from the input: x || a, y in the a-b plane (y || b for orthorhombic and b-unique monoclinic cells), z = x cross y. Every QE CELL_PARAMETERS and ABINIT rprim (calculation cell) is written in this frame, so tensors from optic/DFPT/ph.x are in this frame.",
+   "frame_source": "stage_v4/nb6/SA_SO4/system_info.json",
+   "system": {
+    "name": "SA_SO4",
+    "centrosymmetric": true,
+    "ecut_Ha": 42.0,
+    "k_optics": [
+     4,
+     4,
+     2
+    ],
+    "nocc": 304,
+    "nband_optics": 2008,
+    "nband_converged": 1824
+   }
+  },
+  "vm_optic_A1ref": {
+   "stem": "vm_optic_A1ref",
+   "analysis_json": "results/stage3/SA_SO4/msi_reruns_ar1083/vm_optic_A1ref_analysis.json",
+   "analysis_md5": "d0531f4abb9baa33379f027cdfe5b92c",
+   "lin1550_json": "results/stage3/SA_SO4/msi_reruns_ar1083/vm_optic_A1ref_lin1550.json",
+   "lin1550_md5": "a59855b34f8368bc0b2c60b5fafee138",
+   "nband_sum": 456,
+   "scissor_Ha": 1e-10,
+   "broadening_Ha": 0.002,
+   "optic_version": "10.0.3",
+   "nan_gate": {
+    "tool": "tools/optic_nan_check.py",
+    "tool_md5": "e0d17c332e464418cdc17dec2a05d9d4",
+    "status": "PASS",
+    "n_checked": 7,
+    "n_text": 6,
+    "n_nc": 1,
+    "nc_not_checked": []
+   },
+   "pointgroup": "mmm",
+   "spacegroup": "Pbcn",
+   "frame": "Cartesian frame of the conventional cell as read from the input: x || a, y in the a-b plane (y || b for orthorhombic and b-unique monoclinic cells), z = x cross y. Every QE CELL_PARAMETERS and ABINIT rprim (calculation cell) is written in this frame, so tensors from optic/DFPT/ph.x are in this frame.",
+   "frame_source": "stage_v4/nb6/SA_SO4/system_info.json",
+   "system": {
+    "name": "SA_SO4",
+    "centrosymmetric": true,
+    "ecut_Ha": 42.0,
+    "k_optics": [
+     4,
+     4,
+     2
+    ],
+    "nocc": 304,
+    "nband_optics": 2008,
+    "nband_converged": 1824
+   }
+  },
+  "vm_optic_A3prod_gsr": {
+   "stem": "vm_optic_A3prod_gsr",
+   "analysis_json": "results/stage3/SA_SO4/msi_reruns_ar1083/vm_optic_A3prod_gsr_analysis.json",
+   "analysis_md5": "7ea9544f4a28e04c0050c6bc02080138",
+   "lin1550_json": "results/stage3/SA_SO4/msi_reruns_ar1083/vm_optic_A3prod_gsr_lin1550.json",
+   "lin1550_md5": "cf3329afe9246a316ba67b663b6e93b7",
+   "nband_sum": 456,
+   "scissor_Ha": 1e-10,
+   "broadening_Ha": 0.002,
+   "optic_version": "10.0.3",
+   "nan_gate": {
+    "tool": "tools/optic_nan_check.py",
+    "tool_md5": "e0d17c332e464418cdc17dec2a05d9d4",
+    "status": "PASS",
+    "n_checked": 7,
+    "n_text": 6,
+    "n_nc": 1,
+    "nc_not_checked": []
+   },
+   "pointgroup": "mmm",
+   "spacegroup": "Pbcn",
+   "frame": "Cartesian frame of the conventional cell as read from the input: x || a, y in the a-b plane (y || b for orthorhombic and b-unique monoclinic cells), z = x cross y. Every QE CELL_PARAMETERS and ABINIT rprim (calculation cell) is written in this frame, so tensors from optic/DFPT/ph.x are in this frame.",
+   "frame_source": "stage_v4/nb6/SA_SO4/system_info.json",
+   "system": {
+    "name": "SA_SO4",
+    "centrosymmetric": true,
+    "ecut_Ha": 42.0,
+    "k_optics": [
+     4,
+     4,
+     2
+    ],
+    "nocc": 304,
+    "nband_optics": 2008,
+    "nband_converged": 1824
+   }
+  },
+  "vm_optic_A3prod_wfk": {
+   "stem": "vm_optic_A3prod_wfk",
+   "analysis_json": "results/stage3/SA_SO4/msi_reruns_ar1083/vm_optic_A3prod_wfk_analysis.json",
+   "analysis_md5": "b19ed6704a8167a2e8d495100dbdefe1",
+   "lin1550_json": "results/stage3/SA_SO4/msi_reruns_ar1083/vm_optic_A3prod_wfk_lin1550.json",
+   "lin1550_md5": "77899207fc35b78dd7be3dce515b391f",
+   "nband_sum": 456,
+   "scissor_Ha": 1e-10,
+   "broadening_Ha": 0.002,
+   "optic_version": "10.0.3",
+   "nan_gate": {
+    "tool": "tools/optic_nan_check.py",
+    "tool_md5": "e0d17c332e464418cdc17dec2a05d9d4",
+    "status": "PASS",
+    "n_checked": 7,
+    "n_text": 6,
+    "n_nc": 1,
+    "nc_not_checked": []
+   },
+   "pointgroup": "mmm",
+   "spacegroup": "Pbcn",
+   "frame": "Cartesian frame of the conventional cell as read from the input: x || a, y in the a-b plane (y || b for orthorhombic and b-unique monoclinic cells), z = x cross y. Every QE CELL_PARAMETERS and ABINIT rprim (calculation cell) is written in this frame, so tensors from optic/DFPT/ph.x are in this frame.",
+   "frame_source": "stage_v4/nb6/SA_SO4/system_info.json",
+   "system": {
+    "name": "SA_SO4",
+    "centrosymmetric": true,
+    "ecut_Ha": 42.0,
+    "k_optics": [
+     4,
+     4,
+     2
+    ],
+    "nocc": 304,
+    "nband_optics": 2008,
+    "nband_converged": 1824
+   }
+  },
+  "vm_optic_A3ref": {
+   "stem": "vm_optic_A3ref",
+   "analysis_json": "results/stage3/SA_SO4/msi_reruns_ar1083/vm_optic_A3ref_analysis.json",
+   "analysis_md5": "ff97f11227d412393f52c7ec793dd450",
+   "lin1550_json": "results/stage3/SA_SO4/msi_reruns_ar1083/vm_optic_A3ref_lin1550.json",
+   "lin1550_md5": "4d1379ee6b826669e163d2af525ee5aa",
+   "nband_sum": 456,
+   "scissor_Ha": 1e-10,
+   "broadening_Ha": 0.002,
+   "optic_version": "10.0.3",
+   "nan_gate": {
+    "tool": "tools/optic_nan_check.py",
+    "tool_md5": "e0d17c332e464418cdc17dec2a05d9d4",
+    "status": "PASS",
+    "n_checked": 7,
+    "n_text": 6,
+    "n_nc": 1,
+    "nc_not_checked": []
+   },
+   "pointgroup": "mmm",
+   "spacegroup": "Pbcn",
+   "frame": "Cartesian frame of the conventional cell as read from the input: x || a, y in the a-b plane (y || b for orthorhombic and b-unique monoclinic cells), z = x cross y. Every QE CELL_PARAMETERS and ABINIT rprim (calculation cell) is written in this frame, so tensors from optic/DFPT/ph.x are in this frame.",
+   "frame_source": "stage_v4/nb6/SA_SO4/system_info.json",
+   "system": {
+    "name": "SA_SO4",
+    "centrosymmetric": true,
+    "ecut_Ha": 42.0,
+    "k_optics": [
+     4,
+     4,
+     2
+    ],
+    "nocc": 304,
+    "nband_optics": 2008,
+    "nband_converged": 1824
+   }
+  },
+  "vm_optic_R": {
+   "stem": "vm_optic_R",
+   "analysis_json": "results/stage3/SA_SO4/msi_reruns_ar1083/vm_optic_R_analysis.json",
+   "analysis_md5": "2b5fb13429652544a372538ad1b9a1b1",
+   "lin1550_json": "results/stage3/SA_SO4/msi_reruns_ar1083/vm_optic_R_lin1550.json",
+   "lin1550_md5": "9371f27ad1beee238f3e3dcf1eff8933",
+   "nband_sum": 456,
+   "scissor_Ha": 1e-10,
+   "broadening_Ha": 0.002,
+   "optic_version": "10.0.3",
+   "nan_gate": {
+    "tool": "tools/optic_nan_check.py",
+    "tool_md5": "e0d17c332e464418cdc17dec2a05d9d4",
+    "status": "PASS",
+    "n_checked": 7,
+    "n_text": 6,
+    "n_nc": 1,
+    "nc_not_checked": []
+   },
+   "pointgroup": "mmm",
+   "spacegroup": "Pbcn",
+   "frame": "Cartesian frame of the conventional cell as read from the input: x || a, y in the a-b plane (y || b for orthorhombic and b-unique monoclinic cells), z = x cross y. Every QE CELL_PARAMETERS and ABINIT rprim (calculation cell) is written in this frame, so tensors from optic/DFPT/ph.x are in this frame.",
+   "frame_source": "stage_v4/nb6/SA_SO4/system_info.json",
+   "system": {
+    "name": "SA_SO4",
+    "centrosymmetric": true,
+    "ecut_Ha": 42.0,
+    "k_optics": [
+     4,
+     4,
+     2
+    ],
+    "nocc": 304,
+    "nband_optics": 2008,
+    "nband_converged": 1824
+   }
+  }
+ },
+ "values": {
+  "optic_A3prod_gsr": {
+   "1064": {
+    "E_eV": 1.1652650187969924,
+    "re_eps": {
+     "xx": 2.687965117759485,
+     "yy": 2.4416061577206523,
+     "zz": 3.092914153503015,
+     "yz": 0.0,
+     "xz": 0.0,
+     "xy": 0.0
+    },
+    "n_principal": [
+     1.5625639691611515,
+     1.639501484524941,
+     1.7586682897871944
+    ],
+    "principal_axes": [
+     "y",
+     "x",
+     "z"
+    ],
+    "delta_n": 0.19610432062604288,
+    "principal_eps": [
+     2.4416061577206523,
+     2.687965117759485,
+     3.092914153503015
+    ],
+    "forbidden_max_rel": 0.0,
+    "im_eps_diag_max": 0.008193062912626567
+   },
+   "532": {
+    "E_eV": 2.330530037593985,
+    "re_eps": {
+     "xx": 2.8670853836686536,
+     "yy": 2.567636728412358,
+     "zz": 3.420016649632166,
+     "yz": 0.0,
+     "xz": 0.0,
+     "xy": 0.0
+    },
+    "n_principal": [
+     1.602384700504956,
+     1.6932469942889765,
+     1.8493287024301996
+    ],
+    "principal_axes": [
+     "y",
+     "x",
+     "z"
+    ],
+    "delta_n": 0.24694400192524357,
+    "principal_eps": [
+     2.567636728412358,
+     2.8670853836686536,
+     3.420016649632166
+    ],
+    "forbidden_max_rel": 0.0,
+    "im_eps_diag_max": 0.02555502198173677
+   },
+   "lowest_omega": {
+    "E_eV": 0.008163416,
+    "re_eps": {
+     "xx": 2.639872,
+     "yy": 2.407091,
+     "zz": 3.010434,
+     "yz": 0.0,
+     "xz": 0.0,
+     "xy": 0.0
+    },
+    "n_principal": [
+     1.5514802609121394,
+     1.6247682911726213,
+     1.7350602295021347
+    ],
+    "principal_axes": [
+     "y",
+     "x",
+     "z"
+    ],
+    "delta_n": 0.18357996858999526,
+    "principal_eps": [
+     2.407091,
+     2.639872,
+     3.010434
+    ],
+    "forbidden_max_rel": 0.0,
+    "im_eps_diag_max": 5.0843e-05
+   },
+   "1550": {
+    "E_eV": 0.7998980516129032,
+    "re_eps": {
+     "xx": 2.6619614357187875,
+     "yy": 2.422985294883401,
+     "zz": 3.0480557735059874,
+     "yz": 0.0,
+     "xz": 0.0,
+     "xy": 0.0
+    },
+    "n_principal": [
+     1.5565941329978734,
+     1.6315518489213843,
+     1.7458682004968151
+    ],
+    "principal_axes": [
+     "y",
+     "x",
+     "z"
+    ],
+    "delta_n": 0.1892740674989417,
+    "principal_eps": [
+     2.422985294883401,
+     2.6619614357187875,
+     3.0480557735059874
+    ],
+    "forbidden_max_rel": 0.0,
+    "im_eps_diag_max": 0.005267839941591703
+   },
+   "546": {
+    "E_eV": 2.270772857142857,
+    "re_eps": {
+     "xx": 2.852877737631473,
+     "yy": 2.557758982551933,
+     "zz": 3.3928311933112827,
+     "yz": 0.0,
+     "xz": 0.0,
+     "xy": 0.0
+    },
+    "n_principal": [
+     1.599299528716223,
+     1.6890463988983468,
+     1.8419639500574605
+    ],
+    "principal_axes": [
+     "y",
+     "x",
+     "z"
+    ],
+    "delta_n": 0.24266442134123745,
+    "principal_eps": [
+     2.557758982551933,
+     2.852877737631473,
+     3.3928311933112827
+    ],
+    "forbidden_max_rel": 0.0,
+    "im_eps_diag_max": 0.02404529504856408
+   }
+  },
+  "optic_hse": {
+   "1064": {
+    "E_eV": 1.1652650187969924,
+    "re_eps": {
+     "xx": 2.9027553301726385,
+     "yy": 2.704327773917521,
+     "zz": 3.179653517340761,
+     "yz": 0.0,
+     "xz": 0.0,
+     "xy": 0.0
+    },
+    "n_principal": [
+     1.6444840448960034,
+     1.7037474373194632,
+     1.7831582984527092
+    ],
+    "principal_axes": [
+     "y",
+     "x",
+     "z"
+    ],
+    "delta_n": 0.13867425355670582,
+    "principal_eps": [
+     2.704327773917521,
+     2.9027553301726385,
+     3.179653517340761
+    ],
+    "forbidden_max_rel": 0.0,
+    "im_eps_diag_max": 0.0039263065000294745
+   },
+   "532": {
+    "E_eV": 2.330530037593985,
+    "re_eps": {
+     "xx": 2.9918785904719534,
+     "yy": 2.771680094750842,
+     "zz": 3.31959165253726,
+     "yz": 0.0,
+     "xz": 0.0,
+     "xy": 0.0
+    },
+    "n_principal": [
+     1.6648363567482667,
+     1.7297047697430776,
+     1.8219746574903999
+    ],
+    "principal_axes": [
+     "y",
+     "x",
+     "z"
+    ],
+    "delta_n": 0.1571383007421332,
+    "principal_eps": [
+     2.771680094750842,
+     2.9918785904719534,
+     3.31959165253726
+    ],
+    "forbidden_max_rel": 0.0,
+    "im_eps_diag_max": 0.009697727119564806
+   },
+   "lowest_omega": {
+    "E_eV": 0.008163416,
+    "re_eps": {
+     "xx": 2.876063,
+     "yy": 2.683884,
+     "zz": 3.138946,
+     "yz": 0.0,
+     "xz": 0.0,
+     "xy": 0.0
+    },
+    "n_principal": [
+     1.6382563901904976,
+     1.695895928410703,
+     1.7717070864000064
+    ],
+    "principal_axes": [
+     "y",
+     "x",
+     "z"
+    ],
+    "delta_n": 0.13345069620950878,
+    "principal_eps": [
+     2.683884,
+     2.876063,
+     3.138946
+    ],
+    "forbidden_max_rel": 0.0,
+    "im_eps_diag_max": 2.581973e-05
+   },
+   "1550": {
+    "E_eV": 0.7998980516129032,
+    "re_eps": {
+     "xx": 2.8884733531771043,
+     "yy": 2.6934061969518135,
+     "zz": 3.1578064368074257,
+     "yz": 0.0,
+     "xz": 0.0,
+     "xy": 0.0
+    },
+    "n_principal": [
+     1.6411600156449746,
+     1.6995509269148437,
+     1.7770217885010373
+    ],
+    "principal_axes": [
+     "y",
+     "x",
+     "z"
+    ],
+    "delta_n": 0.1358617728560627,
+    "principal_eps": [
+     2.6934061969518135,
+     2.8884733531771043,
+     3.1578064368074257
+    ],
+    "forbidden_max_rel": 0.0,
+    "im_eps_diag_max": 0.002605507419354838
+   },
+   "546": {
+    "E_eV": 2.270772857142857,
+    "re_eps": {
+     "xx": 2.985375613167428,
+     "yy": 2.7668115864965612,
+     "zz": 3.3091649784743002,
+     "yz": 0.0,
+     "xz": 0.0,
+     "xy": 0.0
+    },
+    "n_principal": [
+     1.6633735559087626,
+     1.7278239531756203,
+     1.8191110407213464
+    ],
+    "principal_axes": [
+     "y",
+     "x",
+     "z"
+    ],
+    "delta_n": 0.15573748481258387,
+    "principal_eps": [
+     2.7668115864965612,
+     2.985375613167428,
+     3.3091649784743002
+    ],
+    "forbidden_max_rel": 0.0,
+    "im_eps_diag_max": 0.009304793695927618
+   }
+  },
+  "optic_hse_minus300meV": {
+   "1064": {
+    "E_eV": 1.1652650187969924,
+    "re_eps": {
+     "xx": 2.959862448994132,
+     "yy": 2.751420499468996,
+     "zz": 3.2562643312194486,
+     "yz": 0.0,
+     "xz": 0.0,
+     "xy": 0.0
+    },
+    "n_principal": [
+     1.6587406365881907,
+     1.7204250779950088,
+     1.8045122142062238
+    ],
+    "principal_axes": [
+     "y",
+     "x",
+     "z"
+    ],
+    "delta_n": 0.14577157761803305,
+    "principal_eps": [
+     2.751420499468996,
+     2.959862448994132,
+     3.2562643312194486
+    ],
+    "forbidden_max_rel": 0.0,
+    "im_eps_diag_max": 0.004528999095107762
+   },
+   "532": {
+    "E_eV": 2.330530037593985,
+    "re_eps": {
+     "xx": 3.0619113772431814,
+     "yy": 2.8277180731560616,
+     "zz": 3.4200669258850915,
+     "yz": 0.0,
+     "xz": 0.0,
+     "xy": 0.0
+    },
+    "n_principal": [
+     1.6815820149954215,
+     1.7498318139876132,
+     1.8493422954891534
+    ],
+    "principal_axes": [
+     "y",
+     "x",
+     "z"
+    ],
+    "delta_n": 0.16776028049373193,
+    "principal_eps": [
+     2.8277180731560616,
+     3.0619113772431814,
+     3.4200669258850915
+    ],
+    "forbidden_max_rel": 0.0,
+    "im_eps_diag_max": 0.011527161031511154
+   },
+   "lowest_omega": {
+    "E_eV": 0.008163416,
+    "re_eps": {
+     "xx": 2.929728,
+     "yy": 2.72855,
+     "zz": 3.209499,
+     "yz": 0.0,
+     "xz": 0.0,
+     "xy": 0.0
+    },
+    "n_principal": [
+     1.6518323159449326,
+     1.7116448229699992,
+     1.7915074657952168
+    ],
+    "principal_axes": [
+     "y",
+     "x",
+     "z"
+    ],
+    "delta_n": 0.13967514985028417,
+    "principal_eps": [
+     2.72855,
+     2.929728,
+     3.209499
+    ],
+    "forbidden_max_rel": 0.0,
+    "im_eps_diag_max": 2.954555e-05
+   },
+   "1550": {
+    "E_eV": 0.7998980516129032,
+    "re_eps": {
+     "xx": 2.943716881235318,
+     "yy": 2.7391858823239557,
+     "zz": 3.231119621635249,
+     "yz": 0.0,
+     "xz": 0.0,
+     "xy": 0.0
+    },
+    "n_principal": [
+     1.6550486042180017,
+     1.7157263421756157,
+     1.7975315356441592
+    ],
+    "principal_axes": [
+     "y",
+     "x",
+     "z"
+    ],
+    "delta_n": 0.14248293142615753,
+    "principal_eps": [
+     2.7391858823239557,
+     2.943716881235318,
+     3.231119621635249
+    ],
+    "forbidden_max_rel": 0.0,
+    "im_eps_diag_max": 0.0029924484222769725
+   },
+   "546": {
+    "E_eV": 2.270772857142857,
+    "re_eps": {
+     "xx": 3.054385150399888,
+     "yy": 2.8221490499991253,
+     "zz": 3.4076887498643704,
+     "yz": 0.0,
+     "xz": 0.0,
+     "xy": 0.0
+    },
+    "n_principal": [
+     1.6799253108394805,
+     1.7476799336262598,
+     1.8459926191251064
+    ],
+    "principal_axes": [
+     "y",
+     "x",
+     "z"
+    ],
+    "delta_n": 0.16606730828562588,
+    "principal_eps": [
+     2.8221490499991253,
+     3.054385150399888,
+     3.4076887498643704
+    ],
+    "forbidden_max_rel": 0.0,
+    "im_eps_diag_max": 0.011033892288024361
+   }
+  },
+  "optic_hse_nbs1368": {
+   "1064": {
+    "E_eV": 1.1652650187969924,
+    "re_eps": {
+     "xx": 2.8922793301726384,
+     "yy": 2.6928217739175206,
+     "zz": 3.168132517340761,
+     "yz": 0.0,
+     "xz": 0.0,
+     "xy": 0.0
+    },
+    "n_principal": [
+     1.6409819541718065,
+     1.7006702590957008,
+     1.7799248628357212
+    ],
+    "principal_axes": [
+     "y",
+     "x",
+     "z"
+    ],
+    "delta_n": 0.13894290866391468,
+    "principal_eps": [
+     2.6928217739175206,
+     2.8922793301726384,
+     3.168132517340761
+    ],
+    "forbidden_max_rel": 0.0,
+    "im_eps_diag_max": 0.003925678530523755
+   },
+   "532": {
+    "E_eV": 2.330530037593985,
+    "re_eps": {
+     "xx": 2.9813845904719534,
+     "yy": 2.7601530947508426,
+     "zz": 3.30805065253726,
+     "yz": 0.0,
+     "xz": 0.0,
+     "xy": 0.0
+    },
+    "n_principal": [
+     1.6613708480501403,
+     1.7266686394534283,
+     1.818804731832766
+    ],
+    "principal_axes": [
+     "y",
+     "x",
+     "z"
+    ],
+    "delta_n": 0.15743388378262568,
+    "principal_eps": [
+     2.7601530947508426,
+     2.9813845904719534,
+     3.30805065253726
+    ],
+    "forbidden_max_rel": 0.0,
+    "im_eps_diag_max": 0.009696466181043382
+   },
+   "lowest_omega": {
+    "E_eV": 0.008163416,
+    "re_eps": {
+     "xx": 2.865593,
+     "yy": 2.672385,
+     "zz": 3.127431,
+     "yz": 0.0,
+     "xz": 0.0,
+     "xy": 0.0
+    },
+    "n_principal": [
+     1.6347430990831555,
+     1.6928062499884622,
+     1.7684544099297557
+    ],
+    "principal_axes": [
+     "y",
+     "x",
+     "z"
+    ],
+    "delta_n": 0.13371131084660015,
+    "principal_eps": [
+     2.672385,
+     2.865593,
+     3.127431
+    ],
+    "forbidden_max_rel": 0.0,
+    "im_eps_diag_max": 2.581533e-05
+   },
+   "1550": {
+    "E_eV": 0.7998980516129032,
+    "re_eps": {
+     "xx": 2.8780013531771043,
+     "yy": 2.6819032112530796,
+     "zz": 3.146288451108692,
+     "yz": 0.0,
+     "xz": 0.0,
+     "xy": 0.0
+    },
+    "n_principal": [
+     1.637651736863818,
+     1.696467315681945,
+     1.773778016299867
+    ],
+    "principal_axes": [
+     "y",
+     "x",
+     "z"
+    ],
+    "delta_n": 0.13612627943604916,
+    "principal_eps": [
+     2.6819032112530796,
+     2.8780013531771043,
+     3.146288451108692
+    ],
+    "forbidden_max_rel": 0.0,
+    "im_eps_diag_max": 0.00260507649086117
+   },
+   "546": {
+    "E_eV": 2.270772857142857,
+    "re_eps": {
+     "xx": 2.974882613167428,
+     "yy": 2.755285586496561,
+     "zz": 3.297625813968954,
+     "yz": 0.0,
+     "xz": 0.0,
+     "xy": 0.0
+    },
+    "n_principal": [
+     1.659905294435969,
+     1.7247848019876069,
+     1.8159366216828587
+    ],
+    "principal_axes": [
+     "y",
+     "x",
+     "z"
+    ],
+    "delta_n": 0.15603132724688984,
+    "principal_eps": [
+     2.755285586496561,
+     2.974882613167428,
+     3.297625813968954
+    ],
+    "forbidden_max_rel": 0.0,
+    "im_eps_diag_max": 0.009303565873400888
+   }
+  },
+  "optic_hse_nbs732": {
+   "1064": {
+    "E_eV": 1.1652650187969924,
+    "re_eps": {
+     "xx": 2.8146208454197787,
+     "yy": 2.603207289164661,
+     "zz": 3.0894320325879012,
+     "yz": 0.0,
+     "xz": 0.0,
+     "xy": 0.0
+    },
+    "n_principal": [
+     1.6134457812906702,
+     1.6776831779033188,
+     1.757678023014426
+    ],
+    "principal_axes": [
+     "y",
+     "x",
+     "z"
+    ],
+    "delta_n": 0.14423224172375582,
+    "principal_eps": [
+     2.603207289164661,
+     2.8146208454197787,
+     3.0894320325879012
+    ],
+    "forbidden_max_rel": 0.0,
+    "im_eps_diag_max": 0.0039145086251622255
+   },
+   "532": {
+    "E_eV": 2.330530037593985,
+    "re_eps": {
+     "xx": 2.9033811365808866,
+     "yy": 2.6701401562294196,
+     "zz": 3.228989714015837,
+     "yz": 0.0,
+     "xz": 0.0,
+     "xy": 0.0
+    },
+    "n_principal": [
+     1.6340563503837373,
+     1.7039310832838535,
+     1.796938984499985
+    ],
+    "principal_axes": [
+     "y",
+     "x",
+     "z"
+    ],
+    "delta_n": 0.1628826341162477,
+    "principal_eps": [
+     2.6701401562294196,
+     2.9033811365808866,
+     3.228989714015837
+    ],
+    "forbidden_max_rel": 0.0,
+    "im_eps_diag_max": 0.009673896441354211
+   },
+   "lowest_omega": {
+    "E_eV": 0.008163416,
+    "re_eps": {
+     "xx": 2.78805,
+     "yy": 2.582902,
+     "zz": 3.04885,
+     "yz": 0.0,
+     "xz": 0.0,
+     "xy": 0.0
+    },
+    "n_principal": [
+     1.6071409396813958,
+     1.6697454895881587,
+     1.7460956445739162
+    ],
+    "principal_axes": [
+     "y",
+     "x",
+     "z"
+    ],
+    "delta_n": 0.13895470489252038,
+    "principal_eps": [
+     2.582902,
+     2.78805,
+     3.04885
+    ],
+    "forbidden_max_rel": 0.0,
+    "im_eps_diag_max": 2.573735e-05
+   },
+   "1550": {
+    "E_eV": 0.7998980516129032,
+    "re_eps": {
+     "xx": 2.80040336747837,
+     "yy": 2.592358225554346,
+     "zz": 3.067651451108692,
+     "yz": 0.0,
+     "xz": 0.0,
+     "xy": 0.0
+    },
+    "n_principal": [
+     1.6100801922743928,
+     1.67344057781517,
+     1.7514712247446977
+    ],
+    "principal_axes": [
+     "y",
+     "x",
+     "z"
+    ],
+    "delta_n": 0.14139103247030493,
+    "principal_eps": [
+     2.592358225554346,
+     2.80040336747837,
+     3.067651451108692
+    ],
+    "forbidden_max_rel": 0.0,
+    "im_eps_diag_max": 0.002597422606359938
+   },
+   "546": {
+    "E_eV": 2.270772857142857,
+    "re_eps": {
+     "xx": 2.896902955146042,
+     "yy": 2.6652999284751755,
+     "zz": 3.218588484958261,
+     "yz": 0.0,
+     "xz": 0.0,
+     "xy": 0.0
+    },
+    "n_principal": [
+     1.6325746318239713,
+     1.7020290700061624,
+     1.7940424980914642
+    ],
+    "principal_axes": [
+     "y",
+     "x",
+     "z"
+    ],
+    "delta_n": 0.16146786626749288,
+    "principal_eps": [
+     2.6652999284751755,
+     2.896902955146042,
+     3.218588484958261
+    ],
+    "forbidden_max_rel": 0.0,
+    "im_eps_diag_max": 0.009281589548467825
+   }
+  },
+  "optic_hse_nbs912": {
+   "1064": {
+    "E_eV": 1.1652650187969924,
+    "re_eps": {
+     "xx": 2.8578665877962086,
+     "yy": 2.6520440315410907,
+     "zz": 3.135187774964331,
+     "yz": 0.0,
+     "xz": 0.0,
+     "xy": 0.0
+    },
+    "n_principal": [
+     1.6285097578894303,
+     1.6905225783160096,
+     1.7706461461749863
+    ],
+    "principal_axes": [
+     "y",
+     "x",
+     "z"
+    ],
+    "delta_n": 0.14213638828555597,
+    "principal_eps": [
+     2.6520440315410907,
+     2.8578665877962086,
+     3.135187774964331
+    ],
+    "forbidden_max_rel": 0.0,
+    "im_eps_diag_max": 0.003922309713489438
+   },
+   "532": {
+    "E_eV": 2.330530037593985,
+    "re_eps": {
+     "xx": 2.9468601058415977,
+     "yy": 2.7192426101204865,
+     "zz": 3.2749971679069043,
+     "yz": 0.0,
+     "xz": 0.0,
+     "xy": 0.0
+    },
+    "n_principal": [
+     1.6490126167256838,
+     1.7166421018493045,
+     1.8096953246076821
+    ],
+    "principal_axes": [
+     "y",
+     "x",
+     "z"
+    ],
+    "delta_n": 0.16068270788199834,
+    "principal_eps": [
+     2.7192426101204865,
+     2.9468601058415977,
+     3.2749971679069043
+    ],
+    "forbidden_max_rel": 0.0,
+    "im_eps_diag_max": 0.009689680065284489
+   },
+   "lowest_omega": {
+    "E_eV": 0.008163416,
+    "re_eps": {
+     "xx": 2.831218,
+     "yy": 2.631652,
+     "zz": 3.094522,
+     "yz": 0.0,
+     "xz": 0.0,
+     "xy": 0.0
+    },
+    "n_principal": [
+     1.622236727484617,
+     1.682622358106536,
+     1.7591253508491087
+    ],
+    "principal_axes": [
+     "y",
+     "x",
+     "z"
+    ],
+    "delta_n": 0.1368886233644917,
+    "principal_eps": [
+     2.631652,
+     2.831218,
+     3.094522
+    ],
+    "forbidden_max_rel": 0.0,
+    "im_eps_diag_max": 2.579179e-05
+   },
+   "1550": {
+    "E_eV": 0.7998980516129032,
+    "re_eps": {
+     "xx": 2.843608353177104,
+     "yy": 2.6411492112530794,
+     "zz": 3.1133624511086917,
+     "yz": 0.0,
+     "xz": 0.0,
+     "xy": 0.0
+    },
+    "n_principal": [
+     1.6251612877659496,
+     1.6863001966367388,
+     1.764472286863325
+    ],
+    "principal_axes": [
+     "y",
+     "x",
+     "z"
+    ],
+    "delta_n": 0.13931099909737532,
+    "principal_eps": [
+     2.6411492112530794,
+     2.843608353177104,
+     3.1133624511086917
+    ],
+    "forbidden_max_rel": 0.0,
+    "im_eps_diag_max": 0.0026027668197902937
+   },
+   "546": {
+    "E_eV": 2.270772857142857,
+    "re_eps": {
+     "xx": 2.940366284156735,
+     "yy": 2.7143844219912148,
+     "zz": 3.2645796494636077,
+     "yz": 0.0,
+     "xz": 0.0,
+     "xy": 0.0
+    },
+    "n_principal": [
+     1.64753889847591,
+     1.7147496272507934,
+     1.8068147800656291
+    ],
+    "principal_axes": [
+     "y",
+     "x",
+     "z"
+    ],
+    "delta_n": 0.15927588158971906,
+    "principal_eps": [
+     2.7143844219912148,
+     2.940366284156735,
+     3.2645796494636077
+    ],
+    "forbidden_max_rel": 0.0,
+    "im_eps_diag_max": 0.009296956925272572
+   }
+  },
+  "optic_hse_plus300meV": {
+   "1064": {
+    "E_eV": 1.1652650187969924,
+    "re_eps": {
+     "xx": 2.849656407986154,
+     "yy": 2.6602605026246247,
+     "zz": 3.1093525814849508,
+     "yz": 0.0,
+     "xz": 0.0,
+     "xy": 0.0
+    },
+    "n_principal": [
+     1.6310305032784105,
+     1.6880925353742176,
+     1.7633356406211924
+    ],
+    "principal_axes": [
+     "y",
+     "x",
+     "z"
+    ],
+    "delta_n": 0.13230513734278193,
+    "principal_eps": [
+     2.6602605026246247,
+     2.849656407986154,
+     3.1093525814849508
+    ],
+    "forbidden_max_rel": 0.0,
+    "im_eps_diag_max": 0.0034335175358489937
+   },
+   "532": {
+    "E_eV": 2.330530037593985,
+    "re_eps": {
+     "xx": 2.9282018579810423,
+     "yy": 2.7202098089527387,
+     "zz": 3.2302624262714854,
+     "yz": 0.0,
+     "xz": 0.0,
+     "xy": 0.0
+    },
+    "n_principal": [
+     1.64930585670237,
+     1.7111989533601994,
+     1.7972930830199858
+    ],
+    "principal_axes": [
+     "y",
+     "x",
+     "z"
+    ],
+    "delta_n": 0.14798722631761585,
+    "principal_eps": [
+     2.7202098089527387,
+     2.9282018579810423,
+     3.2302624262714854
+    ],
+    "forbidden_max_rel": 0.0,
+    "im_eps_diag_max": 0.00827437811230944
+   },
+   "lowest_omega": {
+    "E_eV": 0.008163416,
+    "re_eps": {
+     "xx": 2.825855,
+     "yy": 2.641875,
+     "zz": 3.073632,
+     "yz": 0.0,
+     "xz": 0.0,
+     "xy": 0.0
+    },
+    "n_principal": [
+     1.625384569878772,
+     1.6810279593153707,
+     1.753177686374088
+    ],
+    "principal_axes": [
+     "y",
+     "x",
+     "z"
+    ],
+    "delta_n": 0.1277931164953161,
+    "principal_eps": [
+     2.641875,
+     2.825855,
+     3.073632
+    ],
+    "forbidden_max_rel": 0.0,
+    "im_eps_diag_max": 2.273163e-05
+   },
+   "1550": {
+    "E_eV": 0.7998980516129032,
+    "re_eps": {
+     "xx": 2.836936753612559,
+     "yy": 2.6504484829771386,
+     "zz": 3.0902121089669397,
+     "yz": 0.0,
+     "xz": 0.0,
+     "xy": 0.0
+    },
+    "n_principal": [
+     1.628019804233701,
+     1.684320858272722,
+     1.7578999143770784
+    ],
+    "principal_axes": [
+     "y",
+     "x",
+     "z"
+    ],
+    "delta_n": 0.1298801101433773,
+    "principal_eps": [
+     2.6504484829771386,
+     2.836936753612559,
+     3.0902121089669397
+    ],
+    "forbidden_max_rel": 0.0,
+    "im_eps_diag_max": 0.002286794746599438
+   },
+   "546": {
+    "E_eV": 2.270772857142857,
+    "re_eps": {
+     "xx": 2.9225215175793213,
+     "yy": 2.715910084090233,
+     "zz": 3.2213565838889764,
+     "yz": 0.0,
+     "xz": 0.0,
+     "xy": 0.0
+    },
+    "n_principal": [
+     1.648001845900129,
+     1.7095383931281922,
+     1.794813802010943
+    ],
+    "principal_axes": [
+     "y",
+     "x",
+     "z"
+    ],
+    "delta_n": 0.14681195611081388,
+    "principal_eps": [
+     2.715910084090233,
+     2.9225215175793213,
+     3.2213565838889764
+    ],
+    "forbidden_max_rel": 0.0,
+    "im_eps_diag_max": 0.007954304981099386
+   }
+  },
+  "optic_pbe": {
+   "1064": {
+    "E_eV": 1.1652650187969924,
+    "re_eps": {
+     "xx": 3.2133576161816704,
+     "yy": 2.9565276561428377,
+     "zz": 3.610299909548771,
+     "yz": 0.0,
+     "xz": 0.0,
+     "xy": 0.0
+    },
+    "n_principal": [
+     1.7194556278493602,
+     1.7925840611200554,
+     1.9000789219263423
+    ],
+    "principal_axes": [
+     "y",
+     "x",
+     "z"
+    ],
+    "delta_n": 0.18062329407698208,
+    "principal_eps": [
+     2.9565276561428377,
+     3.2133576161816704,
+     3.610299909548771
+    ],
+    "forbidden_max_rel": 0.0,
+    "im_eps_diag_max": 0.008406534006187832
+   },
+   "532": {
+    "E_eV": 2.330530037593985,
+    "re_eps": {
+     "xx": 3.3997858231632,
+     "yy": 3.0896886832765484,
+     "zz": 3.9443741506052894,
+     "yz": 0.0,
+     "xz": 0.0,
+     "xy": 0.0
+    },
+    "n_principal": [
+     1.7577510299460923,
+     1.8438508136948606,
+     1.9860448511061601
+    ],
+    "principal_axes": [
+     "y",
+     "x",
+     "z"
+    ],
+    "delta_n": 0.2282938211600678,
+    "principal_eps": [
+     3.0896886832765484,
+     3.3997858231632,
+     3.9443741506052894
+    ],
+    "forbidden_max_rel": 0.0,
+    "im_eps_diag_max": 0.025996571007037988
+   },
+   "lowest_omega": {
+    "E_eV": 0.008163416,
+    "re_eps": {
+     "xx": 3.162884,
+     "yy": 2.919691,
+     "zz": 3.525547,
+     "yz": 0.0,
+     "xz": 0.0,
+     "xy": 0.0
+    },
+    "n_principal": [
+     1.7087103323852173,
+     1.77844988683966,
+     1.8776440024669212
+    ],
+    "principal_axes": [
+     "y",
+     "x",
+     "z"
+    ],
+    "delta_n": 0.1689336700817039,
+    "principal_eps": [
+     2.919691,
+     3.162884,
+     3.525547
+    ],
+    "forbidden_max_rel": 0.0,
+    "im_eps_diag_max": 5.232209e-05
+   },
+   "1550": {
+    "E_eV": 0.7998980516129032,
+    "re_eps": {
+     "xx": 3.1860921067896637,
+     "yy": 2.936675965954277,
+     "zz": 3.56423645887813,
+     "yz": 0.0,
+     "xz": 0.0,
+     "xy": 0.0
+    },
+    "n_principal": [
+     1.7136732378006834,
+     1.784962774622951,
+     1.8879185519714907
+    ],
+    "principal_axes": [
+     "y",
+     "x",
+     "z"
+    ],
+    "delta_n": 0.17424531417080735,
+    "principal_eps": [
+     2.936675965954277,
+     3.1860921067896637,
+     3.56423645887813
+    ],
+    "forbidden_max_rel": 0.0,
+    "im_eps_diag_max": 0.0054135234610897835
+   },
+   "546": {
+    "E_eV": 2.270772857142857,
+    "re_eps": {
+     "xx": 3.38507692399503,
+     "yy": 3.0793216753994503,
+     "zz": 3.916710721653454,
+     "yz": 0.0,
+     "xz": 0.0,
+     "xy": 0.0
+    },
+    "n_principal": [
+     1.7547996111805617,
+     1.8398578542906596,
+     1.9790681447725478
+    ],
+    "principal_axes": [
+     "y",
+     "x",
+     "z"
+    ],
+    "delta_n": 0.22426853359198606,
+    "principal_eps": [
+     3.0793216753994503,
+     3.38507692399503,
+     3.916710721653454
+    ],
+    "forbidden_max_rel": 0.0,
+    "im_eps_diag_max": 0.024474531417546075
+   }
+  },
+  "optic_pbe_nbs1368": {
+   "1064": {
+    "E_eV": 1.1652650187969924,
+    "re_eps": {
+     "xx": 3.2025726161816706,
+     "yy": 2.944679656142838,
+     "zz": 3.598437167172341,
+     "yz": 0.0,
+     "xz": 0.0,
+     "xy": 0.0
+    },
+    "n_principal": [
+     1.7160068928016687,
+     1.7895733056183172,
+     1.8969547087825638
+    ],
+    "principal_axes": [
+     "y",
+     "x",
+     "z"
+    ],
+    "delta_n": 0.18094781598089504,
+    "principal_eps": [
+     2.944679656142838,
+     3.2025726161816706,
+     3.598437167172341
+    ],
+    "forbidden_max_rel": 0.0,
+    "im_eps_diag_max": 0.008405847294305683
+   },
+   "532": {
+    "E_eV": 2.330530037593985,
+    "re_eps": {
+     "xx": 3.3889803077935556,
+     "yy": 3.0778186832765484,
+     "zz": 3.932489635235645,
+     "yz": 0.0,
+     "xz": 0.0,
+     "xy": 0.0
+    },
+    "n_principal": [
+     1.7543713071287241,
+     1.8409183327333007,
+     1.9830505881685532
+    ],
+    "principal_axes": [
+     "y",
+     "x",
+     "z"
+    ],
+    "delta_n": 0.22867928103982904,
+    "principal_eps": [
+     3.0778186832765484,
+     3.3889803077935556,
+     3.932489635235645
+    ],
+    "forbidden_max_rel": 0.0,
+    "im_eps_diag_max": 0.02599519100703799
+   },
+   "lowest_omega": {
+    "E_eV": 0.008163416,
+    "re_eps": {
+     "xx": 3.152106,
+     "yy": 2.90785,
+     "zz": 3.513692,
+     "yz": 0.0,
+     "xz": 0.0,
+     "xy": 0.0
+    },
+    "n_principal": [
+     1.7052419183212686,
+     1.7754171340842693,
+     1.874484462458945
+    ],
+    "principal_axes": [
+     "y",
+     "x",
+     "z"
+    ],
+    "delta_n": 0.16924254413767637,
+    "principal_eps": [
+     2.90785,
+     3.152106,
+     3.513692
+    ],
+    "forbidden_max_rel": 0.0,
+    "im_eps_diag_max": 5.231728e-05
+   },
+   "1550": {
+    "E_eV": 0.7998980516129032,
+    "re_eps": {
+     "xx": 3.175310106789664,
+     "yy": 2.924831965954277,
+     "zz": 3.5523784588781298,
+     "yz": 0.0,
+     "xz": 0.0,
+     "xy": 0.0
+    },
+    "n_principal": [
+     1.710214011740717,
+     1.781939984059414,
+     1.884775439907399
+    ],
+    "principal_axes": [
+     "y",
+     "x",
+     "z"
+    ],
+    "delta_n": 0.17456142816668208,
+    "principal_eps": [
+     2.924831965954277,
+     3.175310106789664,
+     3.5523784588781298
+    ],
+    "forbidden_max_rel": 0.0,
+    "im_eps_diag_max": 0.005413052518294848
+   },
+   "546": {
+    "E_eV": 2.270772857142857,
+    "re_eps": {
+     "xx": 3.3742729239950298,
+     "yy": 3.067452839904797,
+     "zz": 3.904827721653454,
+     "yz": 0.0,
+     "xz": 0.0,
+     "xy": 0.0
+    },
+    "n_principal": [
+     1.751414525435026,
+     1.8369194114046021,
+     1.9760636937238267
+    ],
+    "principal_axes": [
+     "y",
+     "x",
+     "z"
+    ],
+    "delta_n": 0.22464916828880077,
+    "principal_eps": [
+     3.067452839904797,
+     3.3742729239950298,
+     3.904827721653454
+    ],
+    "forbidden_max_rel": 0.0,
+    "im_eps_diag_max": 0.02447318977249261
+   }
+  },
+  "optic_pbe_nbs732": {
+   "1064": {
+    "E_eV": 1.1652650187969924,
+    "re_eps": {
+     "xx": 3.121218131428811,
+     "yy": 2.850799429013548,
+     "zz": 3.515932682419481,
+     "yz": 0.0,
+     "xz": 0.0,
+     "xy": 0.0
+    },
+    "n_principal": [
+     1.6884310554516426,
+     1.7666969551761873,
+     1.8750820468500788
+    ],
+    "principal_axes": [
+     "y",
+     "x",
+     "z"
+    ],
+    "delta_n": 0.18665099139843622,
+    "principal_eps": [
+     2.850799429013548,
+     3.121218131428811,
+     3.515932682419481
+    ],
+    "forbidden_max_rel": 0.0,
+    "im_eps_diag_max": 0.008392860738050564
+   },
+   "532": {
+    "E_eV": 2.330530037593985,
+    "re_eps": {
+     "xx": 3.3072253692721327,
+     "yy": 2.9834762601247697,
+     "zz": 3.849565696714222,
+     "yz": 0.0,
+     "xz": 0.0,
+     "xy": 0.0
+    },
+    "n_principal": [
+     1.727274228408671,
+     1.8185778425110466,
+     1.962031013188686
+    ],
+    "principal_axes": [
+     "y",
+     "x",
+     "z"
+    ],
+    "delta_n": 0.23475678478001494,
+    "principal_eps": [
+     2.9834762601247697,
+     3.3072253692721327,
+     3.849565696714222
+    ],
+    "forbidden_max_rel": 0.0,
+    "im_eps_diag_max": 0.025968922544002414
+   },
+   "lowest_omega": {
+    "E_eV": 0.008163416,
+    "re_eps": {
+     "xx": 3.070884,
+     "yy": 2.814122,
+     "zz": 3.431326,
+     "yz": 0.0,
+     "xz": 0.0,
+     "xy": 0.0
+    },
+    "n_principal": [
+     1.6775345003903794,
+     1.7523937913608345,
+     1.8523838695043746
+    ],
+    "principal_axes": [
+     "y",
+     "x",
+     "z"
+    ],
+    "delta_n": 0.17484936911399518,
+    "principal_eps": [
+     2.814122,
+     3.070884,
+     3.431326
+    ],
+    "forbidden_max_rel": 0.0,
+    "im_eps_diag_max": 5.222665e-05
+   },
+   "1550": {
+    "E_eV": 0.7998980516129032,
+    "re_eps": {
+     "xx": 3.094026135392196,
+     "yy": 2.8310319945568097,
+     "zz": 3.4699464874806623,
+     "yz": 0.0,
+     "xz": 0.0,
+     "xy": 0.0
+    },
+    "n_principal": [
+     1.6825670847121696,
+     1.7589844045335354,
+     1.8627792374515726
+    ],
+    "principal_axes": [
+     "y",
+     "x",
+     "z"
+    ],
+    "delta_n": 0.18021215273940294,
+    "principal_eps": [
+     2.8310319945568097,
+     3.094026135392196,
+     3.4699464874806623
+    ],
+    "forbidden_max_rel": 0.0,
+    "im_eps_diag_max": 0.005404155834011344
+   },
+   "546": {
+    "E_eV": 2.270772857142857,
+    "re_eps": {
+     "xx": 3.292545265973644,
+     "yy": 2.973142017378065,
+     "zz": 3.821932063632068,
+     "yz": 0.0,
+     "xz": 0.0,
+     "xy": 0.0
+    },
+    "n_principal": [
+     1.7242801446917102,
+     1.8145372043509176,
+     1.9549762309634529
+    ],
+    "principal_axes": [
+     "y",
+     "x",
+     "z"
+    ],
+    "delta_n": 0.23069608627174265,
+    "principal_eps": [
+     2.973142017378065,
+     3.292545265973644,
+     3.821932063632068
+    ],
+    "forbidden_max_rel": 0.0,
+    "im_eps_diag_max": 0.024447613321957967
+   }
+  },
+  "optic_pbe_nbs912": {
+   "1064": {
+    "E_eV": 1.1652650187969924,
+    "re_eps": {
+     "xx": 3.1667628738052405,
+     "yy": 2.902239913766408,
+     "zz": 3.564144167172341,
+     "yz": 0.0,
+     "xz": 0.0,
+     "xy": 0.0
+    },
+    "n_principal": [
+     1.7035961709766807,
+     1.7795400736721947,
+     1.8878941090994328
+    ],
+    "principal_axes": [
+     "y",
+     "x",
+     "z"
+    ],
+    "delta_n": 0.18429793812275208,
+    "principal_eps": [
+     2.902239913766408,
+     3.1667628738052405,
+     3.564144167172341
+    ],
+    "forbidden_max_rel": 0.0,
+    "im_eps_diag_max": 0.008402028992518506
+   },
+   "532": {
+    "E_eV": 2.330530037593985,
+    "re_eps": {
+     "xx": 3.3530448231632,
+     "yy": 3.035227714015837,
+     "zz": 3.8980736659749335,
+     "yz": 0.0,
+     "xz": 0.0,
+     "xy": 0.0
+    },
+    "n_principal": [
+     1.7421904930333643,
+     1.8311321151580515,
+     1.974353986998009
+    ],
+    "principal_axes": [
+     "y",
+     "x",
+     "z"
+    ],
+    "delta_n": 0.23216349396464464,
+    "principal_eps": [
+     3.035227714015837,
+     3.3530448231632,
+     3.8980736659749335
+    ],
+    "forbidden_max_rel": 0.0,
+    "im_eps_diag_max": 0.025987496468127317
+   },
+   "lowest_omega": {
+    "E_eV": 0.008163416,
+    "re_eps": {
+     "xx": 3.116338,
+     "yy": 2.86546,
+     "zz": 3.47944,
+     "yz": 0.0,
+     "xz": 0.0,
+     "xy": 0.0
+    },
+    "n_principal": [
+     1.6927669656512085,
+     1.7653152692932783,
+     1.865325708824065
+    ],
+    "principal_axes": [
+     "y",
+     "x",
+     "z"
+    ],
+    "delta_n": 0.17255874317285635,
+    "principal_eps": [
+     2.86546,
+     3.116338,
+     3.47944
+    ],
+    "forbidden_max_rel": 0.0,
+    "im_eps_diag_max": 5.22906e-05
+   },
+   "1550": {
+    "E_eV": 0.7998980516129032,
+    "re_eps": {
+     "xx": 3.1395231210909302,
+     "yy": 2.8824179802555436,
+     "zz": 3.5181064588781297,
+     "yz": 0.0,
+     "xz": 0.0,
+     "xy": 0.0
+    },
+    "n_principal": [
+     1.6977685296457652,
+     1.7718699503888344,
+     1.875661605641628
+    ],
+    "principal_axes": [
+     "y",
+     "x",
+     "z"
+    ],
+    "delta_n": 0.1778930759958628,
+    "principal_eps": [
+     2.8824179802555436,
+     3.1395231210909302,
+     3.5181064588781297
+    ],
+    "forbidden_max_rel": 0.0,
+    "im_eps_diag_max": 0.005410434904429037
+   },
+   "546": {
+    "E_eV": 2.270772857142857,
+    "re_eps": {
+     "xx": 3.3383457594896835,
+     "yy": 3.024872510894104,
+     "zz": 3.8704195571481073,
+     "yz": 0.0,
+     "xz": 0.0,
+     "xy": 0.0
+    },
+    "n_principal": [
+     1.7392160621653954,
+     1.8271140521296647,
+     1.9673381908426693
+    ],
+    "principal_axes": [
+     "y",
+     "x",
+     "z"
+    ],
+    "delta_n": 0.22812212867727388,
+    "principal_eps": [
+     3.024872510894104,
+     3.3383457594896835,
+     3.8704195571481073
+    ],
+    "forbidden_max_rel": 0.0,
+    "im_eps_diag_max": 0.024465696482385682
+   }
+  },
+  "vm_optic_A1ref": {
+   "1064": {
+    "E_eV": 1.1652650187969924,
+    "re_eps": {
+     "xx": 2.687965117759485,
+     "yy": 2.4416061577206523,
+     "zz": 3.092914153503015,
+     "yz": 0.0,
+     "xz": 0.0,
+     "xy": 0.0
+    },
+    "n_principal": [
+     1.5625639691611515,
+     1.639501484524941,
+     1.7586682897871944
+    ],
+    "principal_axes": [
+     "y",
+     "x",
+     "z"
+    ],
+    "delta_n": 0.19610432062604288,
+    "principal_eps": [
+     2.4416061577206523,
+     2.687965117759485,
+     3.092914153503015
+    ],
+    "forbidden_max_rel": 0.0,
+    "im_eps_diag_max": 0.008193062912626567
+   },
+   "532": {
+    "E_eV": 2.330530037593985,
+    "re_eps": {
+     "xx": 2.8670855094178367,
+     "yy": 2.567636815780264,
+     "zz": 3.4200168913458313,
+     "yz": 0.0,
+     "xz": 0.0,
+     "xy": 0.0
+    },
+    "n_principal": [
+     1.6023847277667944,
+     1.6932470314215338,
+     1.84932876778193
+    ],
+    "principal_axes": [
+     "y",
+     "x",
+     "z"
+    ],
+    "delta_n": 0.24694404001513548,
+    "principal_eps": [
+     2.567636815780264,
+     2.8670855094178367,
+     3.4200168913458313
+    ],
+    "forbidden_max_rel": 0.0,
+    "im_eps_diag_max": 0.025555035527549886
+   },
+   "lowest_omega": {
+    "E_eV": 0.008163415,
+    "re_eps": {
+     "xx": 2.639872,
+     "yy": 2.407091,
+     "zz": 3.010434,
+     "yz": 0.0,
+     "xz": 0.0,
+     "xy": 0.0
+    },
+    "n_principal": [
+     1.5514802609121394,
+     1.6247682911726213,
+     1.7350602295021347
+    ],
+    "principal_axes": [
+     "y",
+     "x",
+     "z"
+    ],
+    "delta_n": 0.18357996858999526,
+    "principal_eps": [
+     2.407091,
+     2.639872,
+     3.010434
+    ],
+    "forbidden_max_rel": 0.0,
+    "im_eps_diag_max": 5.0843e-05
+   },
+   "1550": {
+    "E_eV": 0.7998980516129032,
+    "re_eps": {
+     "xx": 2.6619614412610337,
+     "yy": 2.4229852988559477,
+     "zz": 3.0480557829845565,
+     "yz": 0.0,
+     "xz": 0.0,
+     "xy": 0.0
+    },
+    "n_principal": [
+     1.5565941342739114,
+     1.6315518506198428,
+     1.7458682032113868
+    ],
+    "principal_axes": [
+     "y",
+     "x",
+     "z"
+    ],
+    "delta_n": 0.18927406893747545,
+    "principal_eps": [
+     2.4229852988559477,
+     2.6619614412610337,
+     3.0480557829845565
+    ],
+    "forbidden_max_rel": 0.0,
+    "im_eps_diag_max": 0.005267840663520576
+   },
+   "546": {
+    "E_eV": 2.270772857142857,
+    "re_eps": {
+     "xx": 2.8528779315636594,
+     "yy": 2.557759117536922,
+     "zz": 3.392831562959334,
+     "yz": 0.0,
+     "xz": 0.0,
+     "xy": 0.0
+    },
+    "n_principal": [
+     1.5992995709175069,
+     1.689046456307126,
+     1.8419640503981975
+    ],
+    "principal_axes": [
+     "y",
+     "x",
+     "z"
+    ],
+    "delta_n": 0.2426644794806907,
+    "principal_eps": [
+     2.557759117536922,
+     2.8528779315636594,
+     3.392831562959334
+    ],
+    "forbidden_max_rel": 0.0,
+    "im_eps_diag_max": 0.024045315406838384
+   }
+  },
+  "vm_optic_A3prod_gsr": {
+   "1064": {
+    "E_eV": 1.1652650187969924,
+    "re_eps": {
+     "xx": 2.687965117759485,
+     "yy": 2.4416061577206523,
+     "zz": 3.092914153503015,
+     "yz": 0.0,
+     "xz": 0.0,
+     "xy": 0.0
+    },
+    "n_principal": [
+     1.5625639691611515,
+     1.639501484524941,
+     1.7586682897871944
+    ],
+    "principal_axes": [
+     "y",
+     "x",
+     "z"
+    ],
+    "delta_n": 0.19610432062604288,
+    "principal_eps": [
+     2.4416061577206523,
+     2.687965117759485,
+     3.092914153503015
+    ],
+    "forbidden_max_rel": 0.0,
+    "im_eps_diag_max": 0.008193062912626567
+   },
+   "532": {
+    "E_eV": 2.330530037593985,
+    "re_eps": {
+     "xx": 2.8670855094178367,
+     "yy": 2.567636815780264,
+     "zz": 3.4200168913458313,
+     "yz": 0.0,
+     "xz": 0.0,
+     "xy": 0.0
+    },
+    "n_principal": [
+     1.6023847277667944,
+     1.6932470314215338,
+     1.84932876778193
+    ],
+    "principal_axes": [
+     "y",
+     "x",
+     "z"
+    ],
+    "delta_n": 0.24694404001513548,
+    "principal_eps": [
+     2.567636815780264,
+     2.8670855094178367,
+     3.4200168913458313
+    ],
+    "forbidden_max_rel": 0.0,
+    "im_eps_diag_max": 0.025555035527549886
+   },
+   "lowest_omega": {
+    "E_eV": 0.008163415,
+    "re_eps": {
+     "xx": 2.639872,
+     "yy": 2.407091,
+     "zz": 3.010434,
+     "yz": 0.0,
+     "xz": 0.0,
+     "xy": 0.0
+    },
+    "n_principal": [
+     1.5514802609121394,
+     1.6247682911726213,
+     1.7350602295021347
+    ],
+    "principal_axes": [
+     "y",
+     "x",
+     "z"
+    ],
+    "delta_n": 0.18357996858999526,
+    "principal_eps": [
+     2.407091,
+     2.639872,
+     3.010434
+    ],
+    "forbidden_max_rel": 0.0,
+    "im_eps_diag_max": 5.0843e-05
+   },
+   "1550": {
+    "E_eV": 0.7998980516129032,
+    "re_eps": {
+     "xx": 2.6619614412610337,
+     "yy": 2.4229852988559477,
+     "zz": 3.0480557829845565,
+     "yz": 0.0,
+     "xz": 0.0,
+     "xy": 0.0
+    },
+    "n_principal": [
+     1.5565941342739114,
+     1.6315518506198428,
+     1.7458682032113868
+    ],
+    "principal_axes": [
+     "y",
+     "x",
+     "z"
+    ],
+    "delta_n": 0.18927406893747545,
+    "principal_eps": [
+     2.4229852988559477,
+     2.6619614412610337,
+     3.0480557829845565
+    ],
+    "forbidden_max_rel": 0.0,
+    "im_eps_diag_max": 0.005267840663520576
+   },
+   "546": {
+    "E_eV": 2.270772857142857,
+    "re_eps": {
+     "xx": 2.8528779315636594,
+     "yy": 2.557759117536922,
+     "zz": 3.392831562959334,
+     "yz": 0.0,
+     "xz": 0.0,
+     "xy": 0.0
+    },
+    "n_principal": [
+     1.5992995709175069,
+     1.689046456307126,
+     1.8419640503981975
+    ],
+    "principal_axes": [
+     "y",
+     "x",
+     "z"
+    ],
+    "delta_n": 0.2426644794806907,
+    "principal_eps": [
+     2.557759117536922,
+     2.8528779315636594,
+     3.392831562959334
+    ],
+    "forbidden_max_rel": 0.0,
+    "im_eps_diag_max": 0.024045315406838384
+   }
+  },
+  "vm_optic_A3prod_wfk": {
+   "1064": {
+    "E_eV": 1.1652650187969924,
+    "re_eps": {
+     "xx": 2.687965117759485,
+     "yy": 2.4416061577206523,
+     "zz": 3.092914153503015,
+     "yz": 0.0,
+     "xz": 0.0,
+     "xy": 0.0
+    },
+    "n_principal": [
+     1.5625639691611515,
+     1.639501484524941,
+     1.7586682897871944
+    ],
+    "principal_axes": [
+     "y",
+     "x",
+     "z"
+    ],
+    "delta_n": 0.19610432062604288,
+    "principal_eps": [
+     2.4416061577206523,
+     2.687965117759485,
+     3.092914153503015
+    ],
+    "forbidden_max_rel": 0.0,
+    "im_eps_diag_max": 0.008193062912626567
+   },
+   "532": {
+    "E_eV": 2.330530037593985,
+    "re_eps": {
+     "xx": 2.8670855094178367,
+     "yy": 2.567636815780264,
+     "zz": 3.4200168913458313,
+     "yz": 0.0,
+     "xz": 0.0,
+     "xy": 0.0
+    },
+    "n_principal": [
+     1.6023847277667944,
+     1.6932470314215338,
+     1.84932876778193
+    ],
+    "principal_axes": [
+     "y",
+     "x",
+     "z"
+    ],
+    "delta_n": 0.24694404001513548,
+    "principal_eps": [
+     2.567636815780264,
+     2.8670855094178367,
+     3.4200168913458313
+    ],
+    "forbidden_max_rel": 0.0,
+    "im_eps_diag_max": 0.025555035527549886
+   },
+   "lowest_omega": {
+    "E_eV": 0.008163415,
+    "re_eps": {
+     "xx": 2.639872,
+     "yy": 2.407091,
+     "zz": 3.010434,
+     "yz": 0.0,
+     "xz": 0.0,
+     "xy": 0.0
+    },
+    "n_principal": [
+     1.5514802609121394,
+     1.6247682911726213,
+     1.7350602295021347
+    ],
+    "principal_axes": [
+     "y",
+     "x",
+     "z"
+    ],
+    "delta_n": 0.18357996858999526,
+    "principal_eps": [
+     2.407091,
+     2.639872,
+     3.010434
+    ],
+    "forbidden_max_rel": 0.0,
+    "im_eps_diag_max": 5.0843e-05
+   },
+   "1550": {
+    "E_eV": 0.7998980516129032,
+    "re_eps": {
+     "xx": 2.6619614412610337,
+     "yy": 2.4229852988559477,
+     "zz": 3.0480557829845565,
+     "yz": 0.0,
+     "xz": 0.0,
+     "xy": 0.0
+    },
+    "n_principal": [
+     1.5565941342739114,
+     1.6315518506198428,
+     1.7458682032113868
+    ],
+    "principal_axes": [
+     "y",
+     "x",
+     "z"
+    ],
+    "delta_n": 0.18927406893747545,
+    "principal_eps": [
+     2.4229852988559477,
+     2.6619614412610337,
+     3.0480557829845565
+    ],
+    "forbidden_max_rel": 0.0,
+    "im_eps_diag_max": 0.005267840663520576
+   },
+   "546": {
+    "E_eV": 2.270772857142857,
+    "re_eps": {
+     "xx": 2.8528779315636594,
+     "yy": 2.557759117536922,
+     "zz": 3.392831562959334,
+     "yz": 0.0,
+     "xz": 0.0,
+     "xy": 0.0
+    },
+    "n_principal": [
+     1.5992995709175069,
+     1.689046456307126,
+     1.8419640503981975
+    ],
+    "principal_axes": [
+     "y",
+     "x",
+     "z"
+    ],
+    "delta_n": 0.2426644794806907,
+    "principal_eps": [
+     2.557759117536922,
+     2.8528779315636594,
+     3.392831562959334
+    ],
+    "forbidden_max_rel": 0.0,
+    "im_eps_diag_max": 0.024045315406838384
+   }
+  },
+  "vm_optic_A3ref": {
+   "1064": {
+    "E_eV": 1.1652650187969924,
+    "re_eps": {
+     "xx": 2.687965117759485,
+     "yy": 2.4416061577206523,
+     "zz": 3.092914153503015,
+     "yz": 0.0,
+     "xz": 0.0,
+     "xy": 0.0
+    },
+    "n_principal": [
+     1.5625639691611515,
+     1.639501484524941,
+     1.7586682897871944
+    ],
+    "principal_axes": [
+     "y",
+     "x",
+     "z"
+    ],
+    "delta_n": 0.19610432062604288,
+    "principal_eps": [
+     2.4416061577206523,
+     2.687965117759485,
+     3.092914153503015
+    ],
+    "forbidden_max_rel": 0.0,
+    "im_eps_diag_max": 0.008193062912626567
+   },
+   "532": {
+    "E_eV": 2.330530037593985,
+    "re_eps": {
+     "xx": 2.8670855094178367,
+     "yy": 2.567636815780264,
+     "zz": 3.4200168913458313,
+     "yz": 0.0,
+     "xz": 0.0,
+     "xy": 0.0
+    },
+    "n_principal": [
+     1.6023847277667944,
+     1.6932470314215338,
+     1.84932876778193
+    ],
+    "principal_axes": [
+     "y",
+     "x",
+     "z"
+    ],
+    "delta_n": 0.24694404001513548,
+    "principal_eps": [
+     2.567636815780264,
+     2.8670855094178367,
+     3.4200168913458313
+    ],
+    "forbidden_max_rel": 0.0,
+    "im_eps_diag_max": 0.025555035527549886
+   },
+   "lowest_omega": {
+    "E_eV": 0.008163415,
+    "re_eps": {
+     "xx": 2.639872,
+     "yy": 2.407091,
+     "zz": 3.010434,
+     "yz": 0.0,
+     "xz": 0.0,
+     "xy": 0.0
+    },
+    "n_principal": [
+     1.5514802609121394,
+     1.6247682911726213,
+     1.7350602295021347
+    ],
+    "principal_axes": [
+     "y",
+     "x",
+     "z"
+    ],
+    "delta_n": 0.18357996858999526,
+    "principal_eps": [
+     2.407091,
+     2.639872,
+     3.010434
+    ],
+    "forbidden_max_rel": 0.0,
+    "im_eps_diag_max": 5.0843e-05
+   },
+   "1550": {
+    "E_eV": 0.7998980516129032,
+    "re_eps": {
+     "xx": 2.6619614412610337,
+     "yy": 2.4229852988559477,
+     "zz": 3.0480557829845565,
+     "yz": 0.0,
+     "xz": 0.0,
+     "xy": 0.0
+    },
+    "n_principal": [
+     1.5565941342739114,
+     1.6315518506198428,
+     1.7458682032113868
+    ],
+    "principal_axes": [
+     "y",
+     "x",
+     "z"
+    ],
+    "delta_n": 0.18927406893747545,
+    "principal_eps": [
+     2.4229852988559477,
+     2.6619614412610337,
+     3.0480557829845565
+    ],
+    "forbidden_max_rel": 0.0,
+    "im_eps_diag_max": 0.005267840663520576
+   },
+   "546": {
+    "E_eV": 2.270772857142857,
+    "re_eps": {
+     "xx": 2.8528779315636594,
+     "yy": 2.557759117536922,
+     "zz": 3.392831562959334,
+     "yz": 0.0,
+     "xz": 0.0,
+     "xy": 0.0
+    },
+    "n_principal": [
+     1.5992995709175069,
+     1.689046456307126,
+     1.8419640503981975
+    ],
+    "principal_axes": [
+     "y",
+     "x",
+     "z"
+    ],
+    "delta_n": 0.2426644794806907,
+    "principal_eps": [
+     2.557759117536922,
+     2.8528779315636594,
+     3.392831562959334
+    ],
+    "forbidden_max_rel": 0.0,
+    "im_eps_diag_max": 0.024045315406838384
+   }
+  },
+  "vm_optic_R": {
+   "1064": {
+    "E_eV": 1.1652650187969924,
+    "re_eps": {
+     "xx": 2.687965117759485,
+     "yy": 2.4416061577206523,
+     "zz": 3.092914153503015,
+     "yz": 0.0,
+     "xz": 0.0,
+     "xy": 0.0
+    },
+    "n_principal": [
+     1.5625639691611515,
+     1.639501484524941,
+     1.7586682897871944
+    ],
+    "principal_axes": [
+     "y",
+     "x",
+     "z"
+    ],
+    "delta_n": 0.19610432062604288,
+    "principal_eps": [
+     2.4416061577206523,
+     2.687965117759485,
+     3.092914153503015
+    ],
+    "forbidden_max_rel": 0.0,
+    "im_eps_diag_max": 0.008193062912626567
+   },
+   "532": {
+    "E_eV": 2.330530037593985,
+    "re_eps": {
+     "xx": 2.8670855094178367,
+     "yy": 2.567636815780264,
+     "zz": 3.4200168913458313,
+     "yz": 0.0,
+     "xz": 0.0,
+     "xy": 0.0
+    },
+    "n_principal": [
+     1.6023847277667944,
+     1.6932470314215338,
+     1.84932876778193
+    ],
+    "principal_axes": [
+     "y",
+     "x",
+     "z"
+    ],
+    "delta_n": 0.24694404001513548,
+    "principal_eps": [
+     2.567636815780264,
+     2.8670855094178367,
+     3.4200168913458313
+    ],
+    "forbidden_max_rel": 0.0,
+    "im_eps_diag_max": 0.025555035527549886
+   },
+   "lowest_omega": {
+    "E_eV": 0.008163415,
+    "re_eps": {
+     "xx": 2.639872,
+     "yy": 2.407091,
+     "zz": 3.010434,
+     "yz": 0.0,
+     "xz": 0.0,
+     "xy": 0.0
+    },
+    "n_principal": [
+     1.5514802609121394,
+     1.6247682911726213,
+     1.7350602295021347
+    ],
+    "principal_axes": [
+     "y",
+     "x",
+     "z"
+    ],
+    "delta_n": 0.18357996858999526,
+    "principal_eps": [
+     2.407091,
+     2.639872,
+     3.010434
+    ],
+    "forbidden_max_rel": 0.0,
+    "im_eps_diag_max": 5.0843e-05
+   },
+   "1550": {
+    "E_eV": 0.7998980516129032,
+    "re_eps": {
+     "xx": 2.6619614412610337,
+     "yy": 2.4229852988559477,
+     "zz": 3.0480557829845565,
+     "yz": 0.0,
+     "xz": 0.0,
+     "xy": 0.0
+    },
+    "n_principal": [
+     1.5565941342739114,
+     1.6315518506198428,
+     1.7458682032113868
+    ],
+    "principal_axes": [
+     "y",
+     "x",
+     "z"
+    ],
+    "delta_n": 0.18927406893747545,
+    "principal_eps": [
+     2.4229852988559477,
+     2.6619614412610337,
+     3.0480557829845565
+    ],
+    "forbidden_max_rel": 0.0,
+    "im_eps_diag_max": 0.005267840663520576
+   },
+   "546": {
+    "E_eV": 2.270772857142857,
+    "re_eps": {
+     "xx": 2.8528779315636594,
+     "yy": 2.557759117536922,
+     "zz": 3.392831562959334,
+     "yz": 0.0,
+     "xz": 0.0,
+     "xy": 0.0
+    },
+    "n_principal": [
+     1.5992995709175069,
+     1.689046456307126,
+     1.8419640503981975
+    ],
+    "principal_axes": [
+     "y",
+     "x",
+     "z"
+    ],
+    "delta_n": 0.2426644794806907,
+    "principal_eps": [
+     2.557759117536922,
+     2.8528779315636594,
+     3.392831562959334
+    ],
+    "forbidden_max_rel": 0.0,
+    "im_eps_diag_max": 0.024045315406838384
+   }
+  }
+ },
+ "band_steps": {
+  "1368->1824": {
+   "1064": {
+    "n_from": [
+     1.6409819541718065,
+     1.7006702590957008,
+     1.7799248628357212
+    ],
+    "n_to": [
+     1.6444840448960034,
+     1.7037474373194632,
+     1.7831582984527092
+    ],
+    "dn_i": [
+     0.003502090724196938,
+     0.0030771782237624112,
+     0.0032334356169880785
+    ],
+    "max_abs_dn_i": 0.003502090724196938,
+    "delta_n_from": 0.13894290866391468,
+    "delta_n_to": 0.13867425355670582,
+    "d_delta_n": -0.00026865510720885943,
+    "d_delta_n_rel": -0.0019335647266367668,
+    "eps_from": [
+     2.6928217739175206,
+     2.8922793301726384,
+     3.168132517340761
+    ],
+    "eps_to": [
+     2.704327773917521,
+     2.9027553301726385,
+     3.179653517340761
+    ],
+    "eps_rel": [
+     0.004272841266899478,
+     0.003622056794692387,
+     0.0036365271771114263
+    ],
+    "max_abs_eps_rel": 0.004272841266899478,
+    "re_eps_diag_rel": {
+     "xx": 0.003622056794692387,
+     "yy": 0.004272841266899478,
+     "zz": 0.0036365271771114263
+    },
+    "max_abs_re_eps_diag_rel": 0.004272841266899478,
+    "axes_from": [
+     "y",
+     "x",
+     "z"
+    ],
+    "axes_to": [
+     "y",
+     "x",
+     "z"
+    ]
+   },
+   "532": {
+    "n_from": [
+     1.6613708480501403,
+     1.7266686394534283,
+     1.818804731832766
+    ],
+    "n_to": [
+     1.6648363567482667,
+     1.7297047697430776,
+     1.8219746574903999
+    ],
+    "dn_i": [
+     0.0034655086981263405,
+     0.0030361302896493303,
+     0.003169925657633854
+    ],
+    "max_abs_dn_i": 0.0034655086981263405,
+    "delta_n_from": 0.15743388378262568,
+    "delta_n_to": 0.1571383007421332,
+    "d_delta_n": -0.0002955830404924864,
+    "d_delta_n_rel": -0.0018775058671652155,
+    "eps_from": [
+     2.7601530947508426,
+     2.9813845904719534,
+     3.30805065253726
+    ],
+    "eps_to": [
+     2.771680094750842,
+     2.9918785904719534,
+     3.31959165253726
+    ],
+    "eps_rel": [
+     0.004176217624276437,
+     0.003519841094482481,
+     0.0034887615735715383
+    ],
+    "max_abs_eps_rel": 0.004176217624276437,
+    "re_eps_diag_rel": {
+     "xx": 0.003519841094482481,
+     "yy": 0.004176217624276437,
+     "zz": 0.0034887615735715383
+    },
+    "max_abs_re_eps_diag_rel": 0.004176217624276437,
+    "axes_from": [
+     "y",
+     "x",
+     "z"
+    ],
+    "axes_to": [
+     "y",
+     "x",
+     "z"
+    ]
+   },
+   "lowest_omega": {
+    "n_from": [
+     1.6347430990831555,
+     1.6928062499884622,
+     1.7684544099297557
+    ],
+    "n_to": [
+     1.6382563901904976,
+     1.695895928410703,
+     1.7717070864000064
+    ],
+    "dn_i": [
+     0.003513291107342109,
+     0.003089678422240727,
+     0.003252676470250737
+    ],
+    "max_abs_dn_i": 0.003513291107342109,
+    "delta_n_from": 0.13371131084660015,
+    "delta_n_to": 0.13345069620950878,
+    "d_delta_n": -0.000260614637091372,
+    "d_delta_n_rel": -0.0019490844524765842,
+    "eps_from": [
+     2.672385,
+     2.865593,
+     3.127431
+    ],
+    "eps_to": [
+     2.683884,
+     2.876063,
+     3.138946
+    ],
+    "eps_rel": [
+     0.004302897973158863,
+     0.00365369401725917,
+     0.003681935748542404
+    ],
+    "max_abs_eps_rel": 0.004302897973158863,
+    "re_eps_diag_rel": {
+     "xx": 0.00365369401725917,
+     "yy": 0.004302897973158863,
+     "zz": 0.003681935748542404
+    },
+    "max_abs_re_eps_diag_rel": 0.004302897973158863,
+    "axes_from": [
+     "y",
+     "x",
+     "z"
+    ],
+    "axes_to": [
+     "y",
+     "x",
+     "z"
+    ]
+   },
+   "1550": {
+    "n_from": [
+     1.637651736863818,
+     1.696467315681945,
+     1.773778016299867
+    ],
+    "n_to": [
+     1.6411600156449746,
+     1.6995509269148437,
+     1.7770217885010373
+    ],
+    "dn_i": [
+     0.0035082787811566707,
+     0.0030836112328986864,
+     0.0032437722011702252
+    ],
+    "max_abs_dn_i": 0.0035082787811566707,
+    "delta_n_from": 0.13612627943604916,
+    "delta_n_to": 0.1358617728560627,
+    "d_delta_n": -0.00026450657998644544,
+    "d_delta_n_rel": -0.0019430971086718649,
+    "eps_from": [
+     2.6819032112530796,
+     2.8780013531771043,
+     3.146288451108692
+    ],
+    "eps_to": [
+     2.6934061969518135,
+     2.8884733531771043,
+     3.1578064368074257
+    ],
+    "eps_rel": [
+     0.004289112914466167,
+     0.0036386362322031957,
+     0.0036608168251944695
+    ],
+    "max_abs_eps_rel": 0.004289112914466167,
+    "re_eps_diag_rel": {
+     "xx": 0.0036386362322031957,
+     "yy": 0.004289112914466167,
+     "zz": 0.0036608168251944695
+    },
+    "max_abs_re_eps_diag_rel": 0.004289112914466167,
+    "axes_from": [
+     "y",
+     "x",
+     "z"
+    ],
+    "axes_to": [
+     "y",
+     "x",
+     "z"
+    ]
+   },
+   "546": {
+    "n_from": [
+     1.659905294435969,
+     1.7247848019876069,
+     1.8159366216828587
+    ],
+    "n_to": [
+     1.6633735559087626,
+     1.7278239531756203,
+     1.8191110407213464
+    ],
+    "dn_i": [
+     0.0034682614727936656,
+     0.003039151188013456,
+     0.003174419038487697
+    ],
+    "max_abs_dn_i": 0.0034682614727936656,
+    "delta_n_from": 0.15603132724688984,
+    "delta_n_to": 0.15573748481258387,
+    "d_delta_n": -0.0002938424343059687,
+    "d_delta_n_rel": -0.00188322716656136,
+    "eps_from": [
+     2.755285586496561,
+     2.974882613167428,
+     3.297625813968954
+    ],
+    "eps_to": [
+     2.7668115864965612,
+     2.985375613167428,
+     3.3091649784743002
+    ],
+    "eps_rel": [
+     0.004183232422979452,
+     0.003527197998857413,
+     0.0034992340417962405
+    ],
+    "max_abs_eps_rel": 0.004183232422979452,
+    "re_eps_diag_rel": {
+     "xx": 0.003527197998857413,
+     "yy": 0.004183232422979452,
+     "zz": 0.0034992340417962405
+    },
+    "max_abs_re_eps_diag_rel": 0.004183232422979452,
+    "axes_from": [
+     "y",
+     "x",
+     "z"
+    ],
+    "axes_to": [
+     "y",
+     "x",
+     "z"
+    ]
+   }
+  },
+  "912->1824": {
+   "1064": {
+    "n_from": [
+     1.6285097578894303,
+     1.6905225783160096,
+     1.7706461461749863
+    ],
+    "n_to": [
+     1.6444840448960034,
+     1.7037474373194632,
+     1.7831582984527092
+    ],
+    "dn_i": [
+     0.015974287006573107,
+     0.013224859003453604,
+     0.012512152277722954
+    ],
+    "max_abs_dn_i": 0.015974287006573107,
+    "delta_n_from": 0.14213638828555597,
+    "delta_n_to": 0.13867425355670582,
+    "d_delta_n": -0.0034621347288501525,
+    "d_delta_n_rel": -0.024357835249722452,
+    "eps_from": [
+     2.6520440315410907,
+     2.8578665877962086,
+     3.135187774964331
+    ],
+    "eps_to": [
+     2.704327773917521,
+     2.9027553301726385,
+     3.179653517340761
+    ],
+    "eps_rel": [
+     0.01971450766073757,
+     0.015707081138117456,
+     0.014182800383283501
+    ],
+    "max_abs_eps_rel": 0.01971450766073757,
+    "re_eps_diag_rel": {
+     "xx": 0.015707081138117456,
+     "yy": 0.01971450766073757,
+     "zz": 0.014182800383283501
+    },
+    "max_abs_re_eps_diag_rel": 0.01971450766073757,
+    "axes_from": [
+     "y",
+     "x",
+     "z"
+    ],
+    "axes_to": [
+     "y",
+     "x",
+     "z"
+    ]
+   },
+   "532": {
+    "n_from": [
+     1.6490126167256838,
+     1.7166421018493045,
+     1.8096953246076821
+    ],
+    "n_to": [
+     1.6648363567482667,
+     1.7297047697430776,
+     1.8219746574903999
+    ],
+    "dn_i": [
+     0.01582374002258291,
+     0.013062667893773083,
+     0.012279332882717764
+    ],
+    "max_abs_dn_i": 0.01582374002258291,
+    "delta_n_from": 0.16068270788199834,
+    "delta_n_to": 0.1571383007421332,
+    "d_delta_n": -0.0035444071398651467,
+    "d_delta_n_rel": -0.02205842300384978,
+    "eps_from": [
+     2.7192426101204865,
+     2.9468601058415977,
+     3.2749971679069043
+    ],
+    "eps_to": [
+     2.771680094750842,
+     2.9918785904719534,
+     3.31959165253726
+    ],
+    "eps_rel": [
+     0.019283856628016082,
+     0.015276763406961505,
+     0.013616648303502753
+    ],
+    "max_abs_eps_rel": 0.019283856628016082,
+    "re_eps_diag_rel": {
+     "xx": 0.015276763406961505,
+     "yy": 0.019283856628016082,
+     "zz": 0.013616648303502753
+    },
+    "max_abs_re_eps_diag_rel": 0.019283856628016082,
+    "axes_from": [
+     "y",
+     "x",
+     "z"
+    ],
+    "axes_to": [
+     "y",
+     "x",
+     "z"
+    ]
+   },
+   "lowest_omega": {
+    "n_from": [
+     1.622236727484617,
+     1.682622358106536,
+     1.7591253508491087
+    ],
+    "n_to": [
+     1.6382563901904976,
+     1.695895928410703,
+     1.7717070864000064
+    ],
+    "dn_i": [
+     0.016019662705880622,
+     0.01327357030416687,
+     0.012581735550897699
+    ],
+    "max_abs_dn_i": 0.016019662705880622,
+    "delta_n_from": 0.1368886233644917,
+    "delta_n_to": 0.13345069620950878,
+    "d_delta_n": -0.0034379271549829227,
+    "d_delta_n_rel": -0.025114776308538037,
+    "eps_from": [
+     2.631652,
+     2.831218,
+     3.094522
+    ],
+    "eps_to": [
+     2.683884,
+     2.876063,
+     3.138946
+    ],
+    "eps_rel": [
+     0.019847609030373338,
+     0.01583947262273694,
+     0.014355690474974744
+    ],
+    "max_abs_eps_rel": 0.019847609030373338,
+    "re_eps_diag_rel": {
+     "xx": 0.01583947262273694,
+     "yy": 0.019847609030373338,
+     "zz": 0.014355690474974744
+    },
+    "max_abs_re_eps_diag_rel": 0.019847609030373338,
+    "axes_from": [
+     "y",
+     "x",
+     "z"
+    ],
+    "axes_to": [
+     "y",
+     "x",
+     "z"
+    ]
+   },
+   "1550": {
+    "n_from": [
+     1.6251612877659496,
+     1.6863001966367388,
+     1.764472286863325
+    ],
+    "n_to": [
+     1.6411600156449746,
+     1.6995509269148437,
+     1.7770217885010373
+    ],
+    "dn_i": [
+     0.01599872787902501,
+     0.01325073027810486,
+     0.012549501637712401
+    ],
+    "max_abs_dn_i": 0.01599872787902501,
+    "delta_n_from": 0.13931099909737532,
+    "delta_n_to": 0.1358617728560627,
+    "d_delta_n": -0.0034492262413126085,
+    "d_delta_n_rel": -0.024759180995476714,
+    "eps_from": [
+     2.6411492112530794,
+     2.843608353177104,
+     3.1133624511086917
+    ],
+    "eps_to": [
+     2.6934061969518135,
+     2.8884733531771043,
+     3.1578064368074257
+    ],
+    "eps_rel": [
+     0.019785699905209442,
+     0.01577748917141611,
+     0.014275236628137254
+    ],
+    "max_abs_eps_rel": 0.019785699905209442,
+    "re_eps_diag_rel": {
+     "xx": 0.01577748917141611,
+     "yy": 0.019785699905209442,
+     "zz": 0.014275236628137254
+    },
+    "max_abs_re_eps_diag_rel": 0.019785699905209442,
+    "axes_from": [
+     "y",
+     "x",
+     "z"
+    ],
+    "axes_to": [
+     "y",
+     "x",
+     "z"
+    ]
+   },
+   "546": {
+    "n_from": [
+     1.64753889847591,
+     1.7147496272507934,
+     1.8068147800656291
+    ],
+    "n_to": [
+     1.6633735559087626,
+     1.7278239531756203,
+     1.8191110407213464
+    ],
+    "dn_i": [
+     0.015834657432852506,
+     0.013074325924826935,
+     0.012296260655717317
+    ],
+    "max_abs_dn_i": 0.015834657432852506,
+    "delta_n_from": 0.15927588158971906,
+    "delta_n_to": 0.15573748481258387,
+    "d_delta_n": -0.0035383967771351887,
+    "d_delta_n_rel": -0.02221552153294492,
+    "eps_from": [
+     2.7143844219912148,
+     2.940366284156735,
+     3.2645796494636077
+    ],
+    "eps_to": [
+     2.7668115864965612,
+     2.985375613167428,
+     3.3091649784743002
+    ],
+    "eps_rel": [
+     0.01931456874000441,
+     0.015307388488710327,
+     0.013657295516749985
+    ],
+    "max_abs_eps_rel": 0.01931456874000441,
+    "re_eps_diag_rel": {
+     "xx": 0.015307388488710327,
+     "yy": 0.01931456874000441,
+     "zz": 0.013657295516749985
+    },
+    "max_abs_re_eps_diag_rel": 0.01931456874000441,
+    "axes_from": [
+     "y",
+     "x",
+     "z"
+    ],
+    "axes_to": [
+     "y",
+     "x",
+     "z"
+    ]
+   }
+  },
+  "732->1824": {
+   "1064": {
+    "n_from": [
+     1.6134457812906702,
+     1.6776831779033188,
+     1.757678023014426
+    ],
+    "n_to": [
+     1.6444840448960034,
+     1.7037474373194632,
+     1.7831582984527092
+    ],
+    "dn_i": [
+     0.03103826360533324,
+     0.02606425941614443,
+     0.02548027543828324
+    ],
+    "max_abs_dn_i": 0.03103826360533324,
+    "delta_n_from": 0.14423224172375582,
+    "delta_n_to": 0.13867425355670582,
+    "d_delta_n": -0.005557988167049999,
+    "d_delta_n_rel": -0.03853499121018354,
+    "eps_from": [
+     2.603207289164661,
+     2.8146208454197787,
+     3.0894320325879012
+    ],
+    "eps_to": [
+     2.704327773917521,
+     2.9027553301726385,
+     3.179653517340761
+    ],
+    "eps_rel": [
+     0.03884457652441053,
+     0.03131309316360698,
+     0.029203259305007136
+    ],
+    "max_abs_eps_rel": 0.03884457652441053,
+    "re_eps_diag_rel": {
+     "xx": 0.03131309316360698,
+     "yy": 0.03884457652441053,
+     "zz": 0.029203259305007136
+    },
+    "max_abs_re_eps_diag_rel": 0.03884457652441053,
+    "axes_from": [
+     "y",
+     "x",
+     "z"
+    ],
+    "axes_to": [
+     "y",
+     "x",
+     "z"
+    ]
+   },
+   "532": {
+    "n_from": [
+     1.6340563503837373,
+     1.7039310832838535,
+     1.796938984499985
+    ],
+    "n_to": [
+     1.6648363567482667,
+     1.7297047697430776,
+     1.8219746574903999
+    ],
+    "dn_i": [
+     0.030780006364529378,
+     0.025773686459224177,
+     0.02503567299041487
+    ],
+    "max_abs_dn_i": 0.030780006364529378,
+    "delta_n_from": 0.1628826341162477,
+    "delta_n_to": 0.1571383007421332,
+    "d_delta_n": -0.0057443333741145075,
+    "d_delta_n_rel": -0.03526670234234323,
+    "eps_from": [
+     2.6701401562294196,
+     2.9033811365808866,
+     3.228989714015837
+    ],
+    "eps_to": [
+     2.771680094750842,
+     2.9918785904719534,
+     3.31959165253726
+    ],
+    "eps_rel": [
+     0.03802794332145098,
+     0.03048082553683743,
+     0.028058912088866073
+    ],
+    "max_abs_eps_rel": 0.03802794332145098,
+    "re_eps_diag_rel": {
+     "xx": 0.03048082553683743,
+     "yy": 0.03802794332145098,
+     "zz": 0.028058912088866073
+    },
+    "max_abs_re_eps_diag_rel": 0.03802794332145098,
+    "axes_from": [
+     "y",
+     "x",
+     "z"
+    ],
+    "axes_to": [
+     "y",
+     "x",
+     "z"
+    ]
+   },
+   "lowest_omega": {
+    "n_from": [
+     1.6071409396813958,
+     1.6697454895881587,
+     1.7460956445739162
+    ],
+    "n_to": [
+     1.6382563901904976,
+     1.695895928410703,
+     1.7717070864000064
+    ],
+    "dn_i": [
+     0.031115450509101805,
+     0.026150438822544197,
+     0.02561144182609021
+    ],
+    "max_abs_dn_i": 0.031115450509101805,
+    "delta_n_from": 0.13895470489252038,
+    "delta_n_to": 0.13345069620950878,
+    "d_delta_n": -0.005504008683011596,
+    "d_delta_n_rel": -0.03961009227624839,
+    "eps_from": [
+     2.582902,
+     2.78805,
+     3.04885
+    ],
+    "eps_to": [
+     2.683884,
+     2.876063,
+     3.138946
+    ],
+    "eps_rel": [
+     0.03909633427826535,
+     0.03156794175140319,
+     0.029550814241435283
+    ],
+    "max_abs_eps_rel": 0.03909633427826535,
+    "re_eps_diag_rel": {
+     "xx": 0.03156794175140319,
+     "yy": 0.03909633427826535,
+     "zz": 0.029550814241435283
+    },
+    "max_abs_re_eps_diag_rel": 0.03909633427826535,
+    "axes_from": [
+     "y",
+     "x",
+     "z"
+    ],
+    "axes_to": [
+     "y",
+     "x",
+     "z"
+    ]
+   },
+   "1550": {
+    "n_from": [
+     1.6100801922743928,
+     1.67344057781517,
+     1.7514712247446977
+    ],
+    "n_to": [
+     1.6411600156449746,
+     1.6995509269148437,
+     1.7770217885010373
+    ],
+    "dn_i": [
+     0.031079823370581794,
+     0.02611034909967369,
+     0.025550563756339573
+    ],
+    "max_abs_dn_i": 0.031079823370581794,
+    "delta_n_from": 0.14139103247030493,
+    "delta_n_to": 0.1358617728560627,
+    "d_delta_n": -0.005529259614242221,
+    "d_delta_n_rel": -0.03910615487869417,
+    "eps_from": [
+     2.592358225554346,
+     2.80040336747837,
+     3.067651451108692
+    ],
+    "eps_to": [
+     2.6934061969518135,
+     2.8884733531771043,
+     3.1578064368074257
+    ],
+    "eps_rel": [
+     0.0389791697773018,
+     0.03144903577874104,
+     0.029388927371833767
+    ],
+    "max_abs_eps_rel": 0.0389791697773018,
+    "re_eps_diag_rel": {
+     "xx": 0.03144903577874104,
+     "yy": 0.0389791697773018,
+     "zz": 0.029388927371833767
+    },
+    "max_abs_re_eps_diag_rel": 0.0389791697773018,
+    "axes_from": [
+     "y",
+     "x",
+     "z"
+    ],
+    "axes_to": [
+     "y",
+     "x",
+     "z"
+    ]
+   },
+   "546": {
+    "n_from": [
+     1.6325746318239713,
+     1.7020290700061624,
+     1.7940424980914642
+    ],
+    "n_to": [
+     1.6633735559087626,
+     1.7278239531756203,
+     1.8191110407213464
+    ],
+    "dn_i": [
+     0.030798924084791235,
+     0.025794883169457883,
+     0.02506854262988223
+    ],
+    "max_abs_dn_i": 0.030798924084791235,
+    "delta_n_from": 0.16146786626749288,
+    "delta_n_to": 0.15573748481258387,
+    "d_delta_n": -0.005730381454909006,
+    "d_delta_n_rel": -0.03548929943383206,
+    "eps_from": [
+     2.6652999284751755,
+     2.896902955146042,
+     3.218588484958261
+    ],
+    "eps_to": [
+     2.7668115864965612,
+     2.985375613167428,
+     3.3091649784743002
+    ],
+    "eps_rel": [
+     0.03808639205549403,
+     0.030540428654754682,
+     0.028141681963798407
+    ],
+    "max_abs_eps_rel": 0.03808639205549403,
+    "re_eps_diag_rel": {
+     "xx": 0.030540428654754682,
+     "yy": 0.03808639205549403,
+     "zz": 0.028141681963798407
+    },
+    "max_abs_re_eps_diag_rel": 0.03808639205549403,
+    "axes_from": [
+     "y",
+     "x",
+     "z"
+    ],
+    "axes_to": [
+     "y",
+     "x",
+     "z"
+    ]
+   }
+  },
+  "732->912": {
+   "1064": {
+    "n_from": [
+     1.6134457812906702,
+     1.6776831779033188,
+     1.757678023014426
+    ],
+    "n_to": [
+     1.6285097578894303,
+     1.6905225783160096,
+     1.7706461461749863
+    ],
+    "dn_i": [
+     0.015063976598760132,
+     0.012839400412690827,
+     0.012968123160560285
+    ],
+    "max_abs_dn_i": 0.015063976598760132,
+    "delta_n_from": 0.14423224172375582,
+    "delta_n_to": 0.14213638828555597,
+    "d_delta_n": -0.002095853438199846,
+    "d_delta_n_rel": -0.014531102152693284,
+    "eps_from": [
+     2.603207289164661,
+     2.8146208454197787,
+     3.0894320325879012
+    ],
+    "eps_to": [
+     2.6520440315410907,
+     2.8578665877962086,
+     3.135187774964331
+    ],
+    "eps_rel": [
+     0.01876022035575235,
+     0.015364677784861676,
+     0.014810405891370915
+    ],
+    "max_abs_eps_rel": 0.01876022035575235,
+    "re_eps_diag_rel": {
+     "xx": 0.015364677784861676,
+     "yy": 0.01876022035575235,
+     "zz": 0.014810405891370915
+    },
+    "max_abs_re_eps_diag_rel": 0.01876022035575235,
+    "axes_from": [
+     "y",
+     "x",
+     "z"
+    ],
+    "axes_to": [
+     "y",
+     "x",
+     "z"
+    ]
+   },
+   "532": {
+    "n_from": [
+     1.6340563503837373,
+     1.7039310832838535,
+     1.796938984499985
+    ],
+    "n_to": [
+     1.6490126167256838,
+     1.7166421018493045,
+     1.8096953246076821
+    ],
+    "dn_i": [
+     0.014956266341946467,
+     0.012711018565451093,
+     0.012756340107697106
+    ],
+    "max_abs_dn_i": 0.014956266341946467,
+    "delta_n_from": 0.1628826341162477,
+    "delta_n_to": 0.16068270788199834,
+    "d_delta_n": -0.002199926234249361,
+    "d_delta_n_rel": -0.01350620491979087,
+    "eps_from": [
+     2.6701401562294196,
+     2.9033811365808866,
+     3.228989714015837
+    ],
+    "eps_to": [
+     2.7192426101204865,
+     2.9468601058415977,
+     3.2749971679069043
+    ],
+    "eps_rel": [
+     0.018389466851210498,
+     0.014975288195167295,
+     0.014248250371119533
+    ],
+    "max_abs_eps_rel": 0.018389466851210498,
+    "re_eps_diag_rel": {
+     "xx": 0.014975288195167295,
+     "yy": 0.018389466851210498,
+     "zz": 0.014248250371119533
+    },
+    "max_abs_re_eps_diag_rel": 0.018389466851210498,
+    "axes_from": [
+     "y",
+     "x",
+     "z"
+    ],
+    "axes_to": [
+     "y",
+     "x",
+     "z"
+    ]
+   },
+   "lowest_omega": {
+    "n_from": [
+     1.6071409396813958,
+     1.6697454895881587,
+     1.7460956445739162
+    ],
+    "n_to": [
+     1.622236727484617,
+     1.682622358106536,
+     1.7591253508491087
+    ],
+    "dn_i": [
+     0.015095787803221183,
+     0.012876868518377327,
+     0.01302970627519251
+    ],
+    "max_abs_dn_i": 0.015095787803221183,
+    "delta_n_from": 0.13895470489252038,
+    "delta_n_to": 0.1368886233644917,
+    "d_delta_n": -0.0020660815280286737,
+    "d_delta_n_rel": -0.014868741073767603,
+    "eps_from": [
+     2.582902,
+     2.78805,
+     3.04885
+    ],
+    "eps_to": [
+     2.631652,
+     2.831218,
+     3.094522
+    ],
+    "eps_rel": [
+     0.018874119110984494,
+     0.01548322304119354,
+     0.014980074454302494
+    ],
+    "max_abs_eps_rel": 0.018874119110984494,
+    "re_eps_diag_rel": {
+     "xx": 0.01548322304119354,
+     "yy": 0.018874119110984494,
+     "zz": 0.014980074454302494
+    },
+    "max_abs_re_eps_diag_rel": 0.018874119110984494,
+    "axes_from": [
+     "y",
+     "x",
+     "z"
+    ],
+    "axes_to": [
+     "y",
+     "x",
+     "z"
+    ]
+   },
+   "1550": {
+    "n_from": [
+     1.6100801922743928,
+     1.67344057781517,
+     1.7514712247446977
+    ],
+    "n_to": [
+     1.6251612877659496,
+     1.6863001966367388,
+     1.764472286863325
+    ],
+    "dn_i": [
+     0.015081095491556784,
+     0.01285961882156883,
+     0.013001062118627171
+    ],
+    "max_abs_dn_i": 0.015081095491556784,
+    "delta_n_from": 0.14139103247030493,
+    "delta_n_to": 0.13931099909737532,
+    "d_delta_n": -0.0020800333729296128,
+    "d_delta_n_rel": -0.014711211429667317,
+    "eps_from": [
+     2.592358225554346,
+     2.80040336747837,
+     3.067651451108692
+    ],
+    "eps_to": [
+     2.6411492112530794,
+     2.843608353177104,
+     3.1133624511086917
+    ],
+    "eps_rel": [
+     0.01882108159966983,
+     0.015428129461806075,
+     0.014900975788327988
+    ],
+    "max_abs_eps_rel": 0.01882108159966983,
+    "re_eps_diag_rel": {
+     "xx": 0.015428129461806075,
+     "yy": 0.01882108159966983,
+     "zz": 0.014900975788327988
+    },
+    "max_abs_re_eps_diag_rel": 0.01882108159966983,
+    "axes_from": [
+     "y",
+     "x",
+     "z"
+    ],
+    "axes_to": [
+     "y",
+     "x",
+     "z"
+    ]
+   },
+   "546": {
+    "n_from": [
+     1.6325746318239713,
+     1.7020290700061624,
+     1.7940424980914642
+    ],
+    "n_to": [
+     1.64753889847591,
+     1.7147496272507934,
+     1.8068147800656291
+    ],
+    "dn_i": [
+     0.014964266651938729,
+     0.012720557244630948,
+     0.012772281974164912
+    ],
+    "max_abs_dn_i": 0.014964266651938729,
+    "delta_n_from": 0.16146786626749288,
+    "delta_n_to": 0.15927588158971906,
+    "d_delta_n": -0.0021919846777738172,
+    "d_delta_n_rel": -0.013575361639711674,
+    "eps_from": [
+     2.6652999284751755,
+     2.896902955146042,
+     3.218588484958261
+    ],
+    "eps_to": [
+     2.7143844219912148,
+     2.940366284156735,
+     3.2645796494636077
+    ],
+    "eps_rel": [
+     0.018416123825929276,
+     0.015003377635928372,
+     0.014289234153505954
+    ],
+    "max_abs_eps_rel": 0.018416123825929276,
+    "re_eps_diag_rel": {
+     "xx": 0.015003377635928372,
+     "yy": 0.018416123825929276,
+     "zz": 0.014289234153505954
+    },
+    "max_abs_re_eps_diag_rel": 0.018416123825929276,
+    "axes_from": [
+     "y",
+     "x",
+     "z"
+    ],
+    "axes_to": [
+     "y",
+     "x",
+     "z"
+    ]
+   }
+  },
+  "912->1368": {
+   "1064": {
+    "n_from": [
+     1.6285097578894303,
+     1.6905225783160096,
+     1.7706461461749863
+    ],
+    "n_to": [
+     1.6409819541718065,
+     1.7006702590957008,
+     1.7799248628357212
+    ],
+    "dn_i": [
+     0.012472196282376169,
+     0.010147680779691193,
+     0.009278716660734876
+    ],
+    "max_abs_dn_i": 0.012472196282376169,
+    "delta_n_from": 0.14213638828555597,
+    "delta_n_to": 0.13894290866391468,
+    "d_delta_n": -0.003193479621641293,
+    "d_delta_n_rel": -0.02246771330101271,
+    "eps_from": [
+     2.6520440315410907,
+     2.8578665877962086,
+     3.135187774964331
+    ],
+    "eps_to": [
+     2.6928217739175206,
+     2.8922793301726384,
+     3.168132517340761
+    ],
+    "eps_rel": [
+     0.015375967326128514,
+     0.012041409673698773,
+     0.01050806035909749
+    ],
+    "max_abs_eps_rel": 0.015375967326128514,
+    "re_eps_diag_rel": {
+     "xx": 0.012041409673698773,
+     "yy": 0.015375967326128514,
+     "zz": 0.01050806035909749
+    },
+    "max_abs_re_eps_diag_rel": 0.015375967326128514,
+    "axes_from": [
+     "y",
+     "x",
+     "z"
+    ],
+    "axes_to": [
+     "y",
+     "x",
+     "z"
+    ]
+   },
+   "532": {
+    "n_from": [
+     1.6490126167256838,
+     1.7166421018493045,
+     1.8096953246076821
+    ],
+    "n_to": [
+     1.6613708480501403,
+     1.7266686394534283,
+     1.818804731832766
+    ],
+    "dn_i": [
+     0.01235823132445657,
+     0.010026537604123753,
+     0.00910940722508391
+    ],
+    "max_abs_dn_i": 0.01235823132445657,
+    "delta_n_from": 0.16068270788199834,
+    "delta_n_to": 0.15743388378262568,
+    "d_delta_n": -0.0032488240993726603,
+    "d_delta_n_rel": -0.020218878199130933,
+    "eps_from": [
+     2.7192426101204865,
+     2.9468601058415977,
+     3.2749971679069043
+    ],
+    "eps_to": [
+     2.7601530947508426,
+     2.9813845904719534,
+     3.30805065253726
+    ],
+    "eps_rel": [
+     0.0150448086088734,
+     0.011715684963095907,
+     0.010092675790458945
+    ],
+    "max_abs_eps_rel": 0.0150448086088734,
+    "re_eps_diag_rel": {
+     "xx": 0.011715684963095907,
+     "yy": 0.0150448086088734,
+     "zz": 0.010092675790458945
+    },
+    "max_abs_re_eps_diag_rel": 0.0150448086088734,
+    "axes_from": [
+     "y",
+     "x",
+     "z"
+    ],
+    "axes_to": [
+     "y",
+     "x",
+     "z"
+    ]
+   },
+   "lowest_omega": {
+    "n_from": [
+     1.622236727484617,
+     1.682622358106536,
+     1.7591253508491087
+    ],
+    "n_to": [
+     1.6347430990831555,
+     1.6928062499884622,
+     1.7684544099297557
+    ],
+    "dn_i": [
+     0.012506371598538513,
+     0.010183891881926144,
+     0.009329059080646962
+    ],
+    "max_abs_dn_i": 0.012506371598538513,
+    "delta_n_from": 0.1368886233644917,
+    "delta_n_to": 0.13371131084660015,
+    "d_delta_n": -0.0031773125178915507,
+    "d_delta_n_rel": -0.023210931922599286,
+    "eps_from": [
+     2.631652,
+     2.831218,
+     3.094522
+    ],
+    "eps_to": [
+     2.672385,
+     2.865593,
+     3.127431
+    ],
+    "eps_rel": [
+     0.015478110327657271,
+     0.012141417580702111,
+     0.010634598816877075
+    ],
+    "max_abs_eps_rel": 0.015478110327657271,
+    "re_eps_diag_rel": {
+     "xx": 0.012141417580702111,
+     "yy": 0.015478110327657271,
+     "zz": 0.010634598816877075
+    },
+    "max_abs_re_eps_diag_rel": 0.015478110327657271,
+    "axes_from": [
+     "y",
+     "x",
+     "z"
+    ],
+    "axes_to": [
+     "y",
+     "x",
+     "z"
+    ]
+   },
+   "1550": {
+    "n_from": [
+     1.6251612877659496,
+     1.6863001966367388,
+     1.764472286863325
+    ],
+    "n_to": [
+     1.637651736863818,
+     1.696467315681945,
+     1.773778016299867
+    ],
+    "dn_i": [
+     0.012490449097868339,
+     0.010167119045206174,
+     0.009305729436542176
+    ],
+    "max_abs_dn_i": 0.012490449097868339,
+    "delta_n_from": 0.13931099909737532,
+    "delta_n_to": 0.13612627943604916,
+    "d_delta_n": -0.003184719661326163,
+    "d_delta_n_rel": -0.022860504066158582,
+    "eps_from": [
+     2.6411492112530794,
+     2.843608353177104,
+     3.1133624511086917
+    ],
+    "eps_to": [
+     2.6819032112530796,
+     2.8780013531771043,
+     3.146288451108692
+    ],
+    "eps_rel": [
+     0.015430404244622232,
+     0.012094844200880736,
+     0.010575704087481057
+    ],
+    "max_abs_eps_rel": 0.015430404244622232,
+    "re_eps_diag_rel": {
+     "xx": 0.012094844200880736,
+     "yy": 0.015430404244622232,
+     "zz": 0.010575704087481057
+    },
+    "max_abs_re_eps_diag_rel": 0.015430404244622232,
+    "axes_from": [
+     "y",
+     "x",
+     "z"
+    ],
+    "axes_to": [
+     "y",
+     "x",
+     "z"
+    ]
+   },
+   "546": {
+    "n_from": [
+     1.64753889847591,
+     1.7147496272507934,
+     1.8068147800656291
+    ],
+    "n_to": [
+     1.659905294435969,
+     1.7247848019876069,
+     1.8159366216828587
+    ],
+    "dn_i": [
+     0.01236639596005884,
+     0.01003517473681348,
+     0.00912184161722962
+    ],
+    "max_abs_dn_i": 0.01236639596005884,
+    "delta_n_from": 0.15927588158971906,
+    "delta_n_to": 0.15603132724688984,
+    "d_delta_n": -0.00324455434282922,
+    "d_delta_n_rel": -0.020370656940935428,
+    "eps_from": [
+     2.7143844219912148,
+     2.940366284156735,
+     3.2645796494636077
+    ],
+    "eps_to": [
+     2.755285586496561,
+     2.974882613167428,
+     3.297625813968954
+    ],
+    "eps_rel": [
+     0.015068302107091324,
+     0.011738785469236806,
+     0.010122639988513092
+    ],
+    "max_abs_eps_rel": 0.015068302107091324,
+    "re_eps_diag_rel": {
+     "xx": 0.011738785469236806,
+     "yy": 0.015068302107091324,
+     "zz": 0.010122639988513092
+    },
+    "max_abs_re_eps_diag_rel": 0.015068302107091324,
+    "axes_from": [
+     "y",
+     "x",
+     "z"
+    ],
+    "axes_to": [
+     "y",
+     "x",
+     "z"
+    ]
+   }
+  }
+ },
+ "band_steps_pbe_information": {
+  "1368->1824": {
+   "1064": {
+    "n_from": [
+     1.7160068928016687,
+     1.7895733056183172,
+     1.8969547087825638
+    ],
+    "n_to": [
+     1.7194556278493602,
+     1.7925840611200554,
+     1.9000789219263423
+    ],
+    "dn_i": [
+     0.003448735047691498,
+     0.003010755501738238,
+     0.0031242131437785314
+    ],
+    "max_abs_dn_i": 0.003448735047691498,
+    "delta_n_from": 0.18094781598089504,
+    "delta_n_to": 0.18062329407698208,
+    "d_delta_n": -0.00032452190391296654,
+    "d_delta_n_rel": -0.001793455765982997,
+    "eps_from": [
+     2.944679656142838,
+     3.2025726161816706,
+     3.598437167172341
+    ],
+    "eps_to": [
+     2.9565276561428377,
+     3.2133576161816704,
+     3.610299909548771
+    ],
+    "eps_rel": [
+     0.004023527644266417,
+     0.003367605138914367,
+     0.0032966373526404215
+    ],
+    "max_abs_eps_rel": 0.004023527644266417,
+    "re_eps_diag_rel": {
+     "xx": 0.003367605138914367,
+     "yy": 0.004023527644266417,
+     "zz": 0.0032966373526404215
+    },
+    "max_abs_re_eps_diag_rel": 0.004023527644266417,
+    "axes_from": [
+     "y",
+     "x",
+     "z"
+    ],
+    "axes_to": [
+     "y",
+     "x",
+     "z"
+    ]
+   },
+   "532": {
+    "n_from": [
+     1.7543713071287241,
+     1.8409183327333007,
+     1.9830505881685532
+    ],
+    "n_to": [
+     1.7577510299460923,
+     1.8438508136948606,
+     1.9860448511061601
+    ],
+    "dn_i": [
+     0.0033797228173682026,
+     0.002932480961559847,
+     0.002994262937606962
+    ],
+    "max_abs_dn_i": 0.0033797228173682026,
+    "delta_n_from": 0.22867928103982904,
+    "delta_n_to": 0.2282938211600678,
+    "d_delta_n": -0.00038545987976124074,
+    "d_delta_n_rel": -0.0016855916198814061,
+    "eps_from": [
+     3.0778186832765484,
+     3.3889803077935556,
+     3.932489635235645
+    ],
+    "eps_to": [
+     3.0896886832765484,
+     3.3997858231632,
+     3.9443741506052894
+    ],
+    "eps_rel": [
+     0.0038566274434865735,
+     0.003188426720803029,
+     0.0030221352049240357
+    ],
+    "max_abs_eps_rel": 0.0038566274434865735,
+    "re_eps_diag_rel": {
+     "xx": 0.003188426720803029,
+     "yy": 0.0038566274434865735,
+     "zz": 0.0030221352049240357
+    },
+    "max_abs_re_eps_diag_rel": 0.0038566274434865735,
+    "axes_from": [
+     "y",
+     "x",
+     "z"
+    ],
+    "axes_to": [
+     "y",
+     "x",
+     "z"
+    ]
+   },
+   "lowest_omega": {
+    "n_from": [
+     1.7052419183212686,
+     1.7754171340842693,
+     1.874484462458945
+    ],
+    "n_to": [
+     1.7087103323852173,
+     1.77844988683966,
+     1.8776440024669212
+    ],
+    "dn_i": [
+     0.0034684140639487104,
+     0.003032752755390833,
+     0.003159540007976247
+    ],
+    "max_abs_dn_i": 0.0034684140639487104,
+    "delta_n_from": 0.16924254413767637,
+    "delta_n_to": 0.1689336700817039,
+    "d_delta_n": -0.0003088740559724634,
+    "d_delta_n_rel": -0.0018250378918979074,
+    "eps_from": [
+     2.90785,
+     3.152106,
+     3.513692
+    ],
+    "eps_to": [
+     2.919691,
+     3.162884,
+     3.525547
+    ],
+    "eps_rel": [
+     0.004072080746943615,
+     0.0034193012544629455,
+     0.00337394398826083
+    ],
+    "max_abs_eps_rel": 0.004072080746943615,
+    "re_eps_diag_rel": {
+     "xx": 0.0034193012544629455,
+     "yy": 0.004072080746943615,
+     "zz": 0.00337394398826083
+    },
+    "max_abs_re_eps_diag_rel": 0.004072080746943615,
+    "axes_from": [
+     "y",
+     "x",
+     "z"
+    ],
+    "axes_to": [
+     "y",
+     "x",
+     "z"
+    ]
+   },
+   "1550": {
+    "n_from": [
+     1.710214011740717,
+     1.781939984059414,
+     1.884775439907399
+    ],
+    "n_to": [
+     1.7136732378006834,
+     1.784962774622951,
+     1.8879185519714907
+    ],
+    "dn_i": [
+     0.0034592260599664026,
+     0.003022790563537159,
+     0.00314311206409168
+    ],
+    "max_abs_dn_i": 0.0034592260599664026,
+    "delta_n_from": 0.17456142816668208,
+    "delta_n_to": 0.17424531417080735,
+    "d_delta_n": -0.0003161139958747228,
+    "d_delta_n_rel": -0.001810904042174068,
+    "eps_from": [
+     2.924831965954277,
+     3.175310106789664,
+     3.5523784588781298
+    ],
+    "eps_to": [
+     2.936675965954277,
+     3.1860921067896637,
+     3.56423645887813
+    ],
+    "eps_rel": [
+     0.004049463400929309,
+     0.003395573861256903,
+     0.0033380452384977584
+    ],
+    "max_abs_eps_rel": 0.004049463400929309,
+    "re_eps_diag_rel": {
+     "xx": 0.003395573861256903,
+     "yy": 0.004049463400929309,
+     "zz": 0.0033380452384977584
+    },
+    "max_abs_re_eps_diag_rel": 0.004049463400929309,
+    "axes_from": [
+     "y",
+     "x",
+     "z"
+    ],
+    "axes_to": [
+     "y",
+     "x",
+     "z"
+    ]
+   },
+   "546": {
+    "n_from": [
+     1.751414525435026,
+     1.8369194114046021,
+     1.9760636937238267
+    ],
+    "n_to": [
+     1.7547996111805617,
+     1.8398578542906596,
+     1.9790681447725478
+    ],
+    "dn_i": [
+     0.003385085745535754,
+     0.0029384428860574907,
+     0.0030044510487210463
+    ],
+    "max_abs_dn_i": 0.003385085745535754,
+    "delta_n_from": 0.22464916828880077,
+    "delta_n_to": 0.22426853359198606,
+    "d_delta_n": -0.00038063469681470785,
+    "d_delta_n_rel": -0.0016943516849587342,
+    "eps_from": [
+     3.067452839904797,
+     3.3742729239950298,
+     3.904827721653454
+    ],
+    "eps_to": [
+     3.0793216753994503,
+     3.38507692399503,
+     3.916710721653454
+    ],
+    "eps_rel": [
+     0.0038692805119121556,
+     0.0032018749648764842,
+     0.003043156023018698
+    ],
+    "max_abs_eps_rel": 0.0038692805119121556,
+    "re_eps_diag_rel": {
+     "xx": 0.0032018749648764842,
+     "yy": 0.0038692805119121556,
+     "zz": 0.003043156023018698
+    },
+    "max_abs_re_eps_diag_rel": 0.0038692805119121556,
+    "axes_from": [
+     "y",
+     "x",
+     "z"
+    ],
+    "axes_to": [
+     "y",
+     "x",
+     "z"
+    ]
+   }
+  },
+  "912->1824": {
+   "1064": {
+    "n_from": [
+     1.7035961709766807,
+     1.7795400736721947,
+     1.8878941090994328
+    ],
+    "n_to": [
+     1.7194556278493602,
+     1.7925840611200554,
+     1.9000789219263423
+    ],
+    "dn_i": [
+     0.015859456872679534,
+     0.013043987447860728,
+     0.01218481282690953
+    ],
+    "max_abs_dn_i": 0.015859456872679534,
+    "delta_n_from": 0.18429793812275208,
+    "delta_n_to": 0.18062329407698208,
+    "d_delta_n": -0.0036746440457700036,
+    "d_delta_n_rel": -0.019938606384855475,
+    "eps_from": [
+     2.902239913766408,
+     3.1667628738052405,
+     3.564144167172341
+    ],
+    "eps_to": [
+     2.9565276561428377,
+     3.2133576161816704,
+     3.610299909548771
+    ],
+    "eps_rel": [
+     0.018705463362598866,
+     0.014713682152159631,
+     0.012950021158388796
+    ],
+    "max_abs_eps_rel": 0.018705463362598866,
+    "re_eps_diag_rel": {
+     "xx": 0.014713682152159631,
+     "yy": 0.018705463362598866,
+     "zz": 0.012950021158388796
+    },
+    "max_abs_re_eps_diag_rel": 0.018705463362598866,
+    "axes_from": [
+     "y",
+     "x",
+     "z"
+    ],
+    "axes_to": [
+     "y",
+     "x",
+     "z"
+    ]
+   },
+   "532": {
+    "n_from": [
+     1.7421904930333643,
+     1.8311321151580515,
+     1.974353986998009
+    ],
+    "n_to": [
+     1.7577510299460923,
+     1.8438508136948606,
+     1.9860448511061601
+    ],
+    "dn_i": [
+     0.015560536912728073,
+     0.01271869853680907,
+     0.011690864108151233
+    ],
+    "max_abs_dn_i": 0.015560536912728073,
+    "delta_n_from": 0.23216349396464464,
+    "delta_n_to": 0.2282938211600678,
+    "d_delta_n": -0.0038696728045768403,
+    "d_delta_n_rel": -0.016667878047899033,
+    "eps_from": [
+     3.035227714015837,
+     3.3530448231632,
+     3.8980736659749335
+    ],
+    "eps_to": [
+     3.0896886832765484,
+     3.3997858231632,
+     3.9443741506052894
+    ],
+    "eps_rel": [
+     0.017942959933195727,
+     0.013939867334044564,
+     0.011877785952199495
+    ],
+    "max_abs_eps_rel": 0.017942959933195727,
+    "re_eps_diag_rel": {
+     "xx": 0.013939867334044564,
+     "yy": 0.017942959933195727,
+     "zz": 0.011877785952199495
+    },
+    "max_abs_re_eps_diag_rel": 0.017942959933195727,
+    "axes_from": [
+     "y",
+     "x",
+     "z"
+    ],
+    "axes_to": [
+     "y",
+     "x",
+     "z"
+    ]
+   },
+   "lowest_omega": {
+    "n_from": [
+     1.6927669656512085,
+     1.7653152692932783,
+     1.865325708824065
+    ],
+    "n_to": [
+     1.7087103323852173,
+     1.77844988683966,
+     1.8776440024669212
+    ],
+    "dn_i": [
+     0.015943366734008757,
+     0.013134617546381788,
+     0.012318293642856304
+    ],
+    "max_abs_dn_i": 0.015943366734008757,
+    "delta_n_from": 0.17255874317285635,
+    "delta_n_to": 0.1689336700817039,
+    "d_delta_n": -0.003625073091152453,
+    "d_delta_n_rel": -0.021007762484229083,
+    "eps_from": [
+     2.86546,
+     3.116338,
+     3.47944
+    ],
+    "eps_to": [
+     2.919691,
+     3.162884,
+     3.525547
+    ],
+    "eps_rel": [
+     0.0189257571210206,
+     0.014936120536347533,
+     0.013251270319361772
+    ],
+    "max_abs_eps_rel": 0.0189257571210206,
+    "re_eps_diag_rel": {
+     "xx": 0.014936120536347533,
+     "yy": 0.0189257571210206,
+     "zz": 0.013251270319361772
+    },
+    "max_abs_re_eps_diag_rel": 0.0189257571210206,
+    "axes_from": [
+     "y",
+     "x",
+     "z"
+    ],
+    "axes_to": [
+     "y",
+     "x",
+     "z"
+    ]
+   },
+   "1550": {
+    "n_from": [
+     1.6977685296457652,
+     1.7718699503888344,
+     1.875661605641628
+    ],
+    "n_to": [
+     1.7136732378006834,
+     1.784962774622951,
+     1.8879185519714907
+    ],
+    "dn_i": [
+     0.01590470815491818,
+     0.013092824234116618,
+     0.012256946329862739
+    ],
+    "max_abs_dn_i": 0.01590470815491818,
+    "delta_n_from": 0.1778930759958628,
+    "delta_n_to": 0.17424531417080735,
+    "d_delta_n": -0.00364776182505544,
+    "d_delta_n_rel": -0.020505361462973833,
+    "eps_from": [
+     2.8824179802555436,
+     3.1395231210909302,
+     3.5181064588781297
+    ],
+    "eps_to": [
+     2.936675965954277,
+     3.1860921067896637,
+     3.56423645887813
+    ],
+    "eps_rel": [
+     0.018823774369435217,
+     0.014833139907742278,
+     0.013112167166968102
+    ],
+    "max_abs_eps_rel": 0.018823774369435217,
+    "re_eps_diag_rel": {
+     "xx": 0.014833139907742278,
+     "yy": 0.018823774369435217,
+     "zz": 0.013112167166968102
+    },
+    "max_abs_re_eps_diag_rel": 0.018823774369435217,
+    "axes_from": [
+     "y",
+     "x",
+     "z"
+    ],
+    "axes_to": [
+     "y",
+     "x",
+     "z"
+    ]
+   },
+   "546": {
+    "n_from": [
+     1.7392160621653954,
+     1.8271140521296647,
+     1.9673381908426693
+    ],
+    "n_to": [
+     1.7547996111805617,
+     1.8398578542906596,
+     1.9790681447725478
+    ],
+    "dn_i": [
+     0.015583549015166342,
+     0.01274380216099491,
+     0.011729953929878523
+    ],
+    "max_abs_dn_i": 0.015583549015166342,
+    "delta_n_from": 0.22812212867727388,
+    "delta_n_to": 0.22426853359198606,
+    "d_delta_n": -0.00385359508528782,
+    "d_delta_n_rel": -0.016892684228541153,
+    "eps_from": [
+     3.024872510894104,
+     3.3383457594896835,
+     3.8704195571481073
+    ],
+    "eps_to": [
+     3.0793216753994503,
+     3.38507692399503,
+     3.916710721653454
+    ],
+    "eps_rel": [
+     0.01800048243661413,
+     0.013998299718507917,
+     0.011960244573447767
+    ],
+    "max_abs_eps_rel": 0.01800048243661413,
+    "re_eps_diag_rel": {
+     "xx": 0.013998299718507917,
+     "yy": 0.01800048243661413,
+     "zz": 0.011960244573447767
+    },
+    "max_abs_re_eps_diag_rel": 0.01800048243661413,
+    "axes_from": [
+     "y",
+     "x",
+     "z"
+    ],
+    "axes_to": [
+     "y",
+     "x",
+     "z"
+    ]
+   }
+  },
+  "732->1824": {
+   "1064": {
+    "n_from": [
+     1.6884310554516426,
+     1.7666969551761873,
+     1.8750820468500788
+    ],
+    "n_to": [
+     1.7194556278493602,
+     1.7925840611200554,
+     1.9000789219263423
+    ],
+    "dn_i": [
+     0.03102457239771761,
+     0.025887105943868116,
+     0.02499687507626347
+    ],
+    "max_abs_dn_i": 0.03102457239771761,
+    "delta_n_from": 0.18665099139843622,
+    "delta_n_to": 0.18062329407698208,
+    "d_delta_n": -0.00602769732145414,
+    "d_delta_n_rel": -0.03229394752362746,
+    "eps_from": [
+     2.850799429013548,
+     3.121218131428811,
+     3.515932682419481
+    ],
+    "eps_to": [
+     2.9565276561428377,
+     3.2133576161816704,
+     3.610299909548771
+    ],
+    "eps_rel": [
+     0.03708722053654767,
+     0.029520360600583894,
+     0.02683988450664849
+    ],
+    "max_abs_eps_rel": 0.03708722053654767,
+    "re_eps_diag_rel": {
+     "xx": 0.029520360600583894,
+     "yy": 0.03708722053654767,
+     "zz": 0.02683988450664849
+    },
+    "max_abs_re_eps_diag_rel": 0.03708722053654767,
+    "axes_from": [
+     "y",
+     "x",
+     "z"
+    ],
+    "axes_to": [
+     "y",
+     "x",
+     "z"
+    ]
+   },
+   "532": {
+    "n_from": [
+     1.727274228408671,
+     1.8185778425110466,
+     1.962031013188686
+    ],
+    "n_to": [
+     1.7577510299460923,
+     1.8438508136948606,
+     1.9860448511061601
+    ],
+    "dn_i": [
+     0.030476801537421272,
+     0.025272971183813997,
+     0.024013837917474135
+    ],
+    "max_abs_dn_i": 0.030476801537421272,
+    "delta_n_from": 0.23475678478001494,
+    "delta_n_to": 0.2282938211600678,
+    "d_delta_n": -0.006462963619947137,
+    "d_delta_n_rel": -0.027530465737139093,
+    "eps_from": [
+     2.9834762601247697,
+     3.3072253692721327,
+     3.849565696714222
+    ],
+    "eps_to": [
+     3.0896886832765484,
+     3.3997858231632,
+     3.9443741506052894
+    ],
+    "eps_rel": [
+     0.03560022399753798,
+     0.027987343938232496,
+     0.02462835066615195
+    ],
+    "max_abs_eps_rel": 0.03560022399753798,
+    "re_eps_diag_rel": {
+     "xx": 0.027987343938232496,
+     "yy": 0.03560022399753798,
+     "zz": 0.02462835066615195
+    },
+    "max_abs_re_eps_diag_rel": 0.03560022399753798,
+    "axes_from": [
+     "y",
+     "x",
+     "z"
+    ],
+    "axes_to": [
+     "y",
+     "x",
+     "z"
+    ]
+   },
+   "lowest_omega": {
+    "n_from": [
+     1.6775345003903794,
+     1.7523937913608345,
+     1.8523838695043746
+    ],
+    "n_to": [
+     1.7087103323852173,
+     1.77844988683966,
+     1.8776440024669212
+    ],
+    "dn_i": [
+     0.031175831994837866,
+     0.02605609547882559,
+     0.02526013296254659
+    ],
+    "max_abs_dn_i": 0.031175831994837866,
+    "delta_n_from": 0.17484936911399518,
+    "delta_n_to": 0.1689336700817039,
+    "d_delta_n": -0.005915699032291277,
+    "d_delta_n_rel": -0.033833116254680135,
+    "eps_from": [
+     2.814122,
+     3.070884,
+     3.431326
+    ],
+    "eps_to": [
+     2.919691,
+     3.162884,
+     3.525547
+    ],
+    "eps_rel": [
+     0.037514009698229156,
+     0.029958800137028972,
+     0.027459063930387294
+    ],
+    "max_abs_eps_rel": 0.037514009698229156,
+    "re_eps_diag_rel": {
+     "xx": 0.029958800137028972,
+     "yy": 0.037514009698229156,
+     "zz": 0.027459063930387294
+    },
+    "max_abs_re_eps_diag_rel": 0.037514009698229156,
+    "axes_from": [
+     "y",
+     "x",
+     "z"
+    ],
+    "axes_to": [
+     "y",
+     "x",
+     "z"
+    ]
+   },
+   "1550": {
+    "n_from": [
+     1.6825670847121696,
+     1.7589844045335354,
+     1.8627792374515726
+    ],
+    "n_to": [
+     1.7136732378006834,
+     1.784962774622951,
+     1.8879185519714907
+    ],
+    "dn_i": [
+     0.03110615308851372,
+     0.025978370089415614,
+     0.025139314519918132
+    ],
+    "max_abs_dn_i": 0.03110615308851372,
+    "delta_n_from": 0.18021215273940294,
+    "delta_n_to": 0.17424531417080735,
+    "d_delta_n": -0.005966838568595589,
+    "d_delta_n_rel": -0.033110078748262765,
+    "eps_from": [
+     2.8310319945568097,
+     3.094026135392196,
+     3.4699464874806623
+    ],
+    "eps_to": [
+     2.936675965954277,
+     3.1860921067896637,
+     3.56423645887813
+    ],
+    "eps_rel": [
+     0.03731641733494636,
+     0.029756041923607552,
+     0.02717332147272577
+    ],
+    "max_abs_eps_rel": 0.03731641733494636,
+    "re_eps_diag_rel": {
+     "xx": 0.029756041923607552,
+     "yy": 0.03731641733494636,
+     "zz": 0.02717332147272577
+    },
+    "max_abs_re_eps_diag_rel": 0.03731641733494636,
+    "axes_from": [
+     "y",
+     "x",
+     "z"
+    ],
+    "axes_to": [
+     "y",
+     "x",
+     "z"
+    ]
+   },
+   "546": {
+    "n_from": [
+     1.7242801446917102,
+     1.8145372043509176,
+     1.9549762309634529
+    ],
+    "n_to": [
+     1.7547996111805617,
+     1.8398578542906596,
+     1.9790681447725478
+    ],
+    "dn_i": [
+     0.03051946648885151,
+     0.025320649939742035,
+     0.024091913809094923
+    ],
+    "max_abs_dn_i": 0.03051946648885151,
+    "delta_n_from": 0.23069608627174265,
+    "delta_n_to": 0.22426853359198606,
+    "d_delta_n": -0.006427552679756587,
+    "d_delta_n_rel": -0.02786155926453565,
+    "eps_from": [
+     2.973142017378065,
+     3.292545265973644,
+     3.821932063632068
+    ],
+    "eps_to": [
+     3.0793216753994503,
+     3.38507692399503,
+     3.916710721653454
+    ],
+    "eps_rel": [
+     0.035712945227898134,
+     0.028103382200281846,
+     0.024798624476677848
+    ],
+    "max_abs_eps_rel": 0.035712945227898134,
+    "re_eps_diag_rel": {
+     "xx": 0.028103382200281846,
+     "yy": 0.035712945227898134,
+     "zz": 0.024798624476677848
+    },
+    "max_abs_re_eps_diag_rel": 0.035712945227898134,
+    "axes_from": [
+     "y",
+     "x",
+     "z"
+    ],
+    "axes_to": [
+     "y",
+     "x",
+     "z"
+    ]
+   }
+  },
+  "732->912": {
+   "1064": {
+    "n_from": [
+     1.6884310554516426,
+     1.7666969551761873,
+     1.8750820468500788
+    ],
+    "n_to": [
+     1.7035961709766807,
+     1.7795400736721947,
+     1.8878941090994328
+    ],
+    "dn_i": [
+     0.015165115525038075,
+     0.012843118496007389,
+     0.01281206224935394
+    ],
+    "max_abs_dn_i": 0.015165115525038075,
+    "delta_n_from": 0.18665099139843622,
+    "delta_n_to": 0.18429793812275208,
+    "d_delta_n": -0.002353053275684136,
+    "d_delta_n_rel": -0.012606701191643657,
+    "eps_from": [
+     2.850799429013548,
+     3.121218131428811,
+     3.515932682419481
+    ],
+    "eps_to": [
+     2.902239913766408,
+     3.1667628738052405,
+     3.564144167172341
+    ],
+    "eps_rel": [
+     0.018044231463403854,
+     0.014591976740690042,
+     0.013712288916659016
+    ],
+    "max_abs_eps_rel": 0.018044231463403854,
+    "re_eps_diag_rel": {
+     "xx": 0.014591976740690042,
+     "yy": 0.018044231463403854,
+     "zz": 0.013712288916659016
+    },
+    "max_abs_re_eps_diag_rel": 0.018044231463403854,
+    "axes_from": [
+     "y",
+     "x",
+     "z"
+    ],
+    "axes_to": [
+     "y",
+     "x",
+     "z"
+    ]
+   },
+   "532": {
+    "n_from": [
+     1.727274228408671,
+     1.8185778425110466,
+     1.962031013188686
+    ],
+    "n_to": [
+     1.7421904930333643,
+     1.8311321151580515,
+     1.974353986998009
+    ],
+    "dn_i": [
+     0.014916264624693198,
+     0.012554272647004927,
+     0.012322973809322901
+    ],
+    "max_abs_dn_i": 0.014916264624693198,
+    "delta_n_from": 0.23475678478001494,
+    "delta_n_to": 0.23216349396464464,
+    "d_delta_n": -0.002593290815370297,
+    "d_delta_n_rel": -0.011046712953580486,
+    "eps_from": [
+     2.9834762601247697,
+     3.3072253692721327,
+     3.849565696714222
+    ],
+    "eps_to": [
+     3.035227714015837,
+     3.3530448231632,
+     3.8980736659749335
+    ],
+    "eps_rel": [
+     0.01734602503218947,
+     0.013854348819642539,
+     0.012600893992305493
+    ],
+    "max_abs_eps_rel": 0.01734602503218947,
+    "re_eps_diag_rel": {
+     "xx": 0.013854348819642539,
+     "yy": 0.01734602503218947,
+     "zz": 0.012600893992305493
+    },
+    "max_abs_re_eps_diag_rel": 0.01734602503218947,
+    "axes_from": [
+     "y",
+     "x",
+     "z"
+    ],
+    "axes_to": [
+     "y",
+     "x",
+     "z"
+    ]
+   },
+   "lowest_omega": {
+    "n_from": [
+     1.6775345003903794,
+     1.7523937913608345,
+     1.8523838695043746
+    ],
+    "n_to": [
+     1.6927669656512085,
+     1.7653152692932783,
+     1.865325708824065
+    ],
+    "dn_i": [
+     0.015232465260829109,
+     0.012921477932443803,
+     0.012941839319690285
+    ],
+    "max_abs_dn_i": 0.015232465260829109,
+    "delta_n_from": 0.17484936911399518,
+    "delta_n_to": 0.17255874317285635,
+    "d_delta_n": -0.002290625941138824,
+    "d_delta_n_rel": -0.013100567378343942,
+    "eps_from": [
+     2.814122,
+     3.070884,
+     3.431326
+    ],
+    "eps_to": [
+     2.86546,
+     3.116338,
+     3.47944
+    ],
+    "eps_rel": [
+     0.018242990175976852,
+     0.014801601102483807,
+     0.014021984503949782
+    ],
+    "max_abs_eps_rel": 0.018242990175976852,
+    "re_eps_diag_rel": {
+     "xx": 0.014801601102483807,
+     "yy": 0.018242990175976852,
+     "zz": 0.014021984503949782
+    },
+    "max_abs_re_eps_diag_rel": 0.018242990175976852,
+    "axes_from": [
+     "y",
+     "x",
+     "z"
+    ],
+    "axes_to": [
+     "y",
+     "x",
+     "z"
+    ]
+   },
+   "1550": {
+    "n_from": [
+     1.6825670847121696,
+     1.7589844045335354,
+     1.8627792374515726
+    ],
+    "n_to": [
+     1.6977685296457652,
+     1.7718699503888344,
+     1.875661605641628
+    ],
+    "dn_i": [
+     0.015201444933595543,
+     0.012885545855298997,
+     0.012882368190055393
+    ],
+    "max_abs_dn_i": 0.015201444933595543,
+    "delta_n_from": 0.18021215273940294,
+    "delta_n_to": 0.1778930759958628,
+    "d_delta_n": -0.0023190767435401494,
+    "d_delta_n_rel": -0.012868592424472431,
+    "eps_from": [
+     2.8310319945568097,
+     3.094026135392196,
+     3.4699464874806623
+    ],
+    "eps_to": [
+     2.8824179802555436,
+     3.1395231210909302,
+     3.5181064588781297
+    ],
+    "eps_rel": [
+     0.018150973142491214,
+     0.014704783898978608,
+     0.013879168330470055
+    ],
+    "max_abs_eps_rel": 0.018150973142491214,
+    "re_eps_diag_rel": {
+     "xx": 0.014704783898978608,
+     "yy": 0.018150973142491214,
+     "zz": 0.013879168330470055
+    },
+    "max_abs_re_eps_diag_rel": 0.018150973142491214,
+    "axes_from": [
+     "y",
+     "x",
+     "z"
+    ],
+    "axes_to": [
+     "y",
+     "x",
+     "z"
+    ]
+   },
+   "546": {
+    "n_from": [
+     1.7242801446917102,
+     1.8145372043509176,
+     1.9549762309634529
+    ],
+    "n_to": [
+     1.7392160621653954,
+     1.8271140521296647,
+     1.9673381908426693
+    ],
+    "dn_i": [
+     0.014935917473685167,
+     0.012576847778747124,
+     0.0123619598792164
+    ],
+    "max_abs_dn_i": 0.014935917473685167,
+    "delta_n_from": 0.23069608627174265,
+    "delta_n_to": 0.22812212867727388,
+    "d_delta_n": -0.0025739575944687676,
+    "d_delta_n_rel": -0.01115735267150063,
+    "eps_from": [
+     2.973142017378065,
+     3.292545265973644,
+     3.821932063632068
+    ],
+    "eps_to": [
+     3.024872510894104,
+     3.3383457594896835,
+     3.8704195571481073
+    ],
+    "eps_rel": [
+     0.017399267580786117,
+     0.0139103610782085,
+     0.0126866445318132
+    ],
+    "max_abs_eps_rel": 0.017399267580786117,
+    "re_eps_diag_rel": {
+     "xx": 0.0139103610782085,
+     "yy": 0.017399267580786117,
+     "zz": 0.0126866445318132
+    },
+    "max_abs_re_eps_diag_rel": 0.017399267580786117,
+    "axes_from": [
+     "y",
+     "x",
+     "z"
+    ],
+    "axes_to": [
+     "y",
+     "x",
+     "z"
+    ]
+   }
+  },
+  "912->1368": {
+   "1064": {
+    "n_from": [
+     1.7035961709766807,
+     1.7795400736721947,
+     1.8878941090994328
+    ],
+    "n_to": [
+     1.7160068928016687,
+     1.7895733056183172,
+     1.8969547087825638
+    ],
+    "dn_i": [
+     0.012410721824988036,
+     0.01003323194612249,
+     0.009060599683130999
+    ],
+    "max_abs_dn_i": 0.012410721824988036,
+    "delta_n_from": 0.18429793812275208,
+    "delta_n_to": 0.18094781598089504,
+    "d_delta_n": -0.003350122141857037,
+    "d_delta_n_rel": -0.018177751612314188,
+    "eps_from": [
+     2.902239913766408,
+     3.1667628738052405,
+     3.564144167172341
+    ],
+    "eps_to": [
+     2.944679656142838,
+     3.2025726161816706,
+     3.598437167172341
+    ],
+    "eps_rel": [
+     0.014623099274158021,
+     0.011307996147308763,
+     0.009621664666613836
+    ],
+    "max_abs_eps_rel": 0.014623099274158021,
+    "re_eps_diag_rel": {
+     "xx": 0.011307996147308763,
+     "yy": 0.014623099274158021,
+     "zz": 0.009621664666613836
+    },
+    "max_abs_re_eps_diag_rel": 0.014623099274158021,
+    "axes_from": [
+     "y",
+     "x",
+     "z"
+    ],
+    "axes_to": [
+     "y",
+     "x",
+     "z"
+    ]
+   },
+   "532": {
+    "n_from": [
+     1.7421904930333643,
+     1.8311321151580515,
+     1.974353986998009
+    ],
+    "n_to": [
+     1.7543713071287241,
+     1.8409183327333007,
+     1.9830505881685532
+    ],
+    "dn_i": [
+     0.012180814095359871,
+     0.009786217575249223,
+     0.008696601170544271
+    ],
+    "max_abs_dn_i": 0.012180814095359871,
+    "delta_n_from": 0.23216349396464464,
+    "delta_n_to": 0.22867928103982904,
+    "d_delta_n": -0.0034842129248155995,
+    "d_delta_n_rel": -0.015007583084299196,
+    "eps_from": [
+     3.035227714015837,
+     3.3530448231632,
+     3.8980736659749335
+    ],
+    "eps_to": [
+     3.0778186832765484,
+     3.3889803077935556,
+     3.932489635235645
+    ],
+    "eps_rel": [
+     0.0140322154624637,
+     0.010717269385159846,
+     0.008828968411017362
+    ],
+    "max_abs_eps_rel": 0.0140322154624637,
+    "re_eps_diag_rel": {
+     "xx": 0.010717269385159846,
+     "yy": 0.0140322154624637,
+     "zz": 0.008828968411017362
+    },
+    "max_abs_re_eps_diag_rel": 0.0140322154624637,
+    "axes_from": [
+     "y",
+     "x",
+     "z"
+    ],
+    "axes_to": [
+     "y",
+     "x",
+     "z"
+    ]
+   },
+   "lowest_omega": {
+    "n_from": [
+     1.6927669656512085,
+     1.7653152692932783,
+     1.865325708824065
+    ],
+    "n_to": [
+     1.7052419183212686,
+     1.7754171340842693,
+     1.874484462458945
+    ],
+    "dn_i": [
+     0.012474952670060047,
+     0.010101864790990955,
+     0.009158753634880057
+    ],
+    "max_abs_dn_i": 0.012474952670060047,
+    "delta_n_from": 0.17255874317285635,
+    "delta_n_to": 0.16924254413767637,
+    "d_delta_n": -0.0033161990351799897,
+    "d_delta_n_rel": -0.019217797801517778,
+    "eps_from": [
+     2.86546,
+     3.116338,
+     3.47944
+    ],
+    "eps_to": [
+     2.90785,
+     3.152106,
+     3.513692
+    ],
+    "eps_rel": [
+     0.01479343630691048,
+     0.011477573998712598,
+     0.009844112845745278
+    ],
+    "max_abs_eps_rel": 0.01479343630691048,
+    "re_eps_diag_rel": {
+     "xx": 0.011477573998712598,
+     "yy": 0.01479343630691048,
+     "zz": 0.009844112845745278
+    },
+    "max_abs_re_eps_diag_rel": 0.01479343630691048,
+    "axes_from": [
+     "y",
+     "x",
+     "z"
+    ],
+    "axes_to": [
+     "y",
+     "x",
+     "z"
+    ]
+   },
+   "1550": {
+    "n_from": [
+     1.6977685296457652,
+     1.7718699503888344,
+     1.875661605641628
+    ],
+    "n_to": [
+     1.710214011740717,
+     1.781939984059414,
+     1.884775439907399
+    ],
+    "dn_i": [
+     0.012445482094951776,
+     0.010070033670579459,
+     0.00911383426577106
+    ],
+    "max_abs_dn_i": 0.012445482094951776,
+    "delta_n_from": 0.1778930759958628,
+    "delta_n_to": 0.17456142816668208,
+    "d_delta_n": -0.0033316478291807172,
+    "d_delta_n_rel": -0.018728372706637554,
+    "eps_from": [
+     2.8824179802555436,
+     3.1395231210909302,
+     3.5181064588781297
+    ],
+    "eps_to": [
+     2.924831965954277,
+     3.175310106789664,
+     3.5523784588781298
+    ],
+    "eps_rel": [
+     0.014714724231276585,
+     0.01139886037415079,
+     0.00974160401357749
+    ],
+    "max_abs_eps_rel": 0.014714724231276585,
+    "re_eps_diag_rel": {
+     "xx": 0.01139886037415079,
+     "yy": 0.014714724231276585,
+     "zz": 0.00974160401357749
+    },
+    "max_abs_re_eps_diag_rel": 0.014714724231276585,
+    "axes_from": [
+     "y",
+     "x",
+     "z"
+    ],
+    "axes_to": [
+     "y",
+     "x",
+     "z"
+    ]
+   },
+   "546": {
+    "n_from": [
+     1.7392160621653954,
+     1.8271140521296647,
+     1.9673381908426693
+    ],
+    "n_to": [
+     1.751414525435026,
+     1.8369194114046021,
+     1.9760636937238267
+    ],
+    "dn_i": [
+     0.012198463269630588,
+     0.00980535927493742,
+     0.008725502881157476
+    ],
+    "max_abs_dn_i": 0.012198463269630588,
+    "delta_n_from": 0.22812212867727388,
+    "delta_n_to": 0.22464916828880077,
+    "d_delta_n": -0.003472960388473112,
+    "d_delta_n_rel": -0.015224127569782305,
+    "eps_from": [
+     3.024872510894104,
+     3.3383457594896835,
+     3.8704195571481073
+    ],
+    "eps_to": [
+     3.067452839904797,
+     3.3742729239950298,
+     3.904827721653454
+    ],
+    "eps_rel": [
+     0.0140767350879548,
+     0.010761966283216358,
+     0.00889003478752058
+    ],
+    "max_abs_eps_rel": 0.0140767350879548,
+    "re_eps_diag_rel": {
+     "xx": 0.010761966283216358,
+     "yy": 0.0140767350879548,
+     "zz": 0.00889003478752058
+    },
+    "max_abs_re_eps_diag_rel": 0.0140767350879548,
+    "axes_from": [
+     "y",
+     "x",
+     "z"
+    ],
+    "axes_to": [
+     "y",
+     "x",
+     "z"
+    ]
+   }
+  }
+ },
+ "criterion_handover_1368_1824": [
+  {
+   "point": "1064",
+   "quantity": "max |rel. change of Re eps_ii| (xx, yy, zz)",
+   "per_component": {
+    "xx": 0.003622056794692387,
+    "yy": 0.004272841266899478,
+    "zz": 0.0036365271771114263
+   },
+   "value": 0.004272841266899478,
+   "limit": 0.01,
+   "verdict": "PASS"
+  },
+  {
+   "point": "532",
+   "quantity": "max |rel. change of Re eps_ii| (xx, yy, zz)",
+   "per_component": {
+    "xx": 0.003519841094482481,
+    "yy": 0.004176217624276437,
+    "zz": 0.0034887615735715383
+   },
+   "value": 0.004176217624276437,
+   "limit": 0.01,
+   "verdict": "PASS"
+  }
+ ],
+ "band_verdict_handover": "PASS",
+ "band_uncertainty_last_step": {
+  "1064": {
+   "d_delta_n": -0.00026865510720885943,
+   "max_abs_dn_i": 0.003502090724196938,
+   "max_abs_eps_rel": 0.004272841266899478
+  },
+  "532": {
+   "d_delta_n": -0.0002955830404924864,
+   "max_abs_dn_i": 0.0034655086981263405,
+   "max_abs_eps_rel": 0.004176217624276437
+  },
+  "lowest_omega": {
+   "d_delta_n": -0.000260614637091372,
+   "max_abs_dn_i": 0.003513291107342109,
+   "max_abs_eps_rel": 0.004302897973158863
+  },
+  "1550": {
+   "d_delta_n": -0.00026450657998644544,
+   "max_abs_dn_i": 0.0035082787811566707,
+   "max_abs_eps_rel": 0.004289112914466167
+  },
+  "546": {
+   "d_delta_n": -0.0002938424343059687,
+   "max_abs_dn_i": 0.0034682614727936656,
+   "max_abs_eps_rel": 0.004183232422979452
+  }
+ },
+ "handover_information_other_points": {
+  "lowest_omega": 0.004302897973158863,
+  "1550": 0.004289112914466167,
+  "546": 0.004183232422979452
+ },
+ "handover_pbe_scan_information": {
+  "1064": {
+   "value": 0.004023527644266417,
+   "verdict": "PASS",
+   "d_delta_n": -0.00032452190391296654
+  },
+  "532": {
+   "value": 0.0038566274434865735,
+   "verdict": "PASS",
+   "d_delta_n": -0.00038545987976124074
+  }
+ },
+ "v4_draft_last_doubling_912_1824_information": [
+  {
+   "point": "1064",
+   "quantity": "|Delta(Delta n)|",
+   "value": 0.0034621347288501525,
+   "limit": 0.002,
+   "verdict": "FAIL"
+  },
+  {
+   "point": "1064",
+   "quantity": "max |Delta n_i|",
+   "value": 0.015974287006573107,
+   "limit": 0.003,
+   "verdict": "FAIL"
+  },
+  {
+   "point": "532",
+   "quantity": "|Delta(Delta n)|",
+   "value": 0.0035444071398651467,
+   "limit": 0.002,
+   "verdict": "FAIL"
+  },
+  {
+   "point": "532",
+   "quantity": "max |Delta n_i|",
+   "value": 0.01582374002258291,
+   "limit": 0.003,
+   "verdict": "FAIL"
+  },
+  {
+   "point": "lowest_omega",
+   "quantity": "|Delta(Delta n)|",
+   "value": 0.0034379271549829227,
+   "limit": 0.002,
+   "verdict": "FAIL"
+  },
+  {
+   "point": "lowest_omega",
+   "quantity": "max |Delta n_i|",
+   "value": 0.016019662705880622,
+   "limit": 0.003,
+   "verdict": "FAIL"
+  },
+  {
+   "point": "lowest_omega",
+   "quantity": "max |rel. change of principal eps_inf|",
+   "value": 0.019847609030373338,
+   "limit": 0.005,
+   "verdict": "FAIL"
+  }
+ ],
+ "v4_draft_verdict_information": "FAIL",
+ "principal_axis_order": {
+  "optic_A3prod_gsr": {
+   "1064": "y/x/z",
+   "532": "y/x/z",
+   "lowest_omega": "y/x/z",
+   "1550": "y/x/z",
+   "546": "y/x/z"
+  },
+  "optic_hse": {
+   "1064": "y/x/z",
+   "532": "y/x/z",
+   "lowest_omega": "y/x/z",
+   "1550": "y/x/z",
+   "546": "y/x/z"
+  },
+  "optic_hse_minus300meV": {
+   "1064": "y/x/z",
+   "532": "y/x/z",
+   "lowest_omega": "y/x/z",
+   "1550": "y/x/z",
+   "546": "y/x/z"
+  },
+  "optic_hse_nbs1368": {
+   "1064": "y/x/z",
+   "532": "y/x/z",
+   "lowest_omega": "y/x/z",
+   "1550": "y/x/z",
+   "546": "y/x/z"
+  },
+  "optic_hse_nbs732": {
+   "1064": "y/x/z",
+   "532": "y/x/z",
+   "lowest_omega": "y/x/z",
+   "1550": "y/x/z",
+   "546": "y/x/z"
+  },
+  "optic_hse_nbs912": {
+   "1064": "y/x/z",
+   "532": "y/x/z",
+   "lowest_omega": "y/x/z",
+   "1550": "y/x/z",
+   "546": "y/x/z"
+  },
+  "optic_hse_plus300meV": {
+   "1064": "y/x/z",
+   "532": "y/x/z",
+   "lowest_omega": "y/x/z",
+   "1550": "y/x/z",
+   "546": "y/x/z"
+  },
+  "optic_pbe": {
+   "1064": "y/x/z",
+   "532": "y/x/z",
+   "lowest_omega": "y/x/z",
+   "1550": "y/x/z",
+   "546": "y/x/z"
+  },
+  "optic_pbe_nbs1368": {
+   "1064": "y/x/z",
+   "532": "y/x/z",
+   "lowest_omega": "y/x/z",
+   "1550": "y/x/z",
+   "546": "y/x/z"
+  },
+  "optic_pbe_nbs732": {
+   "1064": "y/x/z",
+   "532": "y/x/z",
+   "lowest_omega": "y/x/z",
+   "1550": "y/x/z",
+   "546": "y/x/z"
+  },
+  "optic_pbe_nbs912": {
+   "1064": "y/x/z",
+   "532": "y/x/z",
+   "lowest_omega": "y/x/z",
+   "1550": "y/x/z",
+   "546": "y/x/z"
+  },
+  "vm_optic_A1ref": {
+   "1064": "y/x/z",
+   "532": "y/x/z",
+   "lowest_omega": "y/x/z",
+   "1550": "y/x/z",
+   "546": "y/x/z"
+  },
+  "vm_optic_A3prod_gsr": {
+   "1064": "y/x/z",
+   "532": "y/x/z",
+   "lowest_omega": "y/x/z",
+   "1550": "y/x/z",
+   "546": "y/x/z"
+  },
+  "vm_optic_A3prod_wfk": {
+   "1064": "y/x/z",
+   "532": "y/x/z",
+   "lowest_omega": "y/x/z",
+   "1550": "y/x/z",
+   "546": "y/x/z"
+  },
+  "vm_optic_A3ref": {
+   "1064": "y/x/z",
+   "532": "y/x/z",
+   "lowest_omega": "y/x/z",
+   "1550": "y/x/z",
+   "546": "y/x/z"
+  },
+  "vm_optic_R": {
+   "1064": "y/x/z",
+   "532": "y/x/z",
+   "lowest_omega": "y/x/z",
+   "1550": "y/x/z",
+   "546": "y/x/z"
+  }
+ },
+ "principal_axis_order_same_everywhere_msi": true,
+ "rerun_i_vs_vm": {
+  "pair": "optic_A3prod_gsr (msi 10.8.3) vs vm_optic_A3prod_gsr (s6 10.0.3)",
+  "limit": 1e-05,
+  "1064": {
+   "max_abs_n": 0.0,
+   "abs_delta_n": 0.0
+  },
+  "532": {
+   "max_abs_n": 6.53517302495743e-08,
+   "abs_delta_n": 3.8089891907233664e-08
+  },
+  "lowest_omega": {
+   "max_abs_n": 0.0,
+   "abs_delta_n": 0.0
+  },
+  "1550": {
+   "max_abs_n": 2.714571678552602e-09,
+   "abs_delta_n": 1.4385337365752093e-09
+  },
+  "546": {
+   "max_abs_n": 1.0034073705256219e-07,
+   "abs_delta_n": 5.8139453251726536e-08
+  },
+  "worst": 1.0034073705256219e-07
+ },
+ "rerun_i_vs_vm_wfk": {
+  "pair": "optic_A3prod_gsr (msi 10.8.3) vs vm_optic_A3prod_wfk (s6 10.0.3, the comparator's reference leg)",
+  "limit": 1e-05,
+  "1064": {
+   "max_abs_n": 0.0,
+   "abs_delta_n": 0.0
+  },
+  "532": {
+   "max_abs_n": 6.53517302495743e-08,
+   "abs_delta_n": 3.8089891907233664e-08
+  },
+  "lowest_omega": {
+   "max_abs_n": 0.0,
+   "abs_delta_n": 0.0
+  },
+  "1550": {
+   "max_abs_n": 2.714571678552602e-09,
+   "abs_delta_n": 1.4385337365752093e-09
+  },
+  "546": {
+   "max_abs_n": 1.0034073705256219e-07,
+   "abs_delta_n": 5.8139453251726536e-08
+  },
+  "worst": 1.0034073705256219e-07
+ },
+ "vm_routes_vs_R": {
+  "vm_optic_A3prod_gsr": 0.0,
+  "vm_optic_A3prod_wfk": 0.0,
+  "vm_optic_A3ref": 0.0,
+  "vm_optic_A1ref": 0.0
+ },
+ "pbe_456_1824_info": {
+  "1064": {
+   "n_from": [
+    1.5625639691611515,
+    1.639501484524941,
+    1.7586682897871944
+   ],
+   "n_to": [
+    1.7194556278493602,
+    1.7925840611200554,
+    1.9000789219263423
+   ],
+   "dn_i": [
+    0.15689165868820876,
+    0.15308257659511448,
+    0.14141063213914795
+   ],
+   "max_abs_dn_i": 0.15689165868820876,
+   "delta_n_from": 0.19610432062604288,
+   "delta_n_to": 0.18062329407698208,
+   "d_delta_n": -0.015481026549060806,
+   "d_delta_n_rel": -0.07894281217078349,
+   "eps_from": [
+    2.4416061577206523,
+    2.687965117759485,
+    3.092914153503015
+   ],
+   "eps_to": [
+    2.9565276561428377,
+    3.2133576161816704,
+    3.610299909548771
+   ],
+   "eps_rel": [
+    0.21089457724127283,
+    0.1954610552610589,
+    0.16728099467609467
+   ],
+   "max_abs_eps_rel": 0.21089457724127283,
+   "re_eps_diag_rel": {
+    "xx": 0.1954610552610589,
+    "yy": 0.21089457724127283,
+    "zz": 0.16728099467609467
+   },
+   "max_abs_re_eps_diag_rel": 0.21089457724127283,
+   "axes_from": [
+    "y",
+    "x",
+    "z"
+   ],
+   "axes_to": [
+    "y",
+    "x",
+    "z"
+   ]
+  },
+  "532": {
+   "n_from": [
+    1.602384700504956,
+    1.6932469942889765,
+    1.8493287024301996
+   ],
+   "n_to": [
+    1.7577510299460923,
+    1.8438508136948606,
+    1.9860448511061601
+   ],
+   "dn_i": [
+    0.15536632944113626,
+    0.15060381940588408,
+    0.1367161486759605
+   ],
+   "max_abs_dn_i": 0.15536632944113626,
+   "delta_n_from": 0.24694400192524357,
+   "delta_n_to": 0.2282938211600678,
+   "d_delta_n": -0.018650180765175772,
+   "d_delta_n_rel": -0.0755239269622822,
+   "eps_from": [
+    2.567636728412358,
+    2.8670853836686536,
+    3.420016649632166
+   ],
+   "eps_to": [
+    3.0896886832765484,
+    3.3997858231632,
+    3.9443741506052894
+   ],
+   "eps_rel": [
+    0.20332002151526712,
+    0.18579859620815184,
+    0.15332016030668155
+   ],
+   "max_abs_eps_rel": 0.20332002151526712,
+   "re_eps_diag_rel": {
+    "xx": 0.18579859620815184,
+    "yy": 0.20332002151526712,
+    "zz": 0.15332016030668155
+   },
+   "max_abs_re_eps_diag_rel": 0.20332002151526712,
+   "axes_from": [
+    "y",
+    "x",
+    "z"
+   ],
+   "axes_to": [
+    "y",
+    "x",
+    "z"
+   ]
+  },
+  "lowest_omega": {
+   "n_from": [
+    1.5514802609121394,
+    1.6247682911726213,
+    1.7350602295021347
+   ],
+   "n_to": [
+    1.7087103323852173,
+    1.77844988683966,
+    1.8776440024669212
+   ],
+   "dn_i": [
+    0.15723007147307788,
+    0.15368159566703876,
+    0.14258377296478653
+   ],
+   "max_abs_dn_i": 0.15723007147307788,
+   "delta_n_from": 0.18357996858999526,
+   "delta_n_to": 0.1689336700817039,
+   "d_delta_n": -0.014646298508291355,
+   "d_delta_n_rel": -0.0797815721441928,
+   "eps_from": [
+    2.407091,
+    2.639872,
+    3.010434
+   ],
+   "eps_to": [
+    2.919691,
+    3.162884,
+    3.525547
+   ],
+   "eps_rel": [
+    0.21295414257292308,
+    0.1981202118890613,
+    0.17110921548188732
+   ],
+   "max_abs_eps_rel": 0.21295414257292308,
+   "re_eps_diag_rel": {
+    "xx": 0.1981202118890613,
+    "yy": 0.21295414257292308,
+    "zz": 0.17110921548188732
+   },
+   "max_abs_re_eps_diag_rel": 0.21295414257292308,
+   "axes_from": [
+    "y",
+    "x",
+    "z"
+   ],
+   "axes_to": [
+    "y",
+    "x",
+    "z"
+   ]
+  },
+  "1550": {
+   "n_from": [
+    1.5565941329978734,
+    1.6315518489213843,
+    1.7458682004968151
+   ],
+   "n_to": [
+    1.7136732378006834,
+    1.784962774622951,
+    1.8879185519714907
+   ],
+   "dn_i": [
+    0.15707910480280995,
+    0.15341092570156678,
+    0.1420503514746756
+   ],
+   "max_abs_dn_i": 0.15707910480280995,
+   "delta_n_from": 0.1892740674989417,
+   "delta_n_to": 0.17424531417080735,
+   "d_delta_n": -0.015028753328134359,
+   "d_delta_n_rel": -0.07940207301889568,
+   "eps_from": [
+    2.422985294883401,
+    2.6619614357187875,
+    3.0480557735059874
+   ],
+   "eps_to": [
+    2.936675965954277,
+    3.1860921067896637,
+    3.56423645887813
+   ],
+   "eps_rel": [
+    0.212007341586279,
+    0.19689641782107542,
+    0.16934751977271473
+   ],
+   "max_abs_eps_rel": 0.212007341586279,
+   "re_eps_diag_rel": {
+    "xx": 0.19689641782107542,
+    "yy": 0.212007341586279,
+    "zz": 0.16934751977271473
+   },
+   "max_abs_re_eps_diag_rel": 0.212007341586279,
+   "axes_from": [
+    "y",
+    "x",
+    "z"
+   ],
+   "axes_to": [
+    "y",
+    "x",
+    "z"
+   ]
+  },
+  "546": {
+   "n_from": [
+    1.599299528716223,
+    1.6890463988983468,
+    1.8419639500574605
+   ],
+   "n_to": [
+    1.7547996111805617,
+    1.8398578542906596,
+    1.9790681447725478
+   ],
+   "dn_i": [
+    0.15550008246433866,
+    0.15081145539231278,
+    0.13710419471508728
+   ],
+   "max_abs_dn_i": 0.15550008246433866,
+   "delta_n_from": 0.24266442134123745,
+   "delta_n_to": 0.22426853359198606,
+   "d_delta_n": -0.018395887749251383,
+   "d_delta_n_rel": -0.07580793116508365,
+   "eps_from": [
+    2.557758982551933,
+    2.852877737631473,
+    3.3928311933112827
+   ],
+   "eps_to": [
+    3.0793216753994503,
+    3.38507692399503,
+    3.916710721653454
+   ],
+   "eps_rel": [
+    0.20391393262829743,
+    0.18654819284523608,
+    0.15440777878220446
+   ],
+   "max_abs_eps_rel": 0.20391393262829743,
+   "re_eps_diag_rel": {
+    "xx": 0.18654819284523608,
+    "yy": 0.20391393262829743,
+    "zz": 0.15440777878220446
+   },
+   "max_abs_re_eps_diag_rel": 0.20391393262829743,
+   "axes_from": [
+    "y",
+    "x",
+    "z"
+   ],
+   "axes_to": [
+    "y",
+    "x",
+    "z"
+   ]
+  }
+ },
+ "scissor_variants_1824": {
+  "optic_hse": {
+   "1064": {
+    "delta_n": 0.13867425355670582,
+    "n": [
+     1.6444840448960034,
+     1.7037474373194632,
+     1.7831582984527092
+    ]
+   },
+   "532": {
+    "delta_n": 0.1571383007421332,
+    "n": [
+     1.6648363567482667,
+     1.7297047697430776,
+     1.8219746574903999
+    ]
+   },
+   "lowest_omega": {
+    "delta_n": 0.13345069620950878,
+    "n": [
+     1.6382563901904976,
+     1.695895928410703,
+     1.7717070864000064
+    ]
+   },
+   "1550": {
+    "delta_n": 0.1358617728560627,
+    "n": [
+     1.6411600156449746,
+     1.6995509269148437,
+     1.7770217885010373
+    ]
+   },
+   "546": {
+    "delta_n": 0.15573748481258387,
+    "n": [
+     1.6633735559087626,
+     1.7278239531756203,
+     1.8191110407213464
+    ]
+   }
+  },
+  "optic_hse_plus300meV": {
+   "1064": {
+    "delta_n": 0.13230513734278193,
+    "n": [
+     1.6310305032784105,
+     1.6880925353742176,
+     1.7633356406211924
+    ]
+   },
+   "532": {
+    "delta_n": 0.14798722631761585,
+    "n": [
+     1.64930585670237,
+     1.7111989533601994,
+     1.7972930830199858
+    ]
+   },
+   "lowest_omega": {
+    "delta_n": 0.1277931164953161,
+    "n": [
+     1.625384569878772,
+     1.6810279593153707,
+     1.753177686374088
+    ]
+   },
+   "1550": {
+    "delta_n": 0.1298801101433773,
+    "n": [
+     1.628019804233701,
+     1.684320858272722,
+     1.7578999143770784
+    ]
+   },
+   "546": {
+    "delta_n": 0.14681195611081388,
+    "n": [
+     1.648001845900129,
+     1.7095383931281922,
+     1.794813802010943
+    ]
+   }
+  },
+  "optic_hse_minus300meV": {
+   "1064": {
+    "delta_n": 0.14577157761803305,
+    "n": [
+     1.6587406365881907,
+     1.7204250779950088,
+     1.8045122142062238
+    ]
+   },
+   "532": {
+    "delta_n": 0.16776028049373193,
+    "n": [
+     1.6815820149954215,
+     1.7498318139876132,
+     1.8493422954891534
+    ]
+   },
+   "lowest_omega": {
+    "delta_n": 0.13967514985028417,
+    "n": [
+     1.6518323159449326,
+     1.7116448229699992,
+     1.7915074657952168
+    ]
+   },
+   "1550": {
+    "delta_n": 0.14248293142615753,
+    "n": [
+     1.6550486042180017,
+     1.7157263421756157,
+     1.7975315356441592
+    ]
+   },
+   "546": {
+    "delta_n": 0.16606730828562588,
+    "n": [
+     1.6799253108394805,
+     1.7476799336262598,
+     1.8459926191251064
+    ]
+   }
+  },
+  "optic_pbe": {
+   "1064": {
+    "delta_n": 0.18062329407698208,
+    "n": [
+     1.7194556278493602,
+     1.7925840611200554,
+     1.9000789219263423
+    ]
+   },
+   "532": {
+    "delta_n": 0.2282938211600678,
+    "n": [
+     1.7577510299460923,
+     1.8438508136948606,
+     1.9860448511061601
+    ]
+   },
+   "lowest_omega": {
+    "delta_n": 0.1689336700817039,
+    "n": [
+     1.7087103323852173,
+     1.77844988683966,
+     1.8776440024669212
+    ]
+   },
+   "1550": {
+    "delta_n": 0.17424531417080735,
+    "n": [
+     1.7136732378006834,
+     1.784962774622951,
+     1.8879185519714907
+    ]
+   },
+   "546": {
+    "delta_n": 0.22426853359198606,
+    "n": [
+     1.7547996111805617,
+     1.8398578542906596,
+     1.9790681447725478
+    ]
+   }
+  }
+ },
+ "forbidden_max_rel_all": 0.0
+}

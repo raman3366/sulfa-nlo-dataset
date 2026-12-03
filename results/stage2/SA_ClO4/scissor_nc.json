@@ -1,0 +1,64 @@
+{
+ "system": "SA_ClO4",
+ "protocol": "NC (reports/PLAN_2026-11-16_decisions.md \u00a71, D1 option b)",
+ "nocc": 92,
+ "gap_pbe_eV": 4.1371,
+ "gap_hse_eV": 5.3352,
+ "delta_hse_eV": 1.1981,
+ "gap_qe_kopt_eV": 4.1371,
+ "gap_abinit_kopt_eV": 4.137212,
+ "abinit_kpoints": 1,
+ "qe_minus_abinit_eV": -0.000112,
+ "plan_6_3_check": "pass (<= 0.05 eV)",
+ "delta_nc_kset": {
+  "kset": "gamma",
+  "qe_k_reduced": [
+   [
+    0.0,
+    0.0,
+    0.0
+   ]
+  ],
+  "abinit_k_reduced": [
+   [
+    0.0,
+    0.0,
+    0.0
+   ]
+  ],
+  "qe_direct_gaps_eV": [
+   4.1371
+  ],
+  "abinit_direct_gaps_eV": [
+   4.137212
+  ],
+  "definition": "band-edge gap over the k-set (max HOMO, min LUMO), each code's own IBZ representatives"
+ },
+ "delta_nc_raw_eV": -0.000112,
+ "delta_nc_rule": "|delta_NC| < 0.0005 eV counts as 0; otherwise used as measured, rounded to 1e-4 eV (QE prints eigenvalues to 1e-4 eV; 0.0005 eV moves d by <= 0.02 %)",
+ "delta_nc_eV": 0.0,
+ "scissor_eV": 1.1981,
+ "scissor_Ha": 0.0440294,
+ "scissor_plus300meV_Ha": 0.0550542,
+ "scissor_minus300meV_Ha": 0.0330046,
+ "formula": "scissor_NC = Delta_HSE^NC + delta_NC; Delta_HSE^NC = E_g(HSE06) - E_g(PBE) of one QE NC run (PBE = its first SCF); delta_NC = E_g(PBE, QE NC) - E_g(PBE, ABINIT psp8) on the k-set",
+ "sources": {
+  "qe_hse_nc": "validation/hse_nc_crosscheck/SA_ClO4/hse_nc_e90.out",
+  "qe_hse_nc_md5": "428380a077bc8ec3caa5b164cfaafb3d",
+  "pbe_from_hse": true,
+  "delta_qe": "validation/hse_nc_crosscheck/SA_ClO4/pbe_nc_e90.out",
+  "delta_qe_md5": "66c10b3c832fb00255e893706d4c2d1d",
+  "delta_abinit": "validation/hse_nc_crosscheck/delta_nc/SA_ClO4/gamma_pbeo_GSR_eigenvalues.txt",
+  "delta_abinit_md5": "922630d3034f7c03ac43db0925a1dd5f"
+ },
+ "us_comparison": {
+  "file": "results/stage2/SA_ClO4/scissor.json",
+  "us_scissor_eV": 1.1961,
+  "us_scissor_Ha": 0.0439566,
+  "us_delta_hse_eV": 1.2012,
+  "us_qe_minus_abinit_eV": -0.0051,
+  "nc_minus_us_scissor_eV": 0.002,
+  "nc_minus_us_delta_hse_eV": -0.0031
+ },
+ "note": "Gamma-only density on both sides: QE NC PBE 90 Ry (piserver) vs ABINIT 10.0.3 psp8 42 Ha Gamma-only SCF (P4, msi x86, 1 rank; validation/hse_nc_crosscheck/delta_nc/SA_ClO4, from msi:/data/runs/stage2_nc/delta_nc/SA_ClO4; full-precision GSR eigenvalues; the _EIG text (1e-5 Ha) gives -0.000119 eV). Final (no longer provisional): used as dfpt_sciss of the SA_ClO4 hse E-field runs on s2 since 16 Nov 03:06 UTC."
+}

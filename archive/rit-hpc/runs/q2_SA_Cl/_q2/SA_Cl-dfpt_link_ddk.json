@@ -1,0 +1,20 @@
+{
+ "job_id": "SA_Cl-dfpt_link_ddk",
+ "env": "abinit",
+ "timeout_h": 1.0,
+ "workdir": "/data/runs/q2_SA_Cl/SA_Cl/05_abinit_dfpt_eps",
+ "depends_on": [
+  "SA_Cl-dfpt_ddk_x",
+  "SA_Cl-dfpt_ddk_y",
+  "SA_Cl-dfpt_ddk_z"
+ ],
+ "cores": 1,
+ "ranks": 0,
+ "threads": 1,
+ "commands": [
+  "bash /data/runs/q2_SA_Cl/_q2/link_lanes.sh > link_lanes.seg$SULFA_SEGMENT.log 2>&1; rc=$?; cp -f link_lanes.seg$SULFA_SEGMENT.log link_lanes.log; exit $rc"
+ ],
+ "rerun_on_interrupt": true,
+ "note": "SA_Cl dfpt_link_ddk on rit-hpc: _q2/link_lanes.sh runs each E-field lane's own link_ddk.sh (md5 ef938844) and checks the three DDK lanes are DONE and every lane link resolves; validation/q2_SA_Cl_rithpc_20261126/make_q2_rithpc.py",
+ "success_if": "tail -n 1 link_lanes.log | grep -q '^LINK_LANES_OK'"
+}

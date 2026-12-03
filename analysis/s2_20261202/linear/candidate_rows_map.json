@@ -1,0 +1,3196 @@
+{
+ "generator": "analysis/s2_20261202/linear/make_linear_rows.py",
+ "generator_md5": "4a38455cfe10e2602221b7619f1d7180",
+ "date": "2026-12-02",
+ "n_rows": 94,
+ "inputs": {
+  "results/stage3/KDP_a_Fdd2/production_ar1083/optic_hse_analysis.json": "6105ddfb9904e666df1650fbcf0dee54",
+  "results/stage3/KDP_a_Fdd2/production_ar1083/optic_hse_minus300meV_analysis.json": "9cec87e9be99cb683cbadaa944e32541",
+  "results/stage3/KDP_a_Fdd2/production_ar1083/optic_hse_plus300meV_analysis.json": "b68b66c7bd7bd043e8a5cf8af356e746",
+  "results/stage3/KDP_b_ice/production_ar1083/optic_hse_analysis.json": "eeae75c74237faaae119a87ee484a1a8",
+  "results/stage3/KDP_b_ice/production_ar1083/optic_hse_minus300meV_analysis.json": "55aa42b894576f8b753a95f61cc344e4",
+  "results/stage3/KDP_b_ice/production_ar1083/optic_hse_plus300meV_analysis.json": "f65264e60613b51a1ea462a7a149ed9b",
+  "results/stage3/KDP_c_midH/production_ar1083/optic_hse_analysis.json": "44048ef45aba5d90007a61d2e752ba97",
+  "results/stage3/SA_NO3/production_ar1083/optic_hse_analysis.json": "81730d4eb02993f24fc9bddac0eae84f",
+  "results/stage3/SA_NO3/production_ar1083/optic_hse_minus300meV_analysis.json": "3e10a96f4b2291659fcebb2f95b1f1b4",
+  "results/stage3/SA_NO3/production_ar1083/optic_hse_plus300meV_analysis.json": "bc4fd850ee96b196f32cb2e2cff0a483",
+  "results/stage3/SA_NO3/production_ar1083/optic_hse_nbs462_analysis.json": "19e2c66bfe0cb964c7987df5cb994baa",
+  "results/stage3/SA_NO3/production_ar1083/optic_hse_nbs693_analysis.json": "3f46432dbee80afab1e732d986af9c1f",
+  "results/stage3/SA_H2PO4/production_ar1083/optic_hse_analysis.json": "0c13fb5e0abc66ad406da2b81caf1025",
+  "results/stage3/SA_H2PO4/production_ar1083/optic_hse_minus300meV_analysis.json": "887628f391610d0493c79ce24f8d6d23",
+  "results/stage3/SA_H2PO4/production_ar1083/optic_hse_plus300meV_analysis.json": "33eca53ada55173c29b9155399862545",
+  "results/stage3/SA_H2PO4/production_ar1083/optic_hse_nbs506_analysis.json": "d43572db133bc6a4ae218af474031571",
+  "results/stage3/SA_H2PO4/production_ar1083/optic_hse_nbs759_analysis.json": "06635efdaa7d05dd4f3a3bde8d299fef",
+  "results/stage3/SA_ClO4/a8_ar1083/optic_hse_nbs2024_analysis.json": "ae795c508b81b16c3b86f76f0c9f9b65",
+  "results/stage3/SA_ClO4/a8_ar1083/optic_hse_minus300meV_nbs2024_analysis.json": "c1e3fbc51e6939d9ab1044fb41bfff29",
+  "results/stage3/SA_ClO4/a8_ar1083/optic_hse_plus300meV_nbs2024_analysis.json": "e43233dea57b777ba339ca9966b85253",
+  "results/stage3/SA_ClO4/a8_ar1083/optic_hse_nbs1012_analysis.json": "c21db3b42e8aada525cfcab92027f6d9",
+  "results/stage3/SA_ClO4/a8_ar1083/optic_hse_nbs1518_analysis.json": "f27155e5245f2b3fbfe78d0a989f65cc",
+  "results/stage3/SA_Cl/msi_reruns_ar1083/optic_hse_analysis.json": "e85efcea4b554de375b7bb42d5302de5",
+  "results/stage3/SA_Cl/msi_reruns_ar1083/optic_hse_lin1550.json": "e63f13d214e589962cc8f4517fe3f003",
+  "results/stage3/SA_Cl/msi_reruns_ar1083/optic_hse_nbs1224_analysis.json": "6c62de5400778ffedf2334996cf5113b",
+  "results/stage3/SA_Cl/msi_reruns_ar1083/band_check_linear.json": "9be6ec74b64c05bd056bdcfab65b893e",
+  "results/stage3/SA_SO4/msi_reruns_ar1083/optic_hse_analysis.json": "c6a6cf8106af649fdc07a2a6e4be3913",
+  "results/stage3/SA_SO4/msi_reruns_ar1083/optic_hse_lin1550.json": "fdd0e08e8c4a55f6fc3220d4c8f1a7dd",
+  "results/stage3/SA_SO4/msi_reruns_ar1083/optic_hse_nbs1368_analysis.json": "da5f089399fe82b7108cf36ac10e4109",
+  "results/stage3/SA_SO4/msi_reruns_ar1083/band_check_linear.json": "66cca5a2ba7b8ad49cde93474cffe4b5",
+  "results/stage2/KDP_a_Fdd2/scissor_nc.json": "fd09be471d14c40694825f5cc6cbb575",
+  "results/stage2/KDP_b_ice/scissor_nc.json": "0fc2dfa514e319fda4f547cd10e5a660",
+  "results/stage2/KDP_c_midH/scissor_nc.json": "e8d126893743a54c08623c52a86f1684",
+  "results/stage2/SA_NO3/scissor_nc.json": "50481a5951658ffa7f858c3721b72183",
+  "results/stage2/SA_H2PO4/scissor_nc.json": "ae4f010a8c3393f0edb85c002a13fd66",
+  "results/stage2/SA_ClO4/scissor_nc.json": "27801a01c0757b71f125b9cb8bd5cafd",
+  "results/stage2/SA_Cl/scissor_nc.json": "904da1899081cf62ec8bbc34b6fb1a71",
+  "results/stage2/SA_SO4/scissor_nc.json": "d768d38b395616427d1b14c0365dffc0",
+  "systems/KDP_a_Fdd2/system_info.json": "d07be4c73d4b5b18074e6d85e5c68853",
+  "systems/KDP_b_ice/system_info.json": "8dc5ac2b8b3cc772e4b57e47178188ad",
+  "systems/KDP_c_midH/system_info.json": "f5a30427a821d36f36c380bb9709837f",
+  "systems/SA_NO3/system_info.json": "e9ace0c35bb7410aef84c6655916c682",
+  "systems/SA_H2PO4/system_info.json": "5a348b1fd9541b9f0501af59117357e8",
+  "stage_a/nb22/SA_ClO4/system_info.json": "d81f4892b57b6dadd15a5bd6515d4369",
+  "stage_v4/nb6/SA_Cl/system_info.json": "97b2a374078692560f123ec687534d3b",
+  "stage_v4/nb6/SA_SO4/system_info.json": "c57af2ebf95ccf7719e2c27f9112b35b",
+  "validation/ph_rescue_20261119/results/KDP_a_Fdd2/KDP_a_Fdd2_ph_gamma_analysis.json": "d6f4706aef70aea1e807ec92721f4c9b",
+  "validation/ph_rescue_20261119/results/KDP_b_ice/KDP_b_ice_ph_gamma_analysis.json": "b867ad484717cdb954675f6ddbe02200",
+  "results/stage4/SA_NO3/b5_gamma/SA_NO3_ph_gamma_analysis.json": "2bd41199279f7067553633921c9ccfd6",
+  "results/stage4/SA_H2PO4/b5_gamma/SA_H2PO4_ph_gamma_analysis.json": "89df86eed7581e405bd65b9c36203fdd",
+  "results/stage4/SA_ClO4/b5_gamma/SA_ClO4_ph_gamma_analysis.json": "c9535555cc3c8df17efc8c9157dccdb2",
+  "validation/optic1083/reruns/scan_SA_NO3_ar1083_steps.json": "91769996483919287410e46524297de2",
+  "validation/optic1083/reruns/scan_SA_H2PO4_ar1083_steps.json": "4c2e3d917d6d85f0ee9c17537a9aa679",
+  "validation/optic1083/a8/w1/scan_SA_ClO4_a8_steps.json": "804373ccd5779e4fadf63162495710d6",
+  "reports/item36_20261129/c/c1_lin/lin1550.json": "3322e25c6b754b479c1066a018fea17f",
+  "reports/gonogo/GONOGO_TABLE.csv": "f5ef9b1777bda8838101298b8d4d0f1e",
+  "reports/s2_20261202/inventory/A1_linear_rows.md": "7cbbe444a24e05efe3f035785b33d021",
+  "results/ERRATA.md": "9a75b375831552779ba4aa3bee4ea8d8",
+  "scripts/optic_analysis.py": "f0726aba799e893061f3ff2c8b2d96e2",
+  "tools/optic_nan_check.py": "e0d17c332e464418cdc17dec2a05d9d4",
+  "analysis/s2_20261202/linear/lin1550_s2.py": "d9ca7c111a0c24fca30e0bb17cb929b8",
+  "analysis/s2_20261202/linear/out/lin1550_s2.json": "e67dc8546f6e3a9a731d9de0045a16b8"
+ },
+ "summary": {
+  "path": "results/summary.csv",
+  "first_lines": 624,
+  "md5_first_lines": "15681bccc79c2852baa1471e37f967d2",
+  "cited_rows": {
+   "167": [
+    "KDP_a_Fdd2",
+    "Delta_n_1064nm_production_ar1083",
+    "0.05126"
+   ],
+   "168": [
+    "KDP_a_Fdd2",
+    "Delta_n_532nm_production_ar1083",
+    "0.05257"
+   ],
+   "172": [
+    "SA_H2PO4",
+    "Delta_n_1064nm_production_ar1083",
+    "0.14303"
+   ],
+   "173": [
+    "SA_H2PO4",
+    "Delta_n_532nm_production_ar1083",
+    "0.15624"
+   ],
+   "174": [
+    "SA_H2PO4",
+    "Delta_n_static_IPA_production_ar1083",
+    "0.13926"
+   ],
+   "183": [
+    "SA_NO3",
+    "Delta_n_1064nm_production_ar1083",
+    "0.18783"
+   ],
+   "184": [
+    "SA_NO3",
+    "Delta_n_532nm_production_ar1083",
+    "0.20499"
+   ],
+   "185": [
+    "SA_NO3",
+    "Delta_n_static_IPA_production_ar1083",
+    "0.18281"
+   ],
+   "189": [
+    "SA_NO3",
+    "max_abs_d_1064nm_scissor_sensitivity_production_ar1083",
+    "+13.8/-11.8"
+   ],
+   "190": [
+    "KDP_a_Fdd2",
+    "d36_1064nm_scissor_sensitivity_production_ar1083",
+    "+9.6/-8.4"
+   ],
+   "191": [
+    "SA_NO3",
+    "nband_sum_scan_rel_change_max_abs_d_1064nm_ar1083",
+    "2.41"
+   ],
+   "195": [
+    "SA_H2PO4",
+    "max_abs_d_1064nm_scissor_sensitivity_production_ar1083",
+    "+11.2/-9.5"
+   ],
+   "196": [
+    "SA_H2PO4",
+    "nband_sum_scan_rel_change_max_abs_d_1064nm_ar1083",
+    "4.05"
+   ],
+   "200": [
+    "KDP_b_ice",
+    "Delta_n_1064nm_production_ar1083",
+    "0.03850"
+   ],
+   "201": [
+    "KDP_b_ice",
+    "Delta_n_532nm_production_ar1083",
+    "0.03925"
+   ],
+   "202": [
+    "KDP_b_ice",
+    "d36_1064nm_scissor_sensitivity_production_ar1083",
+    "+9.6/-8.6"
+   ],
+   "214": [
+    "KDP_a_Fdd2",
+    "Delta_n_static_DFPT_hse",
+    "0.04526"
+   ],
+   "221": [
+    "KDP_c_midH",
+    "Delta_n_static_DFPT_hse",
+    "0.04846"
+   ],
+   "224": [
+    "KDP_b_ice",
+    "Delta_n_static_DFPT_hse",
+    "0.03931"
+   ],
+   "263": [
+    "KDP_c_midH",
+    "Gamma_imaginary_modes_QE_ph",
+    "-561.8/-535.6/-535.5"
+   ],
+   "285": [
+    "KDP_a_Fdd2",
+    "eps_ion_1064nm_QE_ph_xx_yy_zz",
+    "-0.03740/-0.03649/-0.00839"
+   ],
+   "286": [
+    "KDP_a_Fdd2",
+    "Delta_n_lattice_term_1064nm_QE_ph",
+    "-0.00891"
+   ],
+   "287": [
+    "KDP_a_Fdd2",
+    "Delta_n_lattice_term_532nm_QE_ph",
+    "-0.00213"
+   ],
+   "300": [
+    "KDP_b_ice",
+    "eps_ion_1064nm_QE_ph_xx_yy_zz",
+    "-0.03623/-0.03649/-0.00849"
+   ],
+   "301": [
+    "KDP_b_ice",
+    "Delta_n_lattice_term_1064nm_QE_ph",
+    "-0.00898"
+   ],
+   "302": [
+    "KDP_b_ice",
+    "Delta_n_lattice_term_532nm_QE_ph",
+    "-0.00215"
+   ],
+   "322": [
+    "SA_ClO4",
+    "nband_sum_scan_rel_change_max_abs_d_1064nm_a8_ar1083",
+    "19.15"
+   ],
+   "326": [
+    "SA_ClO4",
+    "Delta_n_1064nm_a8_ar1083",
+    "0.13034"
+   ],
+   "327": [
+    "SA_ClO4",
+    "Delta_n_532nm_a8_ar1083",
+    "0.14793"
+   ],
+   "328": [
+    "SA_ClO4",
+    "Delta_n_static_IPA_a8_ar1083",
+    "0.12539"
+   ],
+   "330": [
+    "SA_ClO4",
+    "max_abs_d_1064nm_scissor_sensitivity_a8_ar1083",
+    "+2.3/-3.7"
+   ],
+   "346": [
+    "SA_ClO4",
+    "eps_ion_1064nm_QE_ph_xx_yy_zz_xz",
+    "-0.008259/-0.008162/-0.007066/0.000876"
+   ],
+   "347": [
+    "SA_ClO4",
+    "Delta_n_lattice_term_1064nm_QE_ph",
+    "-0.000034"
+   ],
+   "348": [
+    "SA_ClO4",
+    "Delta_n_lattice_term_532nm_QE_ph",
+    "-0.000009"
+   ],
+   "349": [
+    "SA_Cl",
+    "Delta_n_1064nm_v4_ar1083",
+    "0.20690"
+   ],
+   "350": [
+    "SA_Cl",
+    "Delta_n_532nm_v4_ar1083",
+    "0.22843"
+   ],
+   "351": [
+    "SA_Cl",
+    "Delta_n_1550nm_v4_ar1083",
+    "0.20359"
+   ],
+   "352": [
+    "SA_Cl",
+    "Delta_n_static_IPA_v4_ar1083",
+    "0.20073"
+   ],
+   "353": [
+    "SA_Cl",
+    "Delta_n_1064nm_scissor_sensitivity_v4_ar1083",
+    "+4.3/-3.9"
+   ],
+   "354": [
+    "SA_Cl",
+    "nband_sum_scan_abs_change_Delta_n_1064nm_816_1632_v4_ar1083",
+    "-0.00853"
+   ],
+   "369": [
+    "SA_NO3",
+    "eps_ion_1064nm_QE_ph_xx_yy_zz_xz",
+    "-0.007926/-0.009007/-0.014535/-0.001012"
+   ],
+   "370": [
+    "SA_NO3",
+    "Delta_n_lattice_term_1064nm_QE_ph",
+    "-0.000201"
+   ],
+   "371": [
+    "SA_NO3",
+    "Delta_n_lattice_term_532nm_QE_ph",
+    "-0.000043"
+   ],
+   "388": [
+    "SA_H2PO4",
+    "eps_ion_1064nm_QE_ph_xx_yy_zz_xz",
+    "-0.023728/-0.010724/-0.013846/-0.002763"
+   ],
+   "389": [
+    "SA_H2PO4",
+    "Delta_n_lattice_term_1064nm_QE_ph",
+    "-0.000495"
+   ],
+   "390": [
+    "SA_H2PO4",
+    "Delta_n_lattice_term_532nm_QE_ph",
+    "-0.000082"
+   ],
+   "543": [
+    "SA_NO3",
+    "Delta_n_546nm_apparent_principal_cuts_production_ar1083",
+    "0.01572/0.18800/0.20372"
+   ],
+   "544": [
+    "SA_SO4",
+    "Delta_n_1064nm_v4_ar1083",
+    "0.13867"
+   ],
+   "545": [
+    "SA_SO4",
+    "Delta_n_532nm_v4_ar1083",
+    "0.15714"
+   ],
+   "546": [
+    "SA_SO4",
+    "Delta_n_1550nm_v4_ar1083",
+    "0.13586"
+   ],
+   "547": [
+    "SA_SO4",
+    "Delta_n_static_IPA_v4_ar1083",
+    "0.13345"
+   ],
+   "548": [
+    "SA_SO4",
+    "Delta_n_1064nm_scissor_sensitivity_v4_ar1083",
+    "+5.1/-4.6"
+   ],
+   "549": [
+    "SA_SO4",
+    "nband_sum_scan_abs_change_Delta_n_1064nm_912_1824_v4_ar1083",
+    "-0.00346"
+   ],
+   "569": [
+    "SA_NO3",
+    "Delta_n_1550nm_optB88geom_ar1083",
+    "0.18864"
+   ],
+   "595": [
+    "SA_NO3",
+    "Delta_n_1064nm_delta_geom_O1_optB88geom_ar1083",
+    "+1.88"
+   ]
+  }
+ },
+ "rows": [
+  {
+   "system": "KDP_a_Fdd2",
+   "quantity": "n_principal_1064nm_production_ar1083",
+   "value": "1.51720/1.55061/1.56847",
+   "unit": "-",
+   "inputs": {
+    "results/stage3/KDP_a_Fdd2/production_ar1083/optic_hse_analysis.json": "6105ddfb9904e666df1650fbcf0dee54"
+   },
+   "item": 1,
+   "point": "1064",
+   "full": [
+    1.5172044599490981,
+    1.5506101370279162,
+    1.5684660358359346
+   ],
+   "axes": [
+    {
+     "n_index": 1,
+     "axis": "z"
+    },
+    {
+     "n_index": 2,
+     "axis": "x"
+    },
+    {
+     "n_index": 3,
+     "axis": "y"
+    }
+   ]
+  },
+  {
+   "system": "KDP_a_Fdd2",
+   "quantity": "n_principal_532nm_production_ar1083",
+   "value": "1.52553/1.55947/1.57810",
+   "unit": "-",
+   "inputs": {
+    "results/stage3/KDP_a_Fdd2/production_ar1083/optic_hse_analysis.json": "6105ddfb9904e666df1650fbcf0dee54"
+   },
+   "item": 1,
+   "point": "532",
+   "full": [
+    1.5255332723924597,
+    1.5594684807375614,
+    1.5781034541701882
+   ],
+   "axes": [
+    {
+     "n_index": 1,
+     "axis": "z"
+    },
+    {
+     "n_index": 2,
+     "axis": "x"
+    },
+    {
+     "n_index": 3,
+     "axis": "y"
+    }
+   ]
+  },
+  {
+   "system": "KDP_a_Fdd2",
+   "quantity": "n_principal_546nm_production_ar1083",
+   "value": "1.52496/1.55886/1.57744",
+   "unit": "-",
+   "inputs": {
+    "results/stage3/KDP_a_Fdd2/production_ar1083/optic_hse_analysis.json": "6105ddfb9904e666df1650fbcf0dee54"
+   },
+   "item": 1,
+   "point": "546",
+   "full": [
+    1.5249580281985147,
+    1.5588570421542929,
+    1.5774377070167886
+   ],
+   "axes": [
+    {
+     "n_index": 1,
+     "axis": "z"
+    },
+    {
+     "n_index": 2,
+     "axis": "x"
+    },
+    {
+     "n_index": 3,
+     "axis": "y"
+    }
+   ]
+  },
+  {
+   "system": "KDP_a_Fdd2",
+   "quantity": "Delta_n_546nm_production_ar1083",
+   "value": "0.05248",
+   "unit": "-",
+   "inputs": {
+    "results/stage3/KDP_a_Fdd2/production_ar1083/optic_hse_analysis.json": "6105ddfb9904e666df1650fbcf0dee54"
+   },
+   "item": 1,
+   "point": "546",
+   "full": 0.05247967881827398
+  },
+  {
+   "system": "KDP_a_Fdd2",
+   "quantity": "n_principal_1550nm_production_ar1083",
+   "value": "1.51578/1.54909/1.56682",
+   "unit": "-",
+   "inputs": {
+    "analysis/s2_20261202/linear/lin1550_s2.py": "d9ca7c111a0c24fca30e0bb17cb929b8",
+    "analysis/s2_20261202/linear/out/lin1550_s2.json": "e67dc8546f6e3a9a731d9de0045a16b8",
+    "results/stage3/KDP_a_Fdd2/production_ar1083/optic_hse_analysis.json": "6105ddfb9904e666df1650fbcf0dee54",
+    "scripts/optic_analysis.py": "f0726aba799e893061f3ff2c8b2d96e2"
+   },
+   "item": 1,
+   "point": "1550",
+   "full": [
+    1.5157773202226084,
+    1.5490915997423678,
+    1.5668157695405582
+   ],
+   "axes": [
+    {
+     "n_index": 1,
+     "axis": "z"
+    },
+    {
+     "n_index": 2,
+     "axis": "x"
+    },
+    {
+     "n_index": 3,
+     "axis": "y"
+    }
+   ]
+  },
+  {
+   "system": "KDP_a_Fdd2",
+   "quantity": "Delta_n_1550nm_production_ar1083",
+   "value": "0.05104",
+   "unit": "-",
+   "inputs": {
+    "analysis/s2_20261202/linear/lin1550_s2.py": "d9ca7c111a0c24fca30e0bb17cb929b8",
+    "analysis/s2_20261202/linear/out/lin1550_s2.json": "e67dc8546f6e3a9a731d9de0045a16b8",
+    "results/stage3/KDP_a_Fdd2/production_ar1083/optic_hse_analysis.json": "6105ddfb9904e666df1650fbcf0dee54",
+    "scripts/optic_analysis.py": "f0726aba799e893061f3ff2c8b2d96e2"
+   },
+   "item": 1,
+   "point": "1550",
+   "full": 0.051038449317949874
+  },
+  {
+   "system": "KDP_a_Fdd2",
+   "quantity": "n_principal_static_IPA_production_ar1083",
+   "value": "1.51452/1.54775/1.56536",
+   "unit": "-",
+   "inputs": {
+    "results/stage3/KDP_a_Fdd2/production_ar1083/optic_hse_analysis.json": "6105ddfb9904e666df1650fbcf0dee54"
+   },
+   "item": 1,
+   "point": "lowest_omega",
+   "full": [
+    1.5145157641965963,
+    1.5477490106603202,
+    1.5653568283302053
+   ],
+   "axes": [
+    {
+     "n_index": 1,
+     "axis": "z"
+    },
+    {
+     "n_index": 2,
+     "axis": "x"
+    },
+    {
+     "n_index": 3,
+     "axis": "y"
+    }
+   ]
+  },
+  {
+   "system": "KDP_a_Fdd2",
+   "quantity": "Delta_n_static_IPA_production_ar1083",
+   "value": "0.05084",
+   "unit": "-",
+   "inputs": {
+    "results/stage3/KDP_a_Fdd2/production_ar1083/optic_hse_analysis.json": "6105ddfb9904e666df1650fbcf0dee54"
+   },
+   "item": 1,
+   "point": "lowest_omega",
+   "full": 0.050841064133609004
+  },
+  {
+   "system": "KDP_a_Fdd2",
+   "quantity": "eps_inf_IPA_principal_production_ar1083",
+   "value": "2.29376/2.39553/2.45034",
+   "unit": "-",
+   "inputs": {
+    "results/stage3/KDP_a_Fdd2/production_ar1083/optic_hse_analysis.json": "6105ddfb9904e666df1650fbcf0dee54"
+   },
+   "item": 1,
+   "point": "lowest_omega",
+   "full": [
+    2.293758,
+    2.395527,
+    2.450342
+   ],
+   "axes": [
+    {
+     "n_index": 1,
+     "axis": "z"
+    },
+    {
+     "n_index": 2,
+     "axis": "x"
+    },
+    {
+     "n_index": 3,
+     "axis": "y"
+    }
+   ]
+  },
+  {
+   "system": "KDP_b_ice",
+   "quantity": "n_principal_1064nm_production_ar1083",
+   "value": "1.51434/1.55277/1.55283",
+   "unit": "-",
+   "inputs": {
+    "results/stage3/KDP_b_ice/production_ar1083/optic_hse_analysis.json": "eeae75c74237faaae119a87ee484a1a8"
+   },
+   "item": 1,
+   "point": "1064",
+   "full": [
+    1.5143363564343044,
+    1.5527682542196413,
+    1.5528325710419466
+   ],
+   "axes": [
+    {
+     "n_index": 1,
+     "axis": "z"
+    },
+    {
+     "n_index": 2,
+     "axis": "x"
+    },
+    {
+     "n_index": 3,
+     "axis": "y"
+    }
+   ]
+  },
+  {
+   "system": "KDP_b_ice",
+   "quantity": "n_principal_532nm_production_ar1083",
+   "value": "1.52289/1.56208/1.56214",
+   "unit": "-",
+   "inputs": {
+    "results/stage3/KDP_b_ice/production_ar1083/optic_hse_analysis.json": "eeae75c74237faaae119a87ee484a1a8"
+   },
+   "item": 1,
+   "point": "532",
+   "full": [
+    1.5228930223718729,
+    1.5620810516324861,
+    1.5621402663875144
+   ],
+   "axes": [
+    {
+     "n_index": 1,
+     "axis": "z"
+    },
+    {
+     "n_index": 2,
+     "axis": "x"
+    },
+    {
+     "n_index": 3,
+     "axis": "y"
+    }
+   ]
+  },
+  {
+   "system": "KDP_b_ice",
+   "quantity": "n_principal_546nm_production_ar1083",
+   "value": "1.52230/1.56144/1.56150",
+   "unit": "-",
+   "inputs": {
+    "results/stage3/KDP_b_ice/production_ar1083/optic_hse_analysis.json": "eeae75c74237faaae119a87ee484a1a8"
+   },
+   "item": 1,
+   "point": "546",
+   "full": [
+    1.522301813141479,
+    1.5614376647656738,
+    1.561497224124616
+   ],
+   "axes": [
+    {
+     "n_index": 1,
+     "axis": "z"
+    },
+    {
+     "n_index": 2,
+     "axis": "x"
+    },
+    {
+     "n_index": 3,
+     "axis": "y"
+    }
+   ]
+  },
+  {
+   "system": "KDP_b_ice",
+   "quantity": "Delta_n_546nm_production_ar1083",
+   "value": "0.03920",
+   "unit": "-",
+   "inputs": {
+    "results/stage3/KDP_b_ice/production_ar1083/optic_hse_analysis.json": "eeae75c74237faaae119a87ee484a1a8"
+   },
+   "item": 1,
+   "point": "546",
+   "full": 0.03919541098313695
+  },
+  {
+   "system": "KDP_b_ice",
+   "quantity": "n_principal_1550nm_production_ar1083",
+   "value": "1.51287/1.55117/1.55124",
+   "unit": "-",
+   "inputs": {
+    "analysis/s2_20261202/linear/lin1550_s2.py": "d9ca7c111a0c24fca30e0bb17cb929b8",
+    "analysis/s2_20261202/linear/out/lin1550_s2.json": "e67dc8546f6e3a9a731d9de0045a16b8",
+    "results/stage3/KDP_b_ice/production_ar1083/optic_hse_analysis.json": "eeae75c74237faaae119a87ee484a1a8",
+    "scripts/optic_analysis.py": "f0726aba799e893061f3ff2c8b2d96e2"
+   },
+   "item": 1,
+   "point": "1550",
+   "full": [
+    1.512871724865892,
+    1.551173978922428,
+    1.551238771816674
+   ],
+   "axes": [
+    {
+     "n_index": 1,
+     "axis": "z"
+    },
+    {
+     "n_index": 2,
+     "axis": "x"
+    },
+    {
+     "n_index": 3,
+     "axis": "y"
+    }
+   ]
+  },
+  {
+   "system": "KDP_b_ice",
+   "quantity": "Delta_n_1550nm_production_ar1083",
+   "value": "0.03837",
+   "unit": "-",
+   "inputs": {
+    "analysis/s2_20261202/linear/lin1550_s2.py": "d9ca7c111a0c24fca30e0bb17cb929b8",
+    "analysis/s2_20261202/linear/out/lin1550_s2.json": "e67dc8546f6e3a9a731d9de0045a16b8",
+    "results/stage3/KDP_b_ice/production_ar1083/optic_hse_analysis.json": "eeae75c74237faaae119a87ee484a1a8",
+    "scripts/optic_analysis.py": "f0726aba799e893061f3ff2c8b2d96e2"
+   },
+   "item": 1,
+   "point": "1550",
+   "full": 0.03836704695078197
+  },
+  {
+   "system": "KDP_b_ice",
+   "quantity": "n_principal_static_IPA_production_ar1083",
+   "value": "1.51158/1.54976/1.54983",
+   "unit": "-",
+   "inputs": {
+    "results/stage3/KDP_b_ice/production_ar1083/optic_hse_analysis.json": "eeae75c74237faaae119a87ee484a1a8"
+   },
+   "item": 1,
+   "point": "lowest_omega",
+   "full": [
+    1.5115773218727515,
+    1.5497644982383614,
+    1.549830313292394
+   ],
+   "axes": [
+    {
+     "n_index": 1,
+     "axis": "z"
+    },
+    {
+     "n_index": 2,
+     "axis": "x"
+    },
+    {
+     "n_index": 3,
+     "axis": "y"
+    }
+   ]
+  },
+  {
+   "system": "KDP_b_ice",
+   "quantity": "Delta_n_static_IPA_production_ar1083",
+   "value": "0.03825",
+   "unit": "-",
+   "inputs": {
+    "results/stage3/KDP_b_ice/production_ar1083/optic_hse_analysis.json": "eeae75c74237faaae119a87ee484a1a8"
+   },
+   "item": 1,
+   "point": "lowest_omega",
+   "full": 0.03825299141964256
+  },
+  {
+   "system": "KDP_b_ice",
+   "quantity": "eps_inf_IPA_principal_production_ar1083",
+   "value": "2.28487/2.40177/2.40197",
+   "unit": "-",
+   "inputs": {
+    "results/stage3/KDP_b_ice/production_ar1083/optic_hse_analysis.json": "eeae75c74237faaae119a87ee484a1a8"
+   },
+   "item": 1,
+   "point": "lowest_omega",
+   "full": [
+    2.284866,
+    2.40177,
+    2.401974
+   ],
+   "axes": [
+    {
+     "n_index": 1,
+     "axis": "z"
+    },
+    {
+     "n_index": 2,
+     "axis": "x"
+    },
+    {
+     "n_index": 3,
+     "axis": "y"
+    }
+   ]
+  },
+  {
+   "system": "KDP_c_midH",
+   "quantity": "n_principal_1064nm_production_ar1083",
+   "value": "1.51149/1.55966/1.55966",
+   "unit": "-",
+   "inputs": {
+    "results/stage3/KDP_c_midH/production_ar1083/optic_hse_analysis.json": "44048ef45aba5d90007a61d2e752ba97"
+   },
+   "item": 1,
+   "point": "1064",
+   "full": [
+    1.5114900316131312,
+    1.5596647783475883,
+    1.5596647783475883
+   ],
+   "axes": [
+    {
+     "axis": "z",
+     "n_index": 1
+    }
+   ]
+  },
+  {
+   "system": "KDP_c_midH",
+   "quantity": "Delta_n_1064nm_production_ar1083",
+   "value": "0.04817",
+   "unit": "-",
+   "inputs": {
+    "results/stage3/KDP_c_midH/production_ar1083/optic_hse_analysis.json": "44048ef45aba5d90007a61d2e752ba97"
+   },
+   "item": 2,
+   "point": "1064",
+   "full": 0.0481747467344571
+  },
+  {
+   "system": "KDP_c_midH",
+   "quantity": "n_principal_532nm_production_ar1083",
+   "value": "1.51988/1.56914/1.56914",
+   "unit": "-",
+   "inputs": {
+    "results/stage3/KDP_c_midH/production_ar1083/optic_hse_analysis.json": "44048ef45aba5d90007a61d2e752ba97"
+   },
+   "item": 1,
+   "point": "532",
+   "full": [
+    1.5198821449168873,
+    1.5691388195507219,
+    1.5691388195507219
+   ],
+   "axes": [
+    {
+     "axis": "z",
+     "n_index": 1
+    }
+   ]
+  },
+  {
+   "system": "KDP_c_midH",
+   "quantity": "Delta_n_532nm_production_ar1083",
+   "value": "0.04926",
+   "unit": "-",
+   "inputs": {
+    "results/stage3/KDP_c_midH/production_ar1083/optic_hse_analysis.json": "44048ef45aba5d90007a61d2e752ba97"
+   },
+   "item": 2,
+   "point": "532",
+   "full": 0.04925667463383454
+  },
+  {
+   "system": "KDP_c_midH",
+   "quantity": "n_principal_546nm_production_ar1083",
+   "value": "1.51930/1.56848/1.56848",
+   "unit": "-",
+   "inputs": {
+    "results/stage3/KDP_c_midH/production_ar1083/optic_hse_analysis.json": "44048ef45aba5d90007a61d2e752ba97"
+   },
+   "item": 1,
+   "point": "546",
+   "full": [
+    1.5193024675051057,
+    1.568484428827909,
+    1.5684844288279094
+   ],
+   "axes": [
+    {
+     "axis": "z",
+     "n_index": 1
+    }
+   ]
+  },
+  {
+   "system": "KDP_c_midH",
+   "quantity": "Delta_n_546nm_production_ar1083",
+   "value": "0.04918",
+   "unit": "-",
+   "inputs": {
+    "results/stage3/KDP_c_midH/production_ar1083/optic_hse_analysis.json": "44048ef45aba5d90007a61d2e752ba97"
+   },
+   "item": 1,
+   "point": "546",
+   "full": 0.049181961322803724
+  },
+  {
+   "system": "KDP_c_midH",
+   "quantity": "n_principal_1550nm_production_ar1083",
+   "value": "1.51005/1.55804/1.55804",
+   "unit": "-",
+   "inputs": {
+    "analysis/s2_20261202/linear/lin1550_s2.py": "d9ca7c111a0c24fca30e0bb17cb929b8",
+    "analysis/s2_20261202/linear/out/lin1550_s2.json": "e67dc8546f6e3a9a731d9de0045a16b8",
+    "results/stage3/KDP_c_midH/production_ar1083/optic_hse_analysis.json": "44048ef45aba5d90007a61d2e752ba97",
+    "scripts/optic_analysis.py": "f0726aba799e893061f3ff2c8b2d96e2"
+   },
+   "item": 1,
+   "point": "1550",
+   "full": [
+    1.5100529409597638,
+    1.558042581023864,
+    1.558042581023864
+   ],
+   "axes": [
+    {
+     "axis": "z",
+     "n_index": 1
+    }
+   ]
+  },
+  {
+   "system": "KDP_c_midH",
+   "quantity": "Delta_n_1550nm_production_ar1083",
+   "value": "0.04799",
+   "unit": "-",
+   "inputs": {
+    "analysis/s2_20261202/linear/lin1550_s2.py": "d9ca7c111a0c24fca30e0bb17cb929b8",
+    "analysis/s2_20261202/linear/out/lin1550_s2.json": "e67dc8546f6e3a9a731d9de0045a16b8",
+    "results/stage3/KDP_c_midH/production_ar1083/optic_hse_analysis.json": "44048ef45aba5d90007a61d2e752ba97",
+    "scripts/optic_analysis.py": "f0726aba799e893061f3ff2c8b2d96e2"
+   },
+   "item": 1,
+   "point": "1550",
+   "full": 0.047989640064100225
+  },
+  {
+   "system": "KDP_c_midH",
+   "quantity": "n_principal_static_IPA_production_ar1083",
+   "value": "1.50878/1.55661/1.55661",
+   "unit": "-",
+   "inputs": {
+    "results/stage3/KDP_c_midH/production_ar1083/optic_hse_analysis.json": "44048ef45aba5d90007a61d2e752ba97"
+   },
+   "item": 1,
+   "point": "lowest_omega",
+   "full": [
+    1.50878262185114,
+    1.556608492845905,
+    1.556608492845905
+   ],
+   "axes": [
+    {
+     "axis": "z",
+     "n_index": 1
+    }
+   ]
+  },
+  {
+   "system": "KDP_c_midH",
+   "quantity": "Delta_n_static_IPA_production_ar1083",
+   "value": "0.04783",
+   "unit": "-",
+   "inputs": {
+    "results/stage3/KDP_c_midH/production_ar1083/optic_hse_analysis.json": "44048ef45aba5d90007a61d2e752ba97"
+   },
+   "item": 1,
+   "point": "lowest_omega",
+   "full": 0.047825870994764985
+  },
+  {
+   "system": "KDP_c_midH",
+   "quantity": "eps_inf_IPA_principal_production_ar1083",
+   "value": "2.27643/2.42303/2.42303",
+   "unit": "-",
+   "inputs": {
+    "results/stage3/KDP_c_midH/production_ar1083/optic_hse_analysis.json": "44048ef45aba5d90007a61d2e752ba97"
+   },
+   "item": 1,
+   "point": "lowest_omega",
+   "full": [
+    2.276425,
+    2.42303,
+    2.42303
+   ],
+   "axes": [
+    {
+     "axis": "z",
+     "n_index": 1
+    }
+   ]
+  },
+  {
+   "system": "SA_NO3",
+   "quantity": "n_principal_1064nm_production_ar1083",
+   "value": "1.57019/1.74195/1.75802",
+   "unit": "-",
+   "inputs": {
+    "results/stage3/SA_NO3/production_ar1083/optic_hse_analysis.json": "81730d4eb02993f24fc9bddac0eae84f"
+   },
+   "item": 1,
+   "point": "1064",
+   "full": [
+    1.5701878778921938,
+    1.7419524069890466,
+    1.7580190624401009
+   ],
+   "axes": [
+    {
+     "n_index": 1,
+     "vector": [
+      -0.7042276464572969,
+      0.0,
+      0.7099742403532797
+     ],
+     "angle_from_z_deg": -44.76718050818084,
+     "angle_from_c_deg": -27.72818050811833
+    },
+    {
+     "n_index": 2,
+     "axis": "y"
+    },
+    {
+     "n_index": 3,
+     "vector": [
+      0.7099742403532797,
+      0.0,
+      0.7042276464572969
+     ],
+     "angle_from_z_deg": 45.232819491819164,
+     "angle_from_c_deg": 62.27181949188167
+    }
+   ]
+  },
+  {
+   "system": "SA_NO3",
+   "quantity": "n_principal_532nm_production_ar1083",
+   "value": "1.58614/1.77544/1.79112",
+   "unit": "-",
+   "inputs": {
+    "results/stage3/SA_NO3/production_ar1083/optic_hse_analysis.json": "81730d4eb02993f24fc9bddac0eae84f"
+   },
+   "item": 1,
+   "point": "532",
+   "full": [
+    1.586135427137675,
+    1.775438795931896,
+    1.791124855403517
+   ],
+   "axes": [
+    {
+     "n_index": 1,
+     "vector": [
+      -0.7032817709499253,
+      0.0,
+      0.7109112115092411
+     ],
+     "angle_from_z_deg": -44.690897558783746,
+     "angle_from_c_deg": -27.651897558721235
+    },
+    {
+     "n_index": 2,
+     "axis": "y"
+    },
+    {
+     "n_index": 3,
+     "vector": [
+      0.7109112115092411,
+      0.0,
+      0.7032817709499253
+     ],
+     "angle_from_z_deg": 45.309102441216254,
+     "angle_from_c_deg": 62.34810244127877
+    }
+   ]
+  },
+  {
+   "system": "SA_NO3",
+   "quantity": "n_principal_546nm_production_ar1083",
+   "value": "1.58500/1.77299/1.78872",
+   "unit": "-",
+   "inputs": {
+    "results/stage3/SA_NO3/production_ar1083/optic_hse_analysis.json": "81730d4eb02993f24fc9bddac0eae84f"
+   },
+   "item": 1,
+   "point": "546",
+   "full": [
+    1.5849979219637302,
+    1.772994214379516,
+    1.788716776113391
+   ],
+   "axes": [
+    {
+     "n_index": 1,
+     "vector": [
+      -0.7033508470895781,
+      0.0,
+      0.7108428700482077
+     ],
+     "angle_from_z_deg": -44.696465007212964,
+     "angle_from_c_deg": -27.657465007150453
+    },
+    {
+     "n_index": 2,
+     "axis": "y"
+    },
+    {
+     "n_index": 3,
+     "vector": [
+      0.7108428700482077,
+      0.0,
+      0.7033508470895781
+     ],
+     "angle_from_z_deg": 45.30353499278704,
+     "angle_from_c_deg": 62.34253499284955
+    }
+   ]
+  },
+  {
+   "system": "SA_NO3",
+   "quantity": "n_principal_1550nm_production_ar1083",
+   "value": "1.56756/1.73659/1.75270",
+   "unit": "-",
+   "inputs": {
+    "analysis/s2_20261202/linear/lin1550_s2.py": "d9ca7c111a0c24fca30e0bb17cb929b8",
+    "analysis/s2_20261202/linear/out/lin1550_s2.json": "e67dc8546f6e3a9a731d9de0045a16b8",
+    "reports/item36_20261129/c/c1_lin/lin1550.json": "3322e25c6b754b479c1066a018fea17f",
+    "results/stage3/SA_NO3/production_ar1083/optic_hse_analysis.json": "81730d4eb02993f24fc9bddac0eae84f",
+    "scripts/optic_analysis.py": "f0726aba799e893061f3ff2c8b2d96e2"
+   },
+   "item": 1,
+   "point": "1550",
+   "full": [
+    1.5675601937371557,
+    1.7365924254066072,
+    1.7526971061197067
+   ],
+   "axes": [
+    {
+     "n_index": 1,
+     "vector": [
+      -0.7043781734425856,
+      0.0,
+      0.7098249000828913
+     ],
+     "angle_from_z_deg": -44.77932949557199,
+     "angle_from_c_deg": -27.74032949550948
+    },
+    {
+     "n_index": 2,
+     "axis": "y"
+    },
+    {
+     "n_index": 3,
+     "vector": [
+      0.7098249000828913,
+      0.0,
+      0.7043781734425856
+     ],
+     "angle_from_z_deg": 45.22067050442801,
+     "angle_from_c_deg": 62.259670504490515
+    }
+   ]
+  },
+  {
+   "system": "SA_NO3",
+   "quantity": "Delta_n_1550nm_production_ar1083",
+   "value": "0.18514",
+   "unit": "-",
+   "inputs": {
+    "analysis/s2_20261202/linear/lin1550_s2.py": "d9ca7c111a0c24fca30e0bb17cb929b8",
+    "analysis/s2_20261202/linear/out/lin1550_s2.json": "e67dc8546f6e3a9a731d9de0045a16b8",
+    "reports/item36_20261129/c/c1_lin/lin1550.json": "3322e25c6b754b479c1066a018fea17f",
+    "results/stage3/SA_NO3/production_ar1083/optic_hse_analysis.json": "81730d4eb02993f24fc9bddac0eae84f",
+    "scripts/optic_analysis.py": "f0726aba799e893061f3ff2c8b2d96e2"
+   },
+   "item": 6,
+   "point": "1550",
+   "full": 0.18513691238255103
+  },
+  {
+   "system": "SA_NO3",
+   "quantity": "n_principal_static_IPA_production_ar1083",
+   "value": "1.56526/1.73194/1.74807",
+   "unit": "-",
+   "inputs": {
+    "results/stage3/SA_NO3/production_ar1083/optic_hse_analysis.json": "81730d4eb02993f24fc9bddac0eae84f"
+   },
+   "item": 1,
+   "point": "lowest_omega",
+   "full": [
+    1.5652602814257917,
+    1.731936488442922,
+    1.7480692925026888
+   ],
+   "axes": [
+    {
+     "n_index": 1,
+     "vector": [
+      -0.7045080245370465,
+      0.0,
+      0.7096960218029325
+     ],
+     "angle_from_z_deg": -44.78981179215854,
+     "angle_from_c_deg": -27.750811792096027
+    },
+    {
+     "n_index": 2,
+     "axis": "y"
+    },
+    {
+     "n_index": 3,
+     "vector": [
+      0.7096960218029325,
+      0.0,
+      0.7045080245370465
+     ],
+     "angle_from_z_deg": 45.21018820784146,
+     "angle_from_c_deg": 62.24918820790397
+    }
+   ]
+  },
+  {
+   "system": "SA_NO3",
+   "quantity": "eps_inf_IPA_principal_production_ar1083",
+   "value": "2.45004/2.99960/3.05575",
+   "unit": "-",
+   "inputs": {
+    "results/stage3/SA_NO3/production_ar1083/optic_hse_analysis.json": "81730d4eb02993f24fc9bddac0eae84f"
+   },
+   "item": 1,
+   "point": "lowest_omega",
+   "full": [
+    2.4500397486091487,
+    2.999604,
+    3.0557462513908513
+   ],
+   "axes": [
+    {
+     "n_index": 1,
+     "vector": [
+      -0.7045080245370465,
+      0.0,
+      0.7096960218029325
+     ],
+     "angle_from_z_deg": -44.78981179215854,
+     "angle_from_c_deg": -27.750811792096027
+    },
+    {
+     "n_index": 2,
+     "axis": "y"
+    },
+    {
+     "n_index": 3,
+     "vector": [
+      0.7096960218029325,
+      0.0,
+      0.7045080245370465
+     ],
+     "angle_from_z_deg": 45.21018820784146,
+     "angle_from_c_deg": 62.24918820790397
+    }
+   ]
+  },
+  {
+   "system": "SA_H2PO4",
+   "quantity": "n_principal_1064nm_production_ar1083",
+   "value": "1.60487/1.69920/1.74791",
+   "unit": "-",
+   "inputs": {
+    "results/stage3/SA_H2PO4/production_ar1083/optic_hse_analysis.json": "0c13fb5e0abc66ad406da2b81caf1025"
+   },
+   "item": 1,
+   "point": "1064",
+   "full": [
+    1.6048749057112406,
+    1.6992024534794548,
+    1.7479098561087631
+   ],
+   "axes": [
+    {
+     "n_index": 1,
+     "vector": [
+      0.7763426762575765,
+      0.0,
+      -0.6303110732179974
+     ],
+     "angle_from_z_deg": -50.92692331568861,
+     "angle_from_c_deg": -39.859923315815394
+    },
+    {
+     "n_index": 2,
+     "axis": "y"
+    },
+    {
+     "n_index": 3,
+     "vector": [
+      0.6303110732179974,
+      0.0,
+      0.7763426762575765
+     ],
+     "angle_from_z_deg": 39.07307668431139,
+     "angle_from_c_deg": 50.140076684184606
+    }
+   ]
+  },
+  {
+   "system": "SA_H2PO4",
+   "quantity": "n_principal_532nm_production_ar1083",
+   "value": "1.62380/1.73125/1.78004",
+   "unit": "-",
+   "inputs": {
+    "results/stage3/SA_H2PO4/production_ar1083/optic_hse_analysis.json": "0c13fb5e0abc66ad406da2b81caf1025"
+   },
+   "item": 1,
+   "point": "532",
+   "full": [
+    1.6237968155578661,
+    1.73125040454462,
+    1.780036779459868
+   ],
+   "axes": [
+    {
+     "n_index": 1,
+     "vector": [
+      0.7823184575273452,
+      0.0,
+      -0.622878664759065
+     ],
+     "angle_from_z_deg": -51.47334408602288,
+     "angle_from_c_deg": -40.40634408614966
+    },
+    {
+     "n_index": 2,
+     "axis": "y"
+    },
+    {
+     "n_index": 3,
+     "vector": [
+      0.622878664759065,
+      0.0,
+      0.7823184575273452
+     ],
+     "angle_from_z_deg": 38.52665591397711,
+     "angle_from_c_deg": 49.59365591385033
+    }
+   ]
+  },
+  {
+   "system": "SA_H2PO4",
+   "quantity": "n_principal_546nm_production_ar1083",
+   "value": "1.62243/1.72889/1.77768",
+   "unit": "-",
+   "inputs": {
+    "results/stage3/SA_H2PO4/production_ar1083/optic_hse_analysis.json": "0c13fb5e0abc66ad406da2b81caf1025"
+   },
+   "item": 1,
+   "point": "546",
+   "full": [
+    1.6224318468805112,
+    1.7288859020667116,
+    1.7776771405204854
+   ],
+   "axes": [
+    {
+     "n_index": 1,
+     "vector": [
+      0.7818998305447179,
+      0.0,
+      -0.6234040864432487
+     ],
+     "angle_from_z_deg": -51.43485272702813,
+     "angle_from_c_deg": -40.36785272715491
+    },
+    {
+     "n_index": 2,
+     "axis": "y"
+    },
+    {
+     "n_index": 3,
+     "vector": [
+      0.6234040864432487,
+      0.0,
+      0.7818998305447179
+     ],
+     "angle_from_z_deg": 38.565147272971856,
+     "angle_from_c_deg": 49.632147272845074
+    }
+   ]
+  },
+  {
+   "system": "SA_H2PO4",
+   "quantity": "Delta_n_546nm_production_ar1083",
+   "value": "0.15525",
+   "unit": "-",
+   "inputs": {
+    "results/stage3/SA_H2PO4/production_ar1083/optic_hse_analysis.json": "0c13fb5e0abc66ad406da2b81caf1025"
+   },
+   "item": 1,
+   "point": "546",
+   "full": 0.1552452936399742
+  },
+  {
+   "system": "SA_H2PO4",
+   "quantity": "n_principal_1550nm_production_ar1083",
+   "value": "1.60180/1.69414/1.74280",
+   "unit": "-",
+   "inputs": {
+    "analysis/s2_20261202/linear/lin1550_s2.py": "d9ca7c111a0c24fca30e0bb17cb929b8",
+    "analysis/s2_20261202/linear/out/lin1550_s2.json": "e67dc8546f6e3a9a731d9de0045a16b8",
+    "results/stage3/SA_H2PO4/production_ar1083/optic_hse_analysis.json": "0c13fb5e0abc66ad406da2b81caf1025",
+    "scripts/optic_analysis.py": "f0726aba799e893061f3ff2c8b2d96e2"
+   },
+   "item": 1,
+   "point": "1550",
+   "full": [
+    1.6017971018575383,
+    1.6941353617147965,
+    1.7428003228580127
+   ],
+   "axes": [
+    {
+     "n_index": 1,
+     "vector": [
+      0.7753377699320236,
+      0.0,
+      -0.6315467856911605
+     ],
+     "angle_from_z_deg": -50.83566600222528,
+     "angle_from_c_deg": -39.76866600235206
+    },
+    {
+     "n_index": 2,
+     "axis": "y"
+    },
+    {
+     "n_index": 3,
+     "vector": [
+      0.6315467856911605,
+      0.0,
+      0.7753377699320236
+     ],
+     "angle_from_z_deg": 39.164333997774726,
+     "angle_from_c_deg": 50.23133399764795
+    }
+   ]
+  },
+  {
+   "system": "SA_H2PO4",
+   "quantity": "Delta_n_1550nm_production_ar1083",
+   "value": "0.14100",
+   "unit": "-",
+   "inputs": {
+    "analysis/s2_20261202/linear/lin1550_s2.py": "d9ca7c111a0c24fca30e0bb17cb929b8",
+    "analysis/s2_20261202/linear/out/lin1550_s2.json": "e67dc8546f6e3a9a731d9de0045a16b8",
+    "results/stage3/SA_H2PO4/production_ar1083/optic_hse_analysis.json": "0c13fb5e0abc66ad406da2b81caf1025",
+    "scripts/optic_analysis.py": "f0726aba799e893061f3ff2c8b2d96e2"
+   },
+   "item": 1,
+   "point": "1550",
+   "full": 0.14100322100047435
+  },
+  {
+   "system": "SA_H2PO4",
+   "quantity": "n_principal_static_IPA_production_ar1083",
+   "value": "1.59911/1.68975/1.73837",
+   "unit": "-",
+   "inputs": {
+    "results/stage3/SA_H2PO4/production_ar1083/optic_hse_analysis.json": "0c13fb5e0abc66ad406da2b81caf1025"
+   },
+   "item": 1,
+   "point": "lowest_omega",
+   "full": [
+    1.5991111957479338,
+    1.6897458388763678,
+    1.7383674478180997
+   ],
+   "axes": [
+    {
+     "n_index": 1,
+     "vector": [
+      0.7744543294481202,
+      0.0,
+      -0.6326298219330656
+     ],
+     "angle_from_z_deg": -50.75558636361535,
+     "angle_from_c_deg": -39.68858636374213
+    },
+    {
+     "n_index": 2,
+     "axis": "y"
+    },
+    {
+     "n_index": 3,
+     "vector": [
+      0.6326298219330656,
+      0.0,
+      0.7744543294481202
+     ],
+     "angle_from_z_deg": 39.24441363638465,
+     "angle_from_c_deg": 50.31141363625787
+    }
+   ]
+  },
+  {
+   "system": "SA_H2PO4",
+   "quantity": "eps_inf_IPA_principal_production_ar1083",
+   "value": "2.55716/2.85524/3.02192",
+   "unit": "-",
+   "inputs": {
+    "results/stage3/SA_H2PO4/production_ar1083/optic_hse_analysis.json": "0c13fb5e0abc66ad406da2b81caf1025"
+   },
+   "item": 1,
+   "point": "lowest_omega",
+   "full": [
+    2.5571566163663864,
+    2.855241,
+    3.0219213836336136
+   ],
+   "axes": [
+    {
+     "n_index": 1,
+     "vector": [
+      0.7744543294481202,
+      0.0,
+      -0.6326298219330656
+     ],
+     "angle_from_z_deg": -50.75558636361535,
+     "angle_from_c_deg": -39.68858636374213
+    },
+    {
+     "n_index": 2,
+     "axis": "y"
+    },
+    {
+     "n_index": 3,
+     "vector": [
+      0.6326298219330656,
+      0.0,
+      0.7744543294481202
+     ],
+     "angle_from_z_deg": 39.24441363638465,
+     "angle_from_c_deg": 50.31141363625787
+    }
+   ]
+  },
+  {
+   "system": "SA_ClO4",
+   "quantity": "n_principal_1064nm_a8_ar1083",
+   "value": "1.66723/1.69671/1.79757",
+   "unit": "-",
+   "inputs": {
+    "results/stage3/SA_ClO4/a8_ar1083/optic_hse_nbs2024_analysis.json": "ae795c508b81b16c3b86f76f0c9f9b65"
+   },
+   "item": 1,
+   "point": "1064",
+   "full": [
+    1.6672273376902602,
+    1.6967132748059175,
+    1.7975671999406089
+   ],
+   "axes": [
+    {
+     "n_index": 1,
+     "vector": [
+      0.8931047451019045,
+      0.0,
+      0.44984876822823683
+     ],
+     "angle_from_z_deg": 63.26601850823123,
+     "angle_from_c_deg": 66.98201850799559
+    },
+    {
+     "n_index": 2,
+     "axis": "y"
+    },
+    {
+     "n_index": 3,
+     "vector": [
+      -0.44984876822823683,
+      0.0,
+      0.8931047451019045
+     ],
+     "angle_from_z_deg": -26.733981491768777,
+     "angle_from_c_deg": -23.01798149200441
+    }
+   ]
+  },
+  {
+   "system": "SA_ClO4",
+   "quantity": "n_principal_532nm_a8_ar1083",
+   "value": "1.68989/1.72183/1.83782",
+   "unit": "-",
+   "inputs": {
+    "results/stage3/SA_ClO4/a8_ar1083/optic_hse_nbs2024_analysis.json": "ae795c508b81b16c3b86f76f0c9f9b65"
+   },
+   "item": 1,
+   "point": "532",
+   "full": [
+    1.6898903607139157,
+    1.7218307356707772,
+    1.8378187518613875
+   ],
+   "axes": [
+    {
+     "n_index": 1,
+     "vector": [
+      0.8984117932325109,
+      0.0,
+      0.4391540160134531
+     ],
+     "angle_from_z_deg": 63.950083514482685,
+     "angle_from_c_deg": 67.66608351424705
+    },
+    {
+     "n_index": 2,
+     "axis": "y"
+    },
+    {
+     "n_index": 3,
+     "vector": [
+      -0.4391540160134531,
+      0.0,
+      0.8984117932325109
+     ],
+     "angle_from_z_deg": -26.049916485517326,
+     "angle_from_c_deg": -22.333916485752958
+    }
+   ]
+  },
+  {
+   "system": "SA_ClO4",
+   "quantity": "n_principal_546nm_a8_ar1083",
+   "value": "1.68825/1.72001/1.83484",
+   "unit": "-",
+   "inputs": {
+    "results/stage3/SA_ClO4/a8_ar1083/optic_hse_nbs2024_analysis.json": "ae795c508b81b16c3b86f76f0c9f9b65"
+   },
+   "item": 1,
+   "point": "546",
+   "full": [
+    1.6882499423990647,
+    1.7200096944483605,
+    1.83483864503408
+   ],
+   "axes": [
+    {
+     "n_index": 1,
+     "vector": [
+      0.8980449523220169,
+      0.0,
+      0.4399036981078319
+     ],
+     "angle_from_z_deg": 63.90226313962836,
+     "angle_from_c_deg": 67.61826313939272
+    },
+    {
+     "n_index": 2,
+     "axis": "y"
+    },
+    {
+     "n_index": 3,
+     "vector": [
+      -0.4399036981078319,
+      0.0,
+      0.8980449523220169
+     ],
+     "angle_from_z_deg": -26.09773686037164,
+     "angle_from_c_deg": -22.381736860607273
+    }
+   ]
+  },
+  {
+   "system": "SA_ClO4",
+   "quantity": "Delta_n_546nm_a8_ar1083",
+   "value": "0.14659",
+   "unit": "-",
+   "inputs": {
+    "results/stage3/SA_ClO4/a8_ar1083/optic_hse_nbs2024_analysis.json": "ae795c508b81b16c3b86f76f0c9f9b65"
+   },
+   "item": 1,
+   "point": "546",
+   "full": 0.14658870263501522
+  },
+  {
+   "system": "SA_ClO4",
+   "quantity": "n_principal_1550nm_a8_ar1083",
+   "value": "1.66356/1.69265/1.79123",
+   "unit": "-",
+   "inputs": {
+    "analysis/s2_20261202/linear/lin1550_s2.py": "d9ca7c111a0c24fca30e0bb17cb929b8",
+    "analysis/s2_20261202/linear/out/lin1550_s2.json": "e67dc8546f6e3a9a731d9de0045a16b8",
+    "results/stage3/SA_ClO4/a8_ar1083/optic_hse_nbs2024_analysis.json": "ae795c508b81b16c3b86f76f0c9f9b65",
+    "scripts/optic_analysis.py": "f0726aba799e893061f3ff2c8b2d96e2"
+   },
+   "item": 1,
+   "point": "1550",
+   "full": [
+    1.6635559779750404,
+    1.692654566616739,
+    1.7912304744939704
+   ],
+   "axes": [
+    {
+     "n_index": 1,
+     "vector": [
+      0.8921958726355518,
+      0.0,
+      0.45164867413963045
+     ],
+     "angle_from_z_deg": 63.15048953089428,
+     "angle_from_c_deg": 66.86648953065865
+    },
+    {
+     "n_index": 2,
+     "axis": "y"
+    },
+    {
+     "n_index": 3,
+     "vector": [
+      -0.45164867413963045,
+      0.0,
+      0.8921958726355518
+     ],
+     "angle_from_z_deg": -26.849510469105716,
+     "angle_from_c_deg": -23.13351046934135
+    }
+   ]
+  },
+  {
+   "system": "SA_ClO4",
+   "quantity": "Delta_n_1550nm_a8_ar1083",
+   "value": "0.12767",
+   "unit": "-",
+   "inputs": {
+    "analysis/s2_20261202/linear/lin1550_s2.py": "d9ca7c111a0c24fca30e0bb17cb929b8",
+    "analysis/s2_20261202/linear/out/lin1550_s2.json": "e67dc8546f6e3a9a731d9de0045a16b8",
+    "results/stage3/SA_ClO4/a8_ar1083/optic_hse_nbs2024_analysis.json": "ae795c508b81b16c3b86f76f0c9f9b65",
+    "scripts/optic_analysis.py": "f0726aba799e893061f3ff2c8b2d96e2"
+   },
+   "item": 1,
+   "point": "1550",
+   "full": 0.12767449651893004
+  },
+  {
+   "system": "SA_ClO4",
+   "quantity": "n_principal_static_IPA_a8_ar1083",
+   "value": "1.66036/1.68912/1.78575",
+   "unit": "-",
+   "inputs": {
+    "results/stage3/SA_ClO4/a8_ar1083/optic_hse_nbs2024_analysis.json": "ae795c508b81b16c3b86f76f0c9f9b65"
+   },
+   "item": 1,
+   "point": "lowest_omega",
+   "full": [
+    1.6603560107099355,
+    1.689119297148665,
+    1.7857479994947183
+   ],
+   "axes": [
+    {
+     "n_index": 1,
+     "vector": [
+      0.8913920480444543,
+      0.0,
+      0.45323307103863597
+     ],
+     "angle_from_z_deg": 63.048695578988976,
+     "angle_from_c_deg": 66.76469557875335
+    },
+    {
+     "n_index": 2,
+     "axis": "y"
+    },
+    {
+     "n_index": 3,
+     "vector": [
+      -0.45323307103863597,
+      0.0,
+      0.8913920480444543
+     ],
+     "angle_from_z_deg": -26.951304421011024,
+     "angle_from_c_deg": -23.235304421246656
+    }
+   ]
+  },
+  {
+   "system": "SA_ClO4",
+   "quantity": "eps_inf_IPA_principal_a8_ar1083",
+   "value": "2.75678/2.85312/3.18890",
+   "unit": "-",
+   "inputs": {
+    "results/stage3/SA_ClO4/a8_ar1083/optic_hse_nbs2024_analysis.json": "ae795c508b81b16c3b86f76f0c9f9b65"
+   },
+   "item": 1,
+   "point": "lowest_omega",
+   "full": [
+    2.756782082300612,
+    2.853124,
+    3.188895917699388
+   ],
+   "axes": [
+    {
+     "n_index": 1,
+     "vector": [
+      0.8913920480444543,
+      0.0,
+      0.45323307103863597
+     ],
+     "angle_from_z_deg": 63.048695578988976,
+     "angle_from_c_deg": 66.76469557875335
+    },
+    {
+     "n_index": 2,
+     "axis": "y"
+    },
+    {
+     "n_index": 3,
+     "vector": [
+      -0.45323307103863597,
+      0.0,
+      0.8913920480444543
+     ],
+     "angle_from_z_deg": -26.951304421011024,
+     "angle_from_c_deg": -23.235304421246656
+    }
+   ]
+  },
+  {
+   "system": "SA_Cl",
+   "quantity": "n_principal_1064nm_v4_ar1083",
+   "value": "1.57898/1.75360/1.78589",
+   "unit": "-",
+   "inputs": {
+    "results/stage3/SA_Cl/msi_reruns_ar1083/optic_hse_analysis.json": "e85efcea4b554de375b7bb42d5302de5"
+   },
+   "item": 1,
+   "point": "1064",
+   "full": [
+    1.578984792107941,
+    1.7536030797460995,
+    1.7858863522302257
+   ],
+   "axes": [
+    {
+     "n_index": 1,
+     "axis": "y"
+    },
+    {
+     "n_index": 2,
+     "axis": "z"
+    },
+    {
+     "n_index": 3,
+     "axis": "x"
+    }
+   ]
+  },
+  {
+   "system": "SA_Cl",
+   "quantity": "n_principal_532nm_v4_ar1083",
+   "value": "1.59570/1.79089/1.82413",
+   "unit": "-",
+   "inputs": {
+    "results/stage3/SA_Cl/msi_reruns_ar1083/optic_hse_analysis.json": "e85efcea4b554de375b7bb42d5302de5"
+   },
+   "item": 1,
+   "point": "532",
+   "full": [
+    1.595699497031893,
+    1.7908877443458282,
+    1.8241335072159632
+   ],
+   "axes": [
+    {
+     "n_index": 1,
+     "axis": "y"
+    },
+    {
+     "n_index": 2,
+     "axis": "z"
+    },
+    {
+     "n_index": 3,
+     "axis": "x"
+    }
+   ]
+  },
+  {
+   "system": "SA_Cl",
+   "quantity": "n_principal_546nm_v4_ar1083",
+   "value": "1.59451/1.78814/1.82132",
+   "unit": "-",
+   "inputs": {
+    "results/stage3/SA_Cl/msi_reruns_ar1083/optic_hse_analysis.json": "e85efcea4b554de375b7bb42d5302de5"
+   },
+   "item": 1,
+   "point": "546",
+   "full": [
+    1.5945096104215477,
+    1.7881397646846808,
+    1.8213233831037914
+   ],
+   "axes": [
+    {
+     "n_index": 1,
+     "axis": "y"
+    },
+    {
+     "n_index": 2,
+     "axis": "z"
+    },
+    {
+     "n_index": 3,
+     "axis": "x"
+    }
+   ]
+  },
+  {
+   "system": "SA_Cl",
+   "quantity": "Delta_n_546nm_v4_ar1083",
+   "value": "0.22681",
+   "unit": "-",
+   "inputs": {
+    "results/stage3/SA_Cl/msi_reruns_ar1083/optic_hse_analysis.json": "e85efcea4b554de375b7bb42d5302de5"
+   },
+   "item": 1,
+   "point": "546",
+   "full": 0.22681377268224368
+  },
+  {
+   "system": "SA_Cl",
+   "quantity": "n_principal_1550nm_v4_ar1083",
+   "value": "1.57622/1.74770/1.77981",
+   "unit": "-",
+   "inputs": {
+    "analysis/s2_20261202/linear/out/lin1550_s2.json": "e67dc8546f6e3a9a731d9de0045a16b8",
+    "results/stage3/SA_Cl/msi_reruns_ar1083/optic_hse_analysis.json": "e85efcea4b554de375b7bb42d5302de5",
+    "results/stage3/SA_Cl/msi_reruns_ar1083/optic_hse_lin1550.json": "e63f13d214e589962cc8f4517fe3f003"
+   },
+   "item": 1,
+   "point": "1550",
+   "full": [
+    1.5762229439398683,
+    1.7477007001011406,
+    1.7798085514209736
+   ],
+   "axes": [
+    {
+     "n_index": 1,
+     "axis": "y"
+    },
+    {
+     "n_index": 2,
+     "axis": "z"
+    },
+    {
+     "n_index": 3,
+     "axis": "x"
+    }
+   ]
+  },
+  {
+   "system": "SA_Cl",
+   "quantity": "n_principal_static_IPA_v4_ar1083",
+   "value": "1.57380/1.74259/1.77454",
+   "unit": "-",
+   "inputs": {
+    "results/stage3/SA_Cl/msi_reruns_ar1083/optic_hse_analysis.json": "e85efcea4b554de375b7bb42d5302de5"
+   },
+   "item": 1,
+   "point": "lowest_omega",
+   "full": [
+    1.5738036726351863,
+    1.7425868701444989,
+    1.7745376862721174
+   ],
+   "axes": [
+    {
+     "n_index": 1,
+     "axis": "y"
+    },
+    {
+     "n_index": 2,
+     "axis": "z"
+    },
+    {
+     "n_index": 3,
+     "axis": "x"
+    }
+   ]
+  },
+  {
+   "system": "SA_Cl",
+   "quantity": "eps_inf_IPA_principal_v4_ar1083",
+   "value": "2.47686/3.03661/3.14898",
+   "unit": "-",
+   "inputs": {
+    "results/stage3/SA_Cl/msi_reruns_ar1083/optic_hse_analysis.json": "e85efcea4b554de375b7bb42d5302de5"
+   },
+   "item": 1,
+   "point": "lowest_omega",
+   "full": [
+    2.4768580000000004,
+    3.0366090000000003,
+    3.148984
+   ],
+   "axes": [
+    {
+     "n_index": 1,
+     "axis": "y"
+    },
+    {
+     "n_index": 2,
+     "axis": "z"
+    },
+    {
+     "n_index": 3,
+     "axis": "x"
+    }
+   ]
+  },
+  {
+   "system": "SA_SO4",
+   "quantity": "n_principal_1064nm_v4_ar1083",
+   "value": "1.64448/1.70375/1.78316",
+   "unit": "-",
+   "inputs": {
+    "results/stage3/SA_SO4/msi_reruns_ar1083/optic_hse_analysis.json": "c6a6cf8106af649fdc07a2a6e4be3913"
+   },
+   "item": 1,
+   "point": "1064",
+   "full": [
+    1.6444840448960034,
+    1.7037474373194632,
+    1.7831582984527092
+   ],
+   "axes": [
+    {
+     "n_index": 1,
+     "axis": "y"
+    },
+    {
+     "n_index": 2,
+     "axis": "x"
+    },
+    {
+     "n_index": 3,
+     "axis": "z"
+    }
+   ]
+  },
+  {
+   "system": "SA_SO4",
+   "quantity": "n_principal_532nm_v4_ar1083",
+   "value": "1.66484/1.72970/1.82197",
+   "unit": "-",
+   "inputs": {
+    "results/stage3/SA_SO4/msi_reruns_ar1083/optic_hse_analysis.json": "c6a6cf8106af649fdc07a2a6e4be3913"
+   },
+   "item": 1,
+   "point": "532",
+   "full": [
+    1.6648363567482667,
+    1.7297047697430776,
+    1.8219746574903999
+   ],
+   "axes": [
+    {
+     "n_index": 1,
+     "axis": "y"
+    },
+    {
+     "n_index": 2,
+     "axis": "x"
+    },
+    {
+     "n_index": 3,
+     "axis": "z"
+    }
+   ]
+  },
+  {
+   "system": "SA_SO4",
+   "quantity": "n_principal_546nm_v4_ar1083",
+   "value": "1.66337/1.72782/1.81911",
+   "unit": "-",
+   "inputs": {
+    "results/stage3/SA_SO4/msi_reruns_ar1083/optic_hse_analysis.json": "c6a6cf8106af649fdc07a2a6e4be3913"
+   },
+   "item": 1,
+   "point": "546",
+   "full": [
+    1.6633735559087626,
+    1.7278239531756203,
+    1.8191110407213464
+   ],
+   "axes": [
+    {
+     "n_index": 1,
+     "axis": "y"
+    },
+    {
+     "n_index": 2,
+     "axis": "x"
+    },
+    {
+     "n_index": 3,
+     "axis": "z"
+    }
+   ]
+  },
+  {
+   "system": "SA_SO4",
+   "quantity": "Delta_n_546nm_v4_ar1083",
+   "value": "0.15574",
+   "unit": "-",
+   "inputs": {
+    "results/stage3/SA_SO4/msi_reruns_ar1083/optic_hse_analysis.json": "c6a6cf8106af649fdc07a2a6e4be3913"
+   },
+   "item": 1,
+   "point": "546",
+   "full": 0.15573748481258387
+  },
+  {
+   "system": "SA_SO4",
+   "quantity": "n_principal_1550nm_v4_ar1083",
+   "value": "1.64116/1.69955/1.77702",
+   "unit": "-",
+   "inputs": {
+    "analysis/s2_20261202/linear/out/lin1550_s2.json": "e67dc8546f6e3a9a731d9de0045a16b8",
+    "results/stage3/SA_SO4/msi_reruns_ar1083/optic_hse_analysis.json": "c6a6cf8106af649fdc07a2a6e4be3913",
+    "results/stage3/SA_SO4/msi_reruns_ar1083/optic_hse_lin1550.json": "fdd0e08e8c4a55f6fc3220d4c8f1a7dd"
+   },
+   "item": 1,
+   "point": "1550",
+   "full": [
+    1.6411600156449746,
+    1.6995509269148437,
+    1.7770217885010373
+   ],
+   "axes": [
+    {
+     "n_index": 1,
+     "axis": "y"
+    },
+    {
+     "n_index": 2,
+     "axis": "x"
+    },
+    {
+     "n_index": 3,
+     "axis": "z"
+    }
+   ]
+  },
+  {
+   "system": "SA_SO4",
+   "quantity": "n_principal_static_IPA_v4_ar1083",
+   "value": "1.63826/1.69590/1.77171",
+   "unit": "-",
+   "inputs": {
+    "results/stage3/SA_SO4/msi_reruns_ar1083/optic_hse_analysis.json": "c6a6cf8106af649fdc07a2a6e4be3913"
+   },
+   "item": 1,
+   "point": "lowest_omega",
+   "full": [
+    1.6382563901904976,
+    1.695895928410703,
+    1.7717070864000064
+   ],
+   "axes": [
+    {
+     "n_index": 1,
+     "axis": "y"
+    },
+    {
+     "n_index": 2,
+     "axis": "x"
+    },
+    {
+     "n_index": 3,
+     "axis": "z"
+    }
+   ]
+  },
+  {
+   "system": "SA_SO4",
+   "quantity": "eps_inf_IPA_principal_v4_ar1083",
+   "value": "2.68388/2.87606/3.13895",
+   "unit": "-",
+   "inputs": {
+    "results/stage3/SA_SO4/msi_reruns_ar1083/optic_hse_analysis.json": "c6a6cf8106af649fdc07a2a6e4be3913"
+   },
+   "item": 1,
+   "point": "lowest_omega",
+   "full": [
+    2.683884,
+    2.876063,
+    3.138946
+   ],
+   "axes": [
+    {
+     "n_index": 1,
+     "axis": "y"
+    },
+    {
+     "n_index": 2,
+     "axis": "x"
+    },
+    {
+     "n_index": 3,
+     "axis": "z"
+    }
+   ]
+  },
+  {
+   "system": "KDP_a_Fdd2",
+   "quantity": "Delta_n_1064nm_with_lattice_term_production_ar1083",
+   "value": "0.04235",
+   "unit": "-",
+   "inputs": {
+    "reports/gonogo/GONOGO_TABLE.csv": "f5ef9b1777bda8838101298b8d4d0f1e",
+    "results/stage3/KDP_a_Fdd2/production_ar1083/optic_hse_analysis.json": "6105ddfb9904e666df1650fbcf0dee54",
+    "validation/ph_rescue_20261119/results/KDP_a_Fdd2/KDP_a_Fdd2_ph_gamma_analysis.json": "d6f4706aef70aea1e807ec92721f4c9b"
+   },
+   "item": 3,
+   "point": "1064",
+   "full": 0.04235485269622696,
+   "term": -0.008906723190609478,
+   "base": 0.05126157588683644
+  },
+  {
+   "system": "KDP_a_Fdd2",
+   "quantity": "Delta_n_532nm_with_lattice_term_production_ar1083",
+   "value": "0.05044",
+   "unit": "-",
+   "inputs": {
+    "reports/gonogo/GONOGO_TABLE.csv": "f5ef9b1777bda8838101298b8d4d0f1e",
+    "results/stage3/KDP_a_Fdd2/production_ar1083/optic_hse_analysis.json": "6105ddfb9904e666df1650fbcf0dee54",
+    "validation/ph_rescue_20261119/results/KDP_a_Fdd2/KDP_a_Fdd2_ph_gamma_analysis.json": "d6f4706aef70aea1e807ec92721f4c9b"
+   },
+   "item": 3,
+   "point": "532",
+   "full": 0.05043881936807715,
+   "term": -0.002131362409651283,
+   "base": 0.05257018177772843
+  },
+  {
+   "system": "KDP_b_ice",
+   "quantity": "Delta_n_1064nm_with_lattice_term_production_ar1083",
+   "value": "0.02953",
+   "unit": "-",
+   "inputs": {
+    "reports/gonogo/GONOGO_TABLE.csv": "f5ef9b1777bda8838101298b8d4d0f1e",
+    "results/stage3/KDP_b_ice/production_ar1083/optic_hse_analysis.json": "eeae75c74237faaae119a87ee484a1a8",
+    "validation/ph_rescue_20261119/results/KDP_b_ice/KDP_b_ice_ph_gamma_analysis.json": "b867ad484717cdb954675f6ddbe02200"
+   },
+   "item": 3,
+   "point": "1064",
+   "full": 0.029527922436555665,
+   "term": -0.008968292171086523,
+   "base": 0.03849621460764219
+  },
+  {
+   "system": "KDP_b_ice",
+   "quantity": "Delta_n_532nm_with_lattice_term_production_ar1083",
+   "value": "0.03710",
+   "unit": "-",
+   "inputs": {
+    "reports/gonogo/GONOGO_TABLE.csv": "f5ef9b1777bda8838101298b8d4d0f1e",
+    "results/stage3/KDP_b_ice/production_ar1083/optic_hse_analysis.json": "eeae75c74237faaae119a87ee484a1a8",
+    "validation/ph_rescue_20261119/results/KDP_b_ice/KDP_b_ice_ph_gamma_analysis.json": "b867ad484717cdb954675f6ddbe02200"
+   },
+   "item": 3,
+   "point": "532",
+   "full": 0.03709647489386514,
+   "term": -0.0021507691217763636,
+   "base": 0.0392472440156415
+  },
+  {
+   "system": "SA_NO3",
+   "quantity": "Delta_n_1064nm_with_lattice_term_production_ar1083",
+   "value": "0.18763",
+   "unit": "-",
+   "inputs": {
+    "reports/gonogo/GONOGO_TABLE.csv": "f5ef9b1777bda8838101298b8d4d0f1e",
+    "results/stage3/SA_NO3/production_ar1083/optic_hse_analysis.json": "81730d4eb02993f24fc9bddac0eae84f",
+    "results/stage4/SA_NO3/b5_gamma/SA_NO3_ph_gamma_analysis.json": "2bd41199279f7067553633921c9ccfd6"
+   },
+   "item": 3,
+   "point": "1064",
+   "full": 0.18762975516403468,
+   "term": -0.00020142938387235354,
+   "base": 0.18783118454790704
+  },
+  {
+   "system": "SA_NO3",
+   "quantity": "Delta_n_532nm_with_lattice_term_production_ar1083",
+   "value": "0.20495",
+   "unit": "-",
+   "inputs": {
+    "reports/gonogo/GONOGO_TABLE.csv": "f5ef9b1777bda8838101298b8d4d0f1e",
+    "results/stage3/SA_NO3/production_ar1083/optic_hse_analysis.json": "81730d4eb02993f24fc9bddac0eae84f",
+    "results/stage4/SA_NO3/b5_gamma/SA_NO3_ph_gamma_analysis.json": "2bd41199279f7067553633921c9ccfd6"
+   },
+   "item": 3,
+   "point": "532",
+   "full": 0.20494655900407022,
+   "term": -4.286926177177186e-05,
+   "base": 0.204989428265842
+  },
+  {
+   "system": "SA_H2PO4",
+   "quantity": "Delta_n_1064nm_with_lattice_term_production_ar1083",
+   "value": "0.14254",
+   "unit": "-",
+   "inputs": {
+    "reports/gonogo/GONOGO_TABLE.csv": "f5ef9b1777bda8838101298b8d4d0f1e",
+    "results/stage3/SA_H2PO4/production_ar1083/optic_hse_analysis.json": "0c13fb5e0abc66ad406da2b81caf1025",
+    "results/stage4/SA_H2PO4/b5_gamma/SA_H2PO4_ph_gamma_analysis.json": "89df86eed7581e405bd65b9c36203fdd"
+   },
+   "item": 3,
+   "point": "1064",
+   "full": 0.1425400539227888,
+   "term": -0.0004948964747337747,
+   "base": 0.14303495039752256
+  },
+  {
+   "system": "SA_H2PO4",
+   "quantity": "Delta_n_532nm_with_lattice_term_production_ar1083",
+   "value": "0.15616",
+   "unit": "-",
+   "inputs": {
+    "reports/gonogo/GONOGO_TABLE.csv": "f5ef9b1777bda8838101298b8d4d0f1e",
+    "results/stage3/SA_H2PO4/production_ar1083/optic_hse_analysis.json": "0c13fb5e0abc66ad406da2b81caf1025",
+    "results/stage4/SA_H2PO4/b5_gamma/SA_H2PO4_ph_gamma_analysis.json": "89df86eed7581e405bd65b9c36203fdd"
+   },
+   "item": 3,
+   "point": "532",
+   "full": 0.15615750643855364,
+   "term": -8.245746344814897e-05,
+   "base": 0.1562399639020018
+  },
+  {
+   "system": "SA_ClO4",
+   "quantity": "Delta_n_1064nm_with_lattice_term_a8_ar1083",
+   "value": "0.13031",
+   "unit": "-",
+   "inputs": {
+    "reports/gonogo/GONOGO_TABLE.csv": "f5ef9b1777bda8838101298b8d4d0f1e",
+    "results/stage3/SA_ClO4/a8_ar1083/optic_hse_nbs2024_analysis.json": "ae795c508b81b16c3b86f76f0c9f9b65",
+    "results/stage4/SA_ClO4/b5_gamma/SA_ClO4_ph_gamma_analysis.json": "c9535555cc3c8df17efc8c9157dccdb2"
+   },
+   "item": 3,
+   "point": "1064",
+   "full": 0.13030618856880527,
+   "term": -3.367368154338912e-05,
+   "base": 0.13033986225034866
+  },
+  {
+   "system": "SA_ClO4",
+   "quantity": "Delta_n_532nm_with_lattice_term_a8_ar1083",
+   "value": "0.14792",
+   "unit": "-",
+   "inputs": {
+    "reports/gonogo/GONOGO_TABLE.csv": "f5ef9b1777bda8838101298b8d4d0f1e",
+    "results/stage3/SA_ClO4/a8_ar1083/optic_hse_nbs2024_analysis.json": "ae795c508b81b16c3b86f76f0c9f9b65",
+    "results/stage4/SA_ClO4/b5_gamma/SA_ClO4_ph_gamma_analysis.json": "c9535555cc3c8df17efc8c9157dccdb2"
+   },
+   "item": 3,
+   "point": "532",
+   "full": 0.14791926713300985,
+   "term": -9.124014461958652e-06,
+   "base": 0.1479283911474718
+  },
+  {
+   "system": "KDP_a_Fdd2",
+   "quantity": "Delta_n_1064nm_scissor_sensitivity_production_ar1083",
+   "value": "+2.1/-2.0",
+   "unit": "%",
+   "inputs": {
+    "results/stage2/KDP_a_Fdd2/scissor_nc.json": "fd09be471d14c40694825f5cc6cbb575",
+    "results/stage3/KDP_a_Fdd2/production_ar1083/optic_hse_analysis.json": "6105ddfb9904e666df1650fbcf0dee54",
+    "results/stage3/KDP_a_Fdd2/production_ar1083/optic_hse_minus300meV_analysis.json": "9cec87e9be99cb683cbadaa944e32541",
+    "results/stage3/KDP_a_Fdd2/production_ar1083/optic_hse_plus300meV_analysis.json": "b68b66c7bd7bd043e8a5cf8af356e746"
+   },
+   "item": 4,
+   "point": "1064",
+   "full": [
+    2.132063239309675,
+    -2.0376008653746673
+   ],
+   "delta_n": [
+    0.05235450510221051,
+    0.05126157588683644,
+    0.05021706957296157
+   ]
+  },
+  {
+   "system": "KDP_b_ice",
+   "quantity": "Delta_n_1064nm_scissor_sensitivity_production_ar1083",
+   "value": "+1.9/-1.8",
+   "unit": "%",
+   "inputs": {
+    "results/stage2/KDP_b_ice/scissor_nc.json": "0fc2dfa514e319fda4f547cd10e5a660",
+    "results/stage3/KDP_b_ice/production_ar1083/optic_hse_analysis.json": "eeae75c74237faaae119a87ee484a1a8",
+    "results/stage3/KDP_b_ice/production_ar1083/optic_hse_minus300meV_analysis.json": "55aa42b894576f8b753a95f61cc344e4",
+    "results/stage3/KDP_b_ice/production_ar1083/optic_hse_plus300meV_analysis.json": "f65264e60613b51a1ea462a7a149ed9b"
+   },
+   "item": 4,
+   "point": "1064",
+   "full": [
+    1.858581791501786,
+    -1.7886037482208632
+   ],
+   "delta_n": [
+    0.039211698242757276,
+    0.03849621460764219,
+    0.03780766987024675
+   ]
+  },
+  {
+   "system": "SA_NO3",
+   "quantity": "Delta_n_1064nm_scissor_sensitivity_production_ar1083",
+   "value": "+4.1/-3.7",
+   "unit": "%",
+   "inputs": {
+    "results/stage2/SA_NO3/scissor_nc.json": "50481a5951658ffa7f858c3721b72183",
+    "results/stage3/SA_NO3/production_ar1083/optic_hse_analysis.json": "81730d4eb02993f24fc9bddac0eae84f",
+    "results/stage3/SA_NO3/production_ar1083/optic_hse_minus300meV_analysis.json": "3e10a96f4b2291659fcebb2f95b1f1b4",
+    "results/stage3/SA_NO3/production_ar1083/optic_hse_plus300meV_analysis.json": "bc4fd850ee96b196f32cb2e2cff0a483"
+   },
+   "item": 4,
+   "point": "1064",
+   "full": [
+    4.073881586021908,
+    -3.71800956942495
+   ],
+   "delta_n": [
+    0.19548320458801105,
+    0.18783118454790704,
+    0.18084760313205162
+   ]
+  },
+  {
+   "system": "SA_H2PO4",
+   "quantity": "Delta_n_1064nm_scissor_sensitivity_production_ar1083",
+   "value": "+4.0/-3.6",
+   "unit": "%",
+   "inputs": {
+    "results/stage2/SA_H2PO4/scissor_nc.json": "ae4f010a8c3393f0edb85c002a13fd66",
+    "results/stage3/SA_H2PO4/production_ar1083/optic_hse_analysis.json": "0c13fb5e0abc66ad406da2b81caf1025",
+    "results/stage3/SA_H2PO4/production_ar1083/optic_hse_minus300meV_analysis.json": "887628f391610d0493c79ce24f8d6d23",
+    "results/stage3/SA_H2PO4/production_ar1083/optic_hse_plus300meV_analysis.json": "33eca53ada55173c29b9155399862545"
+   },
+   "item": 4,
+   "point": "1064",
+   "full": [
+    3.980577117558656,
+    -3.616558951877912
+   ],
+   "delta_n": [
+    0.14872856690315772,
+    0.14303495039752256,
+    0.13786200709460683
+   ]
+  },
+  {
+   "system": "SA_ClO4",
+   "quantity": "Delta_n_1064nm_scissor_sensitivity_a8_ar1083",
+   "value": "+5.1/-4.6",
+   "unit": "%",
+   "inputs": {
+    "results/stage2/SA_ClO4/scissor_nc.json": "27801a01c0757b71f125b9cb8bd5cafd",
+    "results/stage3/SA_ClO4/a8_ar1083/optic_hse_minus300meV_nbs2024_analysis.json": "c1e3fbc51e6939d9ab1044fb41bfff29",
+    "results/stage3/SA_ClO4/a8_ar1083/optic_hse_nbs2024_analysis.json": "ae795c508b81b16c3b86f76f0c9f9b65",
+    "results/stage3/SA_ClO4/a8_ar1083/optic_hse_plus300meV_nbs2024_analysis.json": "e43233dea57b777ba339ca9966b85253"
+   },
+   "item": 4,
+   "point": "1064",
+   "full": [
+    5.144882590117329,
+    -4.609757489247499
+   ],
+   "delta_n": [
+    0.13704569513124976,
+    0.13033986225034866,
+    0.12433151068878834
+   ]
+  },
+  {
+   "system": "SA_Cl",
+   "quantity": "nband_sum_scan_max_rel_change_Re_eps_ii_1064nm_532nm_1224_1632_v4_ar1083",
+   "value": "0.497/0.488",
+   "unit": "%",
+   "inputs": {
+    "results/stage3/SA_Cl/msi_reruns_ar1083/band_check_linear.json": "9be6ec74b64c05bd056bdcfab65b893e",
+    "results/stage3/SA_Cl/msi_reruns_ar1083/optic_hse_analysis.json": "e85efcea4b554de375b7bb42d5302de5",
+    "results/stage3/SA_Cl/msi_reruns_ar1083/optic_hse_nbs1224_analysis.json": "6c62de5400778ffedf2334996cf5113b"
+   },
+   "item": 5,
+   "step": [
+    1224,
+    1632
+   ],
+   "full": [
+    0.4970449839887254,
+    0.4876275971954425
+   ],
+   "verdict": "PASS",
+   "addition": false
+  },
+  {
+   "system": "SA_Cl",
+   "quantity": "nband_sum_scan_abs_change_Delta_n_1064nm_1224_1632_v4_ar1083",
+   "value": "-0.00160",
+   "unit": "-",
+   "inputs": {
+    "results/stage3/SA_Cl/msi_reruns_ar1083/band_check_linear.json": "9be6ec74b64c05bd056bdcfab65b893e",
+    "results/stage3/SA_Cl/msi_reruns_ar1083/optic_hse_analysis.json": "e85efcea4b554de375b7bb42d5302de5",
+    "results/stage3/SA_Cl/msi_reruns_ar1083/optic_hse_nbs1224_analysis.json": "6c62de5400778ffedf2334996cf5113b"
+   },
+   "item": 5,
+   "step": [
+    1224,
+    1632
+   ],
+   "full": -0.0016047388209827762,
+   "addition": false
+  },
+  {
+   "system": "SA_SO4",
+   "quantity": "nband_sum_scan_max_rel_change_Re_eps_ii_1064nm_532nm_1368_1824_v4_ar1083",
+   "value": "0.427/0.418",
+   "unit": "%",
+   "inputs": {
+    "results/stage3/SA_SO4/msi_reruns_ar1083/band_check_linear.json": "66cca5a2ba7b8ad49cde93474cffe4b5",
+    "results/stage3/SA_SO4/msi_reruns_ar1083/optic_hse_analysis.json": "c6a6cf8106af649fdc07a2a6e4be3913",
+    "results/stage3/SA_SO4/msi_reruns_ar1083/optic_hse_nbs1368_analysis.json": "da5f089399fe82b7108cf36ac10e4109"
+   },
+   "item": 5,
+   "step": [
+    1368,
+    1824
+   ],
+   "full": [
+    0.42728412668994775,
+    0.4176217624276437
+   ],
+   "verdict": "PASS",
+   "addition": false
+  },
+  {
+   "system": "SA_SO4",
+   "quantity": "nband_sum_scan_abs_change_Delta_n_1064nm_1368_1824_v4_ar1083",
+   "value": "-0.00027",
+   "unit": "-",
+   "inputs": {
+    "results/stage3/SA_SO4/msi_reruns_ar1083/band_check_linear.json": "66cca5a2ba7b8ad49cde93474cffe4b5",
+    "results/stage3/SA_SO4/msi_reruns_ar1083/optic_hse_analysis.json": "c6a6cf8106af649fdc07a2a6e4be3913",
+    "results/stage3/SA_SO4/msi_reruns_ar1083/optic_hse_nbs1368_analysis.json": "da5f089399fe82b7108cf36ac10e4109"
+   },
+   "item": 5,
+   "step": [
+    1368,
+    1824
+   ],
+   "full": -0.00026865510720885943,
+   "addition": false
+  },
+  {
+   "system": "SA_NO3",
+   "quantity": "nband_sum_scan_rel_change_Delta_n_1064nm_production_ar1083",
+   "value": "-0.45",
+   "unit": "%",
+   "inputs": {
+    "results/stage3/SA_NO3/production_ar1083/optic_hse_analysis.json": "81730d4eb02993f24fc9bddac0eae84f",
+    "results/stage3/SA_NO3/production_ar1083/optic_hse_nbs462_analysis.json": "19e2c66bfe0cb964c7987df5cb994baa",
+    "validation/optic1083/reruns/scan_SA_NO3_ar1083_steps.json": "91769996483919287410e46524297de2"
+   },
+   "item": 5,
+   "step": [
+    462,
+    924
+   ],
+   "full": -0.45389972229667563
+  },
+  {
+   "system": "SA_H2PO4",
+   "quantity": "nband_sum_scan_rel_change_Delta_n_1064nm_production_ar1083",
+   "value": "-0.55",
+   "unit": "%",
+   "inputs": {
+    "results/stage3/SA_H2PO4/production_ar1083/optic_hse_analysis.json": "0c13fb5e0abc66ad406da2b81caf1025",
+    "results/stage3/SA_H2PO4/production_ar1083/optic_hse_nbs506_analysis.json": "d43572db133bc6a4ae218af474031571",
+    "validation/optic1083/reruns/scan_SA_H2PO4_ar1083_steps.json": "4c2e3d917d6d85f0ee9c17537a9aa679"
+   },
+   "item": 5,
+   "step": [
+    506,
+    1012
+   ],
+   "full": -0.5490647701315151
+  },
+  {
+   "system": "SA_ClO4",
+   "quantity": "nband_sum_scan_rel_change_Delta_n_1064nm_a8_ar1083",
+   "value": "-0.03",
+   "unit": "%",
+   "inputs": {
+    "results/stage3/SA_ClO4/a8_ar1083/optic_hse_nbs1012_analysis.json": "c21db3b42e8aada525cfcab92027f6d9",
+    "results/stage3/SA_ClO4/a8_ar1083/optic_hse_nbs2024_analysis.json": "ae795c508b81b16c3b86f76f0c9f9b65",
+    "validation/optic1083/a8/w1/scan_SA_ClO4_a8_steps.json": "804373ccd5779e4fadf63162495710d6"
+   },
+   "item": 5,
+   "step": [
+    1012,
+    2024
+   ],
+   "full": -0.02775656236423574
+  },
+  {
+   "system": "SA_NO3",
+   "quantity": "nband_sum_scan_max_rel_change_Re_eps_ii_1064nm_532nm_693_924_production_ar1083",
+   "value": "0.102/0.099",
+   "unit": "%",
+   "inputs": {
+    "results/stage3/SA_NO3/production_ar1083/optic_hse_analysis.json": "81730d4eb02993f24fc9bddac0eae84f",
+    "results/stage3/SA_NO3/production_ar1083/optic_hse_nbs693_analysis.json": "3f46432dbee80afab1e732d986af9c1f",
+    "validation/optic1083/reruns/scan_SA_NO3_ar1083_steps.json": "91769996483919287410e46524297de2"
+   },
+   "item": 5,
+   "step": [
+    693,
+    924
+   ],
+   "full": [
+    0.1019523328215207,
+    0.09899130443402114
+   ],
+   "verdict": "PASS",
+   "addition": true
+  },
+  {
+   "system": "SA_NO3",
+   "quantity": "nband_sum_scan_abs_change_Delta_n_1064nm_693_924_production_ar1083",
+   "value": "-0.00018",
+   "unit": "-",
+   "inputs": {
+    "results/stage3/SA_NO3/production_ar1083/optic_hse_analysis.json": "81730d4eb02993f24fc9bddac0eae84f",
+    "results/stage3/SA_NO3/production_ar1083/optic_hse_nbs693_analysis.json": "3f46432dbee80afab1e732d986af9c1f",
+    "validation/optic1083/reruns/scan_SA_NO3_ar1083_steps.json": "91769996483919287410e46524297de2"
+   },
+   "item": 5,
+   "step": [
+    693,
+    924
+   ],
+   "full": -0.00017548270578471303,
+   "addition": true
+  },
+  {
+   "system": "SA_H2PO4",
+   "quantity": "nband_sum_scan_max_rel_change_Re_eps_ii_1064nm_532nm_759_1012_production_ar1083",
+   "value": "0.104/0.101",
+   "unit": "%",
+   "inputs": {
+    "results/stage3/SA_H2PO4/production_ar1083/optic_hse_analysis.json": "0c13fb5e0abc66ad406da2b81caf1025",
+    "results/stage3/SA_H2PO4/production_ar1083/optic_hse_nbs759_analysis.json": "06635efdaa7d05dd4f3a3bde8d299fef",
+    "validation/optic1083/reruns/scan_SA_H2PO4_ar1083_steps.json": "4c2e3d917d6d85f0ee9c17537a9aa679"
+   },
+   "item": 5,
+   "step": [
+    759,
+    1012
+   ],
+   "full": [
+    0.10418807907578485,
+    0.10143768052153167
+   ],
+   "verdict": "PASS",
+   "addition": true
+  },
+  {
+   "system": "SA_H2PO4",
+   "quantity": "nband_sum_scan_abs_change_Delta_n_1064nm_759_1012_production_ar1083",
+   "value": "-0.00016",
+   "unit": "-",
+   "inputs": {
+    "results/stage3/SA_H2PO4/production_ar1083/optic_hse_analysis.json": "0c13fb5e0abc66ad406da2b81caf1025",
+    "results/stage3/SA_H2PO4/production_ar1083/optic_hse_nbs759_analysis.json": "06635efdaa7d05dd4f3a3bde8d299fef",
+    "validation/optic1083/reruns/scan_SA_H2PO4_ar1083_steps.json": "4c2e3d917d6d85f0ee9c17537a9aa679"
+   },
+   "item": 5,
+   "step": [
+    759,
+    1012
+   ],
+   "full": -0.00015884318567072064,
+   "addition": true
+  },
+  {
+   "system": "SA_ClO4",
+   "quantity": "nband_sum_scan_max_rel_change_Re_eps_ii_1064nm_532nm_1518_2024_a8_ar1083",
+   "value": "0.020/0.019",
+   "unit": "%",
+   "inputs": {
+    "results/stage3/SA_ClO4/a8_ar1083/optic_hse_nbs1518_analysis.json": "f27155e5245f2b3fbfe78d0a989f65cc",
+    "results/stage3/SA_ClO4/a8_ar1083/optic_hse_nbs2024_analysis.json": "ae795c508b81b16c3b86f76f0c9f9b65",
+    "validation/optic1083/a8/w1/scan_SA_ClO4_a8_steps.json": "804373ccd5779e4fadf63162495710d6"
+   },
+   "item": 5,
+   "step": [
+    1518,
+    2024
+   ],
+   "full": [
+    0.019613501087042757,
+    0.01904724436141068
+   ],
+   "verdict": "PASS",
+   "addition": true
+  },
+  {
+   "system": "SA_ClO4",
+   "quantity": "nband_sum_scan_abs_change_Delta_n_1064nm_1518_2024_a8_ar1083",
+   "value": "-0.00001",
+   "unit": "-",
+   "inputs": {
+    "results/stage3/SA_ClO4/a8_ar1083/optic_hse_nbs1518_analysis.json": "f27155e5245f2b3fbfe78d0a989f65cc",
+    "results/stage3/SA_ClO4/a8_ar1083/optic_hse_nbs2024_analysis.json": "ae795c508b81b16c3b86f76f0c9f9b65",
+    "validation/optic1083/a8/w1/scan_SA_ClO4_a8_steps.json": "804373ccd5779e4fadf63162495710d6"
+   },
+   "item": 5,
+   "step": [
+    1518,
+    2024
+   ],
+   "full": -5.904737949480321e-06,
+   "addition": true
+  }
+ ],
+ "comparisons": [
+  {
+   "label": "KDP_a_Fdd2 principal n 1064",
+   "ref": "L167 note",
+   "old": "1.51720 1.55061 1.56847",
+   "new": "1.51720 1.55061 1.56847",
+   "identical_text": true,
+   "beyond_rounding": false
+  },
+  {
+   "label": "KDP_a_Fdd2 principal n 532",
+   "ref": "L168 note",
+   "old": "1.52553 1.55947 1.57810",
+   "new": "1.52553 1.55947 1.57810",
+   "identical_text": true,
+   "beyond_rounding": false
+  },
+  {
+   "label": "KDP_a_Fdd2 principal n lowest_omega",
+   "ref": "L214 note",
+   "old": "1.51452 1.54775 1.56536",
+   "new": "1.51452 1.54775 1.56536",
+   "identical_text": true,
+   "beyond_rounding": false
+  },
+  {
+   "label": "KDP_b_ice principal n 1064",
+   "ref": "L200 note",
+   "old": "1.51434 1.55277 1.55283",
+   "new": "1.51434 1.55277 1.55283",
+   "identical_text": true,
+   "beyond_rounding": false
+  },
+  {
+   "label": "KDP_b_ice principal n 532",
+   "ref": "L201 note",
+   "old": "1.52289 1.56208 1.56214",
+   "new": "1.52289 1.56208 1.56214",
+   "identical_text": true,
+   "beyond_rounding": false
+  },
+  {
+   "label": "SA_NO3 principal n 1064",
+   "ref": "L183 note",
+   "old": "1.57019 1.74195 1.75802",
+   "new": "1.57019 1.74195 1.75802",
+   "identical_text": true,
+   "beyond_rounding": false
+  },
+  {
+   "label": "SA_NO3 principal n 532",
+   "ref": "L184 note",
+   "old": "1.58614 1.77544 1.79112",
+   "new": "1.58614 1.77544 1.79112",
+   "identical_text": true,
+   "beyond_rounding": false
+  },
+  {
+   "label": "SA_NO3 principal n lowest_omega",
+   "ref": "L185 note",
+   "old": "1.56526 1.73194 1.74807",
+   "new": "1.56526 1.73194 1.74807",
+   "identical_text": true,
+   "beyond_rounding": false
+  },
+  {
+   "label": "SA_NO3 principal n 546",
+   "ref": "L543 note",
+   "old": "1.58500 1.77299 1.78872",
+   "new": "1.58500 1.77299 1.78872",
+   "identical_text": true,
+   "beyond_rounding": false
+  },
+  {
+   "label": "SA_NO3 principal n 1550",
+   "ref": "L569 note",
+   "old": "1.56756 1.73659 1.75270",
+   "new": "1.56756 1.73659 1.75270",
+   "identical_text": true,
+   "beyond_rounding": false
+  },
+  {
+   "label": "SA_H2PO4 principal n 1064",
+   "ref": "L172 note",
+   "old": "1.60487 1.69920 1.74791",
+   "new": "1.60487 1.69920 1.74791",
+   "identical_text": true,
+   "beyond_rounding": false
+  },
+  {
+   "label": "SA_H2PO4 principal n 532",
+   "ref": "L173 note",
+   "old": "1.62380 1.73125 1.78004",
+   "new": "1.62380 1.73125 1.78004",
+   "identical_text": true,
+   "beyond_rounding": false
+  },
+  {
+   "label": "SA_H2PO4 principal n lowest_omega",
+   "ref": "L174 note",
+   "old": "1.59911 1.68975 1.73837",
+   "new": "1.59911 1.68975 1.73837",
+   "identical_text": true,
+   "beyond_rounding": false
+  },
+  {
+   "label": "SA_ClO4 principal n 1064",
+   "ref": "L326 note",
+   "old": "1.66723 1.69671 1.79757",
+   "new": "1.66723 1.69671 1.79757",
+   "identical_text": true,
+   "beyond_rounding": false
+  },
+  {
+   "label": "SA_ClO4 principal n 532",
+   "ref": "L327 note",
+   "old": "1.68989 1.72183 1.83782",
+   "new": "1.68989 1.72183 1.83782",
+   "identical_text": true,
+   "beyond_rounding": false
+  },
+  {
+   "label": "SA_ClO4 principal n lowest_omega",
+   "ref": "L328 note",
+   "old": "1.66036 1.68912 1.78575",
+   "new": "1.66036 1.68912 1.78575",
+   "identical_text": true,
+   "beyond_rounding": false
+  },
+  {
+   "label": "SA_Cl principal n 1064 (axis letters)",
+   "ref": "L349 note",
+   "old": "1.57898 (b) 1.75360 (c) 1.78589 (a)",
+   "new": "1.57898 (b) 1.75360 (c) 1.78589 (a)",
+   "identical_text": true,
+   "beyond_rounding": false
+  },
+  {
+   "label": "SA_Cl principal n 532 (axis letters)",
+   "ref": "L350 note",
+   "old": "1.59570 (b) 1.79089 (c) 1.82413 (a)",
+   "new": "1.59570 (b) 1.79089 (c) 1.82413 (a)",
+   "identical_text": true,
+   "beyond_rounding": false
+  },
+  {
+   "label": "SA_Cl principal n 1550 (axis letters)",
+   "ref": "L351 note",
+   "old": "1.57622 (b) 1.74770 (c) 1.77981 (a)",
+   "new": "1.57622 (b) 1.74770 (c) 1.77981 (a)",
+   "identical_text": true,
+   "beyond_rounding": false
+  },
+  {
+   "label": "SA_Cl principal n lowest_omega (axis letters)",
+   "ref": "L352 note",
+   "old": "1.57380 (b) 1.74259 (c) 1.77454 (a)",
+   "new": "1.57380 (b) 1.74259 (c) 1.77454 (a)",
+   "identical_text": true,
+   "beyond_rounding": false
+  },
+  {
+   "label": "SA_SO4 principal n 1064 (axis letters)",
+   "ref": "L544 note",
+   "old": "1.64448 (b) 1.70375 (a) 1.78316 (c)",
+   "new": "1.64448 (b) 1.70375 (a) 1.78316 (c)",
+   "identical_text": true,
+   "beyond_rounding": false
+  },
+  {
+   "label": "SA_SO4 principal n 532 (axis letters)",
+   "ref": "L545 note",
+   "old": "1.66484 (b) 1.72970 (a) 1.82197 (c)",
+   "new": "1.66484 (b) 1.72970 (a) 1.82197 (c)",
+   "identical_text": true,
+   "beyond_rounding": false
+  },
+  {
+   "label": "SA_SO4 principal n 1550 (axis letters)",
+   "ref": "L546 note",
+   "old": "1.64116 (b) 1.69955 (a) 1.77702 (c)",
+   "new": "1.64116 (b) 1.69955 (a) 1.77702 (c)",
+   "identical_text": true,
+   "beyond_rounding": false
+  },
+  {
+   "label": "SA_SO4 principal n lowest_omega (axis letters)",
+   "ref": "L547 note",
+   "old": "1.63826 (b) 1.69590 (a) 1.77171 (c)",
+   "new": "1.63826 (b) 1.69590 (a) 1.77171 (c)",
+   "identical_text": true,
+   "beyond_rounding": false
+  },
+  {
+   "label": "KDP_a_Fdd2 Delta n lowest_omega",
+   "ref": "L214 note",
+   "old": "Delta n 0.05084",
+   "new": "Delta n 0.05084",
+   "identical_text": true,
+   "beyond_rounding": false
+  },
+  {
+   "label": "KDP_b_ice Delta n lowest_omega",
+   "ref": "L224 note",
+   "old": "Delta n 0.03825",
+   "new": "Delta n 0.03825",
+   "identical_text": true,
+   "beyond_rounding": false
+  },
+  {
+   "label": "KDP_c_midH Delta n lowest_omega",
+   "ref": "L221 note",
+   "old": "Delta n 0.04783",
+   "new": "Delta n 0.04783",
+   "identical_text": true,
+   "beyond_rounding": false
+  },
+  {
+   "label": "SA_NO3 Delta n 546",
+   "ref": "L184 note",
+   "old": "at 546 nm 0.20372",
+   "new": "at 546 nm 0.20372",
+   "identical_text": true,
+   "beyond_rounding": false
+  },
+  {
+   "label": "SA_NO3 Delta n 1550",
+   "ref": "L569 note",
+   "old": "production 0.18514",
+   "new": "production 0.18514",
+   "identical_text": true,
+   "beyond_rounding": false
+  },
+  {
+   "label": "KDP_c_midH Delta n 1064",
+   "ref": "reports/s2_20261202/inventory/A1_linear_rows.md (A1 inventory)",
+   "old": "JSON 0.04817",
+   "new": "JSON 0.04817",
+   "identical_text": true,
+   "beyond_rounding": false
+  },
+  {
+   "label": "KDP_c_midH Delta n 532",
+   "ref": "reports/s2_20261202/inventory/A1_linear_rows.md (A1 inventory)",
+   "old": "(0.04926)",
+   "new": "(0.04926)",
+   "identical_text": true,
+   "beyond_rounding": false
+  },
+  {
+   "label": "KDP_c_midH Delta n 546",
+   "ref": "reports/s2_20261202/inventory/A1_linear_rows.md (A1 inventory)",
+   "old": "(0.04918)",
+   "new": "(0.04918)",
+   "identical_text": true,
+   "beyond_rounding": false
+  },
+  {
+   "label": "KDP_c_midH static n_o / n_e",
+   "ref": "L221 note",
+   "old": "n_o 1.55661, n_e 1.50878",
+   "new": "n_o 1.55661, n_e 1.50878",
+   "identical_text": true,
+   "beyond_rounding": false
+  },
+  {
+   "label": "SA_NO3 546 nm n1 / n3 axis vectors",
+   "ref": "L543 note",
+   "old": "(-0.7034, +0.0000, +0.7108) ... (+0.7108, +0.0000, +0.7034)",
+   "new": "(-0.7034, +0.0000, +0.7108) ... (+0.7108, +0.0000, +0.7034)",
+   "identical_text": true,
+   "beyond_rounding": false
+  },
+  {
+   "label": "KDP_a_Fdd2 Delta n 1064 + lattice",
+   "ref": "reports/gonogo/GONOGO_TABLE.csv KDP_a_Fdd2 dn1064_lat",
+   "old": "0.04235",
+   "new": "0.04235",
+   "identical_text": true,
+   "beyond_rounding": false
+  },
+  {
+   "label": "KDP_b_ice Delta n 1064 + lattice",
+   "ref": "reports/gonogo/GONOGO_TABLE.csv KDP_b_ice dn1064_lat",
+   "old": "0.02952",
+   "new": "0.02953",
+   "identical_text": false,
+   "beyond_rounding": true
+  },
+  {
+   "label": "SA_NO3 Delta n 1064 + lattice",
+   "ref": "reports/gonogo/GONOGO_TABLE.csv SA_NO3 dn1064_lat",
+   "old": "0.18763",
+   "new": "0.18763",
+   "identical_text": true,
+   "beyond_rounding": false
+  },
+  {
+   "label": "SA_H2PO4 Delta n 1064 + lattice",
+   "ref": "reports/gonogo/GONOGO_TABLE.csv SA_H2PO4 dn1064_lat",
+   "old": "0.14254",
+   "new": "0.14254",
+   "identical_text": true,
+   "beyond_rounding": false
+  },
+  {
+   "label": "SA_ClO4 Delta n 1064 + lattice",
+   "ref": "reports/gonogo/GONOGO_TABLE.csv SA_ClO4 dn1064_lat",
+   "old": "0.13031",
+   "new": "0.13031",
+   "identical_text": true,
+   "beyond_rounding": false
+  },
+  {
+   "label": "KDP_b_ice Delta n 1064 -> with lattice",
+   "ref": "L301 note",
+   "old": "0.038496 -> 0.029528",
+   "new": "0.038496 -> 0.029528",
+   "identical_text": true,
+   "beyond_rounding": false
+  },
+  {
+   "label": "KDP_b_ice Delta n 532 -> with lattice",
+   "ref": "L302 note",
+   "old": "0.039247 -> 0.037097",
+   "new": "0.039247 -> 0.037096",
+   "identical_text": false,
+   "beyond_rounding": true
+  },
+  {
+   "label": "SA_NO3 Delta n 1064 -> with lattice",
+   "ref": "L370 note",
+   "old": "0.187831 -> 0.187630",
+   "new": "0.187831 -> 0.187630",
+   "identical_text": true,
+   "beyond_rounding": false
+  },
+  {
+   "label": "SA_NO3 Delta n 532 -> with lattice",
+   "ref": "L371 note",
+   "old": "0.204989 -> 0.204947",
+   "new": "0.204989 -> 0.204947",
+   "identical_text": true,
+   "beyond_rounding": false
+  },
+  {
+   "label": "SA_H2PO4 Delta n 1064 -> with lattice",
+   "ref": "L389 note",
+   "old": "0.143035 -> 0.142540",
+   "new": "0.143035 -> 0.142540",
+   "identical_text": true,
+   "beyond_rounding": false
+  },
+  {
+   "label": "SA_H2PO4 Delta n 532 -> with lattice",
+   "ref": "L390 note",
+   "old": "0.156240 -> 0.156157",
+   "new": "0.156240 -> 0.156158",
+   "identical_text": false,
+   "beyond_rounding": true
+  },
+  {
+   "label": "SA_ClO4 Delta n 1064 -> with lattice",
+   "ref": "L347 note",
+   "old": "0.130340 -> 0.130306",
+   "new": "0.130340 -> 0.130306",
+   "identical_text": true,
+   "beyond_rounding": false
+  },
+  {
+   "label": "SA_ClO4 Delta n 532 -> with lattice",
+   "ref": "L348 note",
+   "old": "0.147928 -> 0.147919",
+   "new": "0.147928 -> 0.147919",
+   "identical_text": true,
+   "beyond_rounding": false
+  },
+  {
+   "label": "SA_NO3 Delta n(1064) scissor -/+0.3 eV",
+   "ref": "L595 note",
+   "old": "+4.1 / -3.7 %",
+   "new": "+4.1 / -3.7 %",
+   "identical_text": true,
+   "beyond_rounding": false
+  },
+  {
+   "label": "SA_ClO4 Delta n(1064) at -/+0.3 eV",
+   "ref": "L326 note",
+   "old": "0.13705 / 0.12433",
+   "new": "0.13705 / 0.12433",
+   "identical_text": true,
+   "beyond_rounding": false
+  },
+  {
+   "label": "SA_Cl Re eps change 1224 -> 1632 (ruling 2A)",
+   "ref": "L349 note",
+   "old": "Re eps change 0.50 %",
+   "new": "Re eps change 0.50 %",
+   "identical_text": true,
+   "beyond_rounding": false
+  },
+  {
+   "label": "SA_Cl Delta n(1064) change 1224 -> 1632",
+   "ref": "L354 note",
+   "old": "Delta n -0.00160 (1064)",
+   "new": "Delta n -0.00160 (1064)",
+   "identical_text": true,
+   "beyond_rounding": false
+  },
+  {
+   "label": "SA_SO4 Re eps change 1368 -> 1824",
+   "ref": "L549 note",
+   "old": "0.427 % at 1064 nm, 0.418 % at 532 nm",
+   "new": "0.427 % at 1064 nm, 0.418 % at 532 nm",
+   "identical_text": true,
+   "beyond_rounding": false
+  },
+  {
+   "label": "SA_SO4 |d Delta n(1064)| 1368 -> 1824",
+   "ref": "L549 note",
+   "old": "|dDelta n| 0.00027",
+   "new": "|dDelta n| 0.00027",
+   "identical_text": true,
+   "beyond_rounding": false
+  },
+  {
+   "label": "SA_NO3 Delta n(1064) rel. change 462 -> 924",
+   "ref": "L191 note",
+   "old": "Delta n(1064) -0.45 %",
+   "new": "Delta n(1064) -0.45 %",
+   "identical_text": true,
+   "beyond_rounding": false
+  },
+  {
+   "label": "SA_H2PO4 Delta n(1064) rel. change 506 -> 1012",
+   "ref": "L196 note",
+   "old": "Delta n(1064) -0.55 %",
+   "new": "Delta n(1064) -0.55 %",
+   "identical_text": true,
+   "beyond_rounding": false
+  },
+  {
+   "label": "SA_ClO4 Delta n(1064) rel. change 1012 -> 2024",
+   "ref": "L322 note",
+   "old": "(-0.03 %",
+   "new": "(-0.03 %",
+   "identical_text": true,
+   "beyond_rounding": false
+  }
+ ]
+}

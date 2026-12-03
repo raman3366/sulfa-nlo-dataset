@@ -1,0 +1,2585 @@
+{
+ "alp_raw_files_checked_against": "validation/optic_antiresonant/normalisation/runs/MD5SUMS.txt",
+ "checks": [
+  {
+   "check": "quadrature weights sum to 1",
+   "expected": 1.0,
+   "got": 1.0000000000000007,
+   "kind": "abs",
+   "pass": true,
+   "tol": 1e-14
+  },
+  {
+   "check": "quadrature <z^6> = 1/7",
+   "expected": 0.14285714285714285,
+   "got": 0.14285714285714335,
+   "kind": "abs",
+   "pass": true,
+   "tol": 1e-15
+  },
+  {
+   "check": "quadrature <x^2 y^2 z^2> = 1/105",
+   "expected": 0.009523809523809525,
+   "got": 0.009523809523809526,
+   "kind": "abs",
+   "pass": true,
+   "tol": 1e-15
+  },
+  {
+   "check": "KDP_a 440 full_mm2_projected: DFPT d36 from d15/d24 equals d36 from d31/d32",
+   "expected": 0.5151320844999999,
+   "got": 0.5151320844999999,
+   "kind": "abs",
+   "pass": true,
+   "tol": 1e-15
+  },
+  {
+   "check": "M1 factor 924/440 full_projected vs derived3",
+   "expected": 0.88945328475583,
+   "got": 0.88945328475583,
+   "kind": "rel",
+   "pass": true,
+   "tol": 1e-12
+  },
+  {
+   "check": "M1 largest IPA component at 924",
+   "expected": [
+    "d33"
+   ],
+   "got": [
+    "d33"
+   ],
+   "kind": "eq",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "M1 DFPT max tied d12 = d26 at 924",
+   "expected": true,
+   "got": true,
+   "kind": "eq",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "M1 KDP_a R_LF(d36) 440 rebuilt vs RESULT_step1 field",
+   "expected": 0.7207383848336762,
+   "got": 0.7207383848336762,
+   "kind": "rel",
+   "pass": true,
+   "tol": 1e-14
+  },
+  {
+   "check": "KDP_a 440 pead: DFPT d36 from d15/d24 equals d36 from d31/d32",
+   "expected": 0.5020169584999999,
+   "got": 0.5020169584999999,
+   "kind": "abs",
+   "pass": true,
+   "tol": 1e-15
+  },
+  {
+   "check": "M1 factor 924/440 pead vs derived3",
+   "expected": 0.8898548556465129,
+   "got": 0.8898548556465129,
+   "kind": "rel",
+   "pass": true,
+   "tol": 1e-12
+  },
+  {
+   "check": "KDP_a 330 full_mm2_projected: DFPT d36 from d15/d24 equals d36 from d31/d32",
+   "expected": 0.5151320844999999,
+   "got": 0.5151320844999999,
+   "kind": "abs",
+   "pass": true,
+   "tol": 1e-15
+  },
+  {
+   "check": "M1 factor 693/330 full_projected vs derived3",
+   "expected": 0.862253475670558,
+   "got": 0.862253475670558,
+   "kind": "rel",
+   "pass": true,
+   "tol": 1e-12
+  },
+  {
+   "check": "M1 largest IPA component at 693",
+   "expected": [
+    "d33"
+   ],
+   "got": [
+    "d33"
+   ],
+   "kind": "eq",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "M1 DFPT max tied d12 = d26 at 693",
+   "expected": true,
+   "got": true,
+   "kind": "eq",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "M1 KDP_a R_LF(d36) 330 rebuilt vs RESULT_step1 field",
+   "expected": 0.729471126722668,
+   "got": 0.729471126722668,
+   "kind": "rel",
+   "pass": true,
+   "tol": 1e-14
+  },
+  {
+   "check": "KDP_a 330 pead: DFPT d36 from d15/d24 equals d36 from d31/d32",
+   "expected": 0.5020169584999999,
+   "got": 0.5020169584999999,
+   "kind": "abs",
+   "pass": true,
+   "tol": 1e-15
+  },
+  {
+   "check": "M1 factor 693/330 pead vs derived3",
+   "expected": 0.862642766375482,
+   "got": 0.862642766375482,
+   "kind": "rel",
+   "pass": true,
+   "tol": 1e-12
+  },
+  {
+   "check": "KDP_a 220 full_mm2_projected: DFPT d36 from d15/d24 equals d36 from d31/d32",
+   "expected": 0.5151320844999999,
+   "got": 0.5151320844999999,
+   "kind": "abs",
+   "pass": true,
+   "tol": 1e-15
+  },
+  {
+   "check": "M1 factor 462/220 full_projected vs derived3",
+   "expected": 0.8889533421592741,
+   "got": 0.8889533421592741,
+   "kind": "rel",
+   "pass": true,
+   "tol": 1e-12
+  },
+  {
+   "check": "M1 largest IPA component at 462",
+   "expected": [
+    "d12"
+   ],
+   "got": [
+    "d12"
+   ],
+   "kind": "eq",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "M1 DFPT max tied d12 = d26 at 462",
+   "expected": true,
+   "got": true,
+   "kind": "eq",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "M1 KDP_a R_LF(d36) 220 rebuilt vs RESULT_step1 field",
+   "expected": 0.7066317664076577,
+   "got": 0.7066317664076577,
+   "kind": "rel",
+   "pass": true,
+   "tol": 1e-14
+  },
+  {
+   "check": "KDP_a 220 pead: DFPT d36 from d15/d24 equals d36 from d31/d32",
+   "expected": 0.5020169584999999,
+   "got": 0.5020169584999999,
+   "kind": "abs",
+   "pass": true,
+   "tol": 1e-15
+  },
+  {
+   "check": "M1 factor 462/220 pead vs derived3",
+   "expected": 0.8893546873355802,
+   "got": 0.8893546873355802,
+   "kind": "rel",
+   "pass": true,
+   "tol": 1e-12
+  },
+  {
+   "check": "L619 note prints the largest |d_IPA| as d12/d33/d33 at nband_sum 462/693/924",
+   "expected": "largest |d_IPA| (d12/d33/d33 at nband_sum 462/693/924)",
+   "got": "(text)",
+   "kind": "in",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "M1 ratio |d12_DFPT| / |d33_IPA| (924) vs derived3",
+   "expected": 0.6410631238399248,
+   "got": 0.6410631238399248,
+   "kind": "rel",
+   "pass": true,
+   "tol": 1e-14
+  },
+  {
+   "check": "M1 ratio from the 6-decimal rows L621 / L622 (d12 1.078443, d33 1.682273) within 1e-6",
+   "expected": 0.6410631238399248,
+   "got": 0.64106301414812,
+   "kind": "abs",
+   "pass": true,
+   "tol": 1e-06
+  },
+  {
+   "check": "M1 factor from L519 (0.7207) and the rows L621/L622 within 1e-4",
+   "expected": 0.88945328475583,
+   "got": 0.889500505270043,
+   "kind": "abs",
+   "pass": true,
+   "tol": 0.0001
+  },
+  {
+   "check": "KDP_a 440 full_mm2_projected: DFPT d36 from d15/d24 equals d36 from d31/d32",
+   "expected": 0.5151320844999999,
+   "got": 0.5151320844999999,
+   "kind": "abs",
+   "pass": true,
+   "tol": 1e-15
+  },
+  {
+   "check": "KDP_a 440 full_mm2_projected: DFPT d36 from d15/d24 equals d36 from d31/d32",
+   "expected": 0.5151320844999999,
+   "got": 0.5151320844999999,
+   "kind": "abs",
+   "pass": true,
+   "tol": 1e-15
+  },
+  {
+   "check": "T d12 vs derived3",
+   "expected": 1.0479066774279953,
+   "got": 1.0479066774279953,
+   "kind": "rel",
+   "pass": true,
+   "tol": 1e-13
+  },
+  {
+   "check": "T d26 vs derived3",
+   "expected": 1.2184137045263965,
+   "got": 1.2184137045263965,
+   "kind": "rel",
+   "pass": true,
+   "tol": 1e-13
+  },
+  {
+   "check": "RESULT_q3.md prints T_max = 1.0479 (d12) and 1.2184 (d26)",
+   "expected": "T_max = 1.0479 (d12) and 1.2184 (d26)",
+   "got": "(text)",
+   "kind": "in",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "L619 note prints d12: 1.0479, d26: 1.2184",
+   "expected": "d12: 1.0479, d26: 1.2184",
+   "got": "(text)",
+   "kind": "in",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "production 1064 nm largest |d| is d11 (L180 0.9578)",
+   "expected": [
+    "d11",
+    "0.9578"
+   ],
+   "got": [
+    "d11",
+    "0.9578"
+   ],
+   "kind": "eq",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "production lowest-omega largest |d| is d11 (L182 0.8408)",
+   "expected": [
+    "d11",
+    "0.8408"
+   ],
+   "got": [
+    "d11",
+    "0.8408"
+   ],
+   "kind": "eq",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "T matched 924/440 vs derived3",
+   "expected": 0.7513565202184069,
+   "got": 0.7513565202184069,
+   "kind": "rel",
+   "pass": true,
+   "tol": 1e-14
+  },
+  {
+   "check": "T matched 693/330 vs derived3",
+   "expected": 0.7303522379125229,
+   "got": 0.7303522379125229,
+   "kind": "rel",
+   "pass": true,
+   "tol": 1e-14
+  },
+  {
+   "check": "T matched 462/220 vs derived3",
+   "expected": 0.7720126703857748,
+   "got": 0.7720126703857748,
+   "kind": "rel",
+   "pass": true,
+   "tol": 1e-14
+  },
+  {
+   "check": "L619 note prints the matched-fraction T",
+   "expected": "924/440, 693/330, 462/220: 0.7514/0.7304/0.7720",
+   "got": "(text)",
+   "kind": "in",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "RESULT_q3.md prints the matched-fraction T",
+   "expected": "(924/440, 693/330, 462/220): 0.7514 / 0.7304 / 0.7720",
+   "got": "(text)",
+   "kind": "in",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "T PEAD vs derived3",
+   "expected": 0.7502389069030558,
+   "got": 0.7502389069030558,
+   "kind": "rel",
+   "pass": true,
+   "tol": 1e-14
+  },
+  {
+   "check": "L619 note prints T with both PEAD numerators",
+   "expected": "T with both PEAD numerators 0.7502",
+   "got": "(text)",
+   "kind": "in",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "T vs L619",
+   "expected": "0.7514",
+   "got": "0.7514",
+   "kind": "eq",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "|T - 1| vs derived3",
+   "expected": 0.24864347978159307,
+   "got": 0.24864347978159307,
+   "kind": "rel",
+   "pass": true,
+   "tol": 1e-13
+  },
+  {
+   "check": "L619 note prints |T - 1| = 0.2486",
+   "expected": "|T - 1| = 0.2486",
+   "got": "(text)",
+   "kind": "in",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "DESIGN_Q3_SA_NO3.md states the threshold",
+   "expected": "0.20",
+   "got": "0.20",
+   "kind": "eq",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "PLAN.md 6.5 states ~20 %",
+   "expected": "differs between the salts and KDP by more than ~20 %, ratios to KDP do not cancel",
+   "got": "(text)",
+   "kind": "in",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "decision R3: the 20 % test on the d ratio",
+   "expected": "the 20 % test on the d ratio (not intensity)",
+   "got": "(text)",
+   "kind": "in",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "RESULT_q3 R8 threshold",
+   "expected": 0.2,
+   "got": 0.2,
+   "kind": "eq",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "static-point powder ratio: exact (plain Python) vs san_powder_benchmark.json Fibonacci",
+   "expected": 5.022435270100664,
+   "got": 5.022435593090202,
+   "kind": "rel",
+   "pass": true,
+   "tol": 0.0002
+  },
+  {
+   "check": "static-point ratio rounds the same (exact and Fibonacci, 3 decimals)",
+   "expected": "5.022",
+   "got": "5.022",
+   "kind": "eq",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "static-point E",
+   "expected": 0.008163,
+   "got": 0.008163,
+   "kind": "eq",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "L187 note prints 'lowest omega 5.02'",
+   "expected": "lowest omega 5.02",
+   "got": "(text)",
+   "kind": "in",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "static ratio vs derived3",
+   "expected": 5.022435270100664,
+   "got": 5.022435270100664,
+   "kind": "eq",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "both-static estimate vs derived3",
+   "expected": 2.835348633935633,
+   "got": 2.835348633935633,
+   "kind": "rel",
+   "pass": true,
+   "tol": 1e-13
+  },
+  {
+   "check": "both-static estimate rounds the same with the exact ratio",
+   "expected": "2.835",
+   "got": "2.835",
+   "kind": "eq",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "R1_referee.md / FIXES quote 2.835",
+   "expected": "2.835",
+   "got": "2.835",
+   "kind": "eq",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "AlP k6/12: abinit d123 (full, PEAD) vs anaddb d14 within 1e-6",
+   "expected": true,
+   "got": true,
+   "kind": "eq",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "AlP k6/12 DFPT d14 (anaddb) vs derived3 (abinit d123)",
+   "expected": 9.318194297,
+   "got": 9.318194,
+   "kind": "abs",
+   "pass": true,
+   "tol": 1e-06
+  },
+  {
+   "check": "AlP k6/12 R/DFPT vs derived3",
+   "expected": 1.0952492709950017,
+   "got": 1.095249305904023,
+   "kind": "rel",
+   "pass": true,
+   "tol": 1e-06
+  },
+  {
+   "check": "AlP k6/12 (R+AR)/DFPT vs derived3",
+   "expected": 2.1905059580183597,
+   "got": 2.190506027836639,
+   "kind": "rel",
+   "pass": true,
+   "tol": 1e-06
+  },
+  {
+   "check": "AlP k6/12 (R+AR at the first grid row)/DFPT vs derived3",
+   "expected": 2.1906159443972797,
+   "got": 2.1906160142190645,
+   "kind": "rel",
+   "pass": true,
+   "tol": 1e-06
+  },
+  {
+   "check": "AlP k6/12 (R+AR at the first grid row)/R (nonlin2, extrapolated) vs derived3",
+   "expected": 2.0000983735327345,
+   "got": 2.0000983735327345,
+   "kind": "rel",
+   "pass": true,
+   "tol": 1e-06
+  },
+  {
+   "check": "norm_table.md row k6/12: R/DFPT, (R+AR)/DFPT",
+   "expected": "| 12 | 9.3182 (8.9344) | 10.2057 | 20.4116 | 1.095 | 2.191 |",
+   "got": "(text)",
+   "kind": "in",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "AlP k6/24: abinit d123 (full, PEAD) vs anaddb d14 within 1e-6",
+   "expected": true,
+   "got": true,
+   "kind": "eq",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "AlP k6/24 DFPT d14 (anaddb) vs derived3 (abinit d123)",
+   "expected": 9.318194297,
+   "got": 9.318194,
+   "kind": "abs",
+   "pass": true,
+   "tol": 1e-06
+  },
+  {
+   "check": "AlP k6/24 R/DFPT vs derived3",
+   "expected": 1.1285701153970398,
+   "got": 1.1285701513681006,
+   "kind": "rel",
+   "pass": true,
+   "tol": 1e-06
+  },
+  {
+   "check": "AlP k6/24 (R+AR)/DFPT vs derived3",
+   "expected": 2.257149234689718,
+   "got": 2.257149306632127,
+   "kind": "rel",
+   "pass": true,
+   "tol": 1e-06
+  },
+  {
+   "check": "AlP k6/24 (R+AR at the first grid row)/DFPT vs derived3",
+   "expected": 2.2572597575875593,
+   "got": 2.257259829533491,
+   "kind": "rel",
+   "pass": true,
+   "tol": 1e-06
+  },
+  {
+   "check": "AlP k6/24 (R+AR at the first grid row)/R (nonlin2, extrapolated) vs derived3",
+   "expected": 2.000098302281472,
+   "got": 2.000098302281472,
+   "kind": "rel",
+   "pass": true,
+   "tol": 1e-06
+  },
+  {
+   "check": "norm_table.md row k6/24: R/DFPT, (R+AR)/DFPT",
+   "expected": "| 24 | 9.3182 (8.9344) | 10.5162 | 21.0326 | 1.129 | 2.257 |",
+   "got": "(text)",
+   "kind": "in",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "AlP k6/38: abinit d123 (full, PEAD) vs anaddb d14 within 1e-6",
+   "expected": true,
+   "got": true,
+   "kind": "eq",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "AlP k6/38 DFPT d14 (anaddb) vs derived3 (abinit d123)",
+   "expected": 9.318194297,
+   "got": 9.318194,
+   "kind": "abs",
+   "pass": true,
+   "tol": 1e-06
+  },
+  {
+   "check": "AlP k6/38 R/DFPT vs derived3",
+   "expected": 1.155242675230759,
+   "got": 1.155242712051958,
+   "kind": "rel",
+   "pass": true,
+   "tol": 1e-06
+  },
+  {
+   "check": "AlP k6/38 (R+AR)/DFPT vs derived3",
+   "expected": 2.31049272449115,
+   "got": 2.310492798133783,
+   "kind": "rel",
+   "pass": true,
+   "tol": 1e-06
+  },
+  {
+   "check": "AlP k6/38 (R+AR at the first grid row)/DFPT vs derived3",
+   "expected": 2.3106053934646775,
+   "got": 2.3106054671109018,
+   "kind": "rel",
+   "pass": true,
+   "tol": 1e-06
+  },
+  {
+   "check": "AlP k6/38 (R+AR at the first grid row)/R (nonlin2, extrapolated) vs derived3",
+   "expected": 2.0000964794991023,
+   "got": 2.0000964794991023,
+   "kind": "rel",
+   "pass": true,
+   "tol": 1e-06
+  },
+  {
+   "check": "norm_table.md row k6/38: R/DFPT, (R+AR)/DFPT",
+   "expected": "| 38 | 9.3182 (8.9344) | 10.7648 | 21.5296 | 1.155 | 2.310 |",
+   "got": "(text)",
+   "kind": "in",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "AlP k6c/46: abinit d123 (full, PEAD) vs anaddb d14 within 1e-6",
+   "expected": true,
+   "got": true,
+   "kind": "eq",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "AlP k6c/46 DFPT d14 (anaddb) vs derived3 (abinit d123)",
+   "expected": 9.318194297,
+   "got": 9.318194,
+   "kind": "abs",
+   "pass": true,
+   "tol": 1e-06
+  },
+  {
+   "check": "AlP k6c/46 R/DFPT vs derived3",
+   "expected": 1.2050447269981146,
+   "got": 1.2050447654066607,
+   "kind": "rel",
+   "pass": true,
+   "tol": 1e-06
+  },
+  {
+   "check": "AlP k6c/46 (R+AR)/DFPT vs derived3",
+   "expected": 2.4100967866186673,
+   "got": 2.410096863435993,
+   "kind": "rel",
+   "pass": true,
+   "tol": 1e-06
+  },
+  {
+   "check": "AlP k6c/46 (R+AR at the first grid row)/DFPT vs derived3",
+   "expected": 2.4102126747057246,
+   "got": 2.4102127515267444,
+   "kind": "rel",
+   "pass": true,
+   "tol": 1e-06
+  },
+  {
+   "check": "AlP k6c/46 (R+AR at the first grid row)/R (nonlin2, extrapolated) vs derived3",
+   "expected": 2.0000951292049263,
+   "got": 2.0000951292049263,
+   "kind": "rel",
+   "pass": true,
+   "tol": 1e-06
+  },
+  {
+   "check": "norm_table.md row k6c/46: R/DFPT, (R+AR)/DFPT",
+   "expected": "| 46 | 9.3182 (8.9344) | 11.2288 | 22.4578 | 1.205 | 2.410 |",
+   "got": "(text)",
+   "kind": "in",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "AlP k8/24: abinit d123 (full, PEAD) vs anaddb d14 within 1e-6",
+   "expected": true,
+   "got": true,
+   "kind": "eq",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "AlP k8/24 DFPT d14 (anaddb) vs derived3 (abinit d123)",
+   "expected": 9.308363739,
+   "got": 9.308364,
+   "kind": "abs",
+   "pass": true,
+   "tol": 1e-06
+  },
+  {
+   "check": "AlP k8/24 R/DFPT vs derived3",
+   "expected": 1.1312069355086702,
+   "got": 1.131206903790421,
+   "kind": "rel",
+   "pass": true,
+   "tol": 1e-06
+  },
+  {
+   "check": "AlP k8/24 (R+AR)/DFPT vs derived3",
+   "expected": 2.2622746292721008,
+   "got": 2.262274565839507,
+   "kind": "rel",
+   "pass": true,
+   "tol": 1e-06
+  },
+  {
+   "check": "AlP k8/24 (R+AR at the first grid row)/DFPT vs derived3",
+   "expected": 2.2623858059786546,
+   "got": 2.2623857425429432,
+   "kind": "rel",
+   "pass": true,
+   "tol": 1e-06
+  },
+  {
+   "check": "AlP k8/24 (R+AR at the first grid row)/R (nonlin2, extrapolated) vs derived3",
+   "expected": 2.0000986567477854,
+   "got": 2.0000986567477854,
+   "kind": "rel",
+   "pass": true,
+   "tol": 1e-06
+  },
+  {
+   "check": "norm_table.md row k8/24: R/DFPT, (R+AR)/DFPT",
+   "expected": "| 24 | 9.3084 (9.0907) | 10.5297 | 21.0581 | 1.131 | 2.262 |",
+   "got": "(text)",
+   "kind": "in",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "AlP k8/38: abinit d123 (full, PEAD) vs anaddb d14 within 1e-6",
+   "expected": true,
+   "got": true,
+   "kind": "eq",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "AlP k8/38 DFPT d14 (anaddb) vs derived3 (abinit d123)",
+   "expected": 9.308363739,
+   "got": 9.308364,
+   "kind": "abs",
+   "pass": true,
+   "tol": 1e-06
+  },
+  {
+   "check": "AlP k8/38 R/DFPT vs derived3",
+   "expected": 1.158311602219234,
+   "got": 1.158311569740989,
+   "kind": "rel",
+   "pass": true,
+   "tol": 1e-06
+  },
+  {
+   "check": "AlP k8/38 (R+AR)/DFPT vs derived3",
+   "expected": 2.316485016336229,
+   "got": 2.3164849513836137,
+   "kind": "rel",
+   "pass": true,
+   "tol": 1e-06
+  },
+  {
+   "check": "AlP k8/38 (R+AR at the first grid row)/DFPT vs derived3",
+   "expected": 2.316597267213861,
+   "got": 2.3165972022580985,
+   "kind": "rel",
+   "pass": true,
+   "tol": 1e-06
+  },
+  {
+   "check": "AlP k8/38 (R+AR at the first grid row)/R (nonlin2, extrapolated) vs derived3",
+   "expected": 2.0000972576724454,
+   "got": 2.0000972576724454,
+   "kind": "rel",
+   "pass": true,
+   "tol": 1e-06
+  },
+  {
+   "check": "norm_table.md row k8/38: R/DFPT, (R+AR)/DFPT",
+   "expected": "| 38 | 9.3084 (9.0907) | 10.7820 | 21.5627 | 1.158 | 2.316 |",
+   "got": "(text)",
+   "kind": "in",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "AlP k12/38: abinit d123 (full, PEAD) vs anaddb d14 within 1e-6",
+   "expected": true,
+   "got": true,
+   "kind": "eq",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "AlP k12/38 DFPT d14 (anaddb) vs derived3 (abinit d123)",
+   "expected": 9.309484231,
+   "got": 9.309484,
+   "kind": "abs",
+   "pass": true,
+   "tol": 1e-06
+  },
+  {
+   "check": "AlP k12/38 R/DFPT vs derived3",
+   "expected": 1.1562537131734698,
+   "got": 1.156253741864062,
+   "kind": "rel",
+   "pass": true,
+   "tol": 1e-06
+  },
+  {
+   "check": "AlP k12/38 (R+AR)/DFPT vs derived3",
+   "expected": 2.3125137327077154,
+   "got": 2.3125137900890564,
+   "kind": "rel",
+   "pass": true,
+   "tol": 1e-06
+  },
+  {
+   "check": "AlP k12/38 (R+AR at the first grid row)/DFPT vs derived3",
+   "expected": 2.312626507095697,
+   "got": 2.312626564479836,
+   "kind": "rel",
+   "pass": true,
+   "tol": 1e-06
+  },
+  {
+   "check": "AlP k12/38 (R+AR at the first grid row)/R (nonlin2, extrapolated) vs derived3",
+   "expected": 2.000095556089106,
+   "got": 2.000095556089106,
+   "kind": "rel",
+   "pass": true,
+   "tol": 1e-06
+  },
+  {
+   "check": "norm_table.md row k12/38: R/DFPT, (R+AR)/DFPT",
+   "expected": "| 38 | 9.3095 (9.2123) | 10.7641 | 21.5283 | 1.156 | 2.313 |",
+   "got": "(text)",
+   "kind": "in",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "AlP e30k6/24: abinit d123 (full, PEAD) vs anaddb d14 within 1e-6",
+   "expected": true,
+   "got": true,
+   "kind": "eq",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "AlP e30k6/24 DFPT d14 (anaddb) vs derived3 (abinit d123)",
+   "expected": 20.781066568,
+   "got": 20.781067,
+   "kind": "abs",
+   "pass": true,
+   "tol": 1e-06
+  },
+  {
+   "check": "AlP e30k6/24 R/DFPT vs derived3",
+   "expected": 1.1226339108598167,
+   "got": 1.1226338875223312,
+   "kind": "rel",
+   "pass": true,
+   "tol": 1e-06
+  },
+  {
+   "check": "AlP e30k6/24 (R+AR)/DFPT vs derived3",
+   "expected": 2.245690097530912,
+   "got": 2.2456900508471627,
+   "kind": "rel",
+   "pass": true,
+   "tol": 1e-06
+  },
+  {
+   "check": "AlP e30k6/24 (R+AR at the first grid row)/DFPT vs derived3",
+   "expected": 2.24585031991896,
+   "got": 2.2458502732318797,
+   "kind": "rel",
+   "pass": true,
+   "tol": 1e-06
+  },
+  {
+   "check": "AlP e30k6/24 (R+AR at the first grid row)/R (nonlin2, extrapolated) vs derived3",
+   "expected": 2.0001420647287746,
+   "got": 2.0001420647287746,
+   "kind": "rel",
+   "pass": true,
+   "tol": 1e-06
+  },
+  {
+   "check": "norm_table.md row e30k6/24: R/DFPT, (R+AR)/DFPT",
+   "expected": "| 24 | 20.7811 (19.8255) | 23.3295 | 46.6678 | 1.123 | 2.246 |",
+   "got": "(text)",
+   "kind": "in",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "AlP e30k6/38: abinit d123 (full, PEAD) vs anaddb d14 within 1e-6",
+   "expected": true,
+   "got": true,
+   "kind": "eq",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "AlP e30k6/38 DFPT d14 (anaddb) vs derived3 (abinit d123)",
+   "expected": 20.781066568,
+   "got": 20.781067,
+   "kind": "abs",
+   "pass": true,
+   "tol": 1e-06
+  },
+  {
+   "check": "AlP e30k6/38 R/DFPT vs derived3",
+   "expected": 1.1339242403545402,
+   "got": 1.1339242167823496,
+   "kind": "rel",
+   "pass": true,
+   "tol": 1e-06
+  },
+  {
+   "check": "AlP e30k6/38 (R+AR)/DFPT vs derived3",
+   "expected": 2.268270748032627,
+   "got": 2.2682707008794676,
+   "kind": "rel",
+   "pass": true,
+   "tol": 1e-06
+  },
+  {
+   "check": "AlP e30k6/38 (R+AR at the first grid row)/DFPT vs derived3",
+   "expected": 2.2684314515689876,
+   "got": 2.2684314044124876,
+   "kind": "rel",
+   "pass": true,
+   "tol": 1e-06
+  },
+  {
+   "check": "AlP e30k6/38 (R+AR at the first grid row)/R (nonlin2, extrapolated) vs derived3",
+   "expected": 2.0001410672317497,
+   "got": 2.0001410672317497,
+   "kind": "rel",
+   "pass": true,
+   "tol": 1e-06
+  },
+  {
+   "check": "norm_table.md row e30k6/38: R/DFPT, (R+AR)/DFPT",
+   "expected": "| 38 | 20.7811 (19.8255) | 23.5642 | 47.1371 | 1.134 | 2.268 |",
+   "got": "(text)",
+   "kind": "in",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "AlP e30k6/58: abinit d123 (full, PEAD) vs anaddb d14 within 1e-6",
+   "expected": true,
+   "got": true,
+   "kind": "eq",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "AlP e30k6/58 DFPT d14 (anaddb) vs derived3 (abinit d123)",
+   "expected": 20.781066568,
+   "got": 20.781067,
+   "kind": "abs",
+   "pass": true,
+   "tol": 1e-06
+  },
+  {
+   "check": "AlP e30k6/58 R/DFPT vs derived3",
+   "expected": 1.1480014838477062,
+   "got": 1.1480014599828756,
+   "kind": "rel",
+   "pass": true,
+   "tol": 1e-06
+  },
+  {
+   "check": "AlP e30k6/58 (R+AR)/DFPT vs derived3",
+   "expected": 2.2964245004470074,
+   "got": 2.2964244527085835,
+   "kind": "rel",
+   "pass": true,
+   "tol": 1e-06
+  },
+  {
+   "check": "AlP e30k6/58 (R+AR at the first grid row)/DFPT vs derived3",
+   "expected": 2.296586406854149,
+   "got": 2.2965863591123594,
+   "kind": "rel",
+   "pass": true,
+   "tol": 1e-06
+  },
+  {
+   "check": "AlP e30k6/58 (R+AR at the first grid row)/R (nonlin2, extrapolated) vs derived3",
+   "expected": 2.000140583771155,
+   "got": 2.000140583771155,
+   "kind": "rel",
+   "pass": true,
+   "tol": 1e-06
+  },
+  {
+   "check": "norm_table.md row e30k6/58: R/DFPT, (R+AR)/DFPT",
+   "expected": "| 58 | 20.7811 (19.8255) | 23.8567 | 47.7222 | 1.148 | 2.296 |",
+   "got": "(text)",
+   "kind": "in",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "RESULT.md: DFPT d14 = 20.78 pm/V (PEAD 19.83)",
+   "expected": "DFPT d14 = **20.78 pm/V** (PEAD 19.83)",
+   "got": "(text)",
+   "kind": "in",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "RESULT.md: R/DFPT 1.148, (R+AR)/DFPT 2.296 at ecut 30",
+   "expected": "R/DFPT 1.148, (R+AR)/DFPT 2.296",
+   "got": "(text)",
+   "kind": "in",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "row 12 with R+AR at the first grid row and with the even-in-omega estimate both round to 2.297 (F-2)",
+   "expected": [
+    "2.297",
+    "2.297"
+   ],
+   "got": [
+    "2.297",
+    "2.297"
+   ],
+   "kind": "eq",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "rows 13 and 15 unchanged with R+AR at the first grid row (F-2)",
+   "expected": [
+    "2.000",
+    "2.191",
+    "2.410"
+   ],
+   "got": [
+    "2.000",
+    "2.191",
+    "2.410"
+   ],
+   "kind": "eq",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "(R+AR)/R with R from nonlin2 .TRUE. (same routine) vs derived3",
+   "expected": 1.999999576415747,
+   "got": 1.999999576415747,
+   "kind": "rel",
+   "pass": true,
+   "tol": 1e-06
+  },
+  {
+   "check": "(R+AR)/R (nonlin2) is 2 within 2e-4 in all 10 runs",
+   "expected": true,
+   "got": true,
+   "kind": "eq",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "R/DFPT min vs derived3",
+   "expected": 1.0952492709950017,
+   "got": 1.095249305904023,
+   "kind": "rel",
+   "pass": true,
+   "tol": 1e-06
+  },
+  {
+   "check": "R/DFPT max vs derived3",
+   "expected": 1.2050447269981146,
+   "got": 1.2050447654066607,
+   "kind": "rel",
+   "pass": true,
+   "tol": 1e-06
+  },
+  {
+   "check": "RESULT.md prints the (R+AR)/DFPT range (2.19-2.41)",
+   "expected": "(2.19-2.41)",
+   "got": "(text)",
+   "kind": "in",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "RESULT.md prints the R/DFPT range 1.10-1.21",
+   "expected": "; 1.10-1.21 over all meshes",
+   "got": "(text)",
+   "kind": "in",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "RAR/DFPT min vs derived3",
+   "expected": 2.1905059580183597,
+   "got": 2.190506027836639,
+   "kind": "rel",
+   "pass": true,
+   "tol": 1e-06
+  },
+  {
+   "check": "RAR/DFPT max vs derived3",
+   "expected": 2.4100967866186673,
+   "got": 2.410096863435993,
+   "kind": "rel",
+   "pass": true,
+   "tol": 1e-06
+  },
+  {
+   "check": "RESULT.md: eps - 1 IPA/DFPT 1.105 at ecut 30 and 1.110 at ecut 2.8",
+   "expected": "for \u03b5 \u2212 1, **1.110 at ecut 2.8** (k6/k8/k12, 38 bands) **and 1.105 at ecut 30**",
+   "got": "(text)",
+   "kind": "in",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "eps - 1 ratio ecut 2.8, k6/k8/k12 nb38 all round to 1.110",
+   "expected": [
+    "1.110",
+    "1.110",
+    "1.110"
+   ],
+   "got": [
+    "1.110",
+    "1.110",
+    "1.110"
+   ],
+   "kind": "eq",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "RESULT.md quotes Dal Corso chi(2) = 39 pm/V",
+   "expected": "\u03c7(2) = 39 pm/V",
+   "got": "(text)",
+   "kind": "in",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "RESULT.md quotes Veithen 21 pm/V",
+   "expected": "**21 pm/V**",
+   "got": "(text)",
+   "kind": "in",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "RESULT.md quotes Veithen's table: AlP d123 = Dal Corso 19",
+   "expected": "AlP d123 = Dal Corso 19",
+   "got": "(text)",
+   "kind": "in",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "anchor vs derived3",
+   "expected": 1.0656957214358975,
+   "got": 1.0656957435897436,
+   "kind": "rel",
+   "pass": true,
+   "tol": 1e-06
+  },
+  {
+   "check": "SA_NO3 <d_par^2> quadrature vs derived3 closed form",
+   "expected": 0.37324611118856765,
+   "got": 0.37324611118856815,
+   "kind": "rel",
+   "pass": true,
+   "tol": 1e-12
+  },
+  {
+   "check": "SA_NO3 <d_par^2> quadrature vs plain-Python closed form",
+   "expected": 0.3732461111885676,
+   "got": 0.37324611118856815,
+   "kind": "rel",
+   "pass": true,
+   "tol": 1e-12
+  },
+  {
+   "check": "SA_NO3 total quadrature vs derived3",
+   "expected": 0.5743567603383885,
+   "got": 0.5743567603383892,
+   "kind": "rel",
+   "pass": true,
+   "tol": 1e-12
+  },
+  {
+   "check": "SA_NO3 P2 = <|P|^2> quadrature vs derived3",
+   "expected": 0.7754674094882092,
+   "got": 0.7754674094882104,
+   "kind": "rel",
+   "pass": true,
+   "tol": 1e-12
+  },
+  {
+   "check": "SA_NO3 cyclic coefficient set vs derived3",
+   "expected": 0.7057223720153083,
+   "got": 0.7057223720153081,
+   "kind": "rel",
+   "pass": true,
+   "tol": 1e-12
+  },
+  {
+   "check": "SA_NO3 cyclic set = (11/12)<d_par^2> + (7/4)<d_perp^2> of the Kleinman-symmetrised tensor (product rule)",
+   "expected": 0.7057223720153081,
+   "got": 0.7057223720153085,
+   "kind": "rel",
+   "pass": true,
+   "tol": 1e-12
+  },
+  {
+   "check": "SA_NO3 six-ordering value in the calculation frame vs derived3 (labelled frame-dependent)",
+   "expected": 0.6955468412433309,
+   "got": 0.6955468412433307,
+   "kind": "rel",
+   "pass": true,
+   "tol": 1e-12
+  },
+  {
+   "check": "SA_NO3 cyclic set invariant under three fixed rotations (1e-12)",
+   "expected": true,
+   "got": true,
+   "kind": "eq",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "SA_NO3 six-ordering reading changes under the same rotations (> 1e-3 relative)",
+   "expected": true,
+   "got": true,
+   "kind": "eq",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "SA_H2PO4 <d_par^2> quadrature vs derived3 closed form",
+   "expected": 0.14563803431111236,
+   "got": 0.14563803431111247,
+   "kind": "rel",
+   "pass": true,
+   "tol": 1e-12
+  },
+  {
+   "check": "SA_H2PO4 <d_par^2> quadrature vs plain-Python closed form",
+   "expected": 0.14563803431111236,
+   "got": 0.14563803431111247,
+   "kind": "rel",
+   "pass": true,
+   "tol": 1e-12
+  },
+  {
+   "check": "SA_H2PO4 total quadrature vs derived3",
+   "expected": 0.22426599211716952,
+   "got": 0.22426599211716963,
+   "kind": "rel",
+   "pass": true,
+   "tol": 1e-12
+  },
+  {
+   "check": "SA_H2PO4 P2 = <|P|^2> quadrature vs derived3",
+   "expected": 0.3028939499232267,
+   "got": 0.3028939499232268,
+   "kind": "rel",
+   "pass": true,
+   "tol": 1e-12
+  },
+  {
+   "check": "SA_H2PO4 cyclic coefficient set vs derived3",
+   "expected": 0.2756388131778644,
+   "got": 0.2756388131778644,
+   "kind": "rel",
+   "pass": true,
+   "tol": 1e-12
+  },
+  {
+   "check": "SA_H2PO4 cyclic set = (11/12)<d_par^2> + (7/4)<d_perp^2> of the Kleinman-symmetrised tensor (product rule)",
+   "expected": 0.2756388131778644,
+   "got": 0.27563881317786443,
+   "kind": "rel",
+   "pass": true,
+   "tol": 1e-12
+  },
+  {
+   "check": "SA_H2PO4 six-ordering value in the calculation frame vs derived3 (labelled frame-dependent)",
+   "expected": 0.2800632378852447,
+   "got": 0.2800632378852447,
+   "kind": "rel",
+   "pass": true,
+   "tol": 1e-12
+  },
+  {
+   "check": "SA_H2PO4 cyclic set invariant under three fixed rotations (1e-12)",
+   "expected": true,
+   "got": true,
+   "kind": "eq",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "SA_H2PO4 six-ordering reading changes under the same rotations (> 1e-3 relative)",
+   "expected": true,
+   "got": true,
+   "kind": "eq",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "SA_ClO4 <d_par^2> quadrature vs derived3 closed form",
+   "expected": 0.014692135087444269,
+   "got": 0.014692135087444278,
+   "kind": "rel",
+   "pass": true,
+   "tol": 1e-12
+  },
+  {
+   "check": "SA_ClO4 <d_par^2> quadrature vs plain-Python closed form",
+   "expected": 0.014692135087444266,
+   "got": 0.014692135087444278,
+   "kind": "rel",
+   "pass": true,
+   "tol": 1e-12
+  },
+  {
+   "check": "SA_ClO4 total quadrature vs derived3",
+   "expected": 0.01898273286054613,
+   "got": 0.018982732860546137,
+   "kind": "rel",
+   "pass": true,
+   "tol": 1e-12
+  },
+  {
+   "check": "SA_ClO4 P2 = <|P|^2> quadrature vs derived3",
+   "expected": 0.023273330633647987,
+   "got": 0.023273330633647997,
+   "kind": "rel",
+   "pass": true,
+   "tol": 1e-12
+  },
+  {
+   "check": "SA_ClO4 cyclic coefficient set vs derived3",
+   "expected": 0.021385604349621154,
+   "got": 0.02138560434962115,
+   "kind": "rel",
+   "pass": true,
+   "tol": 1e-12
+  },
+  {
+   "check": "SA_ClO4 cyclic set = (11/12)<d_par^2> + (7/4)<d_perp^2> of the Kleinman-symmetrised tensor (product rule)",
+   "expected": 0.02138560434962115,
+   "got": 0.021385604349621168,
+   "kind": "rel",
+   "pass": true,
+   "tol": 1e-12
+  },
+  {
+   "check": "SA_ClO4 six-ordering value in the calculation frame vs derived3 (labelled frame-dependent)",
+   "expected": 0.020388358562597034,
+   "got": 0.020388358562597027,
+   "kind": "rel",
+   "pass": true,
+   "tol": 1e-12
+  },
+  {
+   "check": "SA_ClO4 cyclic set invariant under three fixed rotations (1e-12)",
+   "expected": true,
+   "got": true,
+   "kind": "eq",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "SA_ClO4 six-ordering reading changes under the same rotations (> 1e-3 relative)",
+   "expected": true,
+   "got": true,
+   "kind": "eq",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "KDP_a_Fdd2 <d_par^2> quadrature vs derived3 closed form",
+   "expected": 0.062212970531815424,
+   "got": 0.062212970531815445,
+   "kind": "rel",
+   "pass": true,
+   "tol": 1e-12
+  },
+  {
+   "check": "KDP_a_Fdd2 <d_par^2> quadrature vs plain-Python closed form",
+   "expected": 0.062212970531815424,
+   "got": 0.062212970531815445,
+   "kind": "rel",
+   "pass": true,
+   "tol": 1e-12
+  },
+  {
+   "check": "KDP_a_Fdd2 total quadrature vs derived3",
+   "expected": 0.09853201039085366,
+   "got": 0.09853201039085366,
+   "kind": "rel",
+   "pass": true,
+   "tol": 1e-12
+  },
+  {
+   "check": "KDP_a_Fdd2 P2 = <|P|^2> quadrature vs derived3",
+   "expected": 0.13485105024989189,
+   "got": 0.13485105024989189,
+   "kind": "rel",
+   "pass": true,
+   "tol": 1e-12
+  },
+  {
+   "check": "KDP_a_Fdd2 cyclic coefficient set vs derived3",
+   "expected": 0.12106129403860191,
+   "got": 0.12106129403860191,
+   "kind": "rel",
+   "pass": true,
+   "tol": 1e-12
+  },
+  {
+   "check": "KDP_a_Fdd2 cyclic set = (11/12)<d_par^2> + (7/4)<d_perp^2> of the Kleinman-symmetrised tensor (product rule)",
+   "expected": 0.12106129403860191,
+   "got": 0.12106129403860202,
+   "kind": "rel",
+   "pass": true,
+   "tol": 1e-12
+  },
+  {
+   "check": "KDP_a_Fdd2 six-ordering value in the calculation frame vs derived3 (labelled frame-dependent)",
+   "expected": 0.10253572912977042,
+   "got": 0.10253572912977042,
+   "kind": "rel",
+   "pass": true,
+   "tol": 1e-12
+  },
+  {
+   "check": "KDP_a_Fdd2 cyclic set invariant under three fixed rotations (1e-12)",
+   "expected": true,
+   "got": true,
+   "kind": "eq",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "KDP_a_Fdd2 six-ordering reading changes under the same rotations (> 1e-3 relative)",
+   "expected": true,
+   "got": true,
+   "kind": "eq",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "KDP_b_ice <d_par^2> quadrature vs derived3 closed form",
+   "expected": 0.05849565400199328,
+   "got": 0.058495654001993226,
+   "kind": "rel",
+   "pass": true,
+   "tol": 1e-12
+  },
+  {
+   "check": "KDP_b_ice <d_par^2> quadrature vs plain-Python closed form",
+   "expected": 0.05849565400199327,
+   "got": 0.058495654001993226,
+   "kind": "rel",
+   "pass": true,
+   "tol": 1e-12
+  },
+  {
+   "check": "KDP_b_ice total quadrature vs derived3",
+   "expected": 0.0975003486872415,
+   "got": 0.0975003486872415,
+   "kind": "rel",
+   "pass": true,
+   "tol": 1e-12
+  },
+  {
+   "check": "KDP_b_ice P2 = <|P|^2> quadrature vs derived3",
+   "expected": 0.13650504337248973,
+   "got": 0.13650504337248978,
+   "kind": "rel",
+   "pass": true,
+   "tol": 1e-12
+  },
+  {
+   "check": "KDP_b_ice cyclic coefficient set vs derived3",
+   "expected": 0.12186594583748599,
+   "got": 0.12186594583748599,
+   "kind": "rel",
+   "pass": true,
+   "tol": 1e-12
+  },
+  {
+   "check": "KDP_b_ice cyclic set = (11/12)<d_par^2> + (7/4)<d_perp^2> of the Kleinman-symmetrised tensor (product rule)",
+   "expected": 0.12186594583748599,
+   "got": 0.12186594583748614,
+   "kind": "rel",
+   "pass": true,
+   "tol": 1e-12
+  },
+  {
+   "check": "KDP_b_ice six-ordering value in the calculation frame vs derived3 (labelled frame-dependent)",
+   "expected": 0.12186594583748599,
+   "got": 0.12186594583748599,
+   "kind": "rel",
+   "pass": true,
+   "tol": 1e-12
+  },
+  {
+   "check": "KDP_b_ice cyclic set invariant under three fixed rotations (1e-12)",
+   "expected": true,
+   "got": true,
+   "kind": "eq",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "KDP_b_ice six-ordering reading changes under the same rotations (> 1e-3 relative)",
+   "expected": true,
+   "got": true,
+   "kind": "eq",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "L187 parallel ratio reproduced by the exact average",
+   "expected": "6.00",
+   "got": "6.00",
+   "kind": "eq",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "L203 parallel ratio reproduced by the exact average",
+   "expected": "6.38",
+   "got": "6.38",
+   "kind": "eq",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "L629 parallel ratio reproduced by the exact average",
+   "expected": "2.341",
+   "got": "2.341",
+   "kind": "eq",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "L630 parallel ratio reproduced by the exact average",
+   "expected": "2.490",
+   "got": "2.490",
+   "kind": "eq",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "L631 parallel ratio reproduced by the exact average",
+   "expected": "0.236",
+   "got": "0.236",
+   "kind": "eq",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "L632 parallel ratio reproduced by the exact average",
+   "expected": "0.251",
+   "got": "0.251",
+   "kind": "eq",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "L633 d_eff,rms (parallel) reproduced",
+   "expected": "0.2494",
+   "got": "0.2494",
+   "kind": "eq",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "L634 d_eff,rms (parallel) reproduced",
+   "expected": "0.2419",
+   "got": "0.2419",
+   "kind": "eq",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "L635 d_eff,rms (parallel) reproduced",
+   "expected": "0.6109",
+   "got": "0.6109",
+   "kind": "eq",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "L636 d_eff,rms (parallel) reproduced",
+   "expected": "0.3816",
+   "got": "0.3816",
+   "kind": "eq",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "L637 d_eff,rms (parallel) reproduced",
+   "expected": "0.1212",
+   "got": "0.1212",
+   "kind": "eq",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "L694 <d_par^2> SA_NO3 reproduced",
+   "expected": "0.37325",
+   "got": "0.37325",
+   "kind": "eq",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "san_powder_benchmark.json powder_ratio_perp (Fibonacci) vs quadrature perp ratio",
+   "expected": 5.537334076000086,
+   "got": 5.537333859330355,
+   "kind": "rel",
+   "pass": true,
+   "tol": 0.0002
+  },
+  {
+   "check": "SA_NO3/KDP_a_Fdd2 total-power ratio vs derived3",
+   "expected": 5.829138754604196,
+   "got": 5.829138754604204,
+   "kind": "rel",
+   "pass": true,
+   "tol": 1e-12
+  },
+  {
+   "check": "SA_NO3/KDP_a_Fdd2 cyclic-set ratio vs derived3",
+   "expected": 5.829463311289898,
+   "got": 5.829463311289897,
+   "kind": "rel",
+   "pass": true,
+   "tol": 1e-12
+  },
+  {
+   "check": "SA_NO3/KDP_a_Fdd2 <|P|^2> ratio vs derived3",
+   "expected": 5.750547793667117,
+   "got": 5.750547793667125,
+   "kind": "rel",
+   "pass": true,
+   "tol": 1e-12
+  },
+  {
+   "check": "SA_NO3/KDP_b_ice total-power ratio vs derived3",
+   "expected": 5.890817500363939,
+   "got": 5.890817500363947,
+   "kind": "rel",
+   "pass": true,
+   "tol": 1e-12
+  },
+  {
+   "check": "SA_NO3/KDP_b_ice cyclic-set ratio vs derived3",
+   "expected": 5.790972754246067,
+   "got": 5.790972754246066,
+   "kind": "rel",
+   "pass": true,
+   "tol": 1e-12
+  },
+  {
+   "check": "SA_NO3/KDP_b_ice <|P|^2> ratio vs derived3",
+   "expected": 5.680870027432932,
+   "got": 5.680870027432937,
+   "kind": "rel",
+   "pass": true,
+   "tol": 1e-12
+  },
+  {
+   "check": "SA_H2PO4/KDP_a_Fdd2 total-power ratio vs derived3",
+   "expected": 2.27607242791006,
+   "got": 2.276072427910061,
+   "kind": "rel",
+   "pass": true,
+   "tol": 1e-12
+  },
+  {
+   "check": "SA_H2PO4/KDP_a_Fdd2 cyclic-set ratio vs derived3",
+   "expected": 2.2768533524015817,
+   "got": 2.2768533524015817,
+   "kind": "rel",
+   "pass": true,
+   "tol": 1e-12
+  },
+  {
+   "check": "SA_H2PO4/KDP_a_Fdd2 <|P|^2> ratio vs derived3",
+   "expected": 2.2461371221205564,
+   "got": 2.2461371221205573,
+   "kind": "rel",
+   "pass": true,
+   "tol": 1e-12
+  },
+  {
+   "check": "SA_H2PO4/KDP_b_ice total-power ratio vs derived3",
+   "expected": 2.3001557957147702,
+   "got": 2.300155795714771,
+   "kind": "rel",
+   "pass": true,
+   "tol": 1e-12
+  },
+  {
+   "check": "SA_H2PO4/KDP_b_ice cyclic-set ratio vs derived3",
+   "expected": 2.2618198323052594,
+   "got": 2.2618198323052594,
+   "kind": "rel",
+   "pass": true,
+   "tol": 1e-12
+  },
+  {
+   "check": "SA_H2PO4/KDP_b_ice <|P|^2> ratio vs derived3",
+   "expected": 2.2189213119159366,
+   "got": 2.2189213119159366,
+   "kind": "rel",
+   "pass": true,
+   "tol": 1e-12
+  },
+  {
+   "check": "SA_ClO4/KDP_a_Fdd2 total-power ratio vs derived3",
+   "expected": 0.1926554911976933,
+   "got": 0.19265549119769335,
+   "kind": "rel",
+   "pass": true,
+   "tol": 1e-12
+  },
+  {
+   "check": "SA_ClO4/KDP_a_Fdd2 cyclic-set ratio vs derived3",
+   "expected": 0.17665104705391704,
+   "got": 0.17665104705391702,
+   "kind": "rel",
+   "pass": true,
+   "tol": 1e-12
+  },
+  {
+   "check": "SA_ClO4/KDP_a_Fdd2 <|P|^2> ratio vs derived3",
+   "expected": 0.17258546070290354,
+   "got": 0.17258546070290362,
+   "kind": "rel",
+   "pass": true,
+   "tol": 1e-12
+  },
+  {
+   "check": "SA_ClO4/KDP_b_ice total-power ratio vs derived3",
+   "expected": 0.1946939997254608,
+   "got": 0.19469399972546086,
+   "kind": "rel",
+   "pass": true,
+   "tol": 1e-12
+  },
+  {
+   "check": "SA_ClO4/KDP_b_ice cyclic-set ratio vs derived3",
+   "expected": 0.17548466228736181,
+   "got": 0.1754846622873618,
+   "kind": "rel",
+   "pass": true,
+   "tol": 1e-12
+  },
+  {
+   "check": "SA_ClO4/KDP_b_ice <|P|^2> ratio vs derived3",
+   "expected": 0.17049429133647917,
+   "got": 0.17049429133647917,
+   "kind": "rel",
+   "pass": true,
+   "tol": 1e-12
+  },
+  {
+   "check": "pilot R_LF parallel (exact) SA_NO3 rounds to L618",
+   "expected": "0.5259",
+   "got": "0.5259",
+   "kind": "eq",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "pilot R_LF parallel (exact) KDP_a rounds to L520",
+   "expected": "0.6999",
+   "got": "0.6999",
+   "kind": "eq",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "pilot T parallel (exact) rounds to L619",
+   "expected": "0.7514",
+   "got": "0.7514",
+   "kind": "eq",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "pilot R_LF total SA_NO3 vs derived3",
+   "expected": 0.4881110424630304,
+   "got": 0.4881110424630304,
+   "kind": "rel",
+   "pass": true,
+   "tol": 1e-12
+  },
+  {
+   "check": "pilot R_LF total KDP_a vs derived3",
+   "expected": 0.7113359314519947,
+   "got": 0.7113359314519947,
+   "kind": "rel",
+   "pass": true,
+   "tol": 1e-12
+  },
+  {
+   "check": "pilot T with the cyclic coefficient set vs derived3",
+   "expected": 0.653075974091328,
+   "got": 0.653075974091328,
+   "kind": "rel",
+   "pass": true,
+   "tol": 1e-12
+  },
+  {
+   "check": "pilot T with <|P|^2> vs derived3",
+   "expected": 0.6544175932970551,
+   "got": 0.6544175932970552,
+   "kind": "rel",
+   "pass": true,
+   "tol": 1e-12
+  },
+  {
+   "check": "lone d33: total = 18/105 (parallel 15/105 + perpendicular 3/105)",
+   "expected": 0.17142857142857143,
+   "got": 0.17142857142857176,
+   "kind": "abs",
+   "pass": true,
+   "tol": 1e-15
+  },
+  {
+   "check": "lone d33: cyclic coefficient set gives 19/105",
+   "expected": 0.18095238095238095,
+   "got": 0.18095238095238095,
+   "kind": "abs",
+   "pass": true,
+   "tol": 1e-15
+  },
+  {
+   "check": "lone D_xyz (d14 = d25 = d36 = 1): cyclic set gives 5/7",
+   "expected": 0.7142857142857143,
+   "got": 0.7142857142857143,
+   "kind": "abs",
+   "pass": true,
+   "tol": 1e-15
+  },
+  {
+   "check": "lone D_xxz (d15 = d31 = 1): cyclic set gives 44/105",
+   "expected": 0.41904761904761906,
+   "got": 0.41904761904761906,
+   "kind": "abs",
+   "pass": true,
+   "tol": 1e-15
+  },
+  {
+   "check": "SA_NO3 production: largest per-set spread reproduces L186",
+   "expected": "29.6",
+   "got": "29.6",
+   "kind": "eq",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "SA_NO3 production: normalised spread vs derived3",
+   "expected": 0.16671924960919624,
+   "got": 0.16671924960919624,
+   "kind": "rel",
+   "pass": true,
+   "tol": 1e-12
+  },
+  {
+   "check": "SA_NO3 production: set of the largest normalised spread",
+   "expected": "d13/d35",
+   "got": "d13/d35",
+   "kind": "eq",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "SA_H2PO4 production: largest per-set spread reproduces L175",
+   "expected": "57.9",
+   "got": "57.9",
+   "kind": "eq",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "SA_H2PO4 production: normalised spread vs derived3",
+   "expected": 0.2380527709107275,
+   "got": 0.2380527709107275,
+   "kind": "rel",
+   "pass": true,
+   "tol": 1e-12
+  },
+  {
+   "check": "SA_H2PO4 production: set of the largest normalised spread",
+   "expected": "d15/d31",
+   "got": "d15/d31",
+   "kind": "eq",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "SA_ClO4 a8: largest per-set spread reproduces L329",
+   "expected": "107.8",
+   "got": "107.8",
+   "kind": "eq",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "SA_ClO4 a8: normalised spread vs derived3",
+   "expected": 0.26375328181045005,
+   "got": 0.26375328181045005,
+   "kind": "rel",
+   "pass": true,
+   "tol": 1e-12
+  },
+  {
+   "check": "SA_ClO4 a8: set of the largest normalised spread",
+   "expected": "d23/d34",
+   "got": "d23/d34",
+   "kind": "eq",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "KDP_a_Fdd2 production: largest per-set spread reproduces L690",
+   "expected": "7.1",
+   "got": "7.1",
+   "kind": "eq",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "KDP_a_Fdd2 production: normalised spread vs derived3",
+   "expected": 0.05113133180867112,
+   "got": 0.05113133180867112,
+   "kind": "rel",
+   "pass": true,
+   "tol": 1e-12
+  },
+  {
+   "check": "KDP_a_Fdd2 production: set of the largest normalised spread",
+   "expected": "d15/d31",
+   "got": "d15/d31",
+   "kind": "eq",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "KDP_b_ice production: largest per-set spread reproduces L691",
+   "expected": "2.5",
+   "got": "2.5",
+   "kind": "eq",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "KDP_b_ice production: normalised spread vs derived3",
+   "expected": 0.025255973571461903,
+   "got": 0.025255973571461903,
+   "kind": "rel",
+   "pass": true,
+   "tol": 1e-12
+  },
+  {
+   "check": "KDP_b_ice production: set of the largest normalised spread",
+   "expected": "d14/d25/d36",
+   "got": "d14/d25/d36",
+   "kind": "eq",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "SA_H2PO4 nb14_1288: largest per-set spread reproduces L245",
+   "expected": "54.2",
+   "got": "54.2",
+   "kind": "eq",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "SA_H2PO4 nb14_1288: normalised spread vs derived3",
+   "expected": 0.18934609998952712,
+   "got": 0.18934609998952712,
+   "kind": "rel",
+   "pass": true,
+   "tol": 1e-12
+  },
+  {
+   "check": "SA_H2PO4 nb14_1288: set of the largest normalised spread",
+   "expected": "d15/d31",
+   "got": "d15/d31",
+   "kind": "eq",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "SA_H2PO4 max |d_par| (1-D reduction) vs derived3 (Fibonacci + Nelder-Mead)",
+   "expected": 1.0958384905637906,
+   "got": 1.0958384905637897,
+   "kind": "rel",
+   "pass": true,
+   "tol": 1e-09
+  },
+  {
+   "check": "SA_H2PO4 max |d_par|: 27-term sum along the derived3 direction",
+   "expected": 1.0958384905637897,
+   "got": 1.09583849056379,
+   "kind": "rel",
+   "pass": true,
+   "tol": 1e-09
+  },
+  {
+   "check": "SA_H2PO4 max |d_par| >= max |Re d_ii| (axis components)",
+   "expected": true,
+   "got": true,
+   "kind": "eq",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "SA_ClO4 max |d_par| (1-D reduction) vs derived3 (Fibonacci + Nelder-Mead)",
+   "expected": 0.24159276187326198,
+   "got": 0.2415927618732619,
+   "kind": "rel",
+   "pass": true,
+   "tol": 1e-09
+  },
+  {
+   "check": "SA_ClO4 max |d_par|: 27-term sum along the derived3 direction",
+   "expected": 0.2415927618732619,
+   "got": 0.2415927618732619,
+   "kind": "rel",
+   "pass": true,
+   "tol": 1e-09
+  },
+  {
+   "check": "SA_ClO4 max |d_par| >= max |Re d_ii| (axis components)",
+   "expected": true,
+   "got": true,
+   "kind": "eq",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "SA_NO3 max |d_par| (1-D reduction) vs derived3 (Fibonacci + Nelder-Mead)",
+   "expected": 1.4992318373173485,
+   "got": 1.4992318373173472,
+   "kind": "rel",
+   "pass": true,
+   "tol": 1e-09
+  },
+  {
+   "check": "SA_NO3 max |d_par|: 27-term sum along the derived3 direction",
+   "expected": 1.4992318373173472,
+   "got": 1.4992318373173479,
+   "kind": "rel",
+   "pass": true,
+   "tol": 1e-09
+  },
+  {
+   "check": "SA_NO3 max |d_par| >= max |Re d_ii| (axis components)",
+   "expected": true,
+   "got": true,
+   "kind": "eq",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "SA_NO3 max |d_par| reproduces L1156",
+   "expected": "1.4992",
+   "got": "1.4992",
+   "kind": "eq",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "Gamma eigenvalue headers (PBE first, final HSE) at the lines derived3 cites",
+   "expected": [
+    536,
+    1274
+   ],
+   "got": [
+    536,
+    1274
+   ],
+   "kind": "eq",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "Gamma blocks have 100 bands",
+   "expected": [
+    100,
+    100
+   ],
+   "got": [
+    100,
+    100
+   ],
+   "kind": "eq",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "HSE RESULT.md prints the PBE and HSE edges",
+   "expected": "0.9419 / 4.6565 | 3.7146 |",
+   "got": "(text)",
+   "kind": "in",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "HSE RESULT.md prints the final HSE edges",
+   "expected": "\u22120.1319 / 5.2086 | **5.3405** |",
+   "got": "(text)",
+   "kind": "in",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "Delta_HSE reproduces L153",
+   "expected": "1.6259",
+   "got": "1.6259",
+   "kind": "eq",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "A6 section 7 prints the SA_NO3 top-10 VB / bottom-10 CB shift spreads (0.443 / 0.246)",
+   "expected": [
+    "0.443",
+    "0.246"
+   ],
+   "got": [
+    "0.443",
+    "0.246"
+   ],
+   "kind": "eq",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "A6 spreads vs derived3",
+   "expected": [
+    0.44310000000000005,
+    0.24609999999999932
+   ],
+   "got": [
+    0.44310000000000005,
+    0.24609999999999932
+   ],
+   "kind": "eq",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "Gamma window 0.5 eV: VB/CB spreads vs derived3",
+   "expected": [
+    0.24580000000000002,
+    0.10030000000000072
+   ],
+   "got": [
+    0.24580000000000002,
+    0.10030000000000072
+   ],
+   "kind": "eq",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "Gamma window 0.5 eV: pair deviation range vs derived3",
+   "expected": [
+    -0.2995999999999992,
+    0.04650000000000154
+   ],
+   "got": [
+    -0.2995999999999992,
+    0.04650000000000154
+   ],
+   "kind": "eq",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "Gamma window 1.0 eV: VB/CB spreads vs derived3",
+   "expected": [
+    0.37850000000000006,
+    0.10030000000000072
+   ],
+   "got": [
+    0.37850000000000006,
+    0.10030000000000072
+   ],
+   "kind": "eq",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "Gamma window 1.0 eV: pair deviation range vs derived3",
+   "expected": [
+    -0.43229999999999924,
+    0.04650000000000154
+   ],
+   "got": [
+    -0.43229999999999924,
+    0.04650000000000154
+   ],
+   "kind": "eq",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "Gamma window 0.2 eV: VB/CB spreads vs derived3",
+   "expected": [
+    0.024600000000000177,
+    0.021900000000001363
+   ],
+   "got": [
+    0.024600000000000177,
+    0.021900000000001363
+   ],
+   "kind": "eq",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "Gamma window 0.2 eV: pair deviation range vs derived3",
+   "expected": [
+    0.0,
+    0.04650000000000154
+   ],
+   "got": [
+    0.0,
+    0.04650000000000154
+   ],
+   "kind": "eq",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "eps_inf_lf_vs_ipa.json sciss0: IPA at the lowest omega, scissor 0",
+   "expected": [
+    0.0,
+    0.0
+   ],
+   "got": [
+    0.0,
+    0.0
+   ],
+   "kind": "eq",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "R1_LDA xx vs derived3",
+   "expected": 1.3616438753737359,
+   "got": 1.3616438753737359,
+   "kind": "rel",
+   "pass": true,
+   "tol": 1e-13
+  },
+  {
+   "check": "R1_PBE xx from stage5 eps vs derived3",
+   "expected": 1.3550596251965714,
+   "got": 1.3550596251965714,
+   "kind": "rel",
+   "pass": true,
+   "tol": 1e-12
+  },
+  {
+   "check": "R1_LDA yy vs derived3",
+   "expected": 1.3497368943486727,
+   "got": 1.3497368943486727,
+   "kind": "rel",
+   "pass": true,
+   "tol": 1e-13
+  },
+  {
+   "check": "R1_PBE yy from stage5 eps vs derived3",
+   "expected": 1.3416687212842107,
+   "got": 1.3416687212842107,
+   "kind": "rel",
+   "pass": true,
+   "tol": 1e-12
+  },
+  {
+   "check": "R1_LDA zz vs derived3",
+   "expected": 1.3498159190206296,
+   "got": 1.3498159190206296,
+   "kind": "rel",
+   "pass": true,
+   "tol": 1e-13
+  },
+  {
+   "check": "R1_PBE zz from stage5 eps vs derived3",
+   "expected": 1.3412699559925967,
+   "got": 1.3412699559925967,
+   "kind": "rel",
+   "pass": true,
+   "tol": 1e-12
+  },
+  {
+   "check": "RESULT_q3.md prints R1_LDA and R1_PBE",
+   "expected": "R1_LDA = 1.3616 / 1.3497 / 1.3498, against R1_PBE = 1.3551 / 1.3417 / 1.3413",
+   "got": "(text)",
+   "kind": "in",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "RESULT_q3.md prints the differences",
+   "expected": "The differences are +0.49 / +0.60 / +0.64 %",
+   "got": "(text)",
+   "kind": "in",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "KDP_a DFPT d36 from the L522 6-decimal row (d15, d24) within 1e-6",
+   "expected": 0.5151320844999999,
+   "got": 0.515132,
+   "kind": "abs",
+   "pass": true,
+   "tol": 1e-06
+  },
+  {
+   "check": "KDP_a IPA d36 from L523 (d31, d32) within 1e-6",
+   "expected": 0.71472825,
+   "got": 0.7147285,
+   "kind": "abs",
+   "pass": true,
+   "tol": 1e-06
+  },
+  {
+   "check": "L519 note prints d36 / d14 DFPT/IPA",
+   "expected": "d36 0.515132/0.714728 pm/V, d14 0.515132/0.698878 pm/V",
+   "got": "(text)",
+   "kind": "in",
+   "pass": true,
+   "tol": 0.0
+  },
+  {
+   "check": "KDP_a DFPT d36 vs derived3",
+   "expected": 0.5151320844999999,
+   "got": 0.5151320844999999,
+   "kind": "rel",
+   "pass": true,
+   "tol": 1e-14
+  },
+  {
+   "check": "KDP_a IPA d36 vs derived3",
+   "expected": 0.71472825,
+   "got": 0.71472825,
+   "kind": "rel",
+   "pass": true,
+   "tol": 1e-14
+  },
+  {
+   "check": "KDP_a IPA d14 vs derived3",
+   "expected": 0.6988782499999999,
+   "got": 0.6988782499999999,
+   "kind": "rel",
+   "pass": true,
+   "tol": 1e-14
+  }
+ ],
+ "expected_row_values": {
+  "AlP_zincblende|chi2_static_LDA_calc_DalCorso1996": "39",
+  "AlP_zincblende|d123_static_LDA_calc_DalCorso1996_as_tabulated_Veithen2005": "19",
+  "AlP_zincblende|d123_static_LDA_calc_Veithen2005": "21",
+  "AlP_zincblende|d14_static_LDA_DFPT_PEAD_ecut30_k6_normalisation_test": "19.83",
+  "AlP_zincblende|d14_static_LDA_DFPT_ecut30_k6_over_DalCorso1996_half_chi2_and_Veithen2005_d123": "1.066/0.990",
+  "AlP_zincblende|d14_static_LDA_DFPT_full_ecut30_k6_normalisation_test": "20.78",
+  "AlP_zincblende|eps_minus_1_IPA_over_DFPT_static_ecut30_k6_nbs58": "1.105",
+  "AlP_zincblende|optic_RAR_over_DFPT_static_d14_ecut30_k6_nbs58": "2.296",
+  "AlP_zincblende|optic_RAR_over_DFPT_static_d14_min_max_10_runs": "2.191/2.410",
+  "AlP_zincblende|optic_RAR_over_R_static_d14_ecut30_k6_nbs58": "2.000",
+  "AlP_zincblende|optic_R_over_DFPT_static_d14_ecut30_k6_nbs58": "1.148",
+  "AlP_zincblende|optic_R_over_DFPT_static_d14_min_max_10_runs": "1.095/1.205",
+  "KDP_a_Fdd2|Kleinman_spread_lowest_omega_normalised_by_max_abs_d_production_ar1083": "5.1",
+  "KDP_a_Fdd2|R_LF_static_LDA_total_power_powder": "0.7113",
+  "KDP_a_Fdd2|d_sq_powder_total_power_par_plus_perp_1064nm_production_ar1083": "0.09853",
+  "KDP_a_Fdd2|d_static_DFPT_LDA_full_mm2proj_d36_d14_tetragonal_frame": "0.515132/0.515132",
+  "KDP_a_Fdd2|d_static_IPA_LDA_nbs440_d36_d14_tetragonal_frame": "0.714728/0.698878",
+  "KDP_b_ice|Kleinman_spread_lowest_omega_normalised_by_max_abs_d_production_ar1083": "2.5",
+  "KDP_b_ice|d_sq_powder_total_power_par_plus_perp_1064nm_production_ar1083": "0.09750",
+  "SA_ClO4|Kleinman_spread_lowest_omega_normalised_by_max_abs_d_a8_ar1083": "26.4",
+  "SA_ClO4|d_sq_powder_total_power_par_plus_perp_1064nm_a8_ar1083": "0.01898",
+  "SA_ClO4|max_abs_d_par_over_directions_1064nm_a8_ar1083": "0.2416",
+  "SA_ClO4|powder_SHG_total_power_x_KDP_1064nm_a8_ar1083": "0.193",
+  "SA_ClO4|powder_SHG_total_power_x_KDP_b_1064nm_a8_ar1083": "0.195",
+  "SA_H2PO4|Kleinman_spread_lowest_omega_normalised_by_max_abs_d_production_ar1083": "23.8",
+  "SA_H2PO4|d_sq_powder_total_power_par_plus_perp_1064nm_production_ar1083": "0.22427",
+  "SA_H2PO4|max_abs_d_par_over_directions_1064nm_production_ar1083": "1.0958",
+  "SA_H2PO4|powder_SHG_total_power_x_KDP_1064nm_production_ar1083": "2.276",
+  "SA_H2PO4|powder_SHG_total_power_x_KDP_b_1064nm_production_ar1083": "2.300",
+  "SA_NO3|Delta_HSE_pair_correction_minus_Delta_HSE_min_max_VB_top_CB_bottom_0.5eV_Gamma_NC_rank_matched": "-0.2996/+0.0465",
+  "SA_NO3|Delta_HSE_pair_correction_minus_Delta_HSE_min_max_VB_top_CB_bottom_1.0eV_Gamma_NC_rank_matched": "-0.4323/+0.0465",
+  "SA_NO3|Delta_HSE_shift_spread_VB_top_CB_bottom_0.5eV_Gamma_NC_rank_matched": "0.2458/0.1003",
+  "SA_NO3|Delta_HSE_shift_spread_VB_top_CB_bottom_1.0eV_Gamma_NC_rank_matched": "0.3785/0.1003",
+  "SA_NO3|Kleinman_spread_lowest_omega_normalised_by_max_abs_d_production_ar1083": "16.7",
+  "SA_NO3|R1_linear_IPA_over_LF_LDA_sciss0_xx_yy_zz": "1.3616/1.3497/1.3498",
+  "SA_NO3|R1_linear_IPA_over_LF_PBE_sciss0_xx_yy_zz": "1.3551/1.3417/1.3413",
+  "SA_NO3|R1_linear_LDA_vs_PBE_sciss0_rel_diff_xx_yy_zz": "+0.49/+0.60/+0.64",
+  "SA_NO3|R_LF_static_LDA_KP_ratio_T_abs_T_minus_1": "0.2486",
+  "SA_NO3|R_LF_static_LDA_KP_ratio_T_to_KDP_a_PEAD_numerators": "0.7502",
+  "SA_NO3|R_LF_static_LDA_KP_ratio_T_to_KDP_a_matched_band_fractions_924_440_693_330_462_220": "0.7514/0.7304/0.7720",
+  "SA_NO3|R_LF_static_LDA_max_abs_d_DFPT_over_max_abs_d_IPA": "0.6411",
+  "SA_NO3|R_LF_static_LDA_max_abs_d_factor_to_KDP_a_d36": "0.8895",
+  "SA_NO3|R_LF_static_LDA_ratio_T_d12_d26_to_KDP_a_d36": "1.0479/1.2184",
+  "SA_NO3|R_LF_static_LDA_total_power_powder": "0.4881",
+  "SA_NO3|R_LF_static_LDA_total_power_ratio_T_to_KDP_a": "0.6862",
+  "SA_NO3|d_sq_powder_total_power_par_plus_perp_1064nm_production_ar1083": "0.57436",
+  "SA_NO3|powder_SHG_total_power_x_KDP_1064nm_production_ar1083": "5.829",
+  "SA_NO3|powder_SHG_total_power_x_KDP_b_1064nm_production_ar1083": "5.891",
+  "SA_NO3|powder_SHG_x_KDP_lowest_omega_LF_static_T2_scaled_estimate_production_ar1083": "2.835",
+  "SA_NO3|powder_SHG_x_KDP_lowest_omega_production_ar1083": "5.022"
+ },
+ "inputs": {
+  "A6": {
+   "md5": "6661917482b4d7a977cd6ae297529014",
+   "path": "reports/s2_20261202/inventory/A6_pdos_inputs.md"
+  },
+  "ALP_MD5": {
+   "md5": "8cfe8845769ce0d9391eb7e461f3f8e5",
+   "path": "validation/optic_antiresonant/normalisation/runs/MD5SUMS.txt"
+  },
+  "ALP_RES": {
+   "md5": "18427461564bbb03719a68652bf68c8a",
+   "path": "validation/optic_antiresonant/normalisation/RESULT.md"
+  },
+  "ALP_TAB": {
+   "md5": "c91d7fee93256b903a6f68d5a9b1d175",
+   "path": "validation/optic_antiresonant/normalisation/norm_table.md"
+  },
+  "ClO4": {
+   "md5": "ae795c508b81b16c3b86f76f0c9f9b65",
+   "path": "results/stage3/SA_ClO4/a8_ar1083/optic_hse_nbs2024_analysis.json"
+  },
+  "DEC": {
+   "md5": "e8386f77e44bfed57a97f934c93b29cf",
+   "path": "reports/decisions/2026-11-29_DECISIONS.md"
+  },
+  "DQ3": {
+   "md5": "b726b2346ad3c17a4c73a9fe2962e2cc",
+   "path": "validation/lf_chi2_pilot/DESIGN_Q3_SA_NO3.md"
+  },
+  "EPS5": {
+   "md5": "9182214d300ef57d7af0a8743958f8dc",
+   "path": "results/stage5/SA_NO3/eps_inf_lf_vs_ipa.json"
+  },
+  "H2PO4": {
+   "md5": "0c13fb5e0abc66ad406da2b81caf1025",
+   "path": "results/stage3/SA_H2PO4/production_ar1083/optic_hse_analysis.json"
+  },
+  "H2PO4_nb14_1288": {
+   "md5": "ec3120cacb955d8a399b891f1f87ae05",
+   "path": "results/stage3/SA_H2PO4/nb14_ar1083/optic_hse_nbs1288_analysis.json"
+  },
+  "HSE": {
+   "md5": "64dd95d58ec8d7609665e526946243d6",
+   "path": "validation/hse_nc_crosscheck/SA_NO3/hse_nc_e90.out"
+  },
+  "HSE_RES": {
+   "md5": "23b15f4ee2c028413cb7f8bdcce98f0b",
+   "path": "validation/hse_nc_crosscheck/SA_NO3/RESULT.md"
+  },
+  "KDP_a": {
+   "md5": "6105ddfb9904e666df1650fbcf0dee54",
+   "path": "results/stage3/KDP_a_Fdd2/production_ar1083/optic_hse_analysis.json"
+  },
+  "KDP_b": {
+   "md5": "eeae75c74237faaae119a87ee484a1a8",
+   "path": "results/stage3/KDP_b_ice/production_ar1083/optic_hse_analysis.json"
+  },
+  "LIT": {
+   "md5": "954d9777fc867b30e5ad375d3832ed22",
+   "path": "analysis/s2_20261203/derived3/lit_anchor.json"
+  },
+  "NO3": {
+   "md5": "81730d4eb02993f24fc9bddac0eae84f",
+   "path": "results/stage3/SA_NO3/production_ar1083/optic_hse_analysis.json"
+  },
+  "PLAN": {
+   "md5": "1857fb1835806ef0ca156953a9ea6640",
+   "path": "PLAN.md"
+  },
+  "Q3": {
+   "md5": "f8b589f6a96d459c4442a0cc85629f72",
+   "path": "validation/lf_chi2_pilot/RESULT_q3_SA_NO3.json"
+  },
+  "Q3MD": {
+   "md5": "0f5d3bbcb655f46b5ebc259825f78a74",
+   "path": "validation/lf_chi2_pilot/RESULT_q3.md"
+  },
+  "S18": {
+   "md5": "9ae95f520d2955cc0169a3bd7a392928",
+   "path": "validation/optic1083/s18/san_powder_benchmark.json"
+  },
+  "SC_NO3": {
+   "md5": "50481a5951658ffa7f858c3721b72183",
+   "path": "results/stage2/SA_NO3/scissor_nc.json"
+  },
+  "STEP1": {
+   "md5": "fb2ee3c1f0116d9b43cf9a31767b94b9",
+   "path": "validation/lf_chi2_pilot/RESULT_step1_KDPa_mm2.json"
+  }
+ },
+ "n_checks": 289,
+ "n_fail": 0,
+ "n_pass": 289,
+ "near_ties_in_rounding": [],
+ "python": "3.14.4",
+ "script": "analysis/s2_20261203/derived3/independent_check.py",
+ "summary_csv": {
+  "lines": 1333,
+  "md5": "42d4c4f7ad7fda5b49ed326c8b38190a"
+ },
+ "values_file": {
+  "md5": "e5d8b076eb6150e38681b4f80ad3105f",
+  "path": "derived3_values.json"
+ }
+}

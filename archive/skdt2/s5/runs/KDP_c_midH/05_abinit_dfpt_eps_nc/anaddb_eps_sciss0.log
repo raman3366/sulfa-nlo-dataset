@@ -1,0 +1,93 @@
+
+.Version 10.0.3 of ANADDB, released Apr 2024.
+.(MPI version, prepared for a x86_64_linux_gnu13.3 computer) 
+
+.Copyright (C) 1998-2024 ABINIT group . 
+ ANADDB comes with ABSOLUTELY NO WARRANTY.
+ It is free software, and you are welcome to redistribute it
+ under certain conditions (GNU General Public License,
+ see ~abinit/COPYING or http://www.gnu.org/copyleft/gpl.txt).
+
+ ABINIT is a project of the Universite Catholique de Louvain,
+ Corning Inc. and other collaborators, see ~abinit/doc/developers/contributors.txt .
+ Please read https://docs.abinit.org/theory/acknowledgments for suggested
+ acknowledgments of the ABINIT effort.
+ For more information, see https://www.abinit.org .
+
+.Starting date : Wed 18 Nov 2026.
+- ( at 09h43 )
+  
+- The starting date is more than 2 years after the initial release
+- of this version of ABINIT, namely Apr 2024.
+- Note that the use beyond 3 years after the release will not be supported.
+- Action: please, switch to a more recent version of ABINIT.
+
+-instrng: 4 lines of input have been read from file anaddb_eps_sciss0.abi
+
+- Name for formatted output file: anaddb_eps_sciss0.abo
+- Input derivative database: eps_sciss0_DDB
+- Root name for output files set to: anaddb_eps_sciss0
+ Opening DDB file: eps_sciss0_DDB
+-instrng: 4 lines of input have been read from file anaddb_eps_sciss0.abi
+
+
+================================================================================
+
+ -outvars_anaddb: echo values of input variables ----------------------
+
+ Flags :
+     dieflag         2
+ Miscellaneous information :
+         asr         1
+
+================================================================================
+
+ read the DDB information and perform some checks
+
+
+  ==== Info on the Cryst% object ====
+ Real(R)+Recip(G) space primitive vectors, cartesian coordinates (Bohr,Bohr^-1):
+ R(1)= -7.0412086  7.0412086  6.5894708  G(1)=  0.0000000  0.0710105  0.0758786
+ R(2)=  7.0412086 -7.0412086  6.5894708  G(2)=  0.0710105  0.0000000  0.0758786
+ R(3)=  7.0412086  7.0412086 -6.5894708  G(3)=  0.0710105  0.0710105  0.0000000
+ Unit cell volume ucvol=  1.3067875E+03 bohr^3
+ Angles (23,13,12)=  1.07730623E+02  1.07730623E+02  1.13011485E+02 degrees
+ Time-reversal symmetry is present
+ Reduced atomic positions [iatom, xred, symbol]:
+    1)    0.5000000  0.5000000  0.0000000   K
+    2)    0.2500000  0.7500000  0.5000000   K
+    3)    0.0000000  0.0000000  0.0000000   P
+    4)    0.7500000  0.2500000  0.5000000   P
+    5)    0.2156123  0.2755653  0.2361991   O
+    6)    0.7294132  0.2893662  0.2638009   O
+    7)    0.7244347  0.9606338  0.9400470   O
+    8)    0.7106338  0.9744347  0.4400470   O
+    9)    0.0393662  0.9794132  0.7638009   O
+   10)    0.0255653  0.4656123  0.7361991   O
+   11)    0.0205868  0.7843877  0.0599530   O
+   12)    0.5343877  0.2705868  0.5599530   O
+   13)    0.3750000  0.2707092  0.3957092   H
+   14)    0.7292908  0.1250000  0.1042908   H
+   15)    0.8750000  0.9792908  0.6042908   H
+   16)    0.0207092  0.6250000  0.8957092   H
+
+ DDB file with 1 blocks has been read.
+- Creating HDf5 file with MPI-IO support: anaddb_eps_sciss0_anaddb.nc
+ Dielectric Tensor     2.409655E+00   -1.366549E-16   -7.657067E-17   -1.366549E-16    2.409655E+00   -7.657067E-17   -1.366549E-16   -1.366549E-16    2.243418E+00
+ Proc.   0 individual time (sec): cpu=          0.0  wall=          0.1
+
+================================================================================
+
++Total cpu time      0.030  and wall time      0.107 sec
+
+ anaddb : the run completed succesfully.
+--- !FinalSummary
+program: anaddb
+version: 10.0.3
+start_datetime: Wed Nov 18 09:43:05 2026
+end_datetime: Wed Nov 18 09:43:05 2026
+overall_cpu_time:           0.0
+overall_wall_time:           0.1
+mpi_procs: 1
+omp_threads: 1
+...

@@ -1,0 +1,57 @@
+{
+ "frame": "crystal Cartesian frame of the calculation cell: x || a, y || b, z = x cross y (system_info 'frame')",
+ "conventions": {
+  "frame": "crystal Cartesian frame of the calculation cell: x || a, y || b, z = x cross y (system_info 'frame'); SA_Cl: the CIF's Pbnb setting (a, b, c of the CIF), not the standard Pccn axes",
+  "alpha": "alpha_ij = d mu_i / d F_j, static, a.u.; A^3 = a.u. x 0.1481847096; SI = a.u. x 1.64877727436e-41 C^2 m^2 J^-1",
+  "beta": "T (Taylor) convention mu = mu0 + alpha F + 1/2 beta F F, static, Kleinman-symmetric (route A: 2n+1 incl. k_xc), a.u.; esu = a.u. x 8.639418e-33; SI = a.u. x 3.2063613061e-53 C^3 m^3 J^-2",
+  "d": "static d_IJK [pm/V] = 1e12 (1/(4 eps0 V)) sum_abc f_Ia f_Jb f_Kc B_abc (SI); d = chi(2)/2, chi(2) in Boyd's instantaneous convention P(2) = eps0 chi(2) E E, matched to the T-convention beta; V = calculation-cell volume; absolute OG/periodic ratios depend on the optic chi(2) convention: compare ratios to SA_NO3",
+  "local_fields": "LF-1 f = Q diag((eps_p + 2)/3) Q^T from the DFPT eps_inf (HSE NC-scissor rows; scissor-0 = sensitivity); LF-2 eps_LL = (1 + (8 pi/3V) A)(1 - (4 pi/3V) A)^-1, a.u., V in bohr^3",
+  "Delta_n": "n_max - n_min of the principal n = sqrt(eig(eps)); group split by isotropic replacement (TD-7)",
+  "nature": "molecular / oriented-gas values, not periodic results"
+ },
+ "salts": {
+  "SA_NO3": {
+   "T10_pass": true,
+   "Delta_n_LL": 0.2913066772903137,
+   "rms_d_par_OG_pm_V": 0.3260702798067202,
+   "rms_d_par_periodic_pm_V": 0.5200077952148616,
+   "rms_d_par_OG_rel_SA_NO3": 1.0,
+   "rms_d_par_periodic_rel_SA_NO3": 1.0
+  },
+  "SA_H2PO4": {
+   "T10_pass": true,
+   "Delta_n_LL": 0.1686750626165079,
+   "rms_d_par_OG_pm_V": 0.4048408721458576,
+   "rms_d_par_periodic_pm_V": 0.3483590297518533,
+   "rms_d_par_OG_rel_SA_NO3": 1.2415755044766088,
+   "rms_d_par_periodic_rel_SA_NO3": 0.6699111685583773
+  },
+  "SA_ClO4": {
+   "T10_pass": true,
+   "Delta_n_LL": 0.2948945410450472,
+   "rms_d_par_OG_pm_V": 0.1833396141149495,
+   "rms_d_par_periodic_pm_V": 0.104612879596411,
+   "rms_d_par_OG_rel_SA_NO3": 0.562270238868826,
+   "rms_d_par_periodic_rel_SA_NO3": 0.20117559882575622
+  },
+  "SA_Cl": {
+   "T10_pass": true,
+   "Delta_n_LL": 0.2736504327506448,
+   "rms_d_par_OG_pm_V": 0.0,
+   "rms_d_par_periodic_pm_V": null,
+   "rms_d_par_OG_rel_SA_NO3": 0.0
+  },
+  "SA_SO4": {
+   "T10_pass": true,
+   "Delta_n_LL": 0.3278974610287544,
+   "rms_d_par_OG_pm_V": 0.0,
+   "rms_d_par_periodic_pm_V": null,
+   "rms_d_par_OG_rel_SA_NO3": 0.0
+  }
+ },
+ "script": {
+  "path": "/data/runs/pyscf_prod_20261126/scripts/og_analysis.py",
+  "md5": "6ff93ed36f270b1c330b5e515db34d2d"
+ },
+ "T10_all_pass": true
+}

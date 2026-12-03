@@ -1,0 +1,369 @@
+{
+ "system": "KDP_b_ice",
+ "frame": "calculation frame x||a, y||b, z||c of the orthorhombic P2_12_12_1 cell (ordered ice-rule KDP model; point group 222, eps diagonal)",
+ "dfpt_settings": "ABINIT 10.0.3 DFPT (PBE), k 5x5x5 Gamma-centred half (kptopt 2, 63 k), nband nocc (80), ecut 42 Ha, tolvrs 1e-12; GS rerun on s5 (ab_gs); snlo-s5 (gcp-skdt-2) 18-19 Nov 2026",
+ "note": "19 Nov 2026 (morning): stage-5 DFPT eps_inf (local fields included, static) vs the IPA optic eps at its lowest frequency (0.00816 eV), same scissor, for KDP_b_ice from the s5 chain; scripts/dfpt_eps_lf.py unchanged (313ea5b5). SA_ClO4 is the control, copied unchanged from results/stage5/dfpt_eps_lf_config_KDP_c_20261118.json (must reproduce its committed rows). Static eps_inf only.",
+ "script": "scripts/dfpt_eps_lf.py",
+ "config": "results/stage5/dfpt_eps_lf_config_KDP_b_20261119.json",
+ "cases": [
+  {
+   "case": "sciss0",
+   "scissor_Ha": 0.0,
+   "scissor_note": "",
+   "dfpt": {
+    "eps_cart": {
+     "xx": 2.37748136838095,
+     "yy": 2.37860007504144,
+     "zz": 2.24489782306828,
+     "yz": -0.0,
+     "xz": -0.0,
+     "xy": -0.0
+    },
+    "eps_matrix": [
+     [
+      2.37748136838095,
+      -0.0,
+      -0.0
+     ],
+     [
+      -0.0,
+      2.37860007504144,
+      -0.0
+     ],
+     [
+      -0.0,
+      -0.0,
+      2.24489782306828
+     ]
+    ],
+    "asymmetry_max": 0.0,
+    "principal": {
+     "eps": [
+      2.24489782306828,
+      2.37748136838095,
+      2.37860007504144
+     ],
+     "n": [
+      1.4982983091054598,
+      1.5419083527826647,
+      1.5422710770294048
+     ],
+     "delta_n": 0.043972767923945,
+     "axes_columns": [
+      [
+       0.0,
+       0.0,
+       1.0
+      ],
+      [
+       1.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       1.0,
+       0.0
+      ]
+     ],
+     "y_principal_index": 2,
+     "y_axis_alignment": 1.0,
+     "xz_angles_from_x_deg": [
+      -90.0,
+      0.0
+     ]
+    },
+    "emacro_file": "results/stage5/KDP_b_ice/s5_nc/emacro_cart.txt",
+    "emacro_md5": "53a9d4ebab5313988d820028f4117512",
+    "section": "sciss0",
+    "anaddb_nc": "results/stage5/KDP_b_ice/s5_nc/anaddb_eps_sciss0_anaddb.nc",
+    "anaddb_nc_md5": "8e32ee0b2f11e92f0ed893d69453a852",
+    "ddb": "results/stage5/KDP_b_ice/s5_nc/eps_sciss0_DDB",
+    "ddb_md5": "d7d3a44257e3255df4d2f81d7984515e",
+    "ddb_title": "KDP_b_ice DFPT eps_inf, dfpt_sciss 0.0000000000 Ha",
+    "ddb_check_max_abs_diff": 4.884981308350689e-15,
+    "omega_bohr3": 2613.581685138213,
+    "natom": 32,
+    "source": "snlo-s5:/data/runs/KDP_b_ice/05_abinit_dfpt_eps; archive /root/sulfa-nlo-archive/skdt2/s5/runs/KDP_b_ice/05_abinit_dfpt_eps_nc (150 files, MD5SUMS 19c2b068; run files = VM md5 90bd7cf5)"
+   },
+   "ipa": {
+    "json": "results/stage3/KDP_b_ice/production_ar1083/optic_pbe_analysis.json",
+    "json_md5": "2273006baa391afab069a550af2d3dfe",
+    "E_eV": 0.008163416,
+    "scissor_Ha": 0.0,
+    "nband_sum": 880,
+    "do_antiresonant": false,
+    "eps_cart": {
+     "xx": 2.588289,
+     "yy": 2.58848,
+     "zz": 2.452757,
+     "yz": 0.0,
+     "xz": 0.0,
+     "xy": 0.0
+    },
+    "principal": {
+     "eps": [
+      2.452757,
+      2.588289,
+      2.58848
+     ],
+     "n": [
+      1.5661280279721705,
+      1.6088160242861829,
+      1.608875383614281
+     ],
+     "delta_n": 0.04274735564211052,
+     "axes_columns": [
+      [
+       0.0,
+       0.0,
+       1.0
+      ],
+      [
+       1.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       1.0,
+       0.0
+      ]
+     ],
+     "y_principal_index": 2,
+     "y_axis_alignment": 1.0,
+     "xz_angles_from_x_deg": [
+      -90.0,
+      0.0
+     ]
+    },
+    "label": "ABINIT 10.8.3 optic PBE, no scissor (its lowest-frequency n equals the 10.0.3 production optic_pbe to every digit)"
+   },
+   "lf_change_pct": {
+    "delta_n": 2.866638797716238,
+    "principal_eps": [
+     -8.474511618220637,
+     -8.144671310624505,
+     -8.108230504333042
+    ],
+    "principal_n": [
+     -4.331045588561298,
+     -4.158814338836817,
+     -4.139805187102314
+    ],
+    "mean_eps": -8.238345783333456,
+    "eps_minus_1_mean": -13.576913349429935,
+    "diag_eps": {
+     "xx": -8.144671310624505,
+     "yy": -8.108230504333042,
+     "zz": -8.474511618220637
+    }
+   },
+   "previous": {
+    "label": "run 29 Oct (PROGRESS 2026-10-29 KDP_b stage 5)",
+    "emacro": "results/stage5/KDP_b_ice/emacro_cart_sciss0.txt",
+    "section": "-",
+    "eps_cart": {
+     "xx": 2.37748136838095,
+     "yy": 2.37860007504144,
+     "zz": 2.24489782306828,
+     "yz": -0.0,
+     "xz": -0.0,
+     "xy": -0.0
+    },
+    "principal": {
+     "eps": [
+      2.24489782306828,
+      2.37748136838095,
+      2.37860007504144
+     ],
+     "n": [
+      1.4982983091054598,
+      1.5419083527826647,
+      1.5422710770294048
+     ],
+     "delta_n": 0.043972767923945,
+     "axes_columns": [
+      [
+       0.0,
+       0.0,
+       1.0
+      ],
+      [
+       1.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       1.0,
+       0.0
+      ]
+     ],
+     "y_principal_index": 2,
+     "y_axis_alignment": 1.0,
+     "xz_angles_from_x_deg": [
+      -90.0,
+      0.0
+     ]
+    },
+    "max_abs_diff_eps": 0.0,
+    "delta_n_change_pct": 0.0
+   }
+  },
+  {
+   "case": "hse",
+   "scissor_Ha": 0.0642709,
+   "scissor_note": "(NC HSE scissor 1.7489 eV, results/stage2/KDP_b_ice/scissor_nc.json)",
+   "dfpt": {
+    "eps_cart": {
+     "xx": 2.22462253663947,
+     "yy": 2.22552726767121,
+     "zz": 2.10977513124727,
+     "yz": -0.0,
+     "xz": -0.0,
+     "xy": -0.0
+    },
+    "eps_matrix": [
+     [
+      2.22462253663947,
+      -0.0,
+      -0.0
+     ],
+     [
+      -0.0,
+      2.22552726767121,
+      -0.0
+     ],
+     [
+      -0.0,
+      -0.0,
+      2.10977513124727
+     ]
+    ],
+    "asymmetry_max": 0.0,
+    "principal": {
+     "eps": [
+      2.10977513124727,
+      2.22462253663947,
+      2.22552726767121
+     ],
+     "n": [
+      1.4525064995542256,
+      1.4915168576450855,
+      1.491820119073077
+     ],
+     "delta_n": 0.039313619518851484,
+     "axes_columns": [
+      [
+       0.0,
+       0.0,
+       1.0
+      ],
+      [
+       1.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       1.0,
+       0.0
+      ]
+     ],
+     "y_principal_index": 2,
+     "y_axis_alignment": 1.0,
+     "xz_angles_from_x_deg": [
+      -90.0,
+      0.0
+     ]
+    },
+    "emacro_file": "results/stage5/KDP_b_ice/s5_nc/emacro_cart.txt",
+    "emacro_md5": "53a9d4ebab5313988d820028f4117512",
+    "section": "hse",
+    "anaddb_nc": "results/stage5/KDP_b_ice/s5_nc/anaddb_eps_hse_anaddb.nc",
+    "anaddb_nc_md5": "ab8f129bf01519082214f5ae15273c01",
+    "ddb": "results/stage5/KDP_b_ice/s5_nc/eps_hse_DDB",
+    "ddb_md5": "b41bdb1fba0b41dc987acee4292a5268",
+    "ddb_title": "KDP_b_ice DFPT eps_inf, dfpt_sciss 0.0642709000 Ha",
+    "ddb_check_max_abs_diff": 3.552713678800501e-15,
+    "omega_bohr3": 2613.581685138213,
+    "natom": 32,
+    "source": "snlo-s5:/data/runs/KDP_b_ice/05_abinit_dfpt_eps; archive /root/sulfa-nlo-archive/skdt2/s5/runs/KDP_b_ice/05_abinit_dfpt_eps_nc (150 files, MD5SUMS 19c2b068; run files = VM md5 90bd7cf5)"
+   },
+   "ipa": {
+    "json": "results/stage3/KDP_b_ice/production_ar1083/optic_hse_analysis.json",
+    "json_md5": "eeae75c74237faaae119a87ee484a1a8",
+    "E_eV": 0.008163416,
+    "scissor_Ha": 0.0642709,
+    "nband_sum": 880,
+    "do_antiresonant": false,
+    "eps_cart": {
+     "xx": 2.40177,
+     "yy": 2.401974,
+     "zz": 2.284866,
+     "yz": 0.0,
+     "xz": 0.0,
+     "xy": 0.0
+    },
+    "principal": {
+     "eps": [
+      2.284866,
+      2.40177,
+      2.401974
+     ],
+     "n": [
+      1.5115773218727515,
+      1.5497644982383614,
+      1.549830313292394
+     ],
+     "delta_n": 0.03825299141964256,
+     "axes_columns": [
+      [
+       0.0,
+       0.0,
+       1.0
+      ],
+      [
+       1.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       1.0,
+       0.0
+      ]
+     ],
+     "y_principal_index": 2,
+     "y_axis_alignment": 1.0,
+     "xz_angles_from_x_deg": [
+      -90.0,
+      0.0
+     ]
+    },
+    "label": "ABINIT 10.8.3 optic, NC scissor (piserver P7 run, archive piserver/ar1083/KDP_b_ice/production_ar1083; analysed 18 Nov)"
+   },
+   "lf_change_pct": {
+    "delta_n": 2.772667077389153,
+    "principal_eps": [
+     -7.6630694645869895,
+     -7.37570472445447,
+     -7.345905173361158
+    ],
+    "principal_n": [
+     -3.907892865536033,
+     -3.7584833475980908,
+     -3.7430029417919024
+    ],
+    "mean_eps": -7.458233200049807,
+    "eps_minus_1_mean": -12.93067972836858,
+    "diag_eps": {
+     "xx": -7.37570472445447,
+     "yy": -7.345905173361158,
+     "zz": -7.6630694645869895
+    }
+   }
+  }
+ ]
+}

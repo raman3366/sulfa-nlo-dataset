@@ -1,0 +1,38 @@
+{
+ "system": "KDP_b_ice",
+ "E_exp_eV": 7.12,
+ "phase": "ice-rule ordered H in the 295 K tetragonal I-42d cell (P2_12_12_1, point group 222); E_exp option A: the tetragonal (P-KDP) value, as model (c), which shares the 295 K cell (Nelmes 1982)",
+ "E_exp_source": "Dmitriev, Gurzadyan and Nikogosyan, Handbook of Nonlinear Optical Crystals (Springer 1999), doi:10.1007/978-3-540-46793-9, as cited by Jia et al., RSC Adv. 10, 26479 (2020), doi:10.1039/d0ra03136d (7.12 eV for P-KDP); the value of results/stage3/KDP_c_midH/expedge/scissor_expedge.json",
+ "E_exp_source_status": "secondary note reference/plan_research_2026-10-28/plan_literature_result.json (kdp_experiment); not yet in the verified reference list: read the primary source before the paper. Which E_exp applies to model (b) is NOT fixed by PLAN.md 6.4 item 3 (it names (c) 7.12 and (a) ~8.0 only); reference/plan_research_2026-11-14/remaining_work.md B6: 'Which gap to use is undecided'. Lead/Anantha's choice",
+ "plan": "PLAN.md 6.4 item 3 (scissor = experimental edge); restart plan D5; reports/PLAN_quality_novelty_2026-11-17.md item 1.9 (a)",
+ "recipe": "scissor_expedge = scissor_HSE + (E_exp - E_g^HSE06 estimate), as results/stage3/KDP_{a_Fdd2,c_midH}/expedge/scissor_expedge.json, with the BAND-EDGE estimate on the NC protocol (reports/PLAN_2026-11-16_decisions.md \u00a71): E_g^HSE06 estimate = E_g^US(band edges) + [E_g^ABINIT - E_g^QE-US](k_opt) + Delta_HSE^NC (+ delta_NC), scissor_HSE = scissor_NC = Delta_HSE^NC + delta_NC; equivalently scissor_expedge = E_exp - E_g^ABINIT(band edges), so the optic band-edge gap lands at E_exp. Checked equal to the US route of the KDP files.",
+ "protocol": "NC (reports/PLAN_2026-11-16_decisions.md \u00a71, D1 option b)",
+ "scissor_HSE_eV": 1.7489,
+ "scissor_HSE_Ha": 0.0642709,
+ "Delta_HSE_NC_eV": 1.7489,
+ "delta_NC_eV": 0.0,
+ "E_g_US_band_edges_eV": 5.6511,
+ "band_edge_gap_kind": "indirect",
+ "QE_US_minus_ABINIT_kopt_eV": -0.0243,
+ "E_g_ABINIT_band_edges_eV": 5.6754,
+ "E_g_HSE06_estimate_eV": 7.4243,
+ "E_g_HSE06_reported_decisions_s1_eV": 7.4243,
+ "scissor_eV": 1.4446,
+ "scissor_Ha": 0.0530881,
+ "Ha_eV": 27.211386245988,
+ "check_US_route": {
+  "scissor_US_eV": 1.7936,
+  "E_g_HSE06_estimate_US_eV": 7.469,
+  "scissor_expedge_US_route_eV": 1.4446,
+  "note": "scissor_US + (E_exp - (E_g^US(band edges) + Delta_HSE^US)), the KDP-file recipe; E_g_HSE06_estimate_US = results/summary.csv E_gap_HSE06_estimate"
+ },
+ "not_used": {
+  "scissor_nc_gap_hse_eV": 7.4257,
+  "why": "QE NC HSE gap on the HSE k-set of scissor_nc.json (Gamma-only for the salts), not the band-edge gap; the first version of this script (17 Nov) used it by mistake"
+ },
+ "sources": {
+  "scissor_HSE": "results/stage2/KDP_b_ice/scissor_nc.json (scissor_eV, scissor_Ha, delta_hse_eV, delta_nc_eV) md5 0fc2dfa514e319fda4f547cd10e5a660",
+  "QE_US_minus_ABINIT_and_US_route": "results/stage2/KDP_b_ice/scissor.json (qe_minus_abinit_eV, delta_hse_eV, scissor_eV) md5 f93f5b26ef47b153f4fcdb5889e9137d",
+  "E_g_US_band_edges": "results/stage2/KDP_b_ice/band_edges.json (union.gap_eV) md5 8911c0e317d1e88b1ec0e6cc9218b751"
+ }
+}

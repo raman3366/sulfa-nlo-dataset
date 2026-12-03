@@ -1,0 +1,93 @@
+# G0 (item 3.6, DESIGN.md section 7): conv/optb88/SA_NO3 vs systems/SA_NO3, written by reports/item36_20261129/g0_inputs_diff.py
+# allowed: coordinate rows (QE ATOMIC_POSITIONS rows with the same species label, ABINIT xred rows), replaced in place; the recorded 16 Nov dfpt_sciss edit lines (0.0604938 -> 0.0597507 Ha) in 05_abinit_dfpt_eps/*_hse*.abi and mrgddb_hse.in
+# columns: file | production md5 | optb88 md5 | status | coordinate rows changed | dfpt_sciss lines | other changed lines
+00_structure/SA_NO3_Hnorm.cif | 079d91f9 | 079d91f9 | identical | 0 | 0 | 0
+00_structure/SA_NO3_Hnorm_cell.xyz | 88f84b94 | 88f84b94 | identical | 0 | 0 | 0
+00_structure/SA_NO3_conventional.cif | 1ddeb3bc | 1ddeb3bc | identical | 0 | 0 | 0
+00_structure/SA_NO3_conventional.extxyz | cdb24fc1 | cdb24fc1 | identical | 0 | 0 | 0
+01_qe_relax/relax_fixedcell.in | fa95c1c9 | fa95c1c9 | identical | 0 | 0 | 0
+01_qe_relax/relax_fixedcell.restart.in | 05cea784 | 05cea784 | identical | 0 | 0 | 0
+01_qe_relax/relax_optb88.in | 05c38a04 | - | only in production (written by a mode the conv route does not replay) | - | - | -
+01_qe_relax/relax_optb88.restart.in | a2f0bd1b | - | only in production (written by a mode the conv route does not replay) | - | - | -
+01_qe_relax/vc_relax.in | 8b9be599 | - | only in production (written by a mode the conv route does not replay) | - | - | -
+01_qe_relax/vc_relax.restart.in | d792b814 | - | only in production (written by a mode the conv route does not replay) | - | - | -
+02_qe_electronic/bands.in | b1b6dd09 | effc5941 | coordinates only | 48 | 0 | 0
+02_qe_electronic/bands_pp.in | 7fc67391 | 7fc67391 | identical | 0 | 0 | 0
+02_qe_electronic/hse_gap.in | 15d56668 | cc197f41 | coordinates only | 48 | 0 | 0
+02_qe_electronic/hse_gap.restart.in | 7f3f34fc | 9acbeefd | coordinates only | 48 | 0 | 0
+02_qe_electronic/nscf_dos.in | f508c59c | 95430c34 | coordinates only | 48 | 0 | 0
+02_qe_electronic/nscf_kopt.in | 71044117 | 4bbb0408 | coordinates only | 48 | 0 | 0
+02_qe_electronic/projwfc.in | 9e57105d | 9e57105d | identical | 0 | 0 | 0
+02_qe_electronic/scf.in | bbca46b3 | 677834a1 | coordinates only | 48 | 0 | 0
+02_qe_electronic/scf.restart.in | aee8dd13 | d86d0e51 | coordinates only | 48 | 0 | 0
+03_abinit_optics/ddk_x.abi | 0aeb919d | cd49e8df | coordinates only | 48 | 0 | 0
+03_abinit_optics/ddk_y.abi | 066a4064 | dfad4dfe | coordinates only | 48 | 0 | 0
+03_abinit_optics/ddk_z.abi | e6f9d0d2 | ca11f6d5 | coordinates only | 48 | 0 | 0
+03_abinit_optics/gs.abi | 99af1775 | e166a7f3 | coordinates only | 48 | 0 | 0
+03_abinit_optics/gs_restart.abi | f79fd5f3 | 69c3c9c6 | coordinates only | 48 | 0 | 0
+03_abinit_optics/nscf_fullbz.abi | bddcb3ef | 17ef39f2 | coordinates only | 48 | 0 | 0
+03_abinit_optics/nscf_fullbz_restart.abi | cbd200d4 | 95263244 | coordinates only | 48 | 0 | 0
+03_abinit_optics/nscf_ibz.abi | 6d63d676 | 66cfa24a | coordinates only | 48 | 0 | 0
+03_abinit_optics/nscf_ibz_restart.abi | 0b47784d | 70643424 | coordinates only | 48 | 0 | 0
+03_abinit_optics/optic_expedge.in | 5dc5b1a2 | 5dc5b1a2 | identical | 0 | 0 | 0
+03_abinit_optics/optic_hse.in | 25133cc6 | 25133cc6 | identical | 0 | 0 | 0
+03_abinit_optics/optic_hse_minus300meV.in | 9a7bff5a | 9a7bff5a | identical | 0 | 0 | 0
+03_abinit_optics/optic_hse_plus300meV.in | 06e56170 | 06e56170 | identical | 0 | 0 | 0
+03_abinit_optics/optic_pbe.in | f191bd77 | f191bd77 | identical | 0 | 0 | 0
+04_phonons/d3hess.in | 1a9eb173 | 1a9eb173 | identical | 0 | 0 | 0
+04_phonons/dynmat.in | f4ae102f | f4ae102f | identical | 0 | 0 | 0
+04_phonons/ph_eps_lnoloc.in | 721a2c53 | 721a2c53 | identical | 0 | 0 | 0
+04_phonons/ph_eps_lnoloc_recover.in | 686e9754 | 686e9754 | identical | 0 | 0 | 0
+04_phonons/ph_eps_lrpa.in | 786a04ff | 786a04ff | identical | 0 | 0 | 0
+04_phonons/ph_eps_lrpa_recover.in | 12f009da | 12f009da | identical | 0 | 0 | 0
+04_phonons/ph_gamma.in | aedbe340 | aedbe340 | identical | 0 | 0 | 0
+04_phonons/ph_gamma_recover.in | 48f1d14d | 48f1d14d | identical | 0 | 0 | 0
+04_phonons/scf_ph.in | 1ca12bbe | b91f0ce9 | coordinates only | 48 | 0 | 0
+04_phonons/scf_ph.restart.in | a0d8b8b2 | 68f7d55f | coordinates only | 48 | 0 | 0
+05_abinit_dfpt_eps/anaddb_eps_hse.abi | f80f65ef | f80f65ef | identical | 0 | 0 | 0
+05_abinit_dfpt_eps/anaddb_eps_sciss0.abi | 238bfc2e | 238bfc2e | identical | 0 | 0 | 0
+05_abinit_dfpt_eps/ddk_x.abi | 85815a57 | 2d6accf7 | coordinates only | 48 | 0 | 0
+05_abinit_dfpt_eps/ddk_x_restart.abi | 8b326601 | b168dc32 | coordinates only | 48 | 0 | 0
+05_abinit_dfpt_eps/ddk_y.abi | 9b18f7d0 | 80f82b7b | coordinates only | 48 | 0 | 0
+05_abinit_dfpt_eps/ddk_y_restart.abi | 878722a3 | 9c7d7ed4 | coordinates only | 48 | 0 | 0
+05_abinit_dfpt_eps/ddk_z.abi | 3129a8de | 5cddddb0 | coordinates only | 48 | 0 | 0
+05_abinit_dfpt_eps/ddk_z_restart.abi | daef557d | 86b432d3 | coordinates only | 48 | 0 | 0
+05_abinit_dfpt_eps/efield_x_hse.abi | 1e1f0cb4 | 568c8538 | coordinates + recorded dfpt_sciss edit | 48 | 2 | 0
+05_abinit_dfpt_eps/efield_x_hse_restart.abi | fd26eb0a | b9260b7b | coordinates + recorded dfpt_sciss edit | 48 | 2 | 0
+05_abinit_dfpt_eps/efield_x_sciss0.abi | 8b83c9e1 | 540a585f | coordinates only | 48 | 0 | 0
+05_abinit_dfpt_eps/efield_x_sciss0_restart.abi | 301fd13c | f78cd446 | coordinates only | 48 | 0 | 0
+05_abinit_dfpt_eps/efield_y_hse.abi | 4e304368 | 412d511d | coordinates + recorded dfpt_sciss edit | 48 | 2 | 0
+05_abinit_dfpt_eps/efield_y_hse_restart.abi | 74b4d89f | f8f2aae6 | coordinates + recorded dfpt_sciss edit | 48 | 2 | 0
+05_abinit_dfpt_eps/efield_y_sciss0.abi | 9d1f1d9a | 12748da7 | coordinates only | 48 | 0 | 0
+05_abinit_dfpt_eps/efield_y_sciss0_restart.abi | bd6c0cf1 | 684bb385 | coordinates only | 48 | 0 | 0
+05_abinit_dfpt_eps/efield_z_hse.abi | 2368c8c9 | 0cd2927b | coordinates + recorded dfpt_sciss edit | 48 | 2 | 0
+05_abinit_dfpt_eps/efield_z_hse_restart.abi | a1df0d36 | b60f2215 | coordinates + recorded dfpt_sciss edit | 48 | 2 | 0
+05_abinit_dfpt_eps/efield_z_sciss0.abi | 011a6628 | 8e3a5278 | coordinates only | 48 | 0 | 0
+05_abinit_dfpt_eps/efield_z_sciss0_restart.abi | 0c99f121 | afcef0f4 | coordinates only | 48 | 0 | 0
+05_abinit_dfpt_eps/link_ddk.sh | b64e1c3b | b64e1c3b | identical | 0 | 0 | 0
+05_abinit_dfpt_eps/mrgddb_hse.in | dabd8301 | 5199e52d | coordinates + recorded dfpt_sciss edit | 0 | 1 | 0
+05_abinit_dfpt_eps/mrgddb_sciss0.in | 7fb2c0da | 7fb2c0da | identical | 0 | 0 | 0
+05_abinit_dfpt_eps/nscf_half.abi | 6f5c9a44 | f8160198 | coordinates only | 48 | 0 | 0
+05_abinit_dfpt_eps/nscf_half_restart.abi | 290e9468 | 41eddc02 | coordinates only | 48 | 0 | 0
+abinit_restart.py | b966ded6 | b966ded6 | identical | 0 | 0 | 0
+# system_info.json (conv/optb88) key settings: name | optb88 | required | production
+#   spacegroup | Cc | Cc | Cc | ok
+#   calculation_cell.n_operations | 2 | 2 | 2 | ok
+#   electrons.abinit.nocc | 84 | 84 | 84 | ok
+#   electrons.qe.nocc | 84 | 84 | 84 | ok
+#   kmesh.optics.mesh | [5, 5, 4] | [5, 5, 4] | [5, 5, 4] | ok
+#   kmesh.optics.n_ibz_spglib | 33 | 33 | 33 | ok
+#   kmesh.optics.n_full | 100 | 100 | 100 | ok
+#   nband.abinit_optics | 1020 | 1020 | 1020 | ok
+#   nband.abinit_nbdbuf | 96 | 96 | 96 | ok
+#   nband.abinit_optics_converged | 924 | 924 | 924 | ok
+#   nband.abinit_optic_nband_sum | 924 | 924 | 924 | ok
+#   calculation_cell.cellpar | [8.176274, 8.176274, 8.6986, 104.690523, 104.690523, 60.130527] | [8.176274, 8.176274, 8.6986, 104.690523, 104.690523, 60.130527] | [8.176274, 8.176274, 8.6986, 104.690523, 104.690523, 60.130527] | ok
+#   geometry_per_stage.03_abinit_optics | results/stage1/SA_NO3/relax_optb88.out (md5 9eefe38ace0856710cbbb287b2002221) | results/stage1/SA_NO3/relax_optb88.out (md5 9eefe38ace0856710cbbb287b2002221) | - | ok
+#   generator.script_md5 | 777e0ba9bc2f10621ecf82207c49e9f7 | 777e0ba9bc2f10621ecf82207c49e9f7 | - | ok
+#   generator.script_modified_vs_head | False | False | - | ok
+# conv/optb88 history (make_inputs.py; dates pinned by SOURCE_DATE_EPOCH to the production generator dates so that the comment lines compare byte for byte; the files were written 29 Nov 2026):
+#   2026-10-28 initial: python3 scripts/make_inputs.py structures/raw/1577091.cif --name SA_NO3 --root conv/optb88 --pseudo-dir /root/sulfa-nlo-archive/pseudo/sssp --nc-dir /root/sulfa-nlo-archive/pseudo/dojo_nc_pbe_standard
+#   2026-11-13 from_relaxed: python3 scripts/make_inputs.py results/stage1/SA_NO3/relax_optb88.out --name SA_NO3 --root conv/optb88 --from-relaxed --hse-kmesh 1 1 1 --pseudo-dir /root/sulfa-nlo-archive/pseudo/sssp --nc-dir /root/sulfa-nlo-archive/pseudo/dojo_nc_pbe_standard --nband-factor 11 --scissor-ha 0.0604938 --nscf-nstep 3
+# totals: identical 26, coordinates only 32, coordinates + recorded dfpt_sciss edit 7, failures 0
+# G0: PASS

@@ -1,0 +1,1178 @@
+{
+ "script": "analysis/s2_20261202/linear/lin1550_s2.py",
+ "script_md5": "d9ca7c111a0c24fca30e0bb17cb929b8",
+ "optic_analysis": {
+  "path": "scripts/optic_analysis.py",
+  "md5": "f0726aba799e893061f3ff2c8b2d96e2"
+ },
+ "nan_gate_tool": {
+  "path": "tools/optic_nan_check.py",
+  "md5": "e0d17c332e464418cdc17dec2a05d9d4"
+ },
+ "numpy": "2.5.4",
+ "lambda_n_nm": [
+  1064.0,
+  532.0,
+  546.0,
+  1550.0
+ ],
+ "hc_eV_nm": 1239.84198,
+ "symprec_A": 0.001,
+ "control_tol_abs": 1e-12,
+ "systems": {
+  "KDP_a_Fdd2": {
+   "archive": "/root/sulfa-nlo-archive/piserver/ar1083/KDP_a_Fdd2/production_ar1083 (MD5SUMS)",
+   "linopt": {
+    "optic_hse_0001_0001-linopt.out": "30f3dcd3c67a5ec0c7bbf44ed5437686",
+    "optic_hse_0001_0002-linopt.out": "c75c20485dfc9723ad4bde9d8d22ed40",
+    "optic_hse_0001_0003-linopt.out": "dca0ae2cfd3eb5d14489b6256be76b66",
+    "optic_hse_0002_0002-linopt.out": "0e5c792158ebfc4b768e2135444181eb",
+    "optic_hse_0002_0003-linopt.out": "f7ba7b1d7b99a4f87eeeb9af497e2098",
+    "optic_hse_0003_0003-linopt.out": "ddf8965cdbecc605b29d5606c840aea1"
+   },
+   "nan_gate": {
+    "status": "PASS",
+    "n_checked": 6,
+    "tool_md5": "e0d17c332e464418cdc17dec2a05d9d4"
+   },
+   "ref_json": "results/stage3/KDP_a_Fdd2/production_ar1083/optic_hse_analysis.json",
+   "ref_json_md5": "6105ddfb9904e666df1650fbcf0dee54",
+   "structure_abi": "systems/KDP_a_Fdd2/03_abinit_optics/gs.abi",
+   "structure_md5": "e651195c2c98b1999441763bc6ada0df",
+   "system_info": "systems/KDP_a_Fdd2/system_info.json",
+   "system_info_md5": "d07be4c73d4b5b18074e6d85e5c68853",
+   "pointgroup": "mm2",
+   "spacegroup": "Fdd2",
+   "n_rotations": 4,
+   "scissor_Ha": 0.0665493,
+   "broadening_Ha": 0.002,
+   "nband_sum": 440,
+   "frame": {
+    "definition": "Cartesian frame of the conventional cell as read from the input: x || a, y in the a-b plane (y || b for orthorhombic and b-unique monoclinic cells), z = x cross y. Every QE CELL_PARAMETERS and ABINIT rprim (calculation cell) is written in this frame, so tensors from optic/DFPT/ph.x are in this frame.",
+    "model_frame": "Cartesian x||a_o, y||b_o, z||c of the Fdd2 cell (a_o, b_o along the tetragonal [110], [-110])",
+    "conventional_lattice_A": [
+     [
+      10.53,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      10.44,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      6.9
+     ]
+    ],
+    "source": "systems/KDP_a_Fdd2/system_info.json"
+   },
+   "control_vs_ref": {
+    "1064": {
+     "identical": false,
+     "max_abs_num_dev": 1.8051777986613137e-16,
+     "differing": [
+      "symmetry.symmetric_fit_residual_rel"
+     ],
+     "ok": true
+    },
+    "532": {
+     "identical": false,
+     "max_abs_num_dev": 3.566393634293105e-16,
+     "differing": [
+      "symmetry.symmetric_fit_residual_rel"
+     ],
+     "ok": true
+    },
+    "546": {
+     "identical": false,
+     "max_abs_num_dev": 1.7847023076211618e-16,
+     "differing": [
+      "symmetry.symmetric_fit_residual_rel"
+     ],
+     "ok": true
+    },
+    "lowest_omega": {
+     "identical": true,
+     "max_abs_num_dev": 0.0,
+     "differing": [],
+     "ok": true
+    }
+   },
+   "at_1550": {
+    "E_eV": 0.7998980516129032,
+    "in_range": true,
+    "re_eps": {
+     "xx": 2.399684784392368,
+     "yy": 2.454911655680972,
+     "zz": 2.2975808845012318,
+     "yz": 0.0,
+     "xz": 0.0,
+     "xy": 0.0
+    },
+    "im_eps_diag_max": 0.0006245452263645219,
+    "symmetry": {
+     "n_allowed": 3,
+     "forbidden": [
+      "yz",
+      "xz",
+      "xy"
+     ],
+     "computed": [
+      "xx",
+      "yy",
+      "zz",
+      "yz",
+      "xz",
+      "xy"
+     ],
+     "inferred_from_symmetry": [],
+     "missing": [],
+     "forbidden_computed_max_rel": 0.0,
+     "symmetric_fit_residual_rel": 1.8089824488078208e-16
+    },
+    "principal_eps": [
+     2.2975808845012318,
+     2.399684784392368,
+     2.454911655680972
+    ],
+    "n_principal": [
+     1.5157773202226084,
+     1.5490915997423678,
+     1.5668157695405582
+    ],
+    "delta_n": 0.051038449317949874,
+    "principal_axes_columns": [
+     [
+      0.0,
+      1.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      1.0
+     ],
+     [
+      1.0,
+      0.0,
+      0.0
+     ]
+    ]
+   }
+  },
+  "KDP_b_ice": {
+   "archive": "/root/sulfa-nlo-archive/piserver/ar1083/KDP_b_ice/production_ar1083 (MD5SUMS)",
+   "linopt": {
+    "optic_hse_lin11_0001_0001-linopt.out": "652ea8a64c7d66835d43f73bf8270c84",
+    "optic_hse_lin12_0001_0002-linopt.out": "88fda311ab6f0029bcb0e640cf905ce5",
+    "optic_hse_lin13_0001_0003-linopt.out": "c7d9a5ed764c1a65dedd04a9b38f35c4",
+    "optic_hse_lin22_0002_0002-linopt.out": "86e40918cbb533a726e01ad17324a0a1",
+    "optic_hse_lin23_0002_0003-linopt.out": "f7c640327415e324df0738b590a397bb",
+    "optic_hse_lin33_0003_0003-linopt.out": "853a219f92836cd2fa612ae8e477e034"
+   },
+   "nan_gate": {
+    "status": "PASS",
+    "n_checked": 6,
+    "tool_md5": "e0d17c332e464418cdc17dec2a05d9d4"
+   },
+   "ref_json": "results/stage3/KDP_b_ice/production_ar1083/optic_hse_analysis.json",
+   "ref_json_md5": "eeae75c74237faaae119a87ee484a1a8",
+   "structure_abi": "systems/KDP_b_ice/03_abinit_optics/gs.abi",
+   "structure_md5": "b0fbf73f69f9b974e8f721e80a790fb8",
+   "system_info": "systems/KDP_b_ice/system_info.json",
+   "system_info_md5": "8dc5ac2b8b3cc772e4b57e47178188ad",
+   "pointgroup": "222",
+   "spacegroup": "P2_12_12_1",
+   "n_rotations": 4,
+   "scissor_Ha": 0.0642709,
+   "broadening_Ha": 0.002,
+   "nband_sum": 880,
+   "frame": {
+    "definition": "Cartesian frame of the conventional cell as read from the input: x || a, y in the a-b plane (y || b for orthorhombic and b-unique monoclinic cells), z = x cross y. Every QE CELL_PARAMETERS and ABINIT rprim (calculation cell) is written in this frame, so tensors from optic/DFPT/ph.x are in this frame.",
+    "model_frame": "Cartesian x||a, y||b, z||c of the tetragonal cell",
+    "conventional_lattice_A": [
+     [
+      7.4521,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      7.4521,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      6.974
+     ]
+    ],
+    "source": "systems/KDP_b_ice/system_info.json"
+   },
+   "control_vs_ref": {
+    "1064": {
+     "identical": true,
+     "max_abs_num_dev": 0.0,
+     "differing": [],
+     "ok": true
+    },
+    "532": {
+     "identical": true,
+     "max_abs_num_dev": 0.0,
+     "differing": [],
+     "ok": true
+    },
+    "546": {
+     "identical": true,
+     "max_abs_num_dev": 0.0,
+     "differing": [],
+     "ok": true
+    },
+    "lowest_omega": {
+     "identical": true,
+     "max_abs_num_dev": 0.0,
+     "differing": [],
+     "ok": true
+    }
+   },
+   "at_1550": {
+    "E_eV": 0.7998980516129032,
+    "in_range": true,
+    "re_eps": {
+     "xx": 2.4061407128860366,
+     "yy": 2.406341727187303,
+     "zz": 2.288780855898699,
+     "yz": 0.0,
+     "xz": 0.0,
+     "xy": 0.0
+    },
+    "im_eps_diag_max": 0.0005973079621818598,
+    "symmetry": {
+     "n_allowed": 3,
+     "forbidden": [
+      "yz",
+      "xz",
+      "xy"
+     ],
+     "computed": [
+      "xx",
+      "yy",
+      "zz",
+      "yz",
+      "xz",
+      "xy"
+     ],
+     "inferred_from_symmetry": [],
+     "missing": [],
+     "forbidden_computed_max_rel": 0.0,
+     "symmetric_fit_residual_rel": 0.0
+    },
+    "principal_eps": [
+     2.288780855898699,
+     2.4061407128860366,
+     2.406341727187303
+    ],
+    "n_principal": [
+     1.512871724865892,
+     1.551173978922428,
+     1.551238771816674
+    ],
+    "delta_n": 0.03836704695078197,
+    "principal_axes_columns": [
+     [
+      0.0,
+      1.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      1.0
+     ],
+     [
+      1.0,
+      0.0,
+      0.0
+     ]
+    ]
+   }
+  },
+  "KDP_c_midH": {
+   "archive": "/root/sulfa-nlo-archive/piserver/ar1083/KDP_c_midH/production_ar1083 (MD5SUMS)",
+   "linopt": {
+    "optic_hse_0001_0001-linopt.out": "9fe73097370bb948db7332acbdae72c1",
+    "optic_hse_0001_0002-linopt.out": "4b0c8b7d3854dc7f158d6b0ebe920a7a",
+    "optic_hse_0001_0003-linopt.out": "2c31b32956a50577cc22763bfbbcf160",
+    "optic_hse_0002_0002-linopt.out": "ac40527f2a7183a07f8da130c872212a",
+    "optic_hse_0002_0003-linopt.out": "ca2d7abaf1ae190f16abf6408148b6eb",
+    "optic_hse_0003_0003-linopt.out": "8865cb854c66be7b6c1abd8b0c340bed"
+   },
+   "nan_gate": {
+    "status": "PASS",
+    "n_checked": 6,
+    "tool_md5": "e0d17c332e464418cdc17dec2a05d9d4"
+   },
+   "ref_json": "results/stage3/KDP_c_midH/production_ar1083/optic_hse_analysis.json",
+   "ref_json_md5": "44048ef45aba5d90007a61d2e752ba97",
+   "structure_abi": "systems/KDP_c_midH/03_abinit_optics/gs.abi",
+   "structure_md5": "d3c65a728f5b4aab192fb546770f74f7",
+   "system_info": "systems/KDP_c_midH/system_info.json",
+   "system_info_md5": "f5a30427a821d36f36c380bb9709837f",
+   "pointgroup": "-42m",
+   "spacegroup": "I-42d",
+   "n_rotations": 8,
+   "scissor_Ha": 0.065344,
+   "broadening_Ha": 0.002,
+   "nband_sum": 440,
+   "frame": {
+    "definition": "Cartesian frame of the conventional cell as read from the input: x || a, y in the a-b plane (y || b for orthorhombic and b-unique monoclinic cells), z = x cross y. Every QE CELL_PARAMETERS and ABINIT rprim (calculation cell) is written in this frame, so tensors from optic/DFPT/ph.x are in this frame.",
+    "model_frame": "Cartesian x||a, y||b, z||c of the tetragonal cell",
+    "conventional_lattice_A": [
+     [
+      7.4521,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      7.4521,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      6.974
+     ]
+    ],
+    "source": "systems/KDP_c_midH/system_info.json"
+   },
+   "control_vs_ref": {
+    "1064": {
+     "identical": true,
+     "max_abs_num_dev": 0.0,
+     "differing": [],
+     "ok": true
+    },
+    "532": {
+     "identical": true,
+     "max_abs_num_dev": 0.0,
+     "differing": [],
+     "ok": true
+    },
+    "546": {
+     "identical": true,
+     "max_abs_num_dev": 0.0,
+     "differing": [],
+     "ok": true
+    },
+    "lowest_omega": {
+     "identical": true,
+     "max_abs_num_dev": 0.0,
+     "differing": [],
+     "ok": true
+    }
+   },
+   "at_1550": {
+    "E_eV": 0.7998980516129032,
+    "in_range": true,
+    "re_eps": {
+     "xx": 2.427496684283504,
+     "yy": 2.427496684283504,
+     "zz": 2.280259884501232,
+     "yz": -4.99425678998453e-26,
+     "xz": -4.99425678998453e-26,
+     "xy": -1.4239164279493497e-25
+    },
+    "im_eps_diag_max": 0.0006104580157795221,
+    "symmetry": {
+     "n_allowed": 2,
+     "forbidden": [
+      "yz",
+      "xz",
+      "xy"
+     ],
+     "computed": [
+      "xx",
+      "yy",
+      "zz",
+      "yz",
+      "xz",
+      "xy"
+     ],
+     "inferred_from_symmetry": [],
+     "missing": [],
+     "forbidden_computed_max_rel": 5.865781144700638e-26,
+     "symmetric_fit_residual_rel": 1.8294122201083016e-16
+    },
+    "principal_eps": [
+     2.280259884501232,
+     2.427496684283504,
+     2.427496684283504
+    ],
+    "n_principal": [
+     1.5100529409597638,
+     1.558042581023864,
+     1.558042581023864
+    ],
+    "delta_n": 0.047989640064100225,
+    "principal_axes_columns": [
+     [
+      0.0,
+      -0.0,
+      1.0
+     ],
+     [
+      -4.2466946813252766e-16,
+      1.0,
+      0.0
+     ],
+     [
+      -1.0,
+      -4.2234421717275797e-16,
+      0.0
+     ]
+    ]
+   }
+  },
+  "SA_H2PO4": {
+   "archive": "/root/sulfa-nlo-archive/msi/ar1083/SA_H2PO4/production_ar1083 (MD5SUMS)",
+   "linopt": {
+    "optic_hse_0001_0001-linopt.out": "e88a76bd03d4a033bebb4e61a949be3c",
+    "optic_hse_0001_0002-linopt.out": "4a5deb54270ae12f05ee325f1114c08b",
+    "optic_hse_0001_0003-linopt.out": "a5bda723026a46c9410d2d325f7f98b7",
+    "optic_hse_0002_0002-linopt.out": "f901f816db7bdefecf1aaf73a1c21e0b",
+    "optic_hse_0002_0003-linopt.out": "e8b11fb12c1e67d28980ae25622503f3",
+    "optic_hse_0003_0003-linopt.out": "f407f9316af277af449cf34b313b251b"
+   },
+   "nan_gate": {
+    "status": "PASS",
+    "n_checked": 6,
+    "tool_md5": "e0d17c332e464418cdc17dec2a05d9d4"
+   },
+   "ref_json": "results/stage3/SA_H2PO4/production_ar1083/optic_hse_analysis.json",
+   "ref_json_md5": "0c13fb5e0abc66ad406da2b81caf1025",
+   "structure_abi": "systems/SA_H2PO4/03_abinit_optics/gs.abi",
+   "structure_md5": "77f05e7e7e49cad2b3d62a1fbbfb6120",
+   "system_info": "systems/SA_H2PO4/system_info.json",
+   "system_info_md5": "5a348b1fd9541b9f0501af59117357e8",
+   "pointgroup": "m",
+   "spacegroup": "Pc",
+   "n_rotations": 2,
+   "scissor_Ha": 0.044926,
+   "broadening_Ha": 0.002,
+   "nband_sum": 1012,
+   "frame": {
+    "definition": "Cartesian frame of the conventional cell as read from the input: x || a, y in the a-b plane (y || b for orthorhombic and b-unique monoclinic cells), z = x cross y. Every QE CELL_PARAMETERS and ABINIT rprim (calculation cell) is written in this frame, so tensors from optic/DFPT/ph.x are in this frame.",
+    "model_frame": null,
+    "conventional_lattice_A": [
+     [
+      4.8041,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      10.8564,
+      0.0
+     ],
+     [
+      -1.9937012033,
+      0.0,
+      10.1930518468
+     ]
+    ],
+    "source": "systems/SA_H2PO4/system_info.json"
+   },
+   "control_vs_ref": {
+    "1064": {
+     "identical": true,
+     "max_abs_num_dev": 0.0,
+     "differing": [],
+     "ok": true
+    },
+    "532": {
+     "identical": false,
+     "max_abs_num_dev": 4.440892098500626e-16,
+     "differing": [
+      "delta_n",
+      "n_principal[0]",
+      "principal_eps[0]"
+     ],
+     "ok": true
+    },
+    "546": {
+     "identical": true,
+     "max_abs_num_dev": 0.0,
+     "differing": [],
+     "ok": true
+    },
+    "lowest_omega": {
+     "identical": true,
+     "max_abs_num_dev": 0.0,
+     "differing": [],
+     "ok": true
+    }
+   },
+   "at_1550": {
+    "E_eV": 0.7998980516129032,
+    "in_range": true,
+    "re_eps": {
+     "xx": 2.7538518537214234,
+     "yy": 2.870094623812525,
+     "zz": 2.849255067151779,
+     "yz": 0.0,
+     "xz": 0.23092415039592046,
+     "xy": 0.0
+    },
+    "im_eps_diag_max": 0.002051313369965049,
+    "symmetry": {
+     "n_allowed": 4,
+     "forbidden": [
+      "yz",
+      "xy"
+     ],
+     "computed": [
+      "xx",
+      "yy",
+      "zz",
+      "yz",
+      "xz",
+      "xy"
+     ],
+     "inferred_from_symmetry": [],
+     "missing": [],
+     "forbidden_computed_max_rel": 0.0,
+     "symmetric_fit_residual_rel": 1.5472981488678284e-16
+    },
+    "principal_eps": [
+     2.565753955519209,
+     2.8700946238125247,
+     3.037352965353993
+    ],
+    "n_principal": [
+     1.6017971018575383,
+     1.6941353617147965,
+     1.7428003228580127
+    ],
+    "delta_n": 0.14100322100047435,
+    "principal_axes_columns": [
+     [
+      0.7753377699320236,
+      2.014613776542397e-15,
+      0.6315467856911605
+     ],
+     [
+      -8.881784197001252e-16,
+      1.0,
+      -2.1094237467877974e-15
+     ],
+     [
+      -0.6315467856911605,
+      1.1102230246251565e-15,
+      0.7753377699320236
+     ]
+    ]
+   }
+  },
+  "SA_ClO4": {
+   "archive": "/root/sulfa-nlo-archive/skdt/s4/runs/conv/nb22/SA_ClO4/a8/runs/optic_hse_nbs2024 (../MD5SUMS.w1)",
+   "linopt": {
+    "optic_hse_nbs2024_shg112_lin22_0002_0002-linopt.out": "b1e2eb972f17f2c290781c2d617c871a",
+    "optic_hse_nbs2024_shg123_lin11_0001_0001-linopt.out": "8187f3eed86bbabbc504295fce1b7de9",
+    "optic_hse_nbs2024_shg211_lin33_0003_0003-linopt.out": "08c3de2495bf0f62e3fea4b7f5c4ce30",
+    "optic_hse_nbs2024_shg213_lin12_0001_0002-linopt.out": "99a7c3aabd9c3d2c157dffb2ddbf548e",
+    "optic_hse_nbs2024_shg222_lin23_0002_0003-linopt.out": "42750d789b65e137b7ec16ea690f952d",
+    "optic_hse_nbs2024_shg233_lin13_0001_0003-linopt.out": "b4edbbe775dc39ce23674298af1a8e57"
+   },
+   "nan_gate": {
+    "status": "PASS",
+    "n_checked": 6,
+    "tool_md5": "e0d17c332e464418cdc17dec2a05d9d4"
+   },
+   "ref_json": "results/stage3/SA_ClO4/a8_ar1083/optic_hse_nbs2024_analysis.json",
+   "ref_json_md5": "ae795c508b81b16c3b86f76f0c9f9b65",
+   "structure_abi": "stage_a/nb22/SA_ClO4/03_abinit_optics/gs.abi",
+   "structure_md5": "d996f2803883e610ce693fa801a19532",
+   "system_info": "stage_a/nb22/SA_ClO4/system_info.json",
+   "system_info_md5": "d81f4892b57b6dadd15a5bd6515d4369",
+   "pointgroup": "2",
+   "spacegroup": "P2_1",
+   "n_rotations": 2,
+   "scissor_Ha": 0.0440294,
+   "broadening_Ha": 0.002,
+   "nband_sum": 2024,
+   "frame": {
+    "definition": "Cartesian frame of the conventional cell as read from the input: x || a, y in the a-b plane (y || b for orthorhombic and b-unique monoclinic cells), z = x cross y. Every QE CELL_PARAMETERS and ABINIT rprim (calculation cell) is written in this frame, so tensors from optic/DFPT/ph.x are in this frame.",
+    "model_frame": null,
+    "conventional_lattice_A": [
+     [
+      4.9158,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      10.514,
+      0.0
+     ],
+     [
+      -0.6360549218,
+      0.0,
+      9.7933666395
+     ]
+    ],
+    "source": "stage_a/nb22/SA_ClO4/system_info.json"
+   },
+   "control_vs_ref": {
+    "1064": {
+     "identical": false,
+     "max_abs_num_dev": 1.0607698885507513e-16,
+     "differing": [
+      "symmetry.symmetric_fit_residual_rel"
+     ],
+     "ok": true
+    },
+    "532": {
+     "identical": false,
+     "max_abs_num_dev": 8.469977800584573e-18,
+     "differing": [
+      "symmetry.symmetric_fit_residual_rel"
+     ],
+     "ok": true
+    },
+    "546": {
+     "identical": true,
+     "max_abs_num_dev": 0.0,
+     "differing": [],
+     "ok": true
+    },
+    "lowest_omega": {
+     "identical": false,
+     "max_abs_num_dev": 1.7906066302120077e-16,
+     "differing": [
+      "symmetry.symmetric_fit_residual_rel"
+     ],
+     "ok": true
+    }
+   },
+   "at_1550": {
+    "E_eV": 0.7998980516129032,
+    "in_range": true,
+    "re_eps": {
+     "xx": 2.857394524792299,
+     "yy": 2.8650794818885004,
+     "zz": 3.1185305798200886,
+     "yz": 0.0,
+     "xz": -0.1777404646971867,
+     "xy": 0.0
+    },
+    "im_eps_diag_max": 0.002542733600767776,
+    "symmetry": {
+     "n_allowed": 4,
+     "forbidden": [
+      "yz",
+      "xy"
+     ],
+     "computed": [
+      "xx",
+      "yy",
+      "zz",
+      "yz",
+      "xz",
+      "xy"
+     ],
+     "inferred_from_symmetry": [],
+     "missing": [],
+     "forbidden_computed_max_rel": 0.0,
+     "symmetric_fit_residual_rel": 1.4240335263144434e-16
+    },
+    "principal_eps": [
+     2.7674184918564935,
+     2.8650794818885004,
+     3.2085066127558943
+    ],
+    "n_principal": [
+     1.6635559779750404,
+     1.692654566616739,
+     1.7912304744939704
+    ],
+    "delta_n": 0.12767449651893004,
+    "principal_axes_columns": [
+     [
+      -0.8921958726355518,
+      0.0,
+      -0.45164867413963045
+     ],
+     [
+      0.0,
+      1.0,
+      0.0
+     ],
+     [
+      -0.45164867413963045,
+      0.0,
+      0.8921958726355518
+     ]
+    ]
+   }
+  },
+  "SA_NO3": {
+   "archive": "/root/sulfa-nlo-archive/skdt/s1/ar1083/SA_NO3/production_ar1083 (MD5SUMS)",
+   "linopt": {
+    "optic_hse_0001_0001-linopt.out": "5c9dad76aca238ba53c8789884693547",
+    "optic_hse_0001_0002-linopt.out": "82465b1f3fdd699dc49945c7fe00215e",
+    "optic_hse_0001_0003-linopt.out": "d5aef8dfeaff9214aed0df7e814a3718",
+    "optic_hse_0002_0002-linopt.out": "36a45ffdcabf6b63d93088286ab15219",
+    "optic_hse_0002_0003-linopt.out": "41543a0a67f5dc8691f2bb5b2e18545d",
+    "optic_hse_0003_0003-linopt.out": "9875e0d9f888abd95e51bcf540533790"
+   },
+   "nan_gate": {
+    "status": "PASS",
+    "n_checked": 6,
+    "tool_md5": "e0d17c332e464418cdc17dec2a05d9d4"
+   },
+   "ref_json": "results/stage3/SA_NO3/production_ar1083/optic_hse_analysis.json",
+   "ref_json_md5": "81730d4eb02993f24fc9bddac0eae84f",
+   "structure_abi": "systems/SA_NO3/03_abinit_optics/gs.abi",
+   "structure_md5": "99af1775167546bbe72a35507aedbc78",
+   "system_info": "systems/SA_NO3/system_info.json",
+   "system_info_md5": "e9ace0c35bb7410aef84c6655916c682",
+   "pointgroup": "m",
+   "spacegroup": "Cc",
+   "n_rotations": 2,
+   "scissor_Ha": 0.0597507,
+   "broadening_Ha": 0.002,
+   "nband_sum": 924,
+   "frame": {
+    "definition": "Cartesian frame of the conventional cell as read from the input: x || a, y in the a-b plane (y || b for orthorhombic and b-unique monoclinic cells), z = x cross y. Every QE CELL_PARAMETERS and ABINIT rprim (calculation cell) is written in this frame, so tensors from optic/DFPT/ph.x are in this frame.",
+    "model_frame": null,
+    "conventional_lattice_A": [
+     [
+      14.1524,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      8.1924,
+      0.0
+     ],
+     [
+      -2.548886153,
+      0.0,
+      8.3167795053
+     ]
+    ],
+    "source": "systems/SA_NO3/system_info.json"
+   },
+   "control_vs_ref": {
+    "1064": {
+     "identical": false,
+     "max_abs_num_dev": 1.4635165930919243e-16,
+     "differing": [
+      "symmetry.symmetric_fit_residual_rel"
+     ],
+     "ok": true
+    },
+    "532": {
+     "identical": true,
+     "max_abs_num_dev": 0.0,
+     "differing": [],
+     "ok": true
+    },
+    "546": {
+     "identical": false,
+     "max_abs_num_dev": 2.8254366869303826e-16,
+     "differing": [
+      "symmetry.symmetric_fit_residual_rel"
+     ],
+     "ok": true
+    },
+    "lowest_omega": {
+     "identical": false,
+     "max_abs_num_dev": 1.1103695934114865e-16,
+     "differing": [
+      "symmetry.symmetric_fit_residual_rel"
+     ],
+     "ok": true
+    }
+   },
+   "at_1550": {
+    "E_eV": 0.7998980516129032,
+    "in_range": true,
+    "re_eps": {
+     "xx": 2.766963510491033,
+     "yy": 3.015753251979602,
+     "zz": 2.762228596298631,
+     "yz": 0.0,
+     "xz": 0.3073419742726179,
+     "xy": 0.0
+    },
+    "im_eps_diag_max": 0.0022275028136022456,
+    "symmetry": {
+     "n_allowed": 4,
+     "forbidden": [
+      "yz",
+      "xy"
+     ],
+     "computed": [
+      "xx",
+      "yy",
+      "zz",
+      "yz",
+      "xz",
+      "xy"
+     ],
+     "inferred_from_symmetry": [],
+     "missing": [],
+     "forbidden_computed_max_rel": 0.0,
+     "symmetric_fit_residual_rel": 4.417694414076019e-16
+    },
+    "principal_eps": [
+     2.4572449609892693,
+     3.015753251979602,
+     3.0719471458003946
+    ],
+    "n_principal": [
+     1.5675601937371557,
+     1.7365924254066072,
+     1.7526971061197067
+    ],
+    "delta_n": 0.18513691238255103,
+    "principal_axes_columns": [
+     [
+      -0.7043781734425856,
+      0.0,
+      -0.7098249000828913
+     ],
+     [
+      0.0,
+      -1.0,
+      0.0
+     ],
+     [
+      0.7098249000828913,
+      0.0,
+      -0.7043781734425856
+     ]
+    ]
+   },
+   "control_1550_vs_existing": {
+    "json": "reports/item36_20261129/c/c1_lin/lin1550.json",
+    "json_md5": "3322e25c6b754b479c1066a018fea17f",
+    "key": [
+     "runs",
+     "prod",
+     "at_1550"
+    ],
+    "identical": true,
+    "max_abs_num_dev": 0.0,
+    "differing": [],
+    "ok": true
+   }
+  },
+  "SA_Cl": {
+   "archive": "/root/sulfa-nlo-archive/msi/v4_reruns/SA_Cl/run/optic_hse (../../MD5SUMS)",
+   "linopt": {
+    "optic_hse_0001_0001-linopt.out": "31c363a1d2533144a5110cdf736733a2",
+    "optic_hse_0001_0002-linopt.out": "1b730f648d31e90bb9dc80b0c2273046",
+    "optic_hse_0001_0003-linopt.out": "d65ef8439bd20aafdb88f009c7cb7a13",
+    "optic_hse_0002_0002-linopt.out": "f5bd5254e143bb3ef7cb70ca3af174b8",
+    "optic_hse_0002_0003-linopt.out": "eac940007f4a483c47ae8ca468c23ac1",
+    "optic_hse_0003_0003-linopt.out": "ca8e25239a41d5a4a4deb9bd5632a5aa"
+   },
+   "nan_gate": {
+    "status": "PASS",
+    "n_checked": 6,
+    "tool_md5": "e0d17c332e464418cdc17dec2a05d9d4"
+   },
+   "ref_json": "results/stage3/SA_Cl/msi_reruns_ar1083/optic_hse_analysis.json",
+   "ref_json_md5": "e85efcea4b554de375b7bb42d5302de5",
+   "structure_abi": "stage_v4/nb6/SA_Cl/03_abinit_optics/gs.abi",
+   "structure_md5": "1a455a19b71f979f3fcf6d6ec4995910",
+   "system_info": "stage_v4/nb6/SA_Cl/system_info.json",
+   "system_info_md5": "97b2a374078692560f123ec687534d3b",
+   "pointgroup": "mmm",
+   "spacegroup": "Pccn",
+   "n_rotations": 8,
+   "scissor_Ha": 0.051269,
+   "broadening_Ha": 0.002,
+   "nband_sum": 1632,
+   "frame": {
+    "definition": "Cartesian frame of the conventional cell as read from the input: x || a, y in the a-b plane (y || b for orthorhombic and b-unique monoclinic cells), z = x cross y. Every QE CELL_PARAMETERS and ABINIT rprim (calculation cell) is written in this frame, so tensors from optic/DFPT/ph.x are in this frame.",
+    "model_frame": null,
+    "conventional_lattice_A": [
+     [
+      7.4608,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      7.7278,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      31.694
+     ]
+    ],
+    "source": "stage_v4/nb6/SA_Cl/system_info.json"
+   },
+   "control_vs_ref": {
+    "1064": {
+     "identical": true,
+     "max_abs_num_dev": 0.0,
+     "differing": [],
+     "ok": true
+    },
+    "532": {
+     "identical": true,
+     "max_abs_num_dev": 0.0,
+     "differing": [],
+     "ok": true
+    },
+    "546": {
+     "identical": true,
+     "max_abs_num_dev": 0.0,
+     "differing": [],
+     "ok": true
+    },
+    "lowest_omega": {
+     "identical": true,
+     "max_abs_num_dev": 0.0,
+     "differing": [],
+     "ok": true
+    }
+   },
+   "at_1550": {
+    "E_eV": 0.7998980516129032,
+    "in_range": true,
+    "re_eps": {
+     "xx": 3.1677184797112248,
+     "yy": 2.484478769002464,
+     "zz": 3.054457737134017,
+     "yz": 0.0,
+     "xz": 3.7098005591359653e-28,
+     "xy": 0.0
+    },
+    "im_eps_diag_max": 0.002586418337901793,
+    "symmetry": {
+     "n_allowed": 3,
+     "forbidden": [
+      "yz",
+      "xz",
+      "xy"
+     ],
+     "computed": [
+      "xx",
+      "yy",
+      "zz",
+      "yz",
+      "xz",
+      "xy"
+     ],
+     "inferred_from_symmetry": [],
+     "missing": [],
+     "forbidden_computed_max_rel": 1.171126974476014e-28,
+     "symmetric_fit_residual_rel": 1.171126974476014e-28
+    },
+    "principal_eps": [
+     2.484478769002465,
+     3.054457737134017,
+     3.1677184797112248
+    ],
+    "n_principal": [
+     1.5762229439398683,
+     1.7477007001011406,
+     1.7798085514209736
+    ],
+    "delta_n": 0.20358560748110532,
+    "principal_axes_columns": [
+     [
+      0.0,
+      -0.0,
+      1.0
+     ],
+     [
+      1.0,
+      8.881784197001252e-16,
+      0.0
+     ],
+     [
+      -7.771561172376096e-16,
+      1.0,
+      0.0
+     ]
+    ]
+   },
+   "control_1550_vs_existing": {
+    "json": "results/stage3/SA_Cl/msi_reruns_ar1083/optic_hse_lin1550.json",
+    "json_md5": "e63f13d214e589962cc8f4517fe3f003",
+    "key": [
+     "linear",
+     "at",
+     "1550"
+    ],
+    "identical": true,
+    "max_abs_num_dev": 0.0,
+    "differing": [],
+    "ok": true
+   }
+  },
+  "SA_SO4": {
+   "archive": "/root/sulfa-nlo-archive/msi/v4_reruns/SA_SO4/run/optic_hse (../../MD5SUMS)",
+   "linopt": {
+    "optic_hse_0001_0001-linopt.out": "b2ff806d8c0c1a640ec177edf6ead14b",
+    "optic_hse_0001_0002-linopt.out": "664ccb0c1be6e2f36859a86dba739399",
+    "optic_hse_0001_0003-linopt.out": "762b7058dd9835379151cd12c2c352b4",
+    "optic_hse_0002_0002-linopt.out": "33ddcda793d94b04a11b7164fb689e87",
+    "optic_hse_0002_0003-linopt.out": "908472d70889edb14b9a9b48ab84445e",
+    "optic_hse_0003_0003-linopt.out": "12946fa14f31285d1ef128a62ea19bea"
+   },
+   "nan_gate": {
+    "status": "PASS",
+    "n_checked": 6,
+    "tool_md5": "e0d17c332e464418cdc17dec2a05d9d4"
+   },
+   "ref_json": "results/stage3/SA_SO4/msi_reruns_ar1083/optic_hse_analysis.json",
+   "ref_json_md5": "c6a6cf8106af649fdc07a2a6e4be3913",
+   "structure_abi": "stage_v4/nb6/SA_SO4/03_abinit_optics/gs.abi",
+   "structure_md5": "5c918425c3f9ae8f7c390279830b5464",
+   "system_info": "stage_v4/nb6/SA_SO4/system_info.json",
+   "system_info_md5": "c57af2ebf95ccf7719e2c27f9112b35b",
+   "pointgroup": "mmm",
+   "spacegroup": "Pbcn",
+   "n_rotations": 8,
+   "scissor_Ha": 0.0512653,
+   "broadening_Ha": 0.002,
+   "nband_sum": 1824,
+   "frame": {
+    "definition": "Cartesian frame of the conventional cell as read from the input: x || a, y in the a-b plane (y || b for orthorhombic and b-unique monoclinic cells), z = x cross y. Every QE CELL_PARAMETERS and ABINIT rprim (calculation cell) is written in this frame, so tensors from optic/DFPT/ph.x are in this frame.",
+    "model_frame": null,
+    "conventional_lattice_A": [
+     [
+      9.6543,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      9.7591,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      18.579
+     ]
+    ],
+    "source": "stage_v4/nb6/SA_SO4/system_info.json"
+   },
+   "control_vs_ref": {
+    "1064": {
+     "identical": true,
+     "max_abs_num_dev": 0.0,
+     "differing": [],
+     "ok": true
+    },
+    "532": {
+     "identical": true,
+     "max_abs_num_dev": 0.0,
+     "differing": [],
+     "ok": true
+    },
+    "546": {
+     "identical": true,
+     "max_abs_num_dev": 0.0,
+     "differing": [],
+     "ok": true
+    },
+    "lowest_omega": {
+     "identical": true,
+     "max_abs_num_dev": 0.0,
+     "differing": [],
+     "ok": true
+    }
+   },
+   "at_1550": {
+    "E_eV": 0.7998980516129032,
+    "in_range": true,
+    "re_eps": {
+     "xx": 2.8884733531771043,
+     "yy": 2.6934061969518135,
+     "zz": 3.1578064368074257,
+     "yz": 0.0,
+     "xz": 0.0,
+     "xy": 0.0
+    },
+    "im_eps_diag_max": 0.002605507419354838,
+    "symmetry": {
+     "n_allowed": 3,
+     "forbidden": [
+      "yz",
+      "xz",
+      "xy"
+     ],
+     "computed": [
+      "xx",
+      "yy",
+      "zz",
+      "yz",
+      "xz",
+      "xy"
+     ],
+     "inferred_from_symmetry": [],
+     "missing": [],
+     "forbidden_computed_max_rel": 0.0,
+     "symmetric_fit_residual_rel": 0.0
+    },
+    "principal_eps": [
+     2.6934061969518135,
+     2.8884733531771043,
+     3.1578064368074257
+    ],
+    "n_principal": [
+     1.6411600156449746,
+     1.6995509269148437,
+     1.7770217885010373
+    ],
+    "delta_n": 0.1358617728560627,
+    "principal_axes_columns": [
+     [
+      0.0,
+      1.0,
+      0.0
+     ],
+     [
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      1.0
+     ]
+    ]
+   },
+   "control_1550_vs_existing": {
+    "json": "results/stage3/SA_SO4/msi_reruns_ar1083/optic_hse_lin1550.json",
+    "json_md5": "fdd0e08e8c4a55f6fc3220d4c8f1a7dd",
+    "key": [
+     "linear",
+     "at",
+     "1550"
+    ],
+    "identical": true,
+    "max_abs_num_dev": 0.0,
+    "differing": [],
+    "ok": true
+   }
+  }
+ }
+}

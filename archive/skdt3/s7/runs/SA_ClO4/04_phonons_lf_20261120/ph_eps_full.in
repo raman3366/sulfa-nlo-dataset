@@ -1,0 +1,12 @@
+SA_ClO4 eps_inf with local fields and xc, E-field only (trans = .false.)
+&inputph
+  prefix = 'SA_ClO4_ph'
+  outdir = './tmp'
+  fildyn = 'SA_ClO4_ph_full.dynG'
+  tr2_ph = 1.0d-16
+  epsil = .true.
+  trans = .false.
+  dftd3_hess = 'SA_ClO4_ph.hess'
+  max_seconds = 28000
+/
+0.0 0.0 0.0

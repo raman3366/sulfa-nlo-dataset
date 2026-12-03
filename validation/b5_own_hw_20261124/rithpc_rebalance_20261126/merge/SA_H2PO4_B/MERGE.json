@@ -1,0 +1,254 @@
+{
+ "made_by": "rithpc_rebalance_20261126/make_rebalance.py merge",
+ "system": "SA_H2PO4",
+ "variant": "B",
+ "source_machine": "s7",
+ "ground_state": "/data/runs/SA_H2PO4/04_phonons_gs_s7",
+ "save_md5_list_md5": "c626ed7dd10d42d9817e057fd99238d1",
+ "patterns": "refs_s7/SA_H2PO4/patterns.1.xml",
+ "patterns_md5": "9e168fa60060fe7e2c60eeaf6b68fe22",
+ "nirr": 161,
+ "modes": 162,
+ "record_split": [
+  {
+   "tag": "c01",
+   "irr": [
+    1,
+    6
+   ],
+   "epsil": true
+  },
+  {
+   "tag": "c02",
+   "irr": [
+    7,
+    18
+   ],
+   "epsil": false
+  },
+  {
+   "tag": "c03",
+   "irr": [
+    19,
+    30
+   ],
+   "epsil": false
+  },
+  {
+   "tag": "c04",
+   "irr": [
+    31,
+    42
+   ],
+   "epsil": false
+  },
+  {
+   "tag": "c05",
+   "irr": [
+    43,
+    54
+   ],
+   "epsil": false
+  },
+  {
+   "tag": "c06",
+   "irr": [
+    55,
+    66
+   ],
+   "epsil": false
+  },
+  {
+   "tag": "c07",
+   "irr": [
+    67,
+    78
+   ],
+   "epsil": false
+  },
+  {
+   "tag": "c08",
+   "irr": [
+    79,
+    90
+   ],
+   "epsil": false
+  },
+  {
+   "tag": "c09",
+   "irr": [
+    91,
+    102
+   ],
+   "epsil": false
+  },
+  {
+   "tag": "c10",
+   "irr": [
+    103,
+    114
+   ],
+   "epsil": false
+  },
+  {
+   "tag": "c11",
+   "irr": [
+    115,
+    126
+   ],
+   "epsil": false
+  },
+  {
+   "tag": "c12",
+   "irr": [
+    127,
+    137
+   ],
+   "epsil": false
+  },
+  {
+   "tag": "c13",
+   "irr": [
+    138,
+    149
+   ],
+   "epsil": false
+  },
+  {
+   "tag": "c14",
+   "irr": [
+    150,
+    161
+   ],
+   "epsil": false
+  }
+ ],
+ "rithpc_chunks": [
+  {
+   "job": "SA_H2PO4-b5_c10",
+   "tag": "c10",
+   "irr": [
+    103,
+    114
+   ],
+   "epsil": false,
+   "modes": 12,
+   "lo_h": 2.42,
+   "hi_h": 4.19,
+   "max_h": 9.01,
+   "timeout_h": 14.0
+  },
+  {
+   "job": "SA_H2PO4-b5_c11",
+   "tag": "c11",
+   "irr": [
+    115,
+    126
+   ],
+   "epsil": false,
+   "modes": 12,
+   "lo_h": 2.42,
+   "hi_h": 4.19,
+   "max_h": 9.01,
+   "timeout_h": 14.0
+  },
+  {
+   "job": "SA_H2PO4-b5_c12",
+   "tag": "c12",
+   "irr": [
+    127,
+    137
+   ],
+   "epsil": false,
+   "modes": 12,
+   "lo_h": 2.42,
+   "hi_h": 4.19,
+   "max_h": 9.01,
+   "timeout_h": 14.0
+  },
+  {
+   "job": "SA_H2PO4-b5_c13",
+   "tag": "c13",
+   "irr": [
+    138,
+    149
+   ],
+   "epsil": false,
+   "modes": 12,
+   "lo_h": 2.42,
+   "hi_h": 4.19,
+   "max_h": 9.01,
+   "timeout_h": 14.0
+  },
+  {
+   "job": "SA_H2PO4-b5_c14",
+   "tag": "c14",
+   "irr": [
+    150,
+    161
+   ],
+   "epsil": false,
+   "modes": 12,
+   "lo_h": 2.42,
+   "hi_h": 4.19,
+   "max_h": 9.01,
+   "timeout_h": 14.0
+  }
+ ],
+ "imported": [
+  "c01",
+  "c02",
+  "c03",
+  "c04",
+  "c05",
+  "c06",
+  "c07",
+  "c08",
+  "c09"
+ ],
+ "xcheck": {
+  "irrep": 7,
+  "reference": "/root/sulfa-nlo-archive/skdt3/s7/runs/SA_H2PO4/04_phonons_b5/c02/tmp/_ph0/SA_H2PO4_ph.phsave/dynmat.1.7.xml",
+  "reference_md5": "cb23fafdebb0c0ed3abd31813383db3a",
+  "tol": 1e-06
+ },
+ "speed": {
+  "lo": 0.36,
+  "hi": 0.55,
+  "max": 0.8
+ },
+ "inputs": {
+  "dynmat.in": "2a7f67fb615782e077f6feea69481ea7",
+  "inputs.json": "9eb2a8fc16cb56ceea19334884289d25",
+  "ph_collect.in": "6597f3e6120b960c0044573d59fe5be6",
+  "ph_rescue_c01.in": "410238cd6072b7f18ed50977bac2707d",
+  "ph_rescue_c02.in": "fd3a1941fa6749c56a77d956e96e1350",
+  "ph_rescue_c03.in": "902ced1b508e1297bcb338383685afb2",
+  "ph_rescue_c04.in": "4f157f6192fcbbd29884ca9877acf2fc",
+  "ph_rescue_c05.in": "b53029b468cbcb952eade024a3e97721",
+  "ph_rescue_c06.in": "23ab651cedf3267b2bdb80fb168668f5",
+  "ph_rescue_c07.in": "f9632f4b16a1a9bcd6413de77bb3888f",
+  "ph_rescue_c08.in": "9153165904281b3910af9523301dfc30",
+  "ph_rescue_c09.in": "bc21dc612e026bd8986339edda24fbcb",
+  "ph_rescue_c10.in": "4d745f321e403bd494d65ccfbde5aaee",
+  "ph_rescue_c11.in": "4db2918afef23ed479e0165551bafcb9",
+  "ph_rescue_c12.in": "e41cb5b3fea9abd8afd31c4523db9995",
+  "ph_rescue_c13.in": "60026fd0de1c8c944d0f5e429719fd71",
+  "ph_rescue_c14.in": "b6798c801e006fe4194c107c66f20727",
+  "ph_rescue_x7.in": "289b929ffbd64b435a7e9aed911aaa0a"
+ },
+ "m1": [
+  "SA_H2PO4-b5r_x7",
+  "SA_H2PO4-b5r_xcmp",
+  "SA_H2PO4-b5_c10",
+  "SA_H2PO4-b5_c11",
+  "SA_H2PO4-b5_c12",
+  "SA_H2PO4-b5_c13",
+  "SA_H2PO4-b5_c14"
+ ],
+ "m2": [
+  "SA_H2PO4-b5r_import",
+  "SA_H2PO4-b5_collect",
+  "SA_H2PO4-b5_dynmat"
+ ]
+}

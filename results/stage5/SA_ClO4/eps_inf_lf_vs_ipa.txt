@@ -1,0 +1,18 @@
+== SA_ClO4: DFPT eps_inf with local fields (static) vs IPA optic at its lowest frequency, same scissor
+Frame: calculation frame x||a, y||b, z = x cross y (P2_1, point group 2)
+DFPT: ABINIT 10.0.3 DFPT (PBE), k 7x3x4 Gamma-centred half (kptopt 2), nband nocc (92), ecut 42 Ha; snlo-s2 (gcp-skdt-1); CONTROL: committed rows 0d359c1
+
+-- sciss0: dfpt_sciss 0.0000000 Ha 
+   DFPT eps_inf (calc frame): xx 2.53831 yy 2.54886 zz 2.86396 xz -0.17793 xy -0.0e+00 yz -0.0e+00 (asym 0.0e+00; DDB check 5.3e-15)
+   DFPT principal eps 2.45995 2.54886 2.94232; n 1.56842 1.59651 1.71532; Delta n 0.14690; xz-plane axes at [23.769, -66.231] deg from x (y principal |e_y| 1.000000)
+   IPA (ABINIT 10.0.3 optic PBE, no scissor; scissor 0.0 Ha, nband_sum 1012, E 0.00816 eV): xx 3.07412 yy 3.08364 zz 3.41064 xz -0.21802
+   IPA principal eps 2.96698 3.08364 3.51778; n 1.72249 1.75603 1.87558; Delta n 0.15308; xz-plane axes at [26.17, -63.83] deg
+   local fields: Delta n -4.0 %; principal eps -17.09, -17.34, -16.36 %; principal n -8.94, -9.08, -8.54 %; mean eps -16.90 % (eps-1 -24.62 %)
+
+-- hse: dfpt_sciss 0.0440294 Ha (NC HSE scissor, results/stage2/SA_ClO4/scissor_nc.json)
+   DFPT eps_inf (calc frame): xx 2.40389 yy 2.41320 zz 2.67359 xz -0.15292 xy -0.0e+00 yz -0.0e+00 (asym 0.0e+00; DDB check 4.9e-15)
+   DFPT principal eps 2.33485 2.41320 2.74263; n 1.52802 1.55345 1.65609; Delta n 0.12807; xz-plane axes at [24.297, -65.703] deg from x (y principal |e_y| 1.000000)
+   IPA (ABINIT 10.8.3 optic, NC scissor; scissor 0.0440294 Ha, nband_sum 1012, E 0.00816 eV): xx 2.84315 yy 2.85071 zz 3.09761 xz -0.17458
+   IPA principal eps 2.75435 2.85071 3.18641; n 1.65962 1.68841 1.78505; Delta n 0.12543; xz-plane axes at [26.958, -63.042] deg
+   local fields: Delta n +2.1 %; principal eps -15.23, -15.35, -13.93 %; principal n -7.93, -7.99, -7.22 %; mean eps -14.80 % (eps-1 -22.46 %)
+

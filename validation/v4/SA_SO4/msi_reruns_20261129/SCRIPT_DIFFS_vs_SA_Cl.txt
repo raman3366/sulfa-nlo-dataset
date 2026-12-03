@@ -1,0 +1,59 @@
+# make_reruns.py: this package's scripts against the SA_Cl package (validation/v4/SA_Cl/msi_reruns_20261126)
+### run_leg.sh: 7 changed lines
+--- SA_Cl/run_leg.sh (62a55155)
++++ SA_SO4/run_leg.sh (a89de828)
+@@ -1,9 +1,10 @@
+ #!/usr/bin/env bash
+-# run_leg.sh BASE STEM -- one ABINIT 10.8.3 optic leg of the SA_Cl V4 msi reruns (validation/v4/SA_Cl/msi_reruns_20261126,
+-# RUNBOOK §5 item 6), started by sulfa-queue on msi (env abinit = MPICH 4.3.0 for $MPIRUN; the 10.8.3 binary has RPATH to
++# run_leg.sh BASE STEM -- one ABINIT 10.8.3 optic leg of the SA_SO4 V4 msi reruns (validation/v4/SA_SO4/msi_reruns_20261129,
++# RUNBOOK §5 item 6; a copy of the SA_Cl package's run_leg.sh 62a55155 with only these header comments changed),
++# started by sulfa-queue on msi (env abinit = MPICH 4.3.0 for $MPIRUN; the 10.8.3 binary has RPATH to
+ # the abinit1083 env). Model: vm/optic1083_job.sh (the M4 msi reruns), with the A3-route files instead of the DFPT ones.
+ #   BASE/inputs/STEM.in       the input (md5 in BASE/inputs/INPUTS_MD5.txt, written by make_reruns.py)
+-#   BASE/src/                 a3o_{1,2,3}_EVK.nc + nscf_ibzo_GSR.nc (md5 in BASE/src/MD5SUMS = the Pi archive = s3)
++#   BASE/src/                 a3o_{1,2,3}_EVK.nc + nscf_ibzo_GSR.nc (md5 in BASE/src/MD5SUMS = the Pi archive = s6)
+ #   BASE/run/STEM/            the run (outputs, STEM.log, STEM.time, run_meta_STEM.txt, mem_STEM.txt)
+ # Checks the binary md5 (the validated build, validation/optic1083/RESULT.md), the input md5, the four &FILES names and
+ # the md5 of the four source files at every start. Outputs of an earlier, interrupted attempt are moved to
+### cmp_a3prod_1083.py: 15 changed lines
+--- SA_Cl/cmp_a3prod_1083.py (c23d3541)
++++ SA_SO4/cmp_a3prod_1083.py (a8e8bdf6)
+@@ -1,7 +1,9 @@
+ #!/usr/bin/env python3
+-"""SA_Cl V4, rerun check (i): the msi ABINIT 10.8.3 optic rerun of A3_prod against the guarded VM leg (10.0.3, s3).
+-
+-Plan: validation/v4/SA_Cl/RUNBOOK.md §5 item 6 and reports/V4_PLAN_DRAFT_2026-11-17.md §3 item 4 / §5: "one optic 10.8.3
++"""SA_SO4 V4, rerun check (i): the msi ABINIT 10.8.3 optic rerun of A3_prod against the guarded VM leg (10.0.3, s6).
++Copy of validation/v4/SA_Cl/msi_reruns_20261126/cmp_a3prod_1083.py (c23d3541); only this docstring and the label
++string changed (SCRIPT_DIFFS_vs_SA_Cl.txt).
++
++Plan: validation/v4/SA_SO4/RUNBOOK.md §5 item 6 and reports/V4_PLAN_DRAFT_2026-11-17.md §3 item 4 / §5: "one optic 10.8.3
+ rerun of A3_prod (must equal the VM run within 1.3e-7)". The VM A3_prod legs without the guard are NaN; the reference is
+ the guarded leg (scissor 1.0E-10 Ha; Anantha 26 Nov 2026 ~06:55 IST, "Use 1e-10 guard. Yes.";
+ validation/v4/SA_Cl/diag_sc1e-10/NAN_GUARD.md). The 1.3e-7 number is the 10.8.3-vs-10.0.3 linopt result of
+@@ -19,8 +21,9 @@
+   3. Text, as written: every linopt file, values within LIMIT of the file maximum (file_cmp max_rel_to_file_max).
+      Also reported: the number of differing value tokens and of 'excess' tokens (difference > LIMIT x the file
+      maximum), and the largest excess difference in units of the last printed digit of the reference token (es16.6:
+-     10**(exponent - 6)). In SA_Cl's 11 and 22 files one such unit is 7.8e-7 / 8.9e-7 of the file maximum (the
+-     absorption coefficient rows >= 100), so a single print-rounding flip there exceeds 1.3e-7.
++     10**(exponent - 6)). In SA_SO4's 33 file one such unit is 8.5e-7 of the file maximum (17 absorption
++     coefficient rows >= 100; 1.10e-7 / 1.18e-7 in the 11 / 22 files), so a single print-rounding flip there exceeds
++     1.3e-7 (SA_Cl: 7.8e-7 / 8.9e-7 in its 11 / 22 files).
+   4. OPTIC.nc linopt_epsilon (full precision): max |diff| / max |ref| over the array, and per component (components
+      above 1e-3 of the array maximum; the others vanish by symmetry and are reported by their largest |value|).
+   5. Information only: n and Delta n at 532 / 1064 / 1550 nm and at the lowest omega from OPTIC.nc (eigenvalues of
+@@ -165,7 +168,7 @@
+     from check_rerun import file_cmp            # validation/optic1083/reruns/check_rerun.py, md5 317c0a9b, unchanged
+     import optic_nan_check as gate              # tools/optic_nan_check.py, md5 e0d17c33, unchanged
+ 
+-    out = dict(label="SA_Cl V4 A3_prod: msi 10.8.3 rerun vs guarded VM leg", limit=A.limit,
++    out = dict(label="SA_SO4 V4 A3_prod: msi 10.8.3 rerun vs guarded VM leg", limit=A.limit,
+                ref=dict(dir=A.ref_dir, stem=A.ref_stem), test=dict(dir=A.test_dir, stem=A.test_stem),
+                tools=dict(cmp=md5(os.path.abspath(__file__)), check_rerun=md5(os.path.join(HERE, "check_rerun.py")),
+                           optic_nan_check=md5(os.path.join(HERE, "optic_nan_check.py"))))
+### stage_msi.sh: 72 changed lines
+### pull_msi.sh: 18 changed lines
+### test_cmp_a3prod_1083.py: 71 changed lines
+### make_reruns.py: 385 changed lines

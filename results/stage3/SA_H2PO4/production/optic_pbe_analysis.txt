@@ -1,0 +1,37 @@
+== SA_H2PO4  optic_pbe  (/data/work/R012_sulfa-nlo/results/stage3/SA_H2PO4/production)
+Frame: Cartesian frame of the conventional cell as read from the input: x || a, y in the a-b plane (y || b for orthorhombic and b-unique monoclinic cells), z = x cross y. Every QE CELL_PARAMETERS and ABINIT rprim (calculation cell) is written in this frame, so tensors from optic/DFPT/ph.x are in this frame.
+  conventional lattice vectors in this frame (A): 4.8041 0.0000 0.0000; 0.0000 10.8564 0.0000; -1.9937 0.0000 10.1931
+  (frame source: systems/SA_H2PO4/system_info.json)
+Settings: ecut 42.0 Ha, k [7, 3, 3], nband 1116 (converged 1012), nband_sum 1012, broadening 0.002 Ha, scissor 0.0 Ha
+Symmetry: point group m (Pc) from systems/SA_H2PO4/03_abinit_optics/gs.abi
+Units: column 3 of ChiTotRe/ChiTotIm = chi(2)(-2w;w,w) in 1e-12 m/V = pm/V: file header '# eV *10^-7 esu *10^-12 m/V SI units' and ABINIT 10.0.3 (f77dbb1) src/67_common/m_optic_tools.F90 nlinopt: write(fout2,'(f15.6,2es15.6)') ene,totre,totre*4._dp*pi*(1._dp/30000._dp)*(1._dp/1.d-5) with totre = Re chi_esu/1.d-7 (chi_SI = 4 pi/3e4 chi_esu); column 1 = hbar omega (fundamental) in eV; column3/column2 = 4 pi/0.3 checked in every file
+chi(2): computed 18 components (xxx xyy xzz xyz xxz xxy yxx yyy yzz yyz yxz yxy zxx zyy zzz zyz zxz zxy); Im read: True
+  1064 nm (hbar w = 1.16527 eV), d_il = chi_ijk/2 in pm/V, calculation frame:
+    d11= -1.7738 -3.6e-02i   d12=  0.9503 +3.4e-02i   d13=  0.8539 +2.1e-02i   d14=  0.0000   d15=  1.3596 +3.6e-02i   d16=  0.0000 
+    d21=  0.0000   d22=  0.0000   d23=  0.0000   d24=  0.4007 +6.5e-02i   d25=  0.0000   d26=  0.5247 +1.6e-02i 
+    d31=  1.1213 +4.7e-02i   d32=  0.6760 +1.2e-01i   d33= -0.7017 -6.4e-02i   d34=  0.0000   d35=  0.9817 +4.2e-02i   d36=  0.0000 
+    max |d| = 1.7741 pm/V (d11; modulus of the complex d)
+    symmetry: 10 independent; forbidden components computed: max 0.0e+00 of max |chi|; inferred from symmetry: none; missing: none
+  1550 nm (hbar w = 0.79990 eV), d_il = chi_ijk/2 in pm/V, calculation frame:
+    d11= -1.5499 -3.0e-02i   d12=  0.7686 +2.2e-02i   d13=  0.7272 +1.7e-02i   d14=  0.0000   d15=  1.1517 +2.7e-02i   d16=  0.0000 
+    d21=  0.0000   d22=  0.0000   d23=  0.0000   d24=  0.1174 +2.7e-02i   d25=  0.0000   d26=  0.4348 +1.1e-02i 
+    d31=  0.8823 +2.7e-02i   d32=  0.1549 +4.7e-02i   d33= -0.3926 -3.3e-02i   d34=  0.0000   d35=  0.7618 +2.6e-02i   d36=  0.0000 
+    max |d| = 1.5502 pm/V (d11; modulus of the complex d)
+    symmetry: 10 independent; forbidden components computed: max 0.0e+00 of max |chi|; inferred from symmetry: none; missing: none
+  Kleinman sets at the lowest omega (0.008163 eV, Re chi):
+    xxy/yxx      zero (forbidden)
+    xxz/zxx      (d15/d31): Re chi = 1.7174e+00, 1.2259e+00 pm/V; ratios 1.000, 0.714; spread 28.6 % (size 0.72 of max)
+    xyy/yxy      (d12/d26): Re chi = 1.0882e+00, 6.3367e-01 pm/V; ratios 1.000, 0.582; spread 41.8 % (size 0.46 of max)
+    yyz/zyy      (d24/d32): Re chi = -1.3405e-01, -2.9999e-01 pm/V; ratios 1.000, 2.238; spread 55.3 % (size 0.13 of max)
+    xzz/zxz      (d13/d35): Re chi = 1.0698e+00, 1.0082e+00 pm/V; ratios 1.000, 0.942; spread 5.8 % (size 0.45 of max)
+    yzz/zyz      zero (forbidden)
+    xyz/yxz/zxy  zero (forbidden)
+Linear eps: computed xx yy zz yz xz xy (calculation frame)
+  1064 nm (1.16527 eV): Re eps xx=3.00029 yy=3.18250 zz=3.13915 yz=0.00000 xz=0.29051 xy=0.00000; max Im eps_ii 5.9e-03
+    principal n = 1.66464 1.78396 1.83532; Delta n = 0.17068
+  532 nm (2.33053 eV): Re eps xx=3.14697 yy=3.41142 zz=3.33440 yz=0.00000 xz=0.34576 xy=0.00000; max Im eps_ii 1.7e-02
+    principal n = 1.69778 1.84700 1.89708; Delta n = 0.19930
+  546 nm (2.27077 eV): Re eps xx=3.13538 yy=3.39285 zz=3.31877 yz=0.00000 xz=0.34117 xy=0.00000; max Im eps_ii 1.6e-02
+    principal n = 1.69523 1.84197 1.89218; Delta n = 0.19695
+  lowest omega (eps_inf) (0.00816 eV): Re eps xx=2.96050 yy=3.12285 zz=3.08725 yz=0.00000 xz=0.27663 xy=0.00000; max Im eps_ii 3.7e-05
+    principal n = 1.65532 1.76716 1.81870; Delta n = 0.16338

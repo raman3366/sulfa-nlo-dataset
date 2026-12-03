@@ -1,0 +1,21 @@
+{
+ "system": "SA_H2PO4",
+ "nocc": 92,
+ "gap_pbe_eV": 4.2266,
+ "gap_hse_eV": 5.4532,
+ "delta_hse_eV": 1.2266,
+ "gap_qe_kopt_eV": 4.1255,
+ "gap_abinit_kopt_eV": 4.1304,
+ "abinit_kpoints": 22,
+ "qe_minus_abinit_eV": -0.0049,
+ "plan_6_3_check": "pass (<= 0.05 eV)",
+ "scissor_eV": 1.2217,
+ "scissor_Ha": 0.044896,
+ "sources": {
+  "qe_scf": "results/stage2/SA_H2PO4/hse_gap.out",
+  "qe_hse": "results/stage2/SA_H2PO4/hse_gap.out",
+  "pbe_from_hse": true,
+  "qe_kopt": "results/stage2/SA_H2PO4/nscf_kopt.out",
+  "abinit_eig": "results/stage2/SA_H2PO4/nscf_ibzo_EIG"
+ }
+}

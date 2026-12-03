@@ -1,0 +1,37 @@
+{
+ "job_id": "SA_H2PO4-b5_collect",
+ "env": "qe",
+ "timeout_h": 2.0,
+ "workdir": "/data/runs/SA_H2PO4/04_phonons_b5/collect",
+ "depends_on": [
+  "SA_H2PO4-b5_c10",
+  "SA_H2PO4-b5_c11",
+  "SA_H2PO4-b5_c12",
+  "SA_H2PO4-b5_c13",
+  "SA_H2PO4-b5_c14",
+  "SA_H2PO4-b5r_import",
+  "SA_H2PO4-b5r_xcmp"
+ ],
+ "cores": 8,
+ "ranks": 8,
+ "threads": 1,
+ "commands": [
+  "[ \"$(md5sum < /data/runs/b5_gamma/tools/stage_rescue.sh | cut -d' ' -f1)\" = 35a946d707a9be7fec19d9b325d3d491 ] || { echo '/data/runs/b5_gamma/tools/stage_rescue.sh: md5 is not 35a946d707a9be7fec19d9b325d3d491'; exit 4; }; bash /data/runs/b5_gamma/tools/stage_rescue.sh /data/runs/SA_H2PO4/04_phonons_gs_s7 SA_H2PO4_ph /data/runs/b5_gamma/inputs/SA_H2PO4/ph_collect.in 6597f3e6120b960c0044573d59fe5be6",
+  "[ \"$(md5sum < /data/runs/b5_gamma/tools/assemble_collect.py | cut -d' ' -f1)\" = 1bced6f99ef4188a96253125fb747bf1 ] || { echo '/data/runs/b5_gamma/tools/assemble_collect.py: md5 is not 1bced6f99ef4188a96253125fb747bf1'; exit 4; }; /usr/bin/python3 -I /data/runs/b5_gamma/tools/assemble_collect.py --prefix SA_H2PO4_ph --nirr 161 --patterns-md5 9e168fa60060fe7e2c60eeaf6b68fe22 --part /data/runs/SA_H2PO4/04_phonons_b5/c01/tmp/_ph0/SA_H2PO4_ph.phsave:0-6:/data/runs/SA_H2PO4/04_phonons_b5/c01/PARTIALS.md5 --part /data/runs/SA_H2PO4/04_phonons_b5/c02/tmp/_ph0/SA_H2PO4_ph.phsave:7-18:/data/runs/SA_H2PO4/04_phonons_b5/c02/PARTIALS.md5 --part /data/runs/SA_H2PO4/04_phonons_b5/c03/tmp/_ph0/SA_H2PO4_ph.phsave:19-30:/data/runs/SA_H2PO4/04_phonons_b5/c03/PARTIALS.md5 --part /data/runs/SA_H2PO4/04_phonons_b5/c04/tmp/_ph0/SA_H2PO4_ph.phsave:31-42:/data/runs/SA_H2PO4/04_phonons_b5/c04/PARTIALS.md5 --part /data/runs/SA_H2PO4/04_phonons_b5/c05/tmp/_ph0/SA_H2PO4_ph.phsave:43-54:/data/runs/SA_H2PO4/04_phonons_b5/c05/PARTIALS.md5 --part /data/runs/SA_H2PO4/04_phonons_b5/c06/tmp/_ph0/SA_H2PO4_ph.phsave:55-66:/data/runs/SA_H2PO4/04_phonons_b5/c06/PARTIALS.md5 --part /data/runs/SA_H2PO4/04_phonons_b5/c07/tmp/_ph0/SA_H2PO4_ph.phsave:67-78:/data/runs/SA_H2PO4/04_phonons_b5/c07/PARTIALS.md5 --part /data/runs/SA_H2PO4/04_phonons_b5/c08/tmp/_ph0/SA_H2PO4_ph.phsave:79-90:/data/runs/SA_H2PO4/04_phonons_b5/c08/PARTIALS.md5 --part /data/runs/SA_H2PO4/04_phonons_b5/c09/tmp/_ph0/SA_H2PO4_ph.phsave:91-102:/data/runs/SA_H2PO4/04_phonons_b5/c09/PARTIALS.md5 --part /data/runs/SA_H2PO4/04_phonons_b5/c10/tmp/_ph0/SA_H2PO4_ph.phsave:103-114:/data/runs/SA_H2PO4/04_phonons_b5/c10/PARTIALS.md5 --part /data/runs/SA_H2PO4/04_phonons_b5/c11/tmp/_ph0/SA_H2PO4_ph.phsave:115-126:/data/runs/SA_H2PO4/04_phonons_b5/c11/PARTIALS.md5 --part /data/runs/SA_H2PO4/04_phonons_b5/c12/tmp/_ph0/SA_H2PO4_ph.phsave:127-137:/data/runs/SA_H2PO4/04_phonons_b5/c12/PARTIALS.md5 --part /data/runs/SA_H2PO4/04_phonons_b5/c13/tmp/_ph0/SA_H2PO4_ph.phsave:138-149:/data/runs/SA_H2PO4/04_phonons_b5/c13/PARTIALS.md5 --part /data/runs/SA_H2PO4/04_phonons_b5/c14/tmp/_ph0/SA_H2PO4_ph.phsave:150-161:/data/runs/SA_H2PO4/04_phonons_b5/c14/PARTIALS.md5 --flags-from /data/runs/SA_H2PO4/04_phonons_b5/c01/tmp/_ph0/SA_H2PO4_ph.phsave --status-from /data/runs/SA_H2PO4/04_phonons_b5/c14/tmp/_ph0/SA_H2PO4_ph.phsave",
+  "/usr/bin/time -v -o ph_collect.seg$SULFA_SEGMENT.time $MPIRUN ph.x -nk 1 -in ph_collect.in > ph_collect.seg$SULFA_SEGMENT.out; rc=$?; cp -f ph_collect.seg$SULFA_SEGMENT.out ph_collect.out; exit $rc",
+  "[ \"$(md5sum < /data/runs/b5_gamma/tools/check_fresh.py | cut -d' ' -f1)\" = a3b6df5d4137e41f62ebfea7775698d5 ] || { echo '/data/runs/b5_gamma/tools/check_fresh.py: md5 is not a3b6df5d4137e41f62ebfea7775698d5'; exit 4; }; /usr/bin/python3 -I /data/runs/b5_gamma/tools/check_fresh.py collect --out ph_collect.out --input ph_collect.in --phsave tmp/_ph0/SA_H2PO4_ph.phsave --nirr 161 --json check_collect.json"
+ ],
+ "success_if": [
+  "test -f STAGE_OK",
+  "test -f ASSEMBLE_OK",
+  "grep -q 'JOB DONE.' ph_collect.seg$SULFA_SEGMENT.out && ! grep -q -e 'stopped by user request' -e 'Maximum CPU time exceeded' ph_collect.seg$SULFA_SEGMENT.out && grep -q 'Diagonalizing the dynamical matrix' ph_collect.seg$SULFA_SEGMENT.out",
+  "grep -q '\"verdict\": \"PASS\"' check_collect.json"
+ ],
+ "qe": {
+  "outdir": "tmp",
+  "prefix": "SA_H2PO4_ph"
+ },
+ "restartable": false,
+ "rerun_on_interrupt": true,
+ "note": "SA_H2PO4 B5 Gamma phonons on own hardware (validation/b5_own_hw_20261124; reports/PLAN_quality_novelty_2026-11-17.md 3.1, PLAN 6.4.2): fresh start_irr/last_irr chunks + collect + dynmat.x, the validation/ph_rescue_20261119 procedure (QE 7.5 ph.x recover is never used: US/PAW recover bug); 161 irreps / 162 modes, patterns md5 9e168fa60060fe7e2c60eeaf6b68fe22 (pinned on this machine by SA_H2PO4-b5h_setcheck); rit-hpc lane (own hardware, zero credit: 2 x Xeon Gold 6240R, 48 cores, 187 GiB; x86-64 QE 7.5 h19104ac_2 = the build of record, md5 = msi; build validation PASS 25 Nov; 8 ranks -nk 1 per chunk, up to 6 chunks at once; night window 19:00-07:00 IST); collection: phsave = irrep 0..6 of c01 + the other chunks' partials, each md5-checked against its chunk's PARTIALS.md5; control_ph.xml and tensors.xml (eps_inf, Z*) from c01; status_run.xml from c14; ph.x recover=.true. must solve no irrep (check_fresh collect); REBALANCE 26 Nov 2026 (validation/b5_own_hw_20261124/rithpc_rebalance_20261126, merge path, variant B): runs on rit-hpc (now all day, Anantha 26 Nov) on the s7 ground state copied byte for byte to /data/runs/SA_H2PO4/04_phonons_gs_s7 (save md5 list c626ed7dd10d42d9817e057fd99238d1 = the s7 chunks'); patterns md5 9e168fa60060fe7e2c60eeaf6b68fe22 = the s7 pin, reproduced by rit-hpc's SA_H2PO4-b5h_setcheck (gate); record irreps split of s7; rit-hpc chunks c10,c11,c12,c13,c14, imported s7 chunks c01,c02,c03,c04,c05,c06,c07,c08,c09; collect on rit-hpc"
+}

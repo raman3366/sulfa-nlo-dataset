@@ -1,0 +1,31 @@
+{
+ "job_id": "SA_H2PO4-b5_c11",
+ "env": "qe",
+ "timeout_h": 14.0,
+ "workdir": "/data/runs/SA_H2PO4/04_phonons_b5/c11",
+ "depends_on": [
+  "SA_H2PO4-b5h_setcheck"
+ ],
+ "cores": 8,
+ "ranks": 8,
+ "threads": 1,
+ "commands": [
+  "[ \"$(md5sum < /data/runs/b5_gamma/tools/stage_rescue.sh | cut -d' ' -f1)\" = 35a946d707a9be7fec19d9b325d3d491 ] || { echo '/data/runs/b5_gamma/tools/stage_rescue.sh: md5 is not 35a946d707a9be7fec19d9b325d3d491'; exit 4; }; echo '9e168fa60060fe7e2c60eeaf6b68fe22  /data/runs/SA_H2PO4/04_phonons_b5/design/patterns.1.xml' | md5sum -c --quiet || { echo 'design patterns md5 9e168fa60060fe7e2c60eeaf6b68fe22 != /data/runs/SA_H2PO4/04_phonons_b5/design/patterns.1.xml (pinned by SA_H2PO4-b5h_setcheck on this machine): regenerate the B5 jobs'; exit 4; }; bash /data/runs/b5_gamma/tools/stage_rescue.sh /data/runs/SA_H2PO4/04_phonons_gs_s7 SA_H2PO4_ph /data/runs/b5_gamma/inputs/SA_H2PO4/ph_rescue_c11.in 4db2918afef23ed479e0165551bafcb9",
+  "/usr/bin/time -v -o ph_rescue_c11.seg$SULFA_SEGMENT.time $MPIRUN ph.x -nk 1 -in ph_rescue_c11.in > ph_rescue_c11.seg$SULFA_SEGMENT.out; rc=$?; cp -f ph_rescue_c11.seg$SULFA_SEGMENT.out ph_rescue_c11.out; exit $rc",
+  "[ \"$(md5sum < /data/runs/b5_gamma/tools/check_fresh.py | cut -d' ' -f1)\" = a3b6df5d4137e41f62ebfea7775698d5 ] || { echo '/data/runs/b5_gamma/tools/check_fresh.py: md5 is not a3b6df5d4137e41f62ebfea7775698d5'; exit 4; }; /usr/bin/python3 -I /data/runs/b5_gamma/tools/check_fresh.py fresh --out ph_rescue_c11.out --input ph_rescue_c11.in --phsave tmp/_ph0/SA_H2PO4_ph.phsave --irr 115 126 --patterns-md5 9e168fa60060fe7e2c60eeaf6b68fe22 --json check_c11.json",
+  "grep -q '\"verdict\": \"PASS\"' check_c11.json || { echo 'check not PASS: nothing deleted'; exit 4; }; for k in $(seq 115 126); do md5sum tmp/_ph0/SA_H2PO4_ph.phsave/dynmat.1.$k.xml || exit 4; done > PARTIALS.md5; find tmp -type f ! -path 'tmp/_ph0/SA_H2PO4_ph.phsave/*' -printf '%s %p\\n' > CLEANUP_LIST.txt && find tmp -type f ! -path 'tmp/_ph0/SA_H2PO4_ph.phsave/*' -delete && echo \"$(date -u +%FT%TZ) deleted $(wc -l < CLEANUP_LIST.txt) scratch files, $(awk '{s+=$1} END {print s}' CLEANUP_LIST.txt) B; kept tmp/_ph0/SA_H2PO4_ph.phsave\" > CLEANUP_OK"
+ ],
+ "success_if": [
+  "test -f STAGE_OK",
+  "grep -q 'JOB DONE.' ph_rescue_c11.seg$SULFA_SEGMENT.out && ! grep -q -e 'stopped by user request' -e 'Maximum CPU time exceeded' ph_rescue_c11.seg$SULFA_SEGMENT.out",
+  "grep -q '\"verdict\": \"PASS\"' check_c11.json",
+  "test -f CLEANUP_OK"
+ ],
+ "qe": {
+  "outdir": "tmp",
+  "prefix": "SA_H2PO4_ph"
+ },
+ "restartable": false,
+ "rerun_on_interrupt": true,
+ "note": "SA_H2PO4 B5 Gamma phonons on own hardware (validation/b5_own_hw_20261124; reports/PLAN_quality_novelty_2026-11-17.md 3.1, PLAN 6.4.2): fresh start_irr/last_irr chunks + collect + dynmat.x, the validation/ph_rescue_20261119 procedure (QE 7.5 ph.x recover is never used: US/PAW recover bug); 161 irreps / 162 modes, patterns md5 9e168fa60060fe7e2c60eeaf6b68fe22 (pinned on this machine by SA_H2PO4-b5h_setcheck); rit-hpc lane (own hardware, zero credit: 2 x Xeon Gold 6240R, 48 cores, 187 GiB; x86-64 QE 7.5 h19104ac_2 = the build of record, md5 = msi; build validation PASS 25 Nov; 8 ranks -nk 1 per chunk, up to 6 chunks at once; night window 19:00-07:00 IST); chunk c11: fresh irreps 115-126 (12 modes), epsil=F; input ph_rescue_c11.in md5 4db2918afef23ed479e0165551bafcb9; est. 2.42-4.19 h wall (max-per-irrep bound 9.01 h); timeout 14 h = 1.5 x the bound; REBALANCE 26 Nov 2026 (validation/b5_own_hw_20261124/rithpc_rebalance_20261126, merge path, variant A): runs on rit-hpc (now all day, Anantha 26 Nov) on the s7 ground state copied byte for byte to /data/runs/SA_H2PO4/04_phonons_gs_s7 (save md5 list c626ed7dd10d42d9817e057fd99238d1 = the s7 chunks'); patterns md5 9e168fa60060fe7e2c60eeaf6b68fe22 = the s7 pin, reproduced by rit-hpc's SA_H2PO4-b5h_setcheck (gate); record irreps split of s7; rit-hpc chunks c09,c10,c11,c12,c13,c14, imported s7 chunks c01,c02,c03,c04,c05,c06,c07,c08; collect on rit-hpc"
+}

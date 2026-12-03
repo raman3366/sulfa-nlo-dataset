@@ -1,0 +1,52 @@
+# Figure stack lock: the environment that rendered the article's figures (dataset version 1.0.0)
+#
+# Machine: the authors' control computer (label `arya`), Ubuntu 24.04 LTS (noble), aarch64 (ARM64).
+# Packages: the Ubuntu archive's own packages (apt), not a virtual environment or pip.
+# Scripts: paper/figures/scripts/{fig1_packing,fig2_bands_pdos,fig3_linear,fig4_shg,fig5_localfields,figS_si,make_traces}.py
+# (fig1_geometry.py, step 1 of Fig. 1, ran in the analysis environment of envs/analysis/requirements-pi.txt).
+#
+# With exactly this stack the scripts reproduce the rendered PDF and PNG files byte for byte (md5 values in
+# paper/figures/README.md and paper/figures/TRACE_*.md). Any other stack (another matplotlib or FreeType version, or a
+# system without Arial) reproduces every plotted and checked number (paper/figures/scripts/out/*.json), but not the
+# rendered bytes, nor fig2_check.json klabel_layout/line_pitch_pt, which depends on the font metrics.
+#
+# Install on Ubuntu 24.04 aarch64 (the Arial fonts come from ttf-mscorefonts-installer, which downloads them):
+#   apt-get install python3-matplotlib=3.6.3-1ubuntu5 python3-numpy=1:1.26.4+ds-6ubuntu1 \
+#       libfreetype6=2.13.2+dfsg-1ubuntu0.2 ttf-mscorefonts-installer=3.8.1ubuntu1
+# Check:
+#   python3 -c "import sys, matplotlib, numpy, matplotlib.ft2font as f; print(sys.version.split()[0], matplotlib.__version__, numpy.__version__, f.__freetype_version__)"
+#   -> 3.12.3 3.6.3 1.26.4 2.13.2
+#
+# Format: kind<TAB>name<TAB>version or md5<TAB>note
+os	Ubuntu	24.04 LTS (noble)	aarch64; recorded with 24.04.4
+runtime	python	3.12.3	sys.version
+runtime	matplotlib	3.6.3	matplotlib.__version__ (python3-matplotlib)
+runtime	numpy	1.26.4	numpy.__version__ (python3-numpy)
+runtime	freetype	2.13.2	matplotlib.ft2font.__freetype_version__ (libfreetype6)
+apt	fonts-dejavu-core	2.37-8	all
+apt	libfreetype6	2.13.2+dfsg-1ubuntu0.2	arm64
+apt	libpng16-16t64	1.6.43-5ubuntu0.7	arm64
+apt	python3	3.12.3-0ubuntu2.1	arm64
+apt	python3-contourpy	1.0.7-2build1	arm64
+apt	python3-cycler	0.11.0-2	all
+apt	python3-dateutil	2.8.2-3ubuntu1	all
+apt	python3-fonttools	4.46.0-1build2	arm64
+apt	python3-kiwisolver	1.4.4-2build1	arm64
+apt	python3-matplotlib	3.6.3-1ubuntu5	arm64
+apt	python3-numpy	1:1.26.4+ds-6ubuntu1	arm64
+apt	python3-packaging	24.0-1	all
+apt	python3-pil	10.2.0-1ubuntu1.5	arm64
+apt	python3-pyparsing	3.1.1-1	all
+apt	python3-scipy	1.11.4-6build1	arm64
+apt	python3.12	3.12.3-1ubuntu0.18	arm64
+apt	ttf-mscorefonts-installer	3.8.1ubuntu1	all
+font	Arial.ttf	f11c0317db527bdd80fa0afa04703441	md5; /usr/share/fonts/truetype/msttcorefonts/ (figcommon.setup_style loads [Aa]rial*.ttf)
+font	Arial_Black.ttf	3e7043e8125f1c8998347310f2c315bc	md5; /usr/share/fonts/truetype/msttcorefonts/ (figcommon.setup_style loads [Aa]rial*.ttf)
+font	Arial_Bold.ttf	34cd8fd9e4fae9f075d4c9a2c971d065	md5; /usr/share/fonts/truetype/msttcorefonts/ (figcommon.setup_style loads [Aa]rial*.ttf)
+font	Arial_Bold_Italic.ttf	a2b3bcdb39097b6aed17a766652b92b2	md5; /usr/share/fonts/truetype/msttcorefonts/ (figcommon.setup_style loads [Aa]rial*.ttf)
+font	Arial_Italic.ttf	25633f73d92a0646e733e50cf2cc3b07	md5; /usr/share/fonts/truetype/msttcorefonts/ (figcommon.setup_style loads [Aa]rial*.ttf)
+font	arial.ttf	f11c0317db527bdd80fa0afa04703441	md5; /usr/share/fonts/truetype/msttcorefonts/ (figcommon.setup_style loads [Aa]rial*.ttf)
+font	arialbd.ttf	34cd8fd9e4fae9f075d4c9a2c971d065	md5; /usr/share/fonts/truetype/msttcorefonts/ (figcommon.setup_style loads [Aa]rial*.ttf)
+font	arialbi.ttf	a2b3bcdb39097b6aed17a766652b92b2	md5; /usr/share/fonts/truetype/msttcorefonts/ (figcommon.setup_style loads [Aa]rial*.ttf)
+font	ariali.ttf	25633f73d92a0646e733e50cf2cc3b07	md5; /usr/share/fonts/truetype/msttcorefonts/ (figcommon.setup_style loads [Aa]rial*.ttf)
+font	STIXGeneral	matplotlib 3.6.3 bundled	one sign in Fig. 5

@@ -1,0 +1,3907 @@
+{
+ "script": "analysis/quality_2026-11-17/struct_descriptors.py",
+ "script_md5": "c56b3c7dd9833582ff8936c0d3810f43",
+ "host": "msi",
+ "python": "3.12.16",
+ "numpy": "2.5.4",
+ "method": "Structural descriptors of the five 4-sulfamoylanilinium salts (and KDP_a for packing) from the relaxed geometries\nused for the optics (systems/<ID>/03_abinit_optics/gs.abi = PBE+D3(BJ) fixed-cell relax, results/stage1/<ID>/\nrelax_fixedcell.out; calculation frame x || a, y || b, z = x cross y). Lane 1d, 17 Nov 2026; no new compute.\n\nMolecules: periodic covalent connectivity (Cordero 2008 covalent radii + 0.40 A; K+ never bonded), unwrapped across\ncells. Cation = C6H9N2O2S+ (H3N+-C6H4-SO2NH2); anions NO3-, H2PO4-, ClO4-, Cl-, SO4 2-. Checked against the formula.\nPer cation:\n  CT axis u = unit vector N(ammonium) -> S (para axis of the push-pull cation; the dipole of a charged ion depends on\n    the origin, so the geometric charge-transfer axis is used as the dipole/beta axis); also C(ipso-N) -> C(ipso-S) and\n    the angle between the two; ring normal from the SVD of the six ring C atoms.\n  Polar reference: point group 2 (SA_ClO4, 2 || b): the b axis; point group m (SA_NO3 Cc, SA_H2PO4 Pc; mirror _|_ b):\n    the polar plane a-c; angle of u to the mirror plane and its azimuth from a toward z in that plane. Centrosymmetric\n    mmm (SA_Cl Pccn, SA_SO4 Pbcn): no polar axis (the oriented-gas tensor vanishes; checked).\nOriented-gas (Zyss & Oudar, Phys. Rev. A 26, 2028 (1982)) geometric tensor for 1D charge-transfer units:\n    F_IJK = (1/Z_cat) sum_s u_I u_J u_K  (= d_IJK / (N b_zzz f-factors) of the oriented-gas model)\n  polar reference p = <u>/|<u>| (the mean CT vector = vector part F_IJJ; || b for pg 2, in the a-c mirror plane for\n  pg m, by symmetry); theta_p = angle(u, p) per cation; <cos theta_p> (= |<u>|), <cos^3>, <cos sin^2> (the Zyss-Oudar\n  projection factors of the longitudinal and transverse oriented-gas components);\n  A_max = max_e F(e,e,e) over unit e, with e* (longitudinal maximum; 1 = all CT axes parallel);\n  dipolar (l = 1) / octupolar (l = 3) split of a fully symmetric rank-3 tensor: P1_ijk = (d_ij v_k + d_ik v_j +\n    d_jk v_i)/5 with v_i = T_ijj; a single 1D unit has a dipolar fraction |P1|^2/|T|^2 = 3/5;\n  powder alignment factor Phi = sqrt(<F_par^2> / (1/7)) with <F_par^2> the orientational average of (e.F:ee)^2\n    (scripts/optics_tools.py powder(), as the non-PM powder ratio); Phi = 1 for perfectly parallel CT axes;\n  comparison with the DFT d(1064 nm) tensor (Re, (R+AR)/2, results/stage3 production JSON): Frobenius cosine similarity\n    of F and d (27 components) and of F and the Kleinman-symmetrised K(d), and of their dipolar and octupolar parts (the\n    overall sign is the unknown sign of the cation beta_zzz along N -> S and of the d convention: read |cos-sim|, and\n    the sign only relative between parts); angles between the vector parts: F_IJJ (= mean CT vector) vs K(d)_IJJ\n    (= acos of the dipolar-part cos-sim) and vs the raw d_IJJ, and between e* and the direction of max |d(e,e,e)|; oriented-gas powder estimate\n    N_cat * Phi * f(2w) f(w)^2 (Lorentz f = (n^2+2)/3 with the mean IPA n at 532 / 1064 nm) against the DFT\n    sqrt(<d_par^2>), both relative to SA_NO3 (same cation beta assumed: a geometric + local-field estimate only).\n  Indicatrix: <cos^2> of ring normals and of CT axes with the 1064-nm principal axes X (n_alpha), Y, Z (n_gamma) of the\n    production IPA eps (SA_NO3, SA_H2PO4, SA_ClO4); with a, b, c for the orthorhombic SA_Cl, SA_SO4 (principal axes ||\n    a, b, c by symmetry; their production indices are pending, V4). Ring-normal order tensor\n    Q = <(3 n n - 1)/2>: largest eigenvalue S_ring and its axis. Planar NO3- normals likewise.\nH-bonds: D-H...A with D in {N, O}, A in {O, Cl, N}, H...A < r_vdW(H) + r_vdW(A) (Bondi: 2.72 A for O, 2.95 A for Cl,\n  2.75 A for N) and angle D-H...A >= 120 deg; classes by donor group (NH3+, SO2NH2, anion OH) and acceptor group\n  (anion, sulfonyl O, ...); per cation counts, H...A, D...A, angles; network dimensionality = rank of the cycle\n  translation vectors of the periodic molecular graph (0D-3D), for all H-bonds, cation-anion only, cation-cation only.\nPacking: V_cell, V per formula unit, density, cation number density, Kitaigorodskii packing coefficient\n  C_k = V(union of Bondi vdW spheres) / V_cell by grid sampling (0.15 A; Bondi 1964 radii, H 1.20 A).",
+ "systems": {
+  "SA_NO3": {
+   "structure": "systems/SA_NO3/03_abinit_optics/gs.abi",
+   "structure_md5": "99af1775167546bbe72a35507aedbc78",
+   "point_group": "m",
+   "space_group": "Cc",
+   "fragments": {
+    "cation": 2,
+    "NO3-": 2
+   },
+   "natoms": 48,
+   "V_cell_A3": 482.1324512632865,
+   "density_g_cm3": 1.620227118597073,
+   "frame": "Cartesian frame of the conventional cell as read from the input: x || a, y in the a-b plane (y || b for orthorhombic and b-unique monoclinic cells), z = x cross y",
+   "V_per_cation_A3": 241.06622563164325,
+   "cation_number_density_nm3": 4.148237677757611,
+   "packing": {
+    "C_k": 0.7293815901966372,
+    "grid": [
+     55,
+     55,
+     58
+    ],
+    "V_cell_A3": 482.1324512632865
+   },
+   "oriented_gas": {
+    "F_norm": 0.6727878931064986,
+    "powder_F_par2": 0.04918691065755054,
+    "Phi": 0.5867779602224795,
+    "mean_CT_vector": [
+     -0.50288,
+     0.0,
+     -0.13854
+    ],
+    "mean_CT_vector_norm": 0.5216176041069485,
+    "A_max": 0.46859531864657483,
+    "e_star": [
+     -0.59491,
+     -0.78691,
+     -0.16389
+    ],
+    "e_star_angle_to_a_deg": 126.5060417983374,
+    "e_star_angle_to_b_deg": 141.89745682648189,
+    "dipolar_fraction_F": 0.3606611764804925,
+    "polar_reference": "p = <u>/|<u>| (in the a-c mirror plane by symmetry)",
+    "polar_reference_vector": [
+     -0.96408,
+     0.0,
+     -0.2656
+    ],
+    "polar_reference_angle_to_a_deg": 164.59735045783762,
+    "polar_reference_angle_to_c_deg": 88.36364511562638,
+    "theta_p_deg": [
+     58.559180140284866,
+     58.55918014028487
+    ],
+    "mean_cos": 0.5216176041069485,
+    "mean_cos3": 0.14192428664740217,
+    "mean_cos_sin2": 0.37969331745954626
+   },
+   "dft_comparison": {
+    "json": "results/stage3/SA_NO3/production_ar1083/optic_hse_analysis.json",
+    "json_md5": "81730d4eb02993f24fc9bddac0eae84f",
+    "cos_sim_F_d": -0.2623425890813497,
+    "cos_sim_F_Kd": -0.2629875956402407,
+    "Kd_norm_over_d_norm": 0.9975473879012404,
+    "dipolar_fraction_Kd": 0.06591562325345114,
+    "cos_sim_dipolar_parts": 0.9885286476736747,
+    "cos_sim_octupolar_parts": -0.5375422498371751,
+    "angle_vector_parts_deg": 5.755578089187471,
+    "angle_vector_parts_note": "angle_vector_parts_deg: F_IJJ vs the RAW (non-symmetrised) d_IJJ; angle_dipolar_parts_F_Kd_deg: F_IJJ vs K(d)_IJJ (= acos of cos_sim_dipolar_parts, the dipolar part being fixed by the vector part)",
+    "angle_dipolar_parts_F_Kd_deg": 8.686823100325181,
+    "max_long_Kd_pm_V": 1.499231837317348,
+    "e_d": [
+     -0.89156,
+     0.0,
+     -0.45291
+    ],
+    "angle_e_star_e_d_deg": 52.79838546020399,
+    "dft_powder_d_par2": 0.3732460860785671,
+    "dft_rms_d_par": 0.6109386925695303,
+    "lorentz_f_1064": 1.6187598447122216,
+    "lorentz_f_532": 1.650011399751756,
+    "og_powder_estimate_rel_units": 10.524202960455455,
+    "og_estimate_rel_SA_NO3": 1.0,
+    "dft_rms_d_par_rel_SA_NO3": 1.0,
+    "N_Phi_rel_SA_NO3": 1.0
+   },
+   "indicatrix_axes_1064": {
+    "X(n_alpha)": [
+     -0.70423,
+     0.0,
+     0.70997
+    ],
+    "Y(n_beta)": [
+     -0.0,
+     -1.0,
+     -0.0
+    ],
+    "Z(n_gamma)": [
+     0.70997,
+     -0.0,
+     0.70423
+    ]
+   },
+   "ring_order": {
+    "S_ring": 0.9209831947549935,
+    "axis": [
+     -0.62116,
+     0.0,
+     0.78368
+    ],
+    "axis_angles_deg": {
+     "X(n_alpha)": 6.366055776780552,
+     "Y(n_beta)": 89.99999999999999,
+     "Z(n_gamma)": 83.63394422321939
+    },
+    "mean_cos2_normal": {
+     "X(n_alpha)": 0.9356753619493483,
+     "Y(n_beta)": 0.05267787016333739,
+     "Z(n_gamma)": 0.011646767887313891
+    },
+    "mean_cos2_CT": {
+     "X(n_alpha)": 0.06542477363067858,
+     "Y(n_beta)": 0.7279150750857268,
+     "Z(n_gamma)": 0.2066601512835946
+    },
+    "axes_used": [
+     "X(n_alpha)",
+     "Y(n_beta)",
+     "Z(n_gamma)"
+    ]
+   },
+   "cations": [
+    {
+     "system": "SA_NO3",
+     "mol": 0,
+     "u": [
+      -0.50288,
+      0.85318,
+      -0.13854
+     ],
+     "normal": [
+      -0.60458,
+      -0.22952,
+      0.76276
+     ],
+     "angle_u_ringaxis_deg": 0.3967173344821497,
+     "ring_max_dev_A": 0.005949541510546002,
+     "angle_u_a": 120.19090377312426,
+     "angle_u_b": 31.440819859715123,
+     "angle_u_c": 89.14653295420642,
+     "angle_u_mirror_plane": 58.55918014028487,
+     "azimuth_in_ac_from_a_deg": -164.59735045783765,
+     "normal_angle_to_axes": {
+      "X(n_alpha)": 14.692008141346617,
+      "Y(n_beta)": 76.7313862894377,
+      "Z(n_gamma)": 83.80456240006465
+     },
+     "u_angle_to_axes": {
+      "X(n_alpha)": 75.1800331096422,
+      "Y(n_beta)": 148.55918014028458,
+      "Z(n_gamma)": 117.03912911187793
+     }
+    },
+    {
+     "system": "SA_NO3",
+     "mol": 1,
+     "u": [
+      -0.50288,
+      -0.85318,
+      -0.13854
+     ],
+     "normal": [
+      -0.60458,
+      0.22952,
+      0.76276
+     ],
+     "angle_u_ringaxis_deg": 0.3967173344821497,
+     "ring_max_dev_A": 0.005949541510545819,
+     "angle_u_a": 120.19090377312426,
+     "angle_u_b": 148.5591801402849,
+     "angle_u_c": 89.14653295420644,
+     "angle_u_mirror_plane": 58.55918014028487,
+     "azimuth_in_ac_from_a_deg": -164.59735045783762,
+     "normal_angle_to_axes": {
+      "X(n_alpha)": 14.692008141346566,
+      "Y(n_beta)": 76.73138628943768,
+      "Z(n_gamma)": 83.8045624000648
+     },
+     "u_angle_to_axes": {
+      "X(n_alpha)": 75.18003310964225,
+      "Y(n_beta)": 31.440819859714818,
+      "Z(n_gamma)": 117.0391291118773
+     }
+    }
+   ],
+   "NO3_normals": {
+    "normals": [
+     [
+      -0.72211,
+      -0.66575,
+      0.18796
+     ],
+     [
+      0.72211,
+      -0.66575,
+      -0.18796
+     ]
+    ],
+    "mean_cos2": {
+     "X(n_alpha)": 0.4121408049573726,
+     "Y(n_beta)": 0.44322067622709016,
+     "Z(n_gamma)": 0.14463851881553758
+    },
+    "angle_to_ring_normals_deg": [
+     42.88274427389032,
+     64.71334069394604,
+     64.71334069394604,
+     42.882744273890324
+    ]
+   },
+   "hbonds": {
+    "n_total": 12,
+    "per_cation": 6.0,
+    "by_class": {
+     "NH3+ -> NO3-": 4,
+     "NH3+ -> sulfonyl O": 2,
+     "SO2NH2 -> NO3-": 4,
+     "SO2NH2 -> sulfonyl O": 2
+    },
+    "per_cation_by_class": {
+     "NH3+ -> NO3-": 2.0,
+     "NH3+ -> sulfonyl O": 1.0,
+     "SO2NH2 -> NO3-": 2.0,
+     "SO2NH2 -> sulfonyl O": 1.0
+    },
+    "NH_donor_H_per_cation": 5.0,
+    "NH_H_bonded_fraction": 1.0,
+    "bifurcated_H": 2,
+    "d_HA_A": {
+     "mean": 1.9874018396470923,
+     "min": 1.6717198143973986
+    },
+    "d_DA_A": {
+     "mean": 2.944682407172301,
+     "min": 2.735409919883442
+    },
+    "angle_deg_mean": 155.5977845425335,
+    "short_HA_lt_2p0": 8,
+    "per_class_geometry": {
+     "cation->anion": {
+      "n": 8,
+      "mean_d_HA": 1.9965176341373567,
+      "mean_d_DA": 2.95354782279966
+     },
+     "cation->cation": {
+      "n": 4,
+      "mean_d_HA": 1.9691702506665636,
+      "mean_d_DA": 2.926951575917583
+     }
+    },
+    "network_dimensionality": {
+     "all": {
+      "n_bonds": 12,
+      "dimensionality": 3
+     },
+     "cation-anion": {
+      "n_bonds": 8,
+      "dimensionality": 3
+     },
+     "cation-cation": {
+      "n_bonds": 4,
+      "dimensionality": 3
+     },
+     "anion-anion": {
+      "n_bonds": 0,
+      "dimensionality": 0
+     }
+    },
+    "list": [
+     {
+      "H": 22,
+      "D": 20,
+      "A": 36,
+      "d_HA": 1.9165,
+      "d_DA": 2.8563,
+      "angle": 148.6856,
+      "mol_D": 0,
+      "mol_A": 2,
+      "T": [
+       1,
+       -1,
+       0
+      ],
+      "donor_group": "NH3+",
+      "acceptor_group": "NO3-",
+      "class": "cation->anion"
+     },
+     {
+      "H": 23,
+      "D": 21,
+      "A": 37,
+      "d_HA": 1.9165,
+      "d_DA": 2.8563,
+      "angle": 148.6856,
+      "mol_D": 1,
+      "mol_A": 3,
+      "T": [
+       -1,
+       1,
+       0
+      ],
+      "donor_group": "NH3+",
+      "acceptor_group": "NO3-",
+      "class": "cation->anion"
+     },
+     {
+      "H": 24,
+      "D": 20,
+      "A": 37,
+      "d_HA": 1.6717,
+      "d_DA": 2.7354,
+      "angle": 174.958,
+      "mol_D": 0,
+      "mol_A": 3,
+      "T": [
+       0,
+       0,
+       0
+      ],
+      "donor_group": "NH3+",
+      "acceptor_group": "NO3-",
+      "class": "cation->anion"
+     },
+     {
+      "H": 25,
+      "D": 21,
+      "A": 36,
+      "d_HA": 1.6717,
+      "d_DA": 2.7354,
+      "angle": 174.958,
+      "mol_D": 1,
+      "mol_A": 2,
+      "T": [
+       0,
+       0,
+       1
+      ],
+      "donor_group": "NH3+",
+      "acceptor_group": "NO3-",
+      "class": "cation->anion"
+     },
+     {
+      "H": 26,
+      "D": 20,
+      "A": 46,
+      "d_HA": 1.8194,
+      "d_DA": 2.8128,
+      "angle": 159.2768,
+      "mol_D": 0,
+      "mol_A": 0,
+      "T": [
+       1,
+       0,
+       0
+      ],
+      "donor_group": "NH3+",
+      "acceptor_group": "sulfonyl O",
+      "class": "cation->cation"
+     },
+     {
+      "H": 27,
+      "D": 21,
+      "A": 47,
+      "d_HA": 1.8194,
+      "d_DA": 2.8128,
+      "angle": 159.2768,
+      "mol_D": 1,
+      "mol_A": 1,
+      "T": [
+       0,
+       1,
+       0
+      ],
+      "donor_group": "NH3+",
+      "acceptor_group": "sulfonyl O",
+      "class": "cation->cation"
+     },
+     {
+      "H": 42,
+      "D": 40,
+      "A": 35,
+      "d_HA": 2.4862,
+      "d_DA": 3.2909,
+      "angle": 134.0369,
+      "mol_D": 0,
+      "mol_A": 3,
+      "T": [
+       -1,
+       0,
+       -1
+      ],
+      "donor_group": "SO2NH2",
+      "acceptor_group": "NO3-",
+      "class": "cation->anion"
+     },
+     {
+      "H": 42,
+      "D": 40,
+      "A": 39,
+      "d_HA": 1.9116,
+      "d_DA": 2.9316,
+      "angle": 167.8602,
+      "mol_D": 0,
+      "mol_A": 3,
+      "T": [
+       -1,
+       0,
+       -1
+      ],
+      "donor_group": "SO2NH2",
+      "acceptor_group": "NO3-",
+      "class": "cation->anion"
+     },
+     {
+      "H": 43,
+      "D": 41,
+      "A": 34,
+      "d_HA": 2.4862,
+      "d_DA": 3.2909,
+      "angle": 134.0369,
+      "mol_D": 1,
+      "mol_A": 2,
+      "T": [
+       0,
+       -1,
+       0
+      ],
+      "donor_group": "SO2NH2",
+      "acceptor_group": "NO3-",
+      "class": "cation->anion"
+     },
+     {
+      "H": 43,
+      "D": 41,
+      "A": 38,
+      "d_HA": 1.9116,
+      "d_DA": 2.9316,
+      "angle": 167.8602,
+      "mol_D": 1,
+      "mol_A": 2,
+      "T": [
+       0,
+       -1,
+       0
+      ],
+      "donor_group": "SO2NH2",
+      "acceptor_group": "NO3-",
+      "class": "cation->anion"
+     },
+     {
+      "H": 44,
+      "D": 40,
+      "A": 31,
+      "d_HA": 2.119,
+      "d_DA": 3.0411,
+      "angle": 148.7691,
+      "mol_D": 0,
+      "mol_A": 1,
+      "T": [
+       -1,
+       1,
+       -1
+      ],
+      "donor_group": "SO2NH2",
+      "acceptor_group": "sulfonyl O",
+      "class": "cation->cation"
+     },
+     {
+      "H": 45,
+      "D": 41,
+      "A": 30,
+      "d_HA": 2.119,
+      "d_DA": 3.0411,
+      "angle": 148.7691,
+      "mol_D": 1,
+      "mol_A": 0,
+      "T": [
+       1,
+       -1,
+       0
+      ],
+      "donor_group": "SO2NH2",
+      "acceptor_group": "sulfonyl O",
+      "class": "cation->cation"
+     }
+    ]
+   }
+  },
+  "SA_H2PO4": {
+   "structure": "systems/SA_H2PO4/03_abinit_optics/gs.abi",
+   "structure_md5": "77f05e7e7e49cad2b3d62a1fbbfb6120",
+   "point_group": "m",
+   "space_group": "Pc",
+   "fragments": {
+    "cation": 2,
+    "H2PO4-": 2
+   },
+   "natoms": 54,
+   "V_cell_A3": 531.6209446902354,
+   "density_g_cm3": 1.687935805672728,
+   "frame": "Cartesian frame of the conventional cell as read from the input: x || a, y in the a-b plane (y || b for orthorhombic and b-unique monoclinic cells), z = x cross y",
+   "V_per_cation_A3": 265.8104723451177,
+   "cation_number_density_nm3": 3.7620790150872603,
+   "packing": {
+    "C_k": 0.7256360078277887,
+    "grid": [
+     33,
+     73,
+     70
+    ],
+    "V_cell_A3": 531.6209446902354
+   },
+   "oriented_gas": {
+    "F_norm": 0.7065044619992361,
+    "powder_F_par2": 0.06626209144110669,
+    "Phi": 0.6810540654659855,
+    "mean_CT_vector": [
+     -0.09795,
+     0.0,
+     0.65628
+    ],
+    "mean_CT_vector_norm": 0.6635450550609708,
+    "A_max": 0.4992711348520789,
+    "e_star": [
+     -0.09922,
+     -0.7404,
+     0.6648
+    ],
+    "e_star_angle_to_a_deg": 95.6942596170596,
+    "e_star_angle_to_b_deg": 137.76577815854552,
+    "dipolar_fraction_F": 0.5292517057376417,
+    "polar_reference": "p = <u>/|<u>| (in the a-c mirror plane by symmetry)",
+    "polar_reference_vector": [
+     -0.14761,
+     0.0,
+     0.98905
+    ],
+    "polar_reference_angle_to_a_deg": 98.4886279493018,
+    "polar_reference_angle_to_c_deg": 2.5783744114901777,
+    "theta_p_deg": [
+     48.429197430875206,
+     48.429197430875206
+    ],
+    "mean_cos": 0.6635450550609708,
+    "mean_cos3": 0.29215360598831913,
+    "mean_cos_sin2": 0.37139144907265176
+   },
+   "dft_comparison": {
+    "json": "results/stage3/SA_H2PO4/production_ar1083/optic_hse_analysis.json",
+    "json_md5": "0c13fb5e0abc66ad406da2b81caf1025",
+    "cos_sim_F_d": -0.1836124236745087,
+    "cos_sim_F_Kd": -0.1858040705560921,
+    "Kd_norm_over_d_norm": 0.988204527085849,
+    "dipolar_fraction_Kd": 0.06517527756542434,
+    "cos_sim_dipolar_parts": 0.9305099364977703,
+    "cos_sim_octupolar_parts": -0.5406046376627127,
+    "angle_vector_parts_deg": 16.685724804964753,
+    "angle_vector_parts_note": "angle_vector_parts_deg: F_IJJ vs the RAW (non-symmetrised) d_IJJ; angle_dipolar_parts_F_Kd_deg: F_IJJ vs K(d)_IJJ (= acos of cos_sim_dipolar_parts, the dipolar part being fixed by the vector part)",
+    "angle_dipolar_parts_F_Kd_deg": 21.485555245364022,
+    "max_long_Kd_pm_V": 1.0958384905637903,
+    "e_d": [
+     -0.95857,
+     -0.0,
+     0.28487
+    ],
+    "angle_e_star_e_d_deg": 73.47154020267803,
+    "dft_powder_d_par2": 0.14563803457984842,
+    "dft_rms_d_par": 0.3816255161540544,
+    "lorentz_f_1064": 1.6119472156870067,
+    "lorentz_f_532": 1.643299543798567,
+    "og_powder_estimate_rel_units": 10.940265712986834,
+    "og_estimate_rel_SA_NO3": 1.0395338966850725,
+    "dft_rms_d_par_rel_SA_NO3": 0.6246543569682681,
+    "N_Phi_rel_SA_NO3": 1.0526211154712293
+   },
+   "indicatrix_axes_1064": {
+    "X(n_alpha)": [
+     0.77634,
+     0.0,
+     -0.63031
+    ],
+    "Y(n_beta)": [
+     -0.0,
+     1.0,
+     -0.0
+    ],
+    "Z(n_gamma)": [
+     0.63031,
+     0.0,
+     0.77634
+    ]
+   },
+   "ring_order": {
+    "S_ring": 0.581254989930093,
+    "axis": [
+     -0.81887,
+     0.0,
+     0.57398
+    ],
+    "axis_angles_deg": {
+     "X(n_alpha)": 4.04494296835324,
+     "Y(n_beta)": 89.99999999999993,
+     "Z(n_gamma)": 85.95505703164675
+    },
+    "mean_cos2_normal": {
+     "X(n_alpha)": 0.7172499622404523,
+     "Y(n_beta)": 0.27916334004660465,
+     "Z(n_gamma)": 0.003586697712942978
+    },
+    "mean_cos2_CT": {
+     "X(n_alpha)": 0.23980533277934607,
+     "Y(n_beta)": 0.5597079599041331,
+     "Z(n_gamma)": 0.20048670731652074
+    },
+    "axes_used": [
+     "X(n_alpha)",
+     "Y(n_beta)",
+     "Z(n_gamma)"
+    ]
+   },
+   "cations": [
+    {
+     "system": "SA_H2PO4",
+     "mol": 0,
+     "u": [
+      -0.09795,
+      0.74814,
+      0.65628
+     ],
+     "normal": [
+      -0.69524,
+      -0.52836,
+      0.48732
+     ],
+     "angle_u_ringaxis_deg": 0.47563084340669737,
+     "ring_max_dev_A": 0.007598287769804399,
+     "angle_u_a": 95.6210164195465,
+     "angle_u_b": 41.570802569124794,
+     "angle_u_c": 48.480623454967805,
+     "angle_u_mirror_plane": 48.4291974308752,
+     "azimuth_in_ac_from_a_deg": 98.4886279493018,
+     "normal_angle_to_axes": {
+      "X(n_alpha)": 32.12326121642312,
+      "Y(n_beta)": 58.10534717754034,
+      "Z(n_gamma)": 86.56655593755771
+     },
+     "u_angle_to_axes": {
+      "X(n_alpha)": 119.32081454728386,
+      "Y(n_beta)": 41.57080256912483,
+      "Z(n_gamma)": 63.40010686119122
+     }
+    },
+    {
+     "system": "SA_H2PO4",
+     "mol": 1,
+     "u": [
+      -0.09795,
+      -0.74814,
+      0.65628
+     ],
+     "normal": [
+      -0.69524,
+      0.52836,
+      0.48732
+     ],
+     "angle_u_ringaxis_deg": 0.4756308434051648,
+     "ring_max_dev_A": 0.007598287769804245,
+     "angle_u_a": 95.6210164195465,
+     "angle_u_b": 138.4291974308752,
+     "angle_u_c": 48.480623454967805,
+     "angle_u_mirror_plane": 48.4291974308752,
+     "azimuth_in_ac_from_a_deg": 98.4886279493018,
+     "normal_angle_to_axes": {
+      "X(n_alpha)": 32.12326121642323,
+      "Y(n_beta)": 58.10534717754021,
+      "Z(n_gamma)": 86.56655593755782
+     },
+     "u_angle_to_axes": {
+      "X(n_alpha)": 119.32081454728394,
+      "Y(n_beta)": 138.42919743087526,
+      "Z(n_gamma)": 63.40010686119141
+     }
+    }
+   ],
+   "hbonds": {
+    "n_total": 14,
+    "per_cation": 7.0,
+    "by_class": {
+     "H2PO4- OH -> H2PO4-": 2,
+     "H2PO4- OH -> sulfonyl O": 2,
+     "NH3+ -> H2PO4-": 6,
+     "SO2NH2 -> H2PO4-": 2,
+     "SO2NH2 -> sulfonyl O": 2
+    },
+    "per_cation_by_class": {
+     "H2PO4- OH -> H2PO4-": 1.0,
+     "H2PO4- OH -> sulfonyl O": 1.0,
+     "NH3+ -> H2PO4-": 3.0,
+     "SO2NH2 -> H2PO4-": 1.0,
+     "SO2NH2 -> sulfonyl O": 1.0
+    },
+    "NH_donor_H_per_cation": 5.0,
+    "NH_H_bonded_fraction": 1.0,
+    "bifurcated_H": 0,
+    "d_HA_A": {
+     "mean": 1.7831348290787281,
+     "min": 1.476038123161923
+    },
+    "d_DA_A": {
+     "mean": 2.794262394349528,
+     "min": 2.492195739688187
+    },
+    "angle_deg_mean": 166.8701076562506,
+    "short_HA_lt_2p0": 12,
+    "per_class_geometry": {
+     "anion->anion": {
+      "n": 2,
+      "mean_d_HA": 1.4760381231619233,
+      "mean_d_DA": 2.492195739688187
+     },
+     "anion->cation": {
+      "n": 2,
+      "mean_d_HA": 1.7525210746757525,
+      "mean_d_DA": 2.736748705947126
+     },
+     "cation->anion": {
+      "n": 8,
+      "mean_d_HA": 1.8262507673508905,
+      "mean_d_DA": 2.863442469858073
+     },
+     "cation->cation": {
+      "n": 2,
+      "mean_d_HA": 1.9483815363098593,
+      "mean_d_DA": 2.8771224353790945
+     }
+    },
+    "network_dimensionality": {
+     "all": {
+      "n_bonds": 14,
+      "dimensionality": 3
+     },
+     "cation-anion": {
+      "n_bonds": 10,
+      "dimensionality": 3
+     },
+     "cation-cation": {
+      "n_bonds": 2,
+      "dimensionality": 1
+     },
+     "anion-anion": {
+      "n_bonds": 2,
+      "dimensionality": 1
+     }
+    },
+    "list": [
+     {
+      "H": 40,
+      "D": 20,
+      "A": 26,
+      "d_HA": 1.6653,
+      "d_DA": 2.7279,
+      "angle": 176.8917,
+      "mol_D": 0,
+      "mol_A": 2,
+      "T": [
+       0,
+       0,
+       -1
+      ],
+      "donor_group": "NH3+",
+      "acceptor_group": "H2PO4-",
+      "class": "cation->anion"
+     },
+     {
+      "H": 41,
+      "D": 21,
+      "A": 27,
+      "d_HA": 1.6653,
+      "d_DA": 2.7279,
+      "angle": 176.8917,
+      "mol_D": 1,
+      "mol_A": 3,
+      "T": [
+       0,
+       0,
+       0
+      ],
+      "donor_group": "NH3+",
+      "acceptor_group": "H2PO4-",
+      "class": "cation->anion"
+     },
+     {
+      "H": 42,
+      "D": 20,
+      "A": 25,
+      "d_HA": 1.7817,
+      "d_DA": 2.8291,
+      "angle": 169.7586,
+      "mol_D": 0,
+      "mol_A": 3,
+      "T": [
+       0,
+       -1,
+       0
+      ],
+      "donor_group": "NH3+",
+      "acceptor_group": "H2PO4-",
+      "class": "cation->anion"
+     },
+     {
+      "H": 43,
+      "D": 21,
+      "A": 24,
+      "d_HA": 1.7817,
+      "d_DA": 2.8291,
+      "angle": 169.7586,
+      "mol_D": 1,
+      "mol_A": 2,
+      "T": [
+       0,
+       1,
+       0
+      ],
+      "donor_group": "NH3+",
+      "acceptor_group": "H2PO4-",
+      "class": "cation->anion"
+     },
+     {
+      "H": 44,
+      "D": 20,
+      "A": 25,
+      "d_HA": 1.789,
+      "d_DA": 2.8364,
+      "angle": 173.3567,
+      "mol_D": 0,
+      "mol_A": 3,
+      "T": [
+       1,
+       -1,
+       0
+      ],
+      "donor_group": "NH3+",
+      "acceptor_group": "H2PO4-",
+      "class": "cation->anion"
+     },
+     {
+      "H": 45,
+      "D": 21,
+      "A": 24,
+      "d_HA": 1.789,
+      "d_DA": 2.8364,
+      "angle": 173.3567,
+      "mol_D": 1,
+      "mol_A": 2,
+      "T": [
+       1,
+       1,
+       0
+      ],
+      "donor_group": "NH3+",
+      "acceptor_group": "H2PO4-",
+      "class": "cation->anion"
+     },
+     {
+      "H": 46,
+      "D": 22,
+      "A": 29,
+      "d_HA": 2.069,
+      "d_DA": 3.0604,
+      "angle": 161.5824,
+      "mol_D": 0,
+      "mol_A": 3,
+      "T": [
+       0,
+       0,
+       0
+      ],
+      "donor_group": "SO2NH2",
+      "acceptor_group": "H2PO4-",
+      "class": "cation->anion"
+     },
+     {
+      "H": 47,
+      "D": 23,
+      "A": 28,
+      "d_HA": 2.069,
+      "d_DA": 3.0604,
+      "angle": 161.5824,
+      "mol_D": 1,
+      "mol_A": 2,
+      "T": [
+       0,
+       0,
+       0
+      ],
+      "donor_group": "SO2NH2",
+      "acceptor_group": "H2PO4-",
+      "class": "cation->anion"
+     },
+     {
+      "H": 48,
+      "D": 22,
+      "A": 34,
+      "d_HA": 1.9484,
+      "d_DA": 2.8771,
+      "angle": 149.1833,
+      "mol_D": 0,
+      "mol_A": 0,
+      "T": [
+       1,
+       0,
+       0
+      ],
+      "donor_group": "SO2NH2",
+      "acceptor_group": "sulfonyl O",
+      "class": "cation->cation"
+     },
+     {
+      "H": 49,
+      "D": 23,
+      "A": 35,
+      "d_HA": 1.9484,
+      "d_DA": 2.8771,
+      "angle": 149.1833,
+      "mol_D": 1,
+      "mol_A": 1,
+      "T": [
+       1,
+       0,
+       0
+      ],
+      "donor_group": "SO2NH2",
+      "acceptor_group": "sulfonyl O",
+      "class": "cation->cation"
+     },
+     {
+      "H": 50,
+      "D": 28,
+      "A": 32,
+      "d_HA": 1.7525,
+      "d_DA": 2.7367,
+      "angle": 170.9447,
+      "mol_D": 2,
+      "mol_A": 0,
+      "T": [
+       -1,
+       0,
+       0
+      ],
+      "donor_group": "H2PO4- OH",
+      "acceptor_group": "sulfonyl O",
+      "class": "anion->cation"
+     },
+     {
+      "H": 51,
+      "D": 29,
+      "A": 33,
+      "d_HA": 1.7525,
+      "d_DA": 2.7367,
+      "angle": 170.9447,
+      "mol_D": 3,
+      "mol_A": 1,
+      "T": [
+       -1,
+       0,
+       -1
+      ],
+      "donor_group": "H2PO4- OH",
+      "acceptor_group": "sulfonyl O",
+      "class": "anion->cation"
+     },
+     {
+      "H": 52,
+      "D": 30,
+      "A": 26,
+      "d_HA": 1.476,
+      "d_DA": 2.4922,
+      "angle": 166.3734,
+      "mol_D": 2,
+      "mol_A": 2,
+      "T": [
+       -1,
+       0,
+       0
+      ],
+      "donor_group": "H2PO4- OH",
+      "acceptor_group": "H2PO4-",
+      "class": "anion->anion"
+     },
+     {
+      "H": 53,
+      "D": 31,
+      "A": 27,
+      "d_HA": 1.476,
+      "d_DA": 2.4922,
+      "angle": 166.3734,
+      "mol_D": 3,
+      "mol_A": 3,
+      "T": [
+       -1,
+       0,
+       0
+      ],
+      "donor_group": "H2PO4- OH",
+      "acceptor_group": "H2PO4-",
+      "class": "anion->anion"
+     }
+    ]
+   }
+  },
+  "SA_ClO4": {
+   "structure": "systems/SA_ClO4/03_abinit_optics/gs.abi",
+   "structure_md5": "646bcff39c5bbb239ab6e6a2b6eb9817",
+   "point_group": "2",
+   "space_group": "P2_1",
+   "fragments": {
+    "cation": 2,
+    "ClO4-": 2
+   },
+   "natoms": 50,
+   "V_cell_A3": 506.1674526752871,
+   "density_g_cm3": 1.7889571425676045,
+   "frame": "Cartesian frame of the conventional cell as read from the input: x || a, y in the a-b plane (y || b for orthorhombic and b-unique monoclinic cells), z = x cross y",
+   "V_per_cation_A3": 253.08372633764355,
+   "cation_number_density_nm3": 3.951261562609846,
+   "packing": {
+    "C_k": 0.7525640528201347,
+    "grid": [
+     33,
+     71,
+     66
+    ],
+    "V_cell_A3": 506.1674526752871
+   },
+   "oriented_gas": {
+    "F_norm": 0.3886709332988646,
+    "powder_F_par2": 0.013475044494631362,
+    "Phi": 0.3071242606216896,
+    "mean_CT_vector": [
+     0.0,
+     -0.23769,
+     0.0
+    ],
+    "mean_CT_vector_norm": 0.2376947428794974,
+    "A_max": 0.26158308467602837,
+    "e_star": [
+     0.24959,
+     -0.5832,
+     -0.77303
+    ],
+    "e_star_angle_to_a_deg": 75.5467041490096,
+    "e_star_angle_to_b_deg": 125.67594002259789,
+    "dipolar_fraction_F": 0.22440176939682063,
+    "polar_reference": "p = <u>/|<u>| = b (2-fold axis) by symmetry",
+    "polar_reference_vector": [
+     0.0,
+     -1.0,
+     0.0
+    ],
+    "polar_reference_angle_to_a_deg": 90.0,
+    "polar_reference_angle_to_c_deg": 89.99999999999997,
+    "theta_p_deg": [
+     76.24947793889203,
+     76.24947793889208
+    ],
+    "mean_cos": 0.2376947428794974,
+    "mean_cos3": 0.01342946555043778,
+    "mean_cos_sin2": 0.22426527732905963
+   },
+   "dft_comparison": {
+    "json": "results/stage3/SA_ClO4/production_ar1083/optic_hse_analysis.json",
+    "json_md5": "5a7d2991375a39687aadfefc17f5b1db",
+    "cos_sim_F_d": -0.47183850459786036,
+    "cos_sim_F_Kd": -0.49833101143066993,
+    "Kd_norm_over_d_norm": 0.9468375312289887,
+    "dipolar_fraction_Kd": 0.2263247861649202,
+    "cos_sim_dipolar_parts": 0.9999999999999999,
+    "cos_sim_octupolar_parts": -0.9342350740698766,
+    "angle_vector_parts_deg": 0.0,
+    "angle_vector_parts_note": "angle_vector_parts_deg: F_IJJ vs the RAW (non-symmetrised) d_IJJ; angle_dipolar_parts_F_Kd_deg: F_IJJ vs K(d)_IJJ (= acos of cos_sim_dipolar_parts, the dipolar part being fixed by the vector part)",
+    "angle_dipolar_parts_F_Kd_deg": 8.537736462515939e-07,
+    "max_long_Kd_pm_V": 0.2092536231344336,
+    "e_d": [
+     0.59126,
+     -0.7764,
+     0.21819
+    ],
+    "angle_e_star_e_d_deg": 64.42427059562473,
+    "dft_powder_d_par2": 0.01066750341980819,
+    "dft_rms_d_par": 0.10328360673315098,
+    "lorentz_f_1064": 1.6525617954568552,
+    "lorentz_f_532": 1.6865059304772287,
+    "og_powder_estimate_rel_units": 5.589245593430652,
+    "og_estimate_rel_SA_NO3": 0.5310849300827972,
+    "dft_rms_d_par_rel_SA_NO3": 0.16905723600309763,
+    "N_Phi_rel_SA_NO3": 0.4985543142720337
+   },
+   "indicatrix_axes_1064": {
+    "X(n_alpha)": [
+     -0.89305,
+     0.0,
+     -0.44995
+    ],
+    "Y(n_beta)": [
+     0.0,
+     1.0,
+     0.0
+    ],
+    "Z(n_gamma)": [
+     -0.44995,
+     0.0,
+     0.89305
+    ]
+   },
+   "ring_order": {
+    "S_ring": 0.4096088350363276,
+    "axis": [
+     0.86447,
+     -0.0,
+     0.50268
+    ],
+    "axis_angles_deg": {
+     "X(n_alpha)": 3.4367097095684187,
+     "Y(n_beta)": 89.99999999999996,
+     "Z(n_gamma)": 86.56329029043141
+    },
+    "mean_cos2_normal": {
+     "X(n_alpha)": 0.6042267610036509,
+     "Y(n_beta)": 0.3935941099757818,
+     "Z(n_gamma)": 0.002179129020567344
+    },
+    "mean_cos2_CT": {
+     "X(n_alpha)": 0.022316226938040657,
+     "Y(n_beta)": 0.05649879079255038,
+     "Z(n_gamma)": 0.9211849822694089
+    },
+    "axes_used": [
+     "X(n_alpha)",
+     "Y(n_beta)",
+     "Z(n_gamma)"
+    ]
+   },
+   "cations": [
+    {
+     "system": "SA_ClO4",
+     "mol": 0,
+     "u": [
+      -0.29845,
+      -0.23769,
+      0.92435
+     ],
+     "normal": [
+      -0.67318,
+      -0.62737,
+      -0.39145
+     ],
+     "angle_u_ringaxis_deg": 0.708840219801677,
+     "ring_max_dev_A": 0.005225962213550842,
+     "angle_u_a": 107.36438289987436,
+     "angle_u_b": 103.75052206110794,
+     "angle_u_c": 19.651889774757162,
+     "angle_u_mirror_plane": 13.750522061107944,
+     "azimuth_in_ac_from_a_deg": 107.89378884399325,
+     "normal_angle_to_axes": {
+      "X(n_alpha)": 38.98412996679142,
+      "Y(n_beta)": 51.14359041733047,
+      "Z(n_gamma)": 87.32439523058426
+     },
+     "u_angle_to_axes": {
+      "X(n_alpha)": 98.59135573303628,
+      "Y(n_beta)": 103.75052206110794,
+      "Z(n_gamma)": 16.304382631578747
+     }
+    },
+    {
+     "system": "SA_ClO4",
+     "mol": 1,
+     "u": [
+      0.29845,
+      -0.23769,
+      -0.92435
+     ],
+     "normal": [
+      0.67318,
+      -0.62737,
+      0.39145
+     ],
+     "angle_u_ringaxis_deg": 0.708840219801677,
+     "ring_max_dev_A": 0.0052259622135502875,
+     "angle_u_a": 72.63561710012564,
+     "angle_u_b": 103.75052206110796,
+     "angle_u_c": 160.3481102252428,
+     "angle_u_mirror_plane": 13.750522061107956,
+     "azimuth_in_ac_from_a_deg": -72.10621115600675,
+     "normal_angle_to_axes": {
+      "X(n_alpha)": 38.984129966791414,
+      "Y(n_beta)": 51.143590417330444,
+      "Z(n_gamma)": 87.32439523058427
+     },
+     "u_angle_to_axes": {
+      "X(n_alpha)": 81.40864426696373,
+      "Y(n_beta)": 103.75052206110796,
+      "Z(n_gamma)": 163.69561736842124
+     }
+    }
+   ],
+   "hbonds": {
+    "n_total": 16,
+    "per_cation": 8.0,
+    "by_class": {
+     "NH3+ -> ClO4-": 6,
+     "NH3+ -> cation N": 2,
+     "NH3+ -> sulfonyl O": 2,
+     "SO2NH2 -> ClO4-": 4,
+     "SO2NH2 -> sulfonyl O": 2
+    },
+    "per_cation_by_class": {
+     "NH3+ -> ClO4-": 3.0,
+     "NH3+ -> cation N": 1.0,
+     "NH3+ -> sulfonyl O": 1.0,
+     "SO2NH2 -> ClO4-": 2.0,
+     "SO2NH2 -> sulfonyl O": 1.0
+    },
+    "NH_donor_H_per_cation": 5.0,
+    "NH_H_bonded_fraction": 1.0,
+    "bifurcated_H": 6,
+    "d_HA_A": {
+     "mean": 2.2537219946255087,
+     "min": 1.8631344488397914
+    },
+    "d_DA_A": {
+     "mean": 3.120400113254955,
+     "min": 2.859192913235753
+    },
+    "angle_deg_mean": 143.66455078369927,
+    "short_HA_lt_2p0": 6,
+    "per_class_geometry": {
+     "cation->anion": {
+      "n": 10,
+      "mean_d_HA": 2.3011297683028094,
+      "mean_d_DA": 3.1812069892131185
+     },
+     "cation->cation": {
+      "n": 6,
+      "mean_d_HA": 2.1747090384966747,
+      "mean_d_DA": 3.019055319991349
+     }
+    },
+    "network_dimensionality": {
+     "all": {
+      "n_bonds": 16,
+      "dimensionality": 3
+     },
+     "cation-anion": {
+      "n_bonds": 10,
+      "dimensionality": 3
+     },
+     "cation-cation": {
+      "n_bonds": 6,
+      "dimensionality": 3
+     },
+     "anion-anion": {
+      "n_bonds": 0,
+      "dimensionality": 0
+     }
+    },
+    "list": [
+     {
+      "H": 28,
+      "D": 20,
+      "A": 24,
+      "d_HA": 1.9439,
+      "d_DA": 2.9197,
+      "angle": 157.2569,
+      "mol_D": 0,
+      "mol_A": 0,
+      "T": [
+       1,
+       0,
+       0
+      ],
+      "donor_group": "SO2NH2",
+      "acceptor_group": "sulfonyl O",
+      "class": "cation->cation"
+     },
+     {
+      "H": 29,
+      "D": 21,
+      "A": 25,
+      "d_HA": 1.9439,
+      "d_DA": 2.9197,
+      "angle": 157.2569,
+      "mol_D": 1,
+      "mol_A": 1,
+      "T": [
+       -1,
+       0,
+       0
+      ],
+      "donor_group": "SO2NH2",
+      "acceptor_group": "sulfonyl O",
+      "class": "cation->cation"
+     },
+     {
+      "H": 30,
+      "D": 20,
+      "A": 39,
+      "d_HA": 2.9452,
+      "d_DA": 3.8213,
+      "angle": 143.6827,
+      "mol_D": 0,
+      "mol_A": 3,
+      "T": [
+       0,
+       0,
+       0
+      ],
+      "donor_group": "SO2NH2",
+      "acceptor_group": "ClO4-",
+      "class": "cation->anion"
+     },
+     {
+      "H": 30,
+      "D": 20,
+      "A": 47,
+      "d_HA": 2.0553,
+      "d_DA": 2.9954,
+      "angle": 151.0641,
+      "mol_D": 0,
+      "mol_A": 3,
+      "T": [
+       0,
+       0,
+       0
+      ],
+      "donor_group": "SO2NH2",
+      "acceptor_group": "ClO4-",
+      "class": "cation->anion"
+     },
+     {
+      "H": 31,
+      "D": 21,
+      "A": 38,
+      "d_HA": 2.9452,
+      "d_DA": 3.8213,
+      "angle": 143.6827,
+      "mol_D": 1,
+      "mol_A": 2,
+      "T": [
+       0,
+       0,
+       0
+      ],
+      "donor_group": "SO2NH2",
+      "acceptor_group": "ClO4-",
+      "class": "cation->anion"
+     },
+     {
+      "H": 31,
+      "D": 21,
+      "A": 46,
+      "d_HA": 2.0553,
+      "d_DA": 2.9954,
+      "angle": 151.0641,
+      "mol_D": 1,
+      "mol_A": 2,
+      "T": [
+       0,
+       0,
+       0
+      ],
+      "donor_group": "SO2NH2",
+      "acceptor_group": "ClO4-",
+      "class": "cation->anion"
+     },
+     {
+      "H": 32,
+      "D": 22,
+      "A": 44,
+      "d_HA": 1.8631,
+      "d_DA": 2.9018,
+      "angle": 174.0394,
+      "mol_D": 0,
+      "mol_A": 2,
+      "T": [
+       1,
+       0,
+       0
+      ],
+      "donor_group": "NH3+",
+      "acceptor_group": "ClO4-",
+      "class": "cation->anion"
+     },
+     {
+      "H": 33,
+      "D": 23,
+      "A": 45,
+      "d_HA": 1.8631,
+      "d_DA": 2.9018,
+      "angle": 174.0394,
+      "mol_D": 1,
+      "mol_A": 3,
+      "T": [
+       -1,
+       -1,
+       0
+      ],
+      "donor_group": "NH3+",
+      "acceptor_group": "ClO4-",
+      "class": "cation->anion"
+     },
+     {
+      "H": 34,
+      "D": 22,
+      "A": 41,
+      "d_HA": 2.46,
+      "d_DA": 3.186,
+      "angle": 126.2585,
+      "mol_D": 0,
+      "mol_A": 3,
+      "T": [
+       1,
+       0,
+       -1
+      ],
+      "donor_group": "NH3+",
+      "acceptor_group": "ClO4-",
+      "class": "cation->anion"
+     },
+     {
+      "H": 34,
+      "D": 22,
+      "A": 27,
+      "d_HA": 2.0,
+      "d_DA": 2.8592,
+      "angle": 138.2271,
+      "mol_D": 0,
+      "mol_A": 1,
+      "T": [
+       1,
+       1,
+       0
+      ],
+      "donor_group": "NH3+",
+      "acceptor_group": "sulfonyl O",
+      "class": "cation->cation"
+     },
+     {
+      "H": 35,
+      "D": 23,
+      "A": 26,
+      "d_HA": 2.0,
+      "d_DA": 2.8592,
+      "angle": 138.2271,
+      "mol_D": 1,
+      "mol_A": 0,
+      "T": [
+       -1,
+       0,
+       0
+      ],
+      "donor_group": "NH3+",
+      "acceptor_group": "sulfonyl O",
+      "class": "cation->cation"
+     },
+     {
+      "H": 35,
+      "D": 23,
+      "A": 40,
+      "d_HA": 2.46,
+      "d_DA": 3.186,
+      "angle": 126.2585,
+      "mol_D": 1,
+      "mol_A": 2,
+      "T": [
+       -1,
+       0,
+       1
+      ],
+      "donor_group": "NH3+",
+      "acceptor_group": "ClO4-",
+      "class": "cation->anion"
+     },
+     {
+      "H": 36,
+      "D": 22,
+      "A": 20,
+      "d_HA": 2.5803,
+      "d_DA": 3.2783,
+      "angle": 124.2762,
+      "mol_D": 0,
+      "mol_A": 0,
+      "T": [
+       0,
+       0,
+       -1
+      ],
+      "donor_group": "NH3+",
+      "acceptor_group": "cation N",
+      "class": "cation->cation"
+     },
+     {
+      "H": 36,
+      "D": 22,
+      "A": 44,
+      "d_HA": 2.182,
+      "d_DA": 3.0016,
+      "angle": 134.5115,
+      "mol_D": 0,
+      "mol_A": 2,
+      "T": [
+       0,
+       0,
+       0
+      ],
+      "donor_group": "NH3+",
+      "acceptor_group": "ClO4-",
+      "class": "cation->anion"
+     },
+     {
+      "H": 37,
+      "D": 23,
+      "A": 45,
+      "d_HA": 2.182,
+      "d_DA": 3.0016,
+      "angle": 134.5115,
+      "mol_D": 1,
+      "mol_A": 3,
+      "T": [
+       0,
+       -1,
+       0
+      ],
+      "donor_group": "NH3+",
+      "acceptor_group": "ClO4-",
+      "class": "cation->anion"
+     },
+     {
+      "H": 37,
+      "D": 23,
+      "A": 21,
+      "d_HA": 2.5803,
+      "d_DA": 3.2783,
+      "angle": 124.2762,
+      "mol_D": 1,
+      "mol_A": 1,
+      "T": [
+       0,
+       0,
+       1
+      ],
+      "donor_group": "NH3+",
+      "acceptor_group": "cation N",
+      "class": "cation->cation"
+     }
+    ]
+   }
+  },
+  "SA_Cl": {
+   "structure": "systems/SA_Cl/03_abinit_optics/gs.abi",
+   "structure_md5": "5d38950f081ab2cc4fa6cfd1643e79ff",
+   "point_group": "mmm",
+   "space_group": "Pccn",
+   "fragments": {
+    "cation": 8,
+    "Cl-": 8
+   },
+   "natoms": 168,
+   "V_cell_A3": 1827.3356998247582,
+   "density_g_cm3": 1.516910469334006,
+   "frame": "Cartesian frame of the conventional cell as read from the input: x || a, y in the a-b plane (y || b for orthorhombic and b-unique monoclinic cells), z = x cross y",
+   "V_per_cation_A3": 228.41696247809477,
+   "cation_number_density_nm3": 4.377958576941938,
+   "packing": {
+    "C_k": 0.6941654571843251,
+    "grid": [
+     50,
+     52,
+     212
+    ],
+    "V_cell_A3": 1827.3356998247582
+   },
+   "oriented_gas": {
+    "F_norm": 1.93237313965685e-16,
+    "powder_F_par2": 3.799396370054562e-33,
+    "Phi": 1.6308210996421995e-16,
+    "mean_CT_vector": [
+     0.0,
+     0.0,
+     -0.0
+    ],
+    "mean_CT_vector_norm": 1.1123893155135927e-16,
+    "A_max": 0.0,
+    "note": "F = 0 (centrosymmetric arrangement of the CT axes)"
+   },
+   "ring_order": {
+    "S_ring": 0.8276936299797788,
+    "axis": [
+     0.0,
+     -1.0,
+     0.0
+    ],
+    "axis_angles_deg": {
+     "a": 90.0,
+     "b": 0.0,
+     "c": 90.0
+    },
+    "mean_cos2_normal": {
+     "a": 0.000720481569714124,
+     "b": 0.8851290866531858,
+     "c": 0.11415043177710041
+    },
+    "mean_cos2_CT": {
+     "a": 0.3335188415553318,
+     "b": 0.06228275882354797,
+     "c": 0.6041983996211202
+    },
+    "axes_used": [
+     "a",
+     "b",
+     "c"
+    ]
+   },
+   "cations": [
+    {
+     "system": "SA_Cl",
+     "mol": 0,
+     "u": [
+      -0.57751,
+      0.24957,
+      -0.7773
+     ],
+     "normal": [
+      0.02684,
+      -0.94081,
+      -0.33786
+     ],
+     "angle_u_ringaxis_deg": 0.7296106690569237,
+     "ring_max_dev_A": 0.004991733592275852,
+     "angle_u_a": 125.27566248423675,
+     "angle_u_b": 75.54821912134906,
+     "angle_u_c": 141.01420855687405,
+     "angle_u_mirror_plane": 14.451780878650942,
+     "azimuth_in_ac_from_a_deg": -126.6111860636134,
+     "normal_angle_to_axes": {
+      "a": 88.46189411335992,
+      "b": 19.811460873667755,
+      "c": 70.25335798268921
+     },
+     "u_angle_to_axes": {
+      "a": 125.27566248423675,
+      "b": 75.54821912134906,
+      "c": 141.01420855687405
+     }
+    },
+    {
+     "system": "SA_Cl",
+     "mol": 1,
+     "u": [
+      0.57751,
+      0.24957,
+      0.7773
+     ],
+     "normal": [
+      -0.02684,
+      -0.94081,
+      0.33786
+     ],
+     "angle_u_ringaxis_deg": 0.7296106690574232,
+     "ring_max_dev_A": 0.004991733592275786,
+     "angle_u_a": 54.72433751576325,
+     "angle_u_b": 75.54821912134905,
+     "angle_u_c": 38.985791443125976,
+     "angle_u_mirror_plane": 14.451780878650947,
+     "azimuth_in_ac_from_a_deg": 53.388813936386576,
+     "normal_angle_to_axes": {
+      "a": 88.4618941133599,
+      "b": 19.811460873667755,
+      "c": 70.25335798268922
+     },
+     "u_angle_to_axes": {
+      "a": 54.72433751576325,
+      "b": 75.54821912134905,
+      "c": 38.985791443125976
+     }
+    },
+    {
+     "system": "SA_Cl",
+     "mol": 2,
+     "u": [
+      0.57751,
+      -0.24957,
+      -0.7773
+     ],
+     "normal": [
+      -0.02684,
+      0.94081,
+      -0.33786
+     ],
+     "angle_u_ringaxis_deg": 0.7296106690574232,
+     "ring_max_dev_A": 0.004991733592275733,
+     "angle_u_a": 54.724337515763274,
+     "angle_u_b": 104.45178087865094,
+     "angle_u_c": 141.01420855687405,
+     "angle_u_mirror_plane": 14.451780878650935,
+     "azimuth_in_ac_from_a_deg": -53.388813936386605,
+     "normal_angle_to_axes": {
+      "a": 88.46189411335993,
+      "b": 19.811460873667745,
+      "c": 70.25335798268922
+     },
+     "u_angle_to_axes": {
+      "a": 54.724337515763274,
+      "b": 104.45178087865094,
+      "c": 141.01420855687405
+     }
+    },
+    {
+     "system": "SA_Cl",
+     "mol": 3,
+     "u": [
+      -0.57751,
+      -0.24957,
+      0.7773
+     ],
+     "normal": [
+      0.02684,
+      0.94081,
+      0.33786
+     ],
+     "angle_u_ringaxis_deg": 0.7296106690569237,
+     "ring_max_dev_A": 0.004991733592275349,
+     "angle_u_a": 125.27566248423675,
+     "angle_u_b": 104.45178087865094,
+     "angle_u_c": 38.98579144312594,
+     "angle_u_mirror_plane": 14.451780878650935,
+     "azimuth_in_ac_from_a_deg": 126.6111860636134,
+     "normal_angle_to_axes": {
+      "a": 88.46189411335995,
+      "b": 19.811460873667745,
+      "c": 70.25335798268922
+     },
+     "u_angle_to_axes": {
+      "a": 125.27566248423675,
+      "b": 104.45178087865094,
+      "c": 38.98579144312594
+     }
+    },
+    {
+     "system": "SA_Cl",
+     "mol": 4,
+     "u": [
+      0.57751,
+      -0.24957,
+      0.7773
+     ],
+     "normal": [
+      -0.02684,
+      0.94081,
+      0.33786
+     ],
+     "angle_u_ringaxis_deg": 0.7296106690569237,
+     "ring_max_dev_A": 0.004991733592276017,
+     "angle_u_a": 54.724337515763274,
+     "angle_u_b": 104.45178087865095,
+     "angle_u_c": 38.98579144312594,
+     "angle_u_mirror_plane": 14.451780878650938,
+     "azimuth_in_ac_from_a_deg": 53.388813936386605,
+     "normal_angle_to_axes": {
+      "a": 88.46189411335992,
+      "b": 19.811460873667727,
+      "c": 70.25335798268924
+     },
+     "u_angle_to_axes": {
+      "a": 54.724337515763274,
+      "b": 104.45178087865095,
+      "c": 38.98579144312594
+     }
+    },
+    {
+     "system": "SA_Cl",
+     "mol": 5,
+     "u": [
+      -0.57751,
+      -0.24957,
+      -0.7773
+     ],
+     "normal": [
+      0.02684,
+      0.94081,
+      -0.33786
+     ],
+     "angle_u_ringaxis_deg": 0.7296106690574232,
+     "ring_max_dev_A": 0.004991733592276478,
+     "angle_u_a": 125.27566248423675,
+     "angle_u_b": 104.45178087865094,
+     "angle_u_c": 141.01420855687405,
+     "angle_u_mirror_plane": 14.451780878650935,
+     "azimuth_in_ac_from_a_deg": -126.6111860636134,
+     "normal_angle_to_axes": {
+      "a": 88.46189411335993,
+      "b": 19.811460873667727,
+      "c": 70.25335798268924
+     },
+     "u_angle_to_axes": {
+      "a": 125.27566248423675,
+      "b": 104.45178087865094,
+      "c": 141.01420855687405
+     }
+    },
+    {
+     "system": "SA_Cl",
+     "mol": 6,
+     "u": [
+      -0.57751,
+      0.24957,
+      0.7773
+     ],
+     "normal": [
+      0.02684,
+      -0.94081,
+      0.33786
+     ],
+     "angle_u_ringaxis_deg": 0.7296106690574232,
+     "ring_max_dev_A": 0.0049917335922752435,
+     "angle_u_a": 125.27566248423675,
+     "angle_u_b": 75.54821912134905,
+     "angle_u_c": 38.985791443125976,
+     "angle_u_mirror_plane": 14.45178087865095,
+     "azimuth_in_ac_from_a_deg": 126.61118606361343,
+     "normal_angle_to_axes": {
+      "a": 88.4618941133599,
+      "b": 19.811460873667755,
+      "c": 70.25335798268924
+     },
+     "u_angle_to_axes": {
+      "a": 125.27566248423675,
+      "b": 75.54821912134905,
+      "c": 38.985791443125976
+     }
+    },
+    {
+     "system": "SA_Cl",
+     "mol": 7,
+     "u": [
+      0.57751,
+      0.24957,
+      -0.7773
+     ],
+     "normal": [
+      -0.02684,
+      -0.94081,
+      -0.33786
+     ],
+     "angle_u_ringaxis_deg": 0.7296106690569237,
+     "ring_max_dev_A": 0.004991733592275376,
+     "angle_u_a": 54.724337515763274,
+     "angle_u_b": 75.54821912134906,
+     "angle_u_c": 141.01420855687405,
+     "angle_u_mirror_plane": 14.451780878650942,
+     "azimuth_in_ac_from_a_deg": -53.3888139363866,
+     "normal_angle_to_axes": {
+      "a": 88.4618941133599,
+      "b": 19.811460873667755,
+      "c": 70.25335798268922
+     },
+     "u_angle_to_axes": {
+      "a": 54.724337515763274,
+      "b": 75.54821912134906,
+      "c": 141.01420855687405
+     }
+    }
+   ],
+   "hbonds": {
+    "n_total": 40,
+    "per_cation": 5.0,
+    "by_class": {
+     "NH3+ -> Cl-": 24,
+     "SO2NH2 -> sulfonyl O": 16
+    },
+    "per_cation_by_class": {
+     "NH3+ -> Cl-": 3.0,
+     "SO2NH2 -> sulfonyl O": 2.0
+    },
+    "NH_donor_H_per_cation": 5.0,
+    "NH_H_bonded_fraction": 1.0,
+    "bifurcated_H": 0,
+    "d_HA_A": {
+     "mean": 2.0434659910172632,
+     "min": 1.9234995980532863
+    },
+    "d_DA_A": {
+     "mean": 3.0388607580945264,
+     "min": 2.948710310120809
+    },
+    "angle_deg_mean": 160.76208607912264,
+    "short_HA_lt_2p0": 8,
+    "per_class_geometry": {
+     "cation->anion": {
+      "n": 24,
+      "mean_d_HA": 2.0933617825838677,
+      "mean_d_DA": 3.092056847829511
+     },
+     "cation->cation": {
+      "n": 16,
+      "mean_d_HA": 1.9686223036673565,
+      "mean_d_DA": 2.959066623492049
+     }
+    },
+    "network_dimensionality": {
+     "all": {
+      "n_bonds": 40,
+      "dimensionality": 3
+     },
+     "cation-anion": {
+      "n_bonds": 24,
+      "dimensionality": 2
+     },
+     "cation-cation": {
+      "n_bonds": 16,
+      "dimensionality": 1
+     },
+     "anion-anion": {
+      "n_bonds": 0,
+      "dimensionality": 0
+     }
+    },
+    "list": [
+     {
+      "H": 32,
+      "D": 24,
+      "A": 160,
+      "d_HA": 2.0398,
+      "d_DA": 3.0641,
+      "angle": 161.6647,
+      "mol_D": 0,
+      "mol_A": 8,
+      "T": [
+       1,
+       0,
+       0
+      ],
+      "donor_group": "NH3+",
+      "acceptor_group": "Cl-",
+      "class": "cation->anion"
+     },
+     {
+      "H": 33,
+      "D": 25,
+      "A": 161,
+      "d_HA": 2.0398,
+      "d_DA": 3.0641,
+      "angle": 161.6647,
+      "mol_D": 1,
+      "mol_A": 9,
+      "T": [
+       -1,
+       0,
+       0
+      ],
+      "donor_group": "NH3+",
+      "acceptor_group": "Cl-",
+      "class": "cation->anion"
+     },
+     {
+      "H": 34,
+      "D": 26,
+      "A": 162,
+      "d_HA": 2.0398,
+      "d_DA": 3.0641,
+      "angle": 161.6647,
+      "mol_D": 2,
+      "mol_A": 10,
+      "T": [
+       -1,
+       0,
+       0
+      ],
+      "donor_group": "NH3+",
+      "acceptor_group": "Cl-",
+      "class": "cation->anion"
+     },
+     {
+      "H": 35,
+      "D": 27,
+      "A": 163,
+      "d_HA": 2.0398,
+      "d_DA": 3.0641,
+      "angle": 161.6647,
+      "mol_D": 3,
+      "mol_A": 11,
+      "T": [
+       1,
+       0,
+       0
+      ],
+      "donor_group": "NH3+",
+      "acceptor_group": "Cl-",
+      "class": "cation->anion"
+     },
+     {
+      "H": 36,
+      "D": 28,
+      "A": 164,
+      "d_HA": 2.0398,
+      "d_DA": 3.0641,
+      "angle": 161.6647,
+      "mol_D": 4,
+      "mol_A": 12,
+      "T": [
+       -1,
+       0,
+       0
+      ],
+      "donor_group": "NH3+",
+      "acceptor_group": "Cl-",
+      "class": "cation->anion"
+     },
+     {
+      "H": 37,
+      "D": 29,
+      "A": 165,
+      "d_HA": 2.0398,
+      "d_DA": 3.0641,
+      "angle": 161.6647,
+      "mol_D": 5,
+      "mol_A": 13,
+      "T": [
+       1,
+       0,
+       0
+      ],
+      "donor_group": "NH3+",
+      "acceptor_group": "Cl-",
+      "class": "cation->anion"
+     },
+     {
+      "H": 38,
+      "D": 30,
+      "A": 166,
+      "d_HA": 2.0398,
+      "d_DA": 3.0641,
+      "angle": 161.6647,
+      "mol_D": 6,
+      "mol_A": 14,
+      "T": [
+       1,
+       0,
+       0
+      ],
+      "donor_group": "NH3+",
+      "acceptor_group": "Cl-",
+      "class": "cation->anion"
+     },
+     {
+      "H": 39,
+      "D": 31,
+      "A": 167,
+      "d_HA": 2.0398,
+      "d_DA": 3.0641,
+      "angle": 161.6647,
+      "mol_D": 7,
+      "mol_A": 15,
+      "T": [
+       -1,
+       0,
+       0
+      ],
+      "donor_group": "NH3+",
+      "acceptor_group": "Cl-",
+      "class": "cation->anion"
+     },
+     {
+      "H": 40,
+      "D": 24,
+      "A": 167,
+      "d_HA": 2.1161,
+      "d_DA": 3.058,
+      "angle": 147.9273,
+      "mol_D": 0,
+      "mol_A": 15,
+      "T": [
+       1,
+       0,
+       0
+      ],
+      "donor_group": "NH3+",
+      "acceptor_group": "Cl-",
+      "class": "cation->anion"
+     },
+     {
+      "H": 41,
+      "D": 25,
+      "A": 166,
+      "d_HA": 2.1161,
+      "d_DA": 3.058,
+      "angle": 147.9273,
+      "mol_D": 1,
+      "mol_A": 14,
+      "T": [
+       -1,
+       0,
+       0
+      ],
+      "donor_group": "NH3+",
+      "acceptor_group": "Cl-",
+      "class": "cation->anion"
+     },
+     {
+      "H": 42,
+      "D": 26,
+      "A": 165,
+      "d_HA": 2.1161,
+      "d_DA": 3.058,
+      "angle": 147.9273,
+      "mol_D": 2,
+      "mol_A": 13,
+      "T": [
+       -1,
+       1,
+       0
+      ],
+      "donor_group": "NH3+",
+      "acceptor_group": "Cl-",
+      "class": "cation->anion"
+     },
+     {
+      "H": 43,
+      "D": 27,
+      "A": 164,
+      "d_HA": 2.1161,
+      "d_DA": 3.058,
+      "angle": 147.9273,
+      "mol_D": 3,
+      "mol_A": 12,
+      "T": [
+       1,
+       1,
+       0
+      ],
+      "donor_group": "NH3+",
+      "acceptor_group": "Cl-",
+      "class": "cation->anion"
+     },
+     {
+      "H": 44,
+      "D": 28,
+      "A": 163,
+      "d_HA": 2.1161,
+      "d_DA": 3.058,
+      "angle": 147.9273,
+      "mol_D": 4,
+      "mol_A": 11,
+      "T": [
+       -1,
+       0,
+       0
+      ],
+      "donor_group": "NH3+",
+      "acceptor_group": "Cl-",
+      "class": "cation->anion"
+     },
+     {
+      "H": 45,
+      "D": 29,
+      "A": 162,
+      "d_HA": 2.1161,
+      "d_DA": 3.058,
+      "angle": 147.9273,
+      "mol_D": 5,
+      "mol_A": 10,
+      "T": [
+       1,
+       0,
+       0
+      ],
+      "donor_group": "NH3+",
+      "acceptor_group": "Cl-",
+      "class": "cation->anion"
+     },
+     {
+      "H": 46,
+      "D": 30,
+      "A": 161,
+      "d_HA": 2.1161,
+      "d_DA": 3.058,
+      "angle": 147.9273,
+      "mol_D": 6,
+      "mol_A": 9,
+      "T": [
+       1,
+       -1,
+       0
+      ],
+      "donor_group": "NH3+",
+      "acceptor_group": "Cl-",
+      "class": "cation->anion"
+     },
+     {
+      "H": 47,
+      "D": 31,
+      "A": 160,
+      "d_HA": 2.1161,
+      "d_DA": 3.058,
+      "angle": 147.9273,
+      "mol_D": 7,
+      "mol_A": 8,
+      "T": [
+       -1,
+       -1,
+       0
+      ],
+      "donor_group": "NH3+",
+      "acceptor_group": "Cl-",
+      "class": "cation->anion"
+     },
+     {
+      "H": 48,
+      "D": 24,
+      "A": 163,
+      "d_HA": 2.1242,
+      "d_DA": 3.1541,
+      "angle": 165.5672,
+      "mol_D": 0,
+      "mol_A": 11,
+      "T": [
+       1,
+       0,
+       1
+      ],
+      "donor_group": "NH3+",
+      "acceptor_group": "Cl-",
+      "class": "cation->anion"
+     },
+     {
+      "H": 49,
+      "D": 25,
+      "A": 162,
+      "d_HA": 2.1242,
+      "d_DA": 3.1541,
+      "angle": 165.5672,
+      "mol_D": 1,
+      "mol_A": 10,
+      "T": [
+       0,
+       0,
+       0
+      ],
+      "donor_group": "NH3+",
+      "acceptor_group": "Cl-",
+      "class": "cation->anion"
+     },
+     {
+      "H": 50,
+      "D": 26,
+      "A": 161,
+      "d_HA": 2.1242,
+      "d_DA": 3.1541,
+      "angle": 165.5672,
+      "mol_D": 2,
+      "mol_A": 9,
+      "T": [
+       -1,
+       0,
+       0
+      ],
+      "donor_group": "NH3+",
+      "acceptor_group": "Cl-",
+      "class": "cation->anion"
+     },
+     {
+      "H": 51,
+      "D": 27,
+      "A": 160,
+      "d_HA": 2.1242,
+      "d_DA": 3.1541,
+      "angle": 165.5672,
+      "mol_D": 3,
+      "mol_A": 8,
+      "T": [
+       0,
+       0,
+       -1
+      ],
+      "donor_group": "NH3+",
+      "acceptor_group": "Cl-",
+      "class": "cation->anion"
+     },
+     {
+      "H": 52,
+      "D": 28,
+      "A": 167,
+      "d_HA": 2.1242,
+      "d_DA": 3.1541,
+      "angle": 165.5672,
+      "mol_D": 4,
+      "mol_A": 15,
+      "T": [
+       -1,
+       0,
+       -1
+      ],
+      "donor_group": "NH3+",
+      "acceptor_group": "Cl-",
+      "class": "cation->anion"
+     },
+     {
+      "H": 53,
+      "D": 29,
+      "A": 166,
+      "d_HA": 2.1242,
+      "d_DA": 3.1541,
+      "angle": 165.5672,
+      "mol_D": 5,
+      "mol_A": 14,
+      "T": [
+       0,
+       0,
+       0
+      ],
+      "donor_group": "NH3+",
+      "acceptor_group": "Cl-",
+      "class": "cation->anion"
+     },
+     {
+      "H": 54,
+      "D": 30,
+      "A": 165,
+      "d_HA": 2.1242,
+      "d_DA": 3.1541,
+      "angle": 165.5672,
+      "mol_D": 6,
+      "mol_A": 13,
+      "T": [
+       1,
+       0,
+       0
+      ],
+      "donor_group": "NH3+",
+      "acceptor_group": "Cl-",
+      "class": "cation->anion"
+     },
+     {
+      "H": 55,
+      "D": 31,
+      "A": 164,
+      "d_HA": 2.1242,
+      "d_DA": 3.1541,
+      "angle": 165.5672,
+      "mol_D": 7,
+      "mol_A": 12,
+      "T": [
+       0,
+       0,
+       1
+      ],
+      "donor_group": "NH3+",
+      "acceptor_group": "Cl-",
+      "class": "cation->anion"
+     },
+     {
+      "H": 64,
+      "D": 56,
+      "A": 14,
+      "d_HA": 2.0137,
+      "d_DA": 2.9694,
+      "angle": 154.1244,
+      "mol_D": 0,
+      "mol_A": 6,
+      "T": [
+       0,
+       0,
+       0
+      ],
+      "donor_group": "SO2NH2",
+      "acceptor_group": "sulfonyl O",
+      "class": "cation->cation"
+     },
+     {
+      "H": 65,
+      "D": 57,
+      "A": 15,
+      "d_HA": 2.0137,
+      "d_DA": 2.9694,
+      "angle": 154.1244,
+      "mol_D": 1,
+      "mol_A": 7,
+      "T": [
+       0,
+       0,
+       0
+      ],
+      "donor_group": "SO2NH2",
+      "acceptor_group": "sulfonyl O",
+      "class": "cation->cation"
+     },
+     {
+      "H": 66,
+      "D": 58,
+      "A": 12,
+      "d_HA": 2.0137,
+      "d_DA": 2.9694,
+      "angle": 154.1244,
+      "mol_D": 2,
+      "mol_A": 4,
+      "T": [
+       0,
+       1,
+       0
+      ],
+      "donor_group": "SO2NH2",
+      "acceptor_group": "sulfonyl O",
+      "class": "cation->cation"
+     },
+     {
+      "H": 67,
+      "D": 59,
+      "A": 13,
+      "d_HA": 2.0137,
+      "d_DA": 2.9694,
+      "angle": 154.1244,
+      "mol_D": 3,
+      "mol_A": 5,
+      "T": [
+       0,
+       1,
+       0
+      ],
+      "donor_group": "SO2NH2",
+      "acceptor_group": "sulfonyl O",
+      "class": "cation->cation"
+     },
+     {
+      "H": 68,
+      "D": 60,
+      "A": 10,
+      "d_HA": 2.0137,
+      "d_DA": 2.9694,
+      "angle": 154.1244,
+      "mol_D": 4,
+      "mol_A": 2,
+      "T": [
+       0,
+       0,
+       0
+      ],
+      "donor_group": "SO2NH2",
+      "acceptor_group": "sulfonyl O",
+      "class": "cation->cation"
+     },
+     {
+      "H": 69,
+      "D": 61,
+      "A": 11,
+      "d_HA": 2.0137,
+      "d_DA": 2.9694,
+      "angle": 154.1244,
+      "mol_D": 5,
+      "mol_A": 3,
+      "T": [
+       0,
+       0,
+       0
+      ],
+      "donor_group": "SO2NH2",
+      "acceptor_group": "sulfonyl O",
+      "class": "cation->cation"
+     },
+     {
+      "H": 70,
+      "D": 62,
+      "A": 8,
+      "d_HA": 2.0137,
+      "d_DA": 2.9694,
+      "angle": 154.1244,
+      "mol_D": 6,
+      "mol_A": 0,
+      "T": [
+       0,
+       -1,
+       0
+      ],
+      "donor_group": "SO2NH2",
+      "acceptor_group": "sulfonyl O",
+      "class": "cation->cation"
+     },
+     {
+      "H": 71,
+      "D": 63,
+      "A": 9,
+      "d_HA": 2.0137,
+      "d_DA": 2.9694,
+      "angle": 154.1244,
+      "mol_D": 7,
+      "mol_A": 1,
+      "T": [
+       0,
+       -1,
+       0
+      ],
+      "donor_group": "SO2NH2",
+      "acceptor_group": "sulfonyl O",
+      "class": "cation->cation"
+     },
+     {
+      "H": 72,
+      "D": 56,
+      "A": 23,
+      "d_HA": 1.9235,
+      "d_DA": 2.9487,
+      "angle": 174.5269,
+      "mol_D": 0,
+      "mol_A": 7,
+      "T": [
+       0,
+       0,
+       0
+      ],
+      "donor_group": "SO2NH2",
+      "acceptor_group": "sulfonyl O",
+      "class": "cation->cation"
+     },
+     {
+      "H": 73,
+      "D": 57,
+      "A": 22,
+      "d_HA": 1.9235,
+      "d_DA": 2.9487,
+      "angle": 174.5269,
+      "mol_D": 1,
+      "mol_A": 6,
+      "T": [
+       0,
+       0,
+       0
+      ],
+      "donor_group": "SO2NH2",
+      "acceptor_group": "sulfonyl O",
+      "class": "cation->cation"
+     },
+     {
+      "H": 74,
+      "D": 58,
+      "A": 21,
+      "d_HA": 1.9235,
+      "d_DA": 2.9487,
+      "angle": 174.5269,
+      "mol_D": 2,
+      "mol_A": 5,
+      "T": [
+       0,
+       1,
+       0
+      ],
+      "donor_group": "SO2NH2",
+      "acceptor_group": "sulfonyl O",
+      "class": "cation->cation"
+     },
+     {
+      "H": 75,
+      "D": 59,
+      "A": 20,
+      "d_HA": 1.9235,
+      "d_DA": 2.9487,
+      "angle": 174.5269,
+      "mol_D": 3,
+      "mol_A": 4,
+      "T": [
+       0,
+       1,
+       0
+      ],
+      "donor_group": "SO2NH2",
+      "acceptor_group": "sulfonyl O",
+      "class": "cation->cation"
+     },
+     {
+      "H": 76,
+      "D": 60,
+      "A": 19,
+      "d_HA": 1.9235,
+      "d_DA": 2.9487,
+      "angle": 174.5269,
+      "mol_D": 4,
+      "mol_A": 3,
+      "T": [
+       0,
+       0,
+       0
+      ],
+      "donor_group": "SO2NH2",
+      "acceptor_group": "sulfonyl O",
+      "class": "cation->cation"
+     },
+     {
+      "H": 77,
+      "D": 61,
+      "A": 18,
+      "d_HA": 1.9235,
+      "d_DA": 2.9487,
+      "angle": 174.5269,
+      "mol_D": 5,
+      "mol_A": 2,
+      "T": [
+       0,
+       0,
+       0
+      ],
+      "donor_group": "SO2NH2",
+      "acceptor_group": "sulfonyl O",
+      "class": "cation->cation"
+     },
+     {
+      "H": 78,
+      "D": 62,
+      "A": 17,
+      "d_HA": 1.9235,
+      "d_DA": 2.9487,
+      "angle": 174.5269,
+      "mol_D": 6,
+      "mol_A": 1,
+      "T": [
+       0,
+       -1,
+       0
+      ],
+      "donor_group": "SO2NH2",
+      "acceptor_group": "sulfonyl O",
+      "class": "cation->cation"
+     },
+     {
+      "H": 79,
+      "D": 63,
+      "A": 16,
+      "d_HA": 1.9235,
+      "d_DA": 2.9487,
+      "angle": 174.5269,
+      "mol_D": 7,
+      "mol_A": 0,
+      "T": [
+       0,
+       -1,
+       0
+      ],
+      "donor_group": "SO2NH2",
+      "acceptor_group": "sulfonyl O",
+      "class": "cation->cation"
+     }
+    ]
+   }
+  },
+  "SA_SO4": {
+   "structure": "systems/SA_SO4/03_abinit_optics/gs.abi",
+   "structure_md5": "e610c0ab0c0913cd251faa0d69b6e9db",
+   "point_group": "mmm",
+   "space_group": "Pbcn",
+   "fragments": {
+    "cation": 8,
+    "SO4 2-": 4
+   },
+   "natoms": 180,
+   "V_cell_A3": 1750.4619477843246,
+   "density_g_cm3": 1.6789823628370444,
+   "frame": "Cartesian frame of the conventional cell as read from the input: x || a, y in the a-b plane (y || b for orthorhombic and b-unique monoclinic cells), z = x cross y",
+   "V_per_cation_A3": 218.80774347304057,
+   "cation_number_density_nm3": 4.570222169140054,
+   "packing": {
+    "C_k": 0.745296638845026,
+    "grid": [
+     65,
+     66,
+     124
+    ],
+    "V_cell_A3": 1750.4619477843246
+   },
+   "oriented_gas": {
+    "F_norm": 8.887905606347813e-17,
+    "powder_F_par2": 6.783932339372268e-34,
+    "Phi": 6.891119384802869e-17,
+    "mean_CT_vector": [
+     0.0,
+     -0.0,
+     0.0
+    ],
+    "mean_CT_vector_norm": 4.85722573273506e-17,
+    "A_max": 0.0,
+    "note": "F = 0 (centrosymmetric arrangement of the CT axes)"
+   },
+   "ring_order": {
+    "S_ring": 0.5045628850154722,
+    "axis": [
+     -0.0,
+     -1.0,
+     0.0
+    ],
+    "axis_angles_deg": {
+     "a": 90.0,
+     "b": 0.0,
+     "c": 90.0
+    },
+    "mean_cos2_normal": {
+     "a": 0.33003309868831593,
+     "b": 0.6697085900103147,
+     "c": 0.00025831130136934067
+    },
+    "mean_cos2_CT": {
+     "a": 0.05512582381826506,
+     "b": 0.02695415597725135,
+     "c": 0.9179200202044836
+    },
+    "axes_used": [
+     "a",
+     "b",
+     "c"
+    ]
+   },
+   "cations": [
+    {
+     "system": "SA_SO4",
+     "mol": 0,
+     "u": [
+      -0.23479,
+      0.16418,
+      0.95808
+     ],
+     "normal": [
+      0.57449,
+      0.81836,
+      0.01607
+     ],
+     "angle_u_ringaxis_deg": 0.8529051976807933,
+     "ring_max_dev_A": 0.0022135027210316506,
+     "angle_u_a": 103.57917901247964,
+     "angle_u_b": 80.55055978438402,
+     "angle_u_c": 16.648294737587147,
+     "angle_u_mirror_plane": 9.449440215615988,
+     "azimuth_in_ac_from_a_deg": 103.76962595107932,
+     "normal_angle_to_axes": {
+      "a": 54.936420510446084,
+      "b": 35.079315242657835,
+      "c": 89.07909880808901
+     },
+     "u_angle_to_axes": {
+      "a": 103.57917901247964,
+      "b": 80.55055978438402,
+      "c": 16.648294737587147
+     }
+    },
+    {
+     "system": "SA_SO4",
+     "mol": 1,
+     "u": [
+      0.23479,
+      -0.16418,
+      0.95808
+     ],
+     "normal": [
+      -0.57449,
+      -0.81836,
+      0.01607
+     ],
+     "angle_u_ringaxis_deg": 0.852905197680366,
+     "ring_max_dev_A": 0.0022135027210328086,
+     "angle_u_a": 76.42082098752036,
+     "angle_u_b": 99.449440215616,
+     "angle_u_c": 16.648294737587147,
+     "angle_u_mirror_plane": 9.449440215615997,
+     "azimuth_in_ac_from_a_deg": 76.2303740489207,
+     "normal_angle_to_axes": {
+      "a": 54.936420510446084,
+      "b": 35.07931524265783,
+      "c": 89.07909880808903
+     },
+     "u_angle_to_axes": {
+      "a": 76.42082098752036,
+      "b": 99.449440215616,
+      "c": 16.648294737587147
+     }
+    },
+    {
+     "system": "SA_SO4",
+     "mol": 2,
+     "u": [
+      0.23479,
+      0.16418,
+      -0.95808
+     ],
+     "normal": [
+      -0.57449,
+      0.81836,
+      -0.01607
+     ],
+     "angle_u_ringaxis_deg": 0.852905197680366,
+     "ring_max_dev_A": 0.002213502721031872,
+     "angle_u_a": 76.42082098752037,
+     "angle_u_b": 80.55055978438402,
+     "angle_u_c": 163.35170526241285,
+     "angle_u_mirror_plane": 9.449440215615988,
+     "azimuth_in_ac_from_a_deg": -76.2303740489207,
+     "normal_angle_to_axes": {
+      "a": 54.936420510446084,
+      "b": 35.079315242657835,
+      "c": 89.079098808089
+     },
+     "u_angle_to_axes": {
+      "a": 76.42082098752037,
+      "b": 80.55055978438402,
+      "c": 163.35170526241285
+     }
+    },
+    {
+     "system": "SA_SO4",
+     "mol": 3,
+     "u": [
+      -0.23479,
+      -0.16418,
+      -0.95808
+     ],
+     "normal": [
+      0.57449,
+      -0.81836,
+      -0.01607
+     ],
+     "angle_u_ringaxis_deg": 0.8529051976807933,
+     "ring_max_dev_A": 0.002213502721032865,
+     "angle_u_a": 103.57917901247964,
+     "angle_u_b": 99.449440215616,
+     "angle_u_c": 163.35170526241285,
+     "angle_u_mirror_plane": 9.449440215615997,
+     "azimuth_in_ac_from_a_deg": -103.76962595107932,
+     "normal_angle_to_axes": {
+      "a": 54.936420510446084,
+      "b": 35.07931524265783,
+      "c": 89.079098808089
+     },
+     "u_angle_to_axes": {
+      "a": 103.57917901247964,
+      "b": 99.449440215616,
+      "c": 163.35170526241285
+     }
+    },
+    {
+     "system": "SA_SO4",
+     "mol": 4,
+     "u": [
+      0.23479,
+      -0.16418,
+      -0.95808
+     ],
+     "normal": [
+      -0.57449,
+      -0.81836,
+      -0.01607
+     ],
+     "angle_u_ringaxis_deg": 0.8529051976807933,
+     "ring_max_dev_A": 0.0022135027210318007,
+     "angle_u_a": 76.42082098752037,
+     "angle_u_b": 99.44944021561598,
+     "angle_u_c": 163.35170526241285,
+     "angle_u_mirror_plane": 9.449440215615985,
+     "azimuth_in_ac_from_a_deg": -76.2303740489207,
+     "normal_angle_to_axes": {
+      "a": 54.93642051044611,
+      "b": 35.07931524265783,
+      "c": 89.079098808089
+     },
+     "u_angle_to_axes": {
+      "a": 76.42082098752037,
+      "b": 99.44944021561598,
+      "c": 163.35170526241285
+     }
+    },
+    {
+     "system": "SA_SO4",
+     "mol": 5,
+     "u": [
+      -0.23479,
+      0.16418,
+      -0.95808
+     ],
+     "normal": [
+      0.57449,
+      0.81836,
+      -0.01607
+     ],
+     "angle_u_ringaxis_deg": 0.852905197680366,
+     "ring_max_dev_A": 0.0022135027210314893,
+     "angle_u_a": 103.57917901247964,
+     "angle_u_b": 80.55055978438402,
+     "angle_u_c": 163.35170526241288,
+     "angle_u_mirror_plane": 9.449440215615983,
+     "azimuth_in_ac_from_a_deg": -103.76962595107932,
+     "normal_angle_to_axes": {
+      "a": 54.93642051044609,
+      "b": 35.079315242657835,
+      "c": 89.079098808089
+     },
+     "u_angle_to_axes": {
+      "a": 103.57917901247964,
+      "b": 80.55055978438402,
+      "c": 163.35170526241288
+     }
+    },
+    {
+     "system": "SA_SO4",
+     "mol": 6,
+     "u": [
+      -0.23479,
+      -0.16418,
+      0.95808
+     ],
+     "normal": [
+      0.57449,
+      -0.81836,
+      0.01607
+     ],
+     "angle_u_ringaxis_deg": 0.8529051976807933,
+     "ring_max_dev_A": 0.0022135027210316246,
+     "angle_u_a": 103.57917901247964,
+     "angle_u_b": 99.44944021561598,
+     "angle_u_c": 16.648294737587147,
+     "angle_u_mirror_plane": 9.449440215615985,
+     "azimuth_in_ac_from_a_deg": 103.76962595107932,
+     "normal_angle_to_axes": {
+      "a": 54.9364205104461,
+      "b": 35.07931524265783,
+      "c": 89.07909880808901
+     },
+     "u_angle_to_axes": {
+      "a": 103.57917901247964,
+      "b": 99.44944021561598,
+      "c": 16.648294737587147
+     }
+    },
+    {
+     "system": "SA_SO4",
+     "mol": 7,
+     "u": [
+      0.23479,
+      0.16418,
+      0.95808
+     ],
+     "normal": [
+      -0.57449,
+      0.81836,
+      0.01607
+     ],
+     "angle_u_ringaxis_deg": 0.852905197680366,
+     "ring_max_dev_A": 0.0022135027210314186,
+     "angle_u_a": 76.42082098752036,
+     "angle_u_b": 80.55055978438402,
+     "angle_u_c": 16.648294737587147,
+     "angle_u_mirror_plane": 9.449440215615983,
+     "azimuth_in_ac_from_a_deg": 76.2303740489207,
+     "normal_angle_to_axes": {
+      "a": 54.936420510446084,
+      "b": 35.07931524265783,
+      "c": 89.07909880808903
+     },
+     "u_angle_to_axes": {
+      "a": 76.42082098752036,
+      "b": 80.55055978438402,
+      "c": 16.648294737587147
+     }
+    }
+   ],
+   "hbonds": {
+    "n_total": 40,
+    "per_cation": 5.0,
+    "by_class": {
+     "NH3+ -> SO4 2-": 16,
+     "NH3+ -> sulfonyl O": 8,
+     "SO2NH2 -> SO4 2-": 16
+    },
+    "per_cation_by_class": {
+     "NH3+ -> SO4 2-": 2.0,
+     "NH3+ -> sulfonyl O": 1.0,
+     "SO2NH2 -> SO4 2-": 2.0
+    },
+    "NH_donor_H_per_cation": 5.0,
+    "NH_H_bonded_fraction": 1.0,
+    "bifurcated_H": 0,
+    "d_HA_A": {
+     "mean": 1.8462392344775964,
+     "min": 1.7567347979909624
+    },
+    "d_DA_A": {
+     "mean": 2.84028710640906,
+     "min": 2.7759096608896097
+    },
+    "angle_deg_mean": 163.51954312650062,
+    "short_HA_lt_2p0": 32,
+    "per_class_geometry": {
+     "cation->anion": {
+      "n": 32,
+      "mean_d_HA": 1.784404449020256,
+      "mean_d_DA": 2.8147565082131463
+     },
+     "cation->cation": {
+      "n": 8,
+      "mean_d_HA": 2.093578376306956,
+      "mean_d_DA": 2.9424094991927143
+     }
+    },
+    "network_dimensionality": {
+     "all": {
+      "n_bonds": 40,
+      "dimensionality": 3
+     },
+     "cation-anion": {
+      "n_bonds": 32,
+      "dimensionality": 3
+     },
+     "cation-cation": {
+      "n_bonds": 8,
+      "dimensionality": 0
+     },
+     "anion-anion": {
+      "n_bonds": 0,
+      "dimensionality": 0
+     }
+    },
+    "list": [
+     {
+      "H": 88,
+      "D": 80,
+      "A": 174,
+      "d_HA": 1.7711,
+      "d_DA": 2.7759,
+      "angle": 163.567,
+      "mol_D": 0,
+      "mol_A": 8,
+      "T": [
+       0,
+       0,
+       0
+      ],
+      "donor_group": "SO2NH2",
+      "acceptor_group": "SO4 2-",
+      "class": "cation->anion"
+     },
+     {
+      "H": 89,
+      "D": 81,
+      "A": 175,
+      "d_HA": 1.7711,
+      "d_DA": 2.7759,
+      "angle": 163.567,
+      "mol_D": 1,
+      "mol_A": 9,
+      "T": [
+       0,
+       0,
+       0
+      ],
+      "donor_group": "SO2NH2",
+      "acceptor_group": "SO4 2-",
+      "class": "cation->anion"
+     },
+     {
+      "H": 90,
+      "D": 82,
+      "A": 172,
+      "d_HA": 1.7711,
+      "d_DA": 2.7759,
+      "angle": 163.567,
+      "mol_D": 2,
+      "mol_A": 8,
+      "T": [
+       0,
+       0,
+       0
+      ],
+      "donor_group": "SO2NH2",
+      "acceptor_group": "SO4 2-",
+      "class": "cation->anion"
+     },
+     {
+      "H": 91,
+      "D": 83,
+      "A": 173,
+      "d_HA": 1.7711,
+      "d_DA": 2.7759,
+      "angle": 163.567,
+      "mol_D": 3,
+      "mol_A": 9,
+      "T": [
+       1,
+       0,
+       0
+      ],
+      "donor_group": "SO2NH2",
+      "acceptor_group": "SO4 2-",
+      "class": "cation->anion"
+     },
+     {
+      "H": 92,
+      "D": 84,
+      "A": 178,
+      "d_HA": 1.7711,
+      "d_DA": 2.7759,
+      "angle": 163.567,
+      "mol_D": 4,
+      "mol_A": 10,
+      "T": [
+       0,
+       0,
+       0
+      ],
+      "donor_group": "SO2NH2",
+      "acceptor_group": "SO4 2-",
+      "class": "cation->anion"
+     },
+     {
+      "H": 93,
+      "D": 85,
+      "A": 179,
+      "d_HA": 1.7711,
+      "d_DA": 2.7759,
+      "angle": 163.567,
+      "mol_D": 5,
+      "mol_A": 11,
+      "T": [
+       1,
+       0,
+       0
+      ],
+      "donor_group": "SO2NH2",
+      "acceptor_group": "SO4 2-",
+      "class": "cation->anion"
+     },
+     {
+      "H": 94,
+      "D": 86,
+      "A": 176,
+      "d_HA": 1.7711,
+      "d_DA": 2.7759,
+      "angle": 163.567,
+      "mol_D": 6,
+      "mol_A": 10,
+      "T": [
+       0,
+       0,
+       0
+      ],
+      "donor_group": "SO2NH2",
+      "acceptor_group": "SO4 2-",
+      "class": "cation->anion"
+     },
+     {
+      "H": 95,
+      "D": 87,
+      "A": 177,
+      "d_HA": 1.7711,
+      "d_DA": 2.7759,
+      "angle": 163.567,
+      "mol_D": 7,
+      "mol_A": 11,
+      "T": [
+       0,
+       0,
+       0
+      ],
+      "donor_group": "SO2NH2",
+      "acceptor_group": "SO4 2-",
+      "class": "cation->anion"
+     },
+     {
+      "H": 96,
+      "D": 80,
+      "A": 171,
+      "d_HA": 1.8065,
+      "d_DA": 2.8381,
+      "angle": 172.6818,
+      "mol_D": 0,
+      "mol_A": 11,
+      "T": [
+       0,
+       1,
+       0
+      ],
+      "donor_group": "SO2NH2",
+      "acceptor_group": "SO4 2-",
+      "class": "cation->anion"
+     },
+     {
+      "H": 97,
+      "D": 81,
+      "A": 170,
+      "d_HA": 1.8065,
+      "d_DA": 2.8381,
+      "angle": 172.6818,
+      "mol_D": 1,
+      "mol_A": 10,
+      "T": [
+       0,
+       0,
+       0
+      ],
+      "donor_group": "SO2NH2",
+      "acceptor_group": "SO4 2-",
+      "class": "cation->anion"
+     },
+     {
+      "H": 98,
+      "D": 82,
+      "A": 169,
+      "d_HA": 1.8065,
+      "d_DA": 2.8381,
+      "angle": 172.6818,
+      "mol_D": 2,
+      "mol_A": 11,
+      "T": [
+       1,
+       1,
+       0
+      ],
+      "donor_group": "SO2NH2",
+      "acceptor_group": "SO4 2-",
+      "class": "cation->anion"
+     },
+     {
+      "H": 99,
+      "D": 83,
+      "A": 168,
+      "d_HA": 1.8065,
+      "d_DA": 2.8381,
+      "angle": 172.6818,
+      "mol_D": 3,
+      "mol_A": 10,
+      "T": [
+       0,
+       0,
+       0
+      ],
+      "donor_group": "SO2NH2",
+      "acceptor_group": "SO4 2-",
+      "class": "cation->anion"
+     },
+     {
+      "H": 100,
+      "D": 84,
+      "A": 167,
+      "d_HA": 1.8065,
+      "d_DA": 2.8381,
+      "angle": 172.6818,
+      "mol_D": 4,
+      "mol_A": 9,
+      "T": [
+       1,
+       -1,
+       0
+      ],
+      "donor_group": "SO2NH2",
+      "acceptor_group": "SO4 2-",
+      "class": "cation->anion"
+     },
+     {
+      "H": 101,
+      "D": 85,
+      "A": 166,
+      "d_HA": 1.8065,
+      "d_DA": 2.8381,
+      "angle": 172.6818,
+      "mol_D": 5,
+      "mol_A": 8,
+      "T": [
+       0,
+       0,
+       0
+      ],
+      "donor_group": "SO2NH2",
+      "acceptor_group": "SO4 2-",
+      "class": "cation->anion"
+     },
+     {
+      "H": 102,
+      "D": 86,
+      "A": 165,
+      "d_HA": 1.8065,
+      "d_DA": 2.8381,
+      "angle": 172.6818,
+      "mol_D": 6,
+      "mol_A": 9,
+      "T": [
+       0,
+       -1,
+       0
+      ],
+      "donor_group": "SO2NH2",
+      "acceptor_group": "SO4 2-",
+      "class": "cation->anion"
+     },
+     {
+      "H": 103,
+      "D": 87,
+      "A": 164,
+      "d_HA": 1.8065,
+      "d_DA": 2.8381,
+      "angle": 172.6818,
+      "mol_D": 7,
+      "mol_A": 8,
+      "T": [
+       0,
+       0,
+       0
+      ],
+      "donor_group": "SO2NH2",
+      "acceptor_group": "SO4 2-",
+      "class": "cation->anion"
+     },
+     {
+      "H": 112,
+      "D": 104,
+      "A": 175,
+      "d_HA": 1.7567,
+      "d_DA": 2.8086,
+      "angle": 178.1113,
+      "mol_D": 0,
+      "mol_A": 9,
+      "T": [
+       0,
+       0,
+       0
+      ],
+      "donor_group": "NH3+",
+      "acceptor_group": "SO4 2-",
+      "class": "cation->anion"
+     },
+     {
+      "H": 113,
+      "D": 105,
+      "A": 174,
+      "d_HA": 1.7567,
+      "d_DA": 2.8086,
+      "angle": 178.1113,
+      "mol_D": 1,
+      "mol_A": 8,
+      "T": [
+       0,
+       0,
+       -1
+      ],
+      "donor_group": "NH3+",
+      "acceptor_group": "SO4 2-",
+      "class": "cation->anion"
+     },
+     {
+      "H": 114,
+      "D": 106,
+      "A": 173,
+      "d_HA": 1.7567,
+      "d_DA": 2.8086,
+      "angle": 178.1113,
+      "mol_D": 2,
+      "mol_A": 9,
+      "T": [
+       1,
+       0,
+       1
+      ],
+      "donor_group": "NH3+",
+      "acceptor_group": "SO4 2-",
+      "class": "cation->anion"
+     },
+     {
+      "H": 115,
+      "D": 107,
+      "A": 172,
+      "d_HA": 1.7567,
+      "d_DA": 2.8086,
+      "angle": 178.1113,
+      "mol_D": 3,
+      "mol_A": 8,
+      "T": [
+       0,
+       0,
+       0
+      ],
+      "donor_group": "NH3+",
+      "acceptor_group": "SO4 2-",
+      "class": "cation->anion"
+     },
+     {
+      "H": 116,
+      "D": 108,
+      "A": 179,
+      "d_HA": 1.7567,
+      "d_DA": 2.8086,
+      "angle": 178.1113,
+      "mol_D": 4,
+      "mol_A": 11,
+      "T": [
+       1,
+       0,
+       0
+      ],
+      "donor_group": "NH3+",
+      "acceptor_group": "SO4 2-",
+      "class": "cation->anion"
+     },
+     {
+      "H": 117,
+      "D": 109,
+      "A": 178,
+      "d_HA": 1.7567,
+      "d_DA": 2.8086,
+      "angle": 178.1113,
+      "mol_D": 5,
+      "mol_A": 10,
+      "T": [
+       0,
+       0,
+       1
+      ],
+      "donor_group": "NH3+",
+      "acceptor_group": "SO4 2-",
+      "class": "cation->anion"
+     },
+     {
+      "H": 118,
+      "D": 110,
+      "A": 177,
+      "d_HA": 1.7567,
+      "d_DA": 2.8086,
+      "angle": 178.1113,
+      "mol_D": 6,
+      "mol_A": 11,
+      "T": [
+       0,
+       0,
+       -1
+      ],
+      "donor_group": "NH3+",
+      "acceptor_group": "SO4 2-",
+      "class": "cation->anion"
+     },
+     {
+      "H": 119,
+      "D": 111,
+      "A": 176,
+      "d_HA": 1.7567,
+      "d_DA": 2.8086,
+      "angle": 178.1113,
+      "mol_D": 7,
+      "mol_A": 10,
+      "T": [
+       0,
+       0,
+       0
+      ],
+      "donor_group": "NH3+",
+      "acceptor_group": "SO4 2-",
+      "class": "cation->anion"
+     },
+     {
+      "H": 120,
+      "D": 104,
+      "A": 156,
+      "d_HA": 2.0936,
+      "d_DA": 2.9424,
+      "angle": 137.3962,
+      "mol_D": 0,
+      "mol_A": 4,
+      "T": [
+       -1,
+       0,
+       0
+      ],
+      "donor_group": "NH3+",
+      "acceptor_group": "sulfonyl O",
+      "class": "cation->cation"
+     },
+     {
+      "H": 121,
+      "D": 105,
+      "A": 157,
+      "d_HA": 2.0936,
+      "d_DA": 2.9424,
+      "angle": 137.3962,
+      "mol_D": 1,
+      "mol_A": 5,
+      "T": [
+       0,
+       1,
+       -1
+      ],
+      "donor_group": "NH3+",
+      "acceptor_group": "sulfonyl O",
+      "class": "cation->cation"
+     },
+     {
+      "H": 122,
+      "D": 106,
+      "A": 158,
+      "d_HA": 2.0936,
+      "d_DA": 2.9424,
+      "angle": 137.3962,
+      "mol_D": 2,
+      "mol_A": 6,
+      "T": [
+       1,
+       0,
+       1
+      ],
+      "donor_group": "NH3+",
+      "acceptor_group": "sulfonyl O",
+      "class": "cation->cation"
+     },
+     {
+      "H": 123,
+      "D": 107,
+      "A": 159,
+      "d_HA": 2.0936,
+      "d_DA": 2.9424,
+      "angle": 137.3962,
+      "mol_D": 3,
+      "mol_A": 7,
+      "T": [
+       0,
+       1,
+       0
+      ],
+      "donor_group": "NH3+",
+      "acceptor_group": "sulfonyl O",
+      "class": "cation->cation"
+     },
+     {
+      "H": 124,
+      "D": 108,
+      "A": 152,
+      "d_HA": 2.0936,
+      "d_DA": 2.9424,
+      "angle": 137.3962,
+      "mol_D": 4,
+      "mol_A": 0,
+      "T": [
+       1,
+       0,
+       0
+      ],
+      "donor_group": "NH3+",
+      "acceptor_group": "sulfonyl O",
+      "class": "cation->cation"
+     },
+     {
+      "H": 125,
+      "D": 109,
+      "A": 153,
+      "d_HA": 2.0936,
+      "d_DA": 2.9424,
+      "angle": 137.3962,
+      "mol_D": 5,
+      "mol_A": 1,
+      "T": [
+       0,
+       -1,
+       1
+      ],
+      "donor_group": "NH3+",
+      "acceptor_group": "sulfonyl O",
+      "class": "cation->cation"
+     },
+     {
+      "H": 126,
+      "D": 110,
+      "A": 154,
+      "d_HA": 2.0936,
+      "d_DA": 2.9424,
+      "angle": 137.3962,
+      "mol_D": 6,
+      "mol_A": 2,
+      "T": [
+       -1,
+       0,
+       -1
+      ],
+      "donor_group": "NH3+",
+      "acceptor_group": "sulfonyl O",
+      "class": "cation->cation"
+     },
+     {
+      "H": 127,
+      "D": 111,
+      "A": 155,
+      "d_HA": 2.0936,
+      "d_DA": 2.9424,
+      "angle": 137.3962,
+      "mol_D": 7,
+      "mol_A": 3,
+      "T": [
+       0,
+       -1,
+       0
+      ],
+      "donor_group": "NH3+",
+      "acceptor_group": "sulfonyl O",
+      "class": "cation->cation"
+     },
+     {
+      "H": 128,
+      "D": 104,
+      "A": 168,
+      "d_HA": 1.8032,
+      "d_DA": 2.8364,
+      "angle": 165.8415,
+      "mol_D": 0,
+      "mol_A": 10,
+      "T": [
+       0,
+       0,
+       0
+      ],
+      "donor_group": "NH3+",
+      "acceptor_group": "SO4 2-",
+      "class": "cation->anion"
+     },
+     {
+      "H": 129,
+      "D": 105,
+      "A": 169,
+      "d_HA": 1.8032,
+      "d_DA": 2.8364,
+      "angle": 165.8415,
+      "mol_D": 1,
+      "mol_A": 11,
+      "T": [
+       0,
+       1,
+       -1
+      ],
+      "donor_group": "NH3+",
+      "acceptor_group": "SO4 2-",
+      "class": "cation->anion"
+     },
+     {
+      "H": 130,
+      "D": 106,
+      "A": 170,
+      "d_HA": 1.8032,
+      "d_DA": 2.8364,
+      "angle": 165.8415,
+      "mol_D": 2,
+      "mol_A": 10,
+      "T": [
+       0,
+       0,
+       1
+      ],
+      "donor_group": "NH3+",
+      "acceptor_group": "SO4 2-",
+      "class": "cation->anion"
+     },
+     {
+      "H": 131,
+      "D": 107,
+      "A": 171,
+      "d_HA": 1.8032,
+      "d_DA": 2.8364,
+      "angle": 165.8415,
+      "mol_D": 3,
+      "mol_A": 11,
+      "T": [
+       1,
+       1,
+       0
+      ],
+      "donor_group": "NH3+",
+      "acceptor_group": "SO4 2-",
+      "class": "cation->anion"
+     },
+     {
+      "H": 132,
+      "D": 108,
+      "A": 164,
+      "d_HA": 1.8032,
+      "d_DA": 2.8364,
+      "angle": 165.8415,
+      "mol_D": 4,
+      "mol_A": 8,
+      "T": [
+       0,
+       0,
+       0
+      ],
+      "donor_group": "NH3+",
+      "acceptor_group": "SO4 2-",
+      "class": "cation->anion"
+     },
+     {
+      "H": 133,
+      "D": 109,
+      "A": 165,
+      "d_HA": 1.8032,
+      "d_DA": 2.8364,
+      "angle": 165.8415,
+      "mol_D": 5,
+      "mol_A": 9,
+      "T": [
+       1,
+       -1,
+       1
+      ],
+      "donor_group": "NH3+",
+      "acceptor_group": "SO4 2-",
+      "class": "cation->anion"
+     },
+     {
+      "H": 134,
+      "D": 110,
+      "A": 166,
+      "d_HA": 1.8032,
+      "d_DA": 2.8364,
+      "angle": 165.8415,
+      "mol_D": 6,
+      "mol_A": 8,
+      "T": [
+       0,
+       0,
+       -1
+      ],
+      "donor_group": "NH3+",
+      "acceptor_group": "SO4 2-",
+      "class": "cation->anion"
+     },
+     {
+      "H": 135,
+      "D": 111,
+      "A": 167,
+      "d_HA": 1.8032,
+      "d_DA": 2.8364,
+      "angle": 165.8415,
+      "mol_D": 7,
+      "mol_A": 9,
+      "T": [
+       0,
+       -1,
+       0
+      ],
+      "donor_group": "NH3+",
+      "acceptor_group": "SO4 2-",
+      "class": "cation->anion"
+     }
+    ]
+   }
+  },
+  "KDP_a_Fdd2": {
+   "structure": "systems/KDP_a_Fdd2/03_abinit_optics/gs.abi",
+   "structure_md5": "e651195c2c98b1999441763bc6ada0df",
+   "point_group": "mm2",
+   "space_group": "Fdd2",
+   "fragments": {
+    "H2PO4-": 2,
+    "K+": 2
+   },
+   "natoms": 16,
+   "V_cell_A3": 189.63462149518983,
+   "density_g_cm3": 2.383244121095448,
+   "frame": "Cartesian frame of the conventional cell as read from the input: x || a, y in the a-b plane (y || b for orthorhombic and b-unique monoclinic cells), z = x cross y",
+   "packing": {
+    "C_k": null,
+    "grid": null,
+    "V_cell_A3": 189.63462149518983,
+    "note": "not computed: the Bondi radius of K (2.75 A) is an atomic, not an ionic (K+) radius"
+   },
+   "hbonds": {
+    "n_total": 4,
+    "per_cation": null,
+    "by_class": {
+     "H2PO4- OH -> H2PO4-": 4
+    },
+    "per_cation_by_class": null,
+    "NH_donor_H_per_cation": null,
+    "NH_H_bonded_fraction": null,
+    "bifurcated_H": 0,
+    "d_HA_A": {
+     "mean": 1.4230787916895489,
+     "min": 1.4230787916895482
+    },
+    "d_DA_A": {
+     "mean": 2.485546416421445,
+     "min": 2.485546416047516
+    },
+    "angle_deg_mean": 179.26746712745523,
+    "short_HA_lt_2p0": 4,
+    "per_class_geometry": {
+     "anion->anion": {
+      "n": 4,
+      "mean_d_HA": 1.4230787916895489,
+      "mean_d_DA": 2.485546416421445
+     }
+    },
+    "network_dimensionality": {
+     "all": {
+      "n_bonds": 4,
+      "dimensionality": 3
+     },
+     "cation-anion": {
+      "n_bonds": 0,
+      "dimensionality": 0
+     },
+     "cation-cation": {
+      "n_bonds": 0,
+      "dimensionality": 0
+     },
+     "anion-anion": {
+      "n_bonds": 4,
+      "dimensionality": 3
+     }
+    },
+    "list": [
+     {
+      "H": 10,
+      "D": 2,
+      "A": 8,
+      "d_HA": 1.4231,
+      "d_DA": 2.4855,
+      "angle": 179.2675,
+      "mol_D": 0,
+      "mol_A": 1,
+      "T": [
+       0,
+       1,
+       -1
+      ],
+      "donor_group": "H2PO4- OH",
+      "acceptor_group": "H2PO4-",
+      "class": "anion->anion"
+     },
+     {
+      "H": 11,
+      "D": 3,
+      "A": 9,
+      "d_HA": 1.4231,
+      "d_DA": 2.4855,
+      "angle": 179.2675,
+      "mol_D": 0,
+      "mol_A": 1,
+      "T": [
+       1,
+       0,
+       -1
+      ],
+      "donor_group": "H2PO4- OH",
+      "acceptor_group": "H2PO4-",
+      "class": "anion->anion"
+     },
+     {
+      "H": 12,
+      "D": 4,
+      "A": 6,
+      "d_HA": 1.4231,
+      "d_DA": 2.4855,
+      "angle": 179.2675,
+      "mol_D": 1,
+      "mol_A": 0,
+      "T": [
+       0,
+       0,
+       0
+      ],
+      "donor_group": "H2PO4- OH",
+      "acceptor_group": "H2PO4-",
+      "class": "anion->anion"
+     },
+     {
+      "H": 13,
+      "D": 5,
+      "A": 7,
+      "d_HA": 1.4231,
+      "d_DA": 2.4855,
+      "angle": 179.2675,
+      "mol_D": 1,
+      "mol_A": 0,
+      "T": [
+       0,
+       0,
+       1
+      ],
+      "donor_group": "H2PO4- OH",
+      "acceptor_group": "H2PO4-",
+      "class": "anion->anion"
+     }
+    ]
+   }
+  }
+ }
+}

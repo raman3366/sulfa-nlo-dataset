@@ -1,0 +1,18 @@
+{
+ "job_id": "SA_H2PO4-b5r_xcmp",
+ "env": "py",
+ "timeout_h": 0.5,
+ "workdir": "/data/runs/SA_H2PO4/04_phonons_b5/x7",
+ "depends_on": [
+  "SA_H2PO4-b5r_x7"
+ ],
+ "cores": 1,
+ "ranks": 0,
+ "threads": 1,
+ "commands": [
+  "[ \"$(md5sum < /data/runs/b5_gamma/tools/verify_collect.py | cut -d' ' -f1)\" = 9f0b757a5c01e0bd8783f46f667ba613 ] || { echo '/data/runs/b5_gamma/tools/verify_collect.py: md5 is not 9f0b757a5c01e0bd8783f46f667ba613'; exit 4; }; echo 'cb23fafdebb0c0ed3abd31813383db3a  /data/runs/b5_gamma/refs_rebalance/SA_H2PO4/dynmat.1.7.xml' | md5sum -c --quiet || exit 4; grep -q '\"verdict\": \"PASS\"' check_x7.json || { echo 'check_x7.json not PASS'; exit 4; }; $CONDA_PREFIX/bin/python -I /data/runs/b5_gamma/tools/verify_collect.py partial tmp/_ph0/SA_H2PO4_ph.phsave/dynmat.1.7.xml /data/runs/b5_gamma/refs_rebalance/SA_H2PO4/dynmat.1.7.xml --json xcmp.json > /dev/null || exit 1; $CONDA_PREFIX/bin/python -I -c \"import json,sys; d=json.load(open('xcmp.json')); ok=d['n']==52488 and d['rel']<=1e-06; d.update(tol=1e-06, verdict='PASS' if ok else 'FAIL'); json.dump(d, open('check_xcmp.json','w'), indent=1); print(d['verdict'], d['rel']); sys.exit(0 if ok else 1)\""
+ ],
+ "success_if": "grep -q '\"verdict\": \"PASS\"' check_xcmp.json",
+ "rerun_on_interrupt": true,
+ "note": "SA_H2PO4 B5 rebalance to rit-hpc, merge gate: rit-hpc's fresh partial of irrep 7 (same s7 ground state copy, same patterns) vs the s7 partial of record (c02, md5 cb23fafdebb0c0ed3abd31813383db3a), verify_collect.py partial (unchanged, 9f0b757a): PASS if max |diff| / max |entry| <= 1e-06 (the proof-T1 target, ph_rescue README section 4); the collect depends on it"
+}

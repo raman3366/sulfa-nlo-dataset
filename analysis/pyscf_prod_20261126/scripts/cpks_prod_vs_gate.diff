@@ -1,0 +1,39 @@
+2c2,13
+< """Static alpha/beta of the embedded SA_NO3 cation: CPKS routes vs fully numerical finite field (DESIGN.md 4-7).
+---
+> """cpks_prod.py = the gate script analysis/pyscf_cpks_validation_20261120/cpks_ff_validate.py (md5 0693a55d) plus three
+> opt-in flags for the production design analysis/pyscf_prod_20261126/DESIGN.md (sections 5, 9, 11; tests T6, T7, TD-4):
+>   --mm-radius R   Gaussian-smeared MM charges of radius R (A) via pyscf.qmmm.mm_charge(..., radii=R) (T7, M8);
+>                   charge density exp(-r^2/R^2) (PySCF zeta = 1/R^2); 0 = point charges (default, = the gate)
+>   --no-df         conventional 4-index integrals instead of density fitting (T6, M9); default off (= the gate)
+>   --auxbasis X    DF auxiliary basis: a PySCF basis name, or 'etb' = pyscf.df.addons.aug_etb(mol) (the even-tempered set
+>                   PySCF generates when no JKFIT exists; TD-4 control); default none (= the gate: PySCF default)
+> With all three off the code path is the gate's, line for line (regression V2). --freqs (dynamic alpha) is not
+> implemented: OD-11 = D0 (static only).
+> 
+> Gate docstring:
+> Static alpha/beta of the embedded SA_NO3 cation: CPKS routes vs fully numerical finite field (DESIGN.md 4-7).
+48c59,66
+<     mf = mf.density_fit()
+---
+>     if not a.no_df:
+>         if a.auxbasis is None:
+>             mf = mf.density_fit()
+>         elif a.auxbasis.lower() == "etb":
+>             from pyscf.df import addons as dfaddons
+>             mf = mf.density_fit(auxbasis=dfaddons.aug_etb(mol))
+>         else:
+>             mf = mf.density_fit(auxbasis=a.auxbasis)
+50c68,73
+<         mf = qmmm.mm_charge(mf, np.array(cl["mm"]["positions_A"]), np.array(cl["mm"]["charges"]), unit="Angstrom")
+---
+>         if a.mm_radius > 0:
+>             P = np.array(cl["mm"]["positions_A"])
+>             mf = qmmm.mm_charge(mf, P, np.array(cl["mm"]["charges"]), radii=np.full(len(P), a.mm_radius),
+>                                 unit="Angstrom")
+>         else:
+>             mf = qmmm.mm_charge(mf, np.array(cl["mm"]["positions_A"]), np.array(cl["mm"]["charges"]), unit="Angstrom")
+181a205,207
+>     ap.add_argument("--mm-radius", type=float, default=0.0, help="Gaussian MM charge radius (A); 0 = point charges")
+>     ap.add_argument("--no-df", action="store_true", help="conventional integrals instead of density fitting")
+>     ap.add_argument("--auxbasis", default=None, help="DF auxbasis name, or 'etb' (PySCF even-tempered generator)")

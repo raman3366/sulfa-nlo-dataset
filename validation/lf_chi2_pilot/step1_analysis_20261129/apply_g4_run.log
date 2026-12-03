@@ -1,0 +1,177 @@
+{
+ "verdict_analyse_step1": "FAIL: G4_dfpt_tensor",
+ "step1_verdict_under_decision": "PASS under the G4 decision: G1-G3, G5-G9, G11 pass; G4 FAIL as written, mm2-projected numerator used (decided); G10 reported",
+ "R_LF_of_record": {
+  "nband_sum": 440,
+  "numerator": "full DFPT (usepead 0) 6^3, mm2-projected",
+  "selected_components_G11": [
+   "113",
+   "223",
+   "311",
+   "322"
+  ],
+  "R_LF_Fdd2": {
+   "113": 1.0888303926527971,
+   "223": 0.5023430205336837,
+   "311": 1.0372321484671319,
+   "322": 0.5000349297948764
+  },
+  "R_LF_d36": 0.7207383848336762,
+  "R_LF_d14": 0.7370841552158762,
+  "R_LF_KP": 0.6999366274528386,
+  "band_trend_220_330_440": {
+   "R_LF_d36": [
+    0.7066317664076577,
+    0.729471126722668,
+    0.7207383848336762
+   ],
+   "R_LF_d14": [
+    0.6977474084145047,
+    0.7333885029897493,
+    0.7370841552158762
+   ],
+   "R_LF_KP": [
+    0.6853527662820796,
+    0.6998803174729641,
+    0.6999366274528386
+   ]
+  },
+  "band_trend_per_component": {
+   "113": [
+    1.0685237974119557,
+    1.1125042498712434,
+    1.0888303926527971
+   ],
+   "223": [
+    0.46456565187437704,
+    0.4912393724613708,
+    0.5023430205336837
+   ],
+   "311": [
+    0.9271979317372844,
+    1.0071779248221742,
+    1.0372321484671319
+   ],
+   "322": [
+    0.5257281429283917,
+    0.5214824776047691,
+    0.5000349297948764
+   ],
+   "333": [
+    -0.20510376575870198,
+    -0.14535049993175822,
+    -0.14451862746432761
+   ]
+  },
+  "KP_projected_minus_unprojected_rel": -1.0378770087804412e-07,
+  "analyse_step1_values_equal": {
+   "R1": true,
+   "d36_d14": true,
+   "KP_unprojected": true
+  }
+ },
+ "sign_check_either_tensor_10pct": {
+  "components": {
+   "113": {
+    "sign_num_ipa": [
+     1,
+     1
+    ],
+    "same": true,
+    "num_rel": 1.0,
+    "ipa_rel": 0.6642930507317363
+   },
+   "223": {
+    "sign_num_ipa": [
+     -1,
+     -1
+    ],
+    "same": true,
+    "num_rel": 0.69132203357621,
+    "ipa_rel": 0.9954053492445157
+   },
+   "311": {
+    "sign_num_ipa": [
+     1,
+     1
+    ],
+    "same": true,
+    "num_rel": 1.0,
+    "ipa_rel": 0.6973390328613412
+   },
+   "322": {
+    "sign_num_ipa": [
+     -1,
+     -1
+    ],
+    "same": true,
+    "num_rel": 0.69132203357621,
+    "ipa_rel": 1.0
+   },
+   "333": {
+    "sign_num_ipa": [
+     1,
+     -1
+    ],
+    "same": false,
+    "num_rel": 0.054022215305011355,
+    "ipa_rel": 0.2703762282186007
+   }
+  },
+  "all_same": false,
+  "note": "information beside G11 (G11 as implemented selects on the DFPT largest only and passes)"
+ },
+ "G4_record": {
+  "G4_as_written": false,
+  "k6_full_forbidden_rel": 0.0005794378926296133,
+  "k6_full_forbidden_max_abs_pm_per_V": 0.000352963,
+  "k6_forbidden_over_allowed": {
+   "113": 0.0005794378926296134,
+   "223": 0.0008381591566410522,
+   "333": 0.010725918760607769
+  },
+  "k6_pead_forbidden_rel": 1.8610212747837574e-16,
+  "projection_allowed_change_max_abs_all_runs": 1.1102230246251565e-16,
+  "decision": "Anantha 25 Nov 2026 ~14:25 IST: 'Yes, symmetrise (Recommended)'; G4 full route FAIL as written; explained ABINIT usepead-0 artefact; mm2-projected tensor used (allowed components unchanged)"
+ },
+ "ipa_reparse_max_diff": {
+  "440": 0.0,
+  "330": 0.0,
+  "220": 0.0
+ },
+ "ipa_forbidden": {
+  "440": 1.1102230246251565e-16,
+  "330": 1.1102230246251565e-16,
+  "220": 1.1102230246251565e-16
+ },
+ "printed_allowed_equal_RESULT_json_exactly": {
+  "k3": true,
+  "k4": true,
+  "k6": true,
+  "k4_ec48": true
+ },
+ "projected_allowed_minus_RESULT_json_max_abs": {
+  "k3": 1.1102230246251565e-16,
+  "k4": 1.1102230246251565e-16,
+  "k6": 1.1102230246251565e-16,
+  "k4_ec48": 1.1102230246251565e-16
+ },
+ "forbidden_rel_per_run": {
+  "k3": [
+   0.0016014323313488113,
+   1.9758709033679985e-16
+  ],
+  "k4": [
+   0.001746122818175804,
+   1.9086328888753086e-16
+  ],
+  "k6": [
+   0.0005794378926296133,
+   1.8610212747837574e-16
+  ],
+  "k4_ec48": [
+   0.0017583105489427122,
+   1.9086159021808057e-16
+  ]
+ }
+}

@@ -1,0 +1,873 @@
+
+.Version 10.0.3 of OPTIC, released Apr 2024.
+.(MPI version, prepared for a x86_64_linux_gnu13.3 computer) 
+
+.Copyright (C) 1998-2024 ABINIT group . 
+ OPTIC comes with ABSOLUTELY NO WARRANTY.
+ It is free software, and you are welcome to redistribute it
+ under certain conditions (GNU General Public License,
+ see ~abinit/COPYING or http://www.gnu.org/copyleft/gpl.txt).
+
+ OPTIC has originally been developed by
+ Sangeeta Sharma and incorporated in ABINIT with the help of M. Verstraete.
+ Please refer to : 
+ S. Sharma, J. K. Dewhurst and C. Ambrosch-Draxl, Phys. Rev. B 67, 165332 (2003), and
+ S. Sharma and C. Ambrosch-Draxl, Physica Scripta T 109 (2004).
+- URLs and DOI at https://docs.abinit.org/theory/bibliography/#sharma2003
+- and https://docs.abinit.org/theory/bibliography/#sharma2004
+
+ ABINIT is a project of the Universite Catholique de Louvain,
+ Corning Inc. and other collaborators, see ~abinit/doc/developers/contributors.txt .
+ Please read https://docs.abinit.org/theory/acknowledgments for suggested
+ acknowledgments of the ABINIT effort.
+ For more information, see https://www.abinit.org .
+
+.Starting date : Sun 15 Nov 2026.
+- ( at 08h43 )
+  
+- The starting date is more than 2 years after the initial release
+- of this version of ABINIT, namely Apr 2024.
+- Note that the use beyond 3 years after the release will not be supported.
+- Action: please, switch to a more recent version of ABINIT.
+
+
+ rprimd(bohr)      =   0.00000   5.30000   5.30000
+                       5.30000   0.00000   5.30000
+                       5.30000   5.30000   0.00000
+ natom             =       2
+ nkpt,mband        =     256      20
+ ecut              =   2.00000 Ha
+ Top of valence:   4.6345 (eV)
+ Bottom of conduction:   7.5766 (eV)
+ Fundamental gap:  2.9421 (eV)
+
+ Fermi level: 6.1055  (eV) 
+
+ fermie            =   0.22437 Ha   6.10553 eV
+ Scissor shift     =   0.00000 Ha
+ Tolerance on closeness to singularities     =   0.00200 Ha
+ Smearing factor      =   0.00200 Ha
+ Will use the antiresonant approximation 
+ linear coeffs to be calculated : 
+ 11
+ non-linear coeffs to be calculated : 
+ 123 222
+ electronic part of electro-optic coeffs to be calculated :
+
+ non-linear coeffs (V2) to be calculated :
+
+ linear optic matrix elements will be printed :0
+- Creating HDf5 file with MPI-IO support: optic_R_nbs18_OPTIC.nc
+ P-           1 :          129 of         256
+ P-           1 :          130 of         256
+ P-           1 :          131 of         256
+ P-           1 :          132 of         256
+ P-           1 :          133 of         256
+ P-           1 :          134 of         256
+ P-           1 :          135 of         256
+ P-           1 :          136 of         256
+ optic : Call pmat2cart
+ P-           1 :          137 of         256
+ P-           1 :          138 of         256
+ No scissor shift to be applied. Returning to main optic routine.
+ optic : Call linopt
+  linopt            1           1
+ P-           0 :            1 of         256
+ P-           1 :          139 of         256
+ P-           0 :            2 of         256
+ P-           1 :          140 of         256
+ P-           0 :            3 of         256
+ P-           1 :          141 of         256
+ P-           0 :            4 of         256
+ P-           1 :          142 of         256
+ P-           0 :            5 of         256
+ P-           1 :          143 of         256
+ P-           0 :            6 of         256
+ P-           1 :          144 of         256
+ P-           0 :            7 of         256
+ P-           1 :          145 of         256
+ P-           0 :            8 of         256
+ P-           1 :          146 of         256
+ P-           0 :            9 of         256
+ P-           1 :          147 of         256
+ P-           0 :           10 of         256
+ P-           1 :          148 of         256
+ P-           0 :           11 of         256
+ P-           1 :          149 of         256
+ P-           0 :           12 of         256
+ P-           1 :          150 of         256
+ P-           0 :           13 of         256
+ P-           1 :          151 of         256
+ P-           0 :           14 of         256
+ P-           1 :          152 of         256
+ P-           0 :           15 of         256
+ P-           1 :          153 of         256
+ P-           0 :           16 of         256
+ P-           1 :          154 of         256
+ P-           0 :           17 of         256
+ P-           1 :          155 of         256
+ P-           0 :           18 of         256
+ P-           1 :          156 of         256
+ P-           0 :           19 of         256
+ P-           1 :          157 of         256
+ P-           0 :           20 of         256
+ P-           1 :          158 of         256
+ P-           0 :           21 of         256
+ P-           1 :          159 of         256
+ P-           0 :           22 of         256
+ P-           1 :          160 of         256
+ P-           0 :           23 of         256
+ P-           1 :          161 of         256
+ P-           0 :           24 of         256
+ P-           1 :          162 of         256
+ P-           0 :           25 of         256
+ P-           1 :          163 of         256
+ P-           0 :           26 of         256
+ P-           1 :          164 of         256
+ P-           0 :           27 of         256
+ P-           1 :          165 of         256
+ P-           0 :           28 of         256
+ P-           1 :          166 of         256
+ P-           0 :           29 of         256
+ P-           1 :          167 of         256
+ P-           0 :           30 of         256
+ P-           1 :          168 of         256
+ P-           0 :           31 of         256
+ P-           1 :          169 of         256
+ P-           0 :           32 of         256
+ P-           1 :          170 of         256
+ P-           0 :           33 of         256
+ P-           1 :          171 of         256
+ P-           0 :           34 of         256
+ P-           1 :          172 of         256
+ P-           0 :           35 of         256
+ P-           1 :          173 of         256
+ P-           0 :           36 of         256
+ P-           1 :          174 of         256
+ P-           0 :           37 of         256
+ P-           1 :          175 of         256
+ P-           0 :           38 of         256
+ P-           1 :          176 of         256
+ P-           0 :           39 of         256
+ P-           1 :          177 of         256
+ P-           0 :           40 of         256
+ P-           1 :          178 of         256
+ P-           0 :           41 of         256
+ P-           1 :          179 of         256
+ P-           0 :           42 of         256
+ P-           1 :          180 of         256
+ P-           0 :           43 of         256
+ P-           1 :          181 of         256
+ P-           0 :           44 of         256
+ P-           1 :          182 of         256
+ P-           0 :           45 of         256
+ P-           1 :          183 of         256
+ P-           0 :           46 of         256
+ P-           1 :          184 of         256
+ P-           0 :           47 of         256
+ P-           1 :          185 of         256
+ P-           0 :           48 of         256
+ P-           1 :          186 of         256
+ P-           0 :           49 of         256
+ P-           1 :          187 of         256
+ P-           0 :           50 of         256
+ P-           1 :          188 of         256
+ P-           0 :           51 of         256
+ P-           1 :          189 of         256
+ P-           0 :           52 of         256
+ P-           1 :          190 of         256
+ P-           0 :           53 of         256
+ P-           1 :          191 of         256
+ P-           0 :           54 of         256
+ P-           1 :          192 of         256
+ P-           0 :           55 of         256
+ P-           1 :          193 of         256
+ P-           0 :           56 of         256
+ P-           1 :          194 of         256
+ P-           0 :           57 of         256
+ P-           1 :          195 of         256
+ P-           0 :           58 of         256
+ P-           1 :          196 of         256
+ P-           0 :           59 of         256
+ P-           1 :          197 of         256
+ P-           0 :           60 of         256
+ P-           1 :          198 of         256
+ P-           0 :           61 of         256
+ P-           1 :          199 of         256
+ P-           0 :           62 of         256
+ P-           1 :          200 of         256
+ P-           0 :           63 of         256
+ P-           1 :          201 of         256
+ P-           0 :           64 of         256
+ P-           1 :          202 of         256
+ P-           0 :           65 of         256
+ P-           1 :          203 of         256
+ P-           0 :           66 of         256
+ P-           1 :          204 of         256
+ P-           0 :           67 of         256
+ P-           1 :          205 of         256
+ P-           0 :           68 of         256
+ P-           1 :          206 of         256
+ P-           0 :           69 of         256
+ P-           1 :          207 of         256
+ P-           0 :           70 of         256
+ P-           1 :          208 of         256
+ P-           0 :           71 of         256
+ P-           1 :          209 of         256
+ P-           0 :           72 of         256
+ P-           1 :          210 of         256
+ P-           0 :           73 of         256
+ P-           1 :          211 of         256
+ P-           0 :           74 of         256
+ P-           1 :          212 of         256
+ P-           0 :           75 of         256
+ P-           1 :          213 of         256
+ P-           0 :           76 of         256
+ P-           1 :          214 of         256
+ P-           0 :           77 of         256
+ P-           1 :          215 of         256
+ P-           0 :           78 of         256
+ P-           1 :          216 of         256
+ P-           0 :           79 of         256
+ P-           1 :          217 of         256
+ P-           0 :           80 of         256
+ P-           1 :          218 of         256
+ P-           0 :           81 of         256
+ P-           1 :          219 of         256
+ P-           0 :           82 of         256
+ P-           1 :          220 of         256
+ P-           0 :           83 of         256
+ P-           1 :          221 of         256
+ P-           0 :           84 of         256
+ P-           1 :          222 of         256
+ P-           0 :           85 of         256
+ P-           1 :          223 of         256
+ P-           0 :           86 of         256
+ P-           1 :          224 of         256
+ P-           0 :           87 of         256
+ P-           1 :          225 of         256
+ P-           0 :           88 of         256
+ P-           1 :          226 of         256
+ P-           0 :           89 of         256
+ P-           1 :          227 of         256
+ P-           0 :           90 of         256
+ P-           1 :          228 of         256
+ P-           0 :           91 of         256
+ P-           1 :          229 of         256
+ P-           0 :           92 of         256
+ P-           1 :          230 of         256
+ P-           0 :           93 of         256
+ P-           1 :          231 of         256
+ P-           0 :           94 of         256
+ P-           1 :          232 of         256
+ P-           0 :           95 of         256
+ P-           1 :          233 of         256
+ P-           0 :           96 of         256
+ P-           1 :          234 of         256
+ P-           0 :           97 of         256
+ P-           1 :          235 of         256
+ P-           0 :           98 of         256
+ P-           1 :          236 of         256
+ P-           0 :           99 of         256
+ P-           1 :          237 of         256
+ P-           0 :          100 of         256
+ P-           1 :          238 of         256
+ P-           0 :          101 of         256
+ P-           1 :          239 of         256
+ P-           0 :          102 of         256
+ P-           1 :          240 of         256
+ P-           0 :          103 of         256
+ P-           1 :          241 of         256
+ P-           0 :          104 of         256
+ P-           1 :          242 of         256
+ P-           0 :          105 of         256
+ P-           1 :          243 of         256
+ P-           0 :          106 of         256
+ P-           1 :          244 of         256
+ P-           0 :          107 of         256
+ P-           1 :          245 of         256
+ P-           0 :          108 of         256
+ P-           1 :          246 of         256
+ P-           0 :          109 of         256
+ P-           1 :          247 of         256
+ P-           0 :          110 of         256
+ P-           1 :          248 of         256
+ P-           0 :          111 of         256
+ P-           1 :          249 of         256
+ P-           0 :          112 of         256
+ P-           1 :          250 of         256
+ P-           0 :          113 of         256
+ P-           1 :          251 of         256
+ P-           0 :          114 of         256
+ P-           1 :          252 of         256
+ P-           0 :          115 of         256
+ P-           1 :          253 of         256
+ P-           0 :          116 of         256
+ P-           1 :          254 of         256
+ P-           0 :          117 of         256
+ P-           1 :          255 of         256
+ P-           0 :          118 of         256
+ P-           1 :          256 of         256
+ P-           0 :          119 of         256
+ P-           0 :          120 of         256
+ P-           0 :          121 of         256
+ P-           0 :          122 of         256
+ P-           0 :          123 of         256
+ P-           0 :          124 of         256
+ P-           0 :          125 of         256
+ P-           0 :          126 of         256
+ P-           0 :          127 of         256
+ P-           0 :          128 of         256
+ P-           1 :          129 of         256
+ calculated the component:           1           1   of dielectric function
+  with broadening:         (0.0000000000000000,2.00000000000000004E-003)
+ and scissors shift:   0.0000000000000000     
+ energy window:   34.905373195036610      eV   1.2827489195871136      Ha
+ P-           1 :          130 of         256
+ P-           1 :          131 of         256
+ P-           1 :          132 of         256
+ P-           1 :          133 of         256
+ P-           1 :          134 of         256
+ optic : Call nlinopt
+  nlinopt            1           2           3
+ P-           0 :            1 of         256
+ P-           1 :          135 of         256
+ P-           0 :            2 of         256
+ P-           1 :          136 of         256
+ P-           0 :            3 of         256
+ P-           1 :          137 of         256
+ P-           0 :            4 of         256
+ P-           1 :          138 of         256
+ P-           0 :            5 of         256
+ P-           1 :          139 of         256
+ P-           0 :            6 of         256
+ P-           1 :          140 of         256
+ P-           0 :            7 of         256
+ P-           1 :          141 of         256
+ P-           0 :            8 of         256
+ P-           1 :          142 of         256
+ P-           0 :            9 of         256
+ P-           1 :          143 of         256
+ P-           0 :           10 of         256
+ P-           1 :          144 of         256
+ P-           0 :           11 of         256
+ P-           1 :          145 of         256
+ P-           0 :           12 of         256
+ P-           1 :          146 of         256
+ P-           0 :           13 of         256
+ P-           1 :          147 of         256
+ P-           0 :           14 of         256
+ P-           1 :          148 of         256
+ P-           0 :           15 of         256
+ P-           1 :          149 of         256
+ P-           0 :           16 of         256
+ P-           1 :          150 of         256
+ P-           0 :           17 of         256
+ P-           1 :          151 of         256
+ P-           0 :           18 of         256
+ P-           1 :          152 of         256
+ P-           0 :           19 of         256
+ P-           1 :          153 of         256
+ P-           0 :           20 of         256
+ P-           1 :          154 of         256
+ P-           0 :           21 of         256
+ P-           1 :          155 of         256
+ P-           0 :           22 of         256
+ P-           1 :          156 of         256
+ P-           0 :           23 of         256
+ P-           1 :          157 of         256
+ P-           0 :           24 of         256
+ P-           1 :          158 of         256
+ P-           0 :           25 of         256
+ P-           1 :          159 of         256
+ P-           0 :           26 of         256
+ P-           1 :          160 of         256
+ P-           0 :           27 of         256
+ P-           1 :          161 of         256
+ P-           0 :           28 of         256
+ P-           1 :          162 of         256
+ P-           0 :           29 of         256
+ P-           1 :          163 of         256
+ P-           0 :           30 of         256
+ P-           1 :          164 of         256
+ P-           0 :           31 of         256
+ P-           1 :          165 of         256
+ P-           0 :           32 of         256
+ P-           1 :          166 of         256
+ P-           0 :           33 of         256
+ P-           1 :          167 of         256
+ P-           0 :           34 of         256
+ P-           1 :          168 of         256
+ P-           0 :           35 of         256
+ P-           1 :          169 of         256
+ P-           0 :           36 of         256
+ P-           1 :          170 of         256
+ P-           0 :           37 of         256
+ P-           1 :          171 of         256
+ P-           0 :           38 of         256
+ P-           1 :          172 of         256
+ P-           0 :           39 of         256
+ P-           1 :          173 of         256
+ P-           0 :           40 of         256
+ P-           1 :          174 of         256
+ P-           0 :           41 of         256
+ P-           1 :          175 of         256
+ P-           0 :           42 of         256
+ P-           1 :          176 of         256
+ P-           0 :           43 of         256
+ P-           1 :          177 of         256
+ P-           0 :           44 of         256
+ P-           1 :          178 of         256
+ P-           0 :           45 of         256
+ P-           1 :          179 of         256
+ P-           0 :           46 of         256
+ P-           1 :          180 of         256
+ P-           0 :           47 of         256
+ P-           1 :          181 of         256
+ P-           0 :           48 of         256
+ P-           1 :          182 of         256
+ P-           0 :           49 of         256
+ P-           1 :          183 of         256
+ P-           0 :           50 of         256
+ P-           1 :          184 of         256
+ P-           0 :           51 of         256
+ P-           1 :          185 of         256
+ P-           0 :           52 of         256
+ P-           1 :          186 of         256
+ P-           0 :           53 of         256
+ P-           1 :          187 of         256
+ P-           0 :           54 of         256
+ P-           1 :          188 of         256
+ P-           0 :           55 of         256
+ P-           1 :          189 of         256
+ P-           0 :           56 of         256
+ P-           1 :          190 of         256
+ P-           0 :           57 of         256
+ P-           1 :          191 of         256
+ P-           0 :           58 of         256
+ P-           1 :          192 of         256
+ P-           0 :           59 of         256
+ P-           0 :           60 of         256
+ P-           1 :          193 of         256
+ P-           0 :           61 of         256
+ P-           1 :          194 of         256
+ P-           0 :           62 of         256
+ P-           1 :          195 of         256
+ P-           0 :           63 of         256
+ P-           1 :          196 of         256
+ P-           0 :           64 of         256
+ P-           1 :          197 of         256
+ P-           0 :           65 of         256
+ P-           1 :          198 of         256
+ P-           0 :           66 of         256
+ P-           1 :          199 of         256
+ P-           0 :           67 of         256
+ P-           1 :          200 of         256
+ P-           0 :           68 of         256
+ P-           1 :          201 of         256
+ P-           0 :           69 of         256
+ P-           1 :          202 of         256
+ P-           0 :           70 of         256
+ P-           1 :          203 of         256
+ P-           0 :           71 of         256
+ P-           1 :          204 of         256
+ P-           0 :           72 of         256
+ P-           1 :          205 of         256
+ P-           0 :           73 of         256
+ P-           1 :          206 of         256
+ P-           0 :           74 of         256
+ P-           1 :          207 of         256
+ P-           0 :           75 of         256
+ P-           1 :          208 of         256
+ P-           0 :           76 of         256
+ P-           1 :          209 of         256
+ P-           0 :           77 of         256
+ P-           1 :          210 of         256
+ P-           0 :           78 of         256
+ P-           1 :          211 of         256
+ P-           0 :           79 of         256
+ P-           1 :          212 of         256
+ P-           0 :           80 of         256
+ P-           1 :          213 of         256
+ P-           0 :           81 of         256
+ P-           1 :          214 of         256
+ P-           0 :           82 of         256
+ P-           1 :          215 of         256
+ P-           0 :           83 of         256
+ P-           1 :          216 of         256
+ P-           0 :           84 of         256
+ P-           1 :          217 of         256
+ P-           0 :           85 of         256
+ P-           1 :          218 of         256
+ P-           0 :           86 of         256
+ P-           1 :          219 of         256
+ P-           0 :           87 of         256
+ P-           1 :          220 of         256
+ P-           0 :           88 of         256
+ P-           1 :          221 of         256
+ P-           0 :           89 of         256
+ P-           1 :          222 of         256
+ P-           0 :           90 of         256
+ P-           1 :          223 of         256
+ P-           0 :           91 of         256
+ P-           1 :          224 of         256
+ P-           0 :           92 of         256
+ P-           1 :          225 of         256
+ P-           0 :           93 of         256
+ P-           1 :          226 of         256
+ P-           0 :           94 of         256
+ P-           1 :          227 of         256
+ P-           0 :           95 of         256
+ P-           1 :          228 of         256
+ P-           0 :           96 of         256
+ P-           1 :          229 of         256
+ P-           0 :           97 of         256
+ P-           1 :          230 of         256
+ P-           0 :           98 of         256
+ P-           1 :          231 of         256
+ P-           0 :           99 of         256
+ P-           1 :          232 of         256
+ P-           0 :          100 of         256
+ P-           1 :          233 of         256
+ P-           0 :          101 of         256
+ P-           1 :          234 of         256
+ P-           0 :          102 of         256
+ P-           1 :          235 of         256
+ P-           0 :          103 of         256
+ P-           1 :          236 of         256
+ P-           0 :          104 of         256
+ P-           1 :          237 of         256
+ P-           0 :          105 of         256
+ P-           1 :          238 of         256
+ P-           0 :          106 of         256
+ P-           1 :          239 of         256
+ P-           0 :          107 of         256
+ P-           1 :          240 of         256
+ P-           0 :          108 of         256
+ P-           1 :          241 of         256
+ P-           0 :          109 of         256
+ P-           1 :          242 of         256
+ P-           0 :          110 of         256
+ P-           1 :          243 of         256
+ P-           0 :          111 of         256
+ P-           1 :          244 of         256
+ P-           0 :          112 of         256
+ P-           1 :          245 of         256
+ P-           0 :          113 of         256
+ P-           1 :          246 of         256
+ P-           0 :          114 of         256
+ P-           1 :          247 of         256
+ P-           0 :          115 of         256
+ P-           1 :          248 of         256
+ P-           0 :          116 of         256
+ P-           1 :          249 of         256
+ P-           0 :          117 of         256
+ P-           1 :          250 of         256
+ P-           0 :          118 of         256
+ P-           1 :          251 of         256
+ P-           0 :          119 of         256
+ P-           1 :          252 of         256
+ P-           0 :          120 of         256
+ P-           1 :          253 of         256
+ P-           0 :          121 of         256
+ P-           1 :          254 of         256
+ P-           0 :          122 of         256
+ P-           1 :          255 of         256
+ P-           0 :          123 of         256
+ P-           1 :          256 of         256
+ P-           0 :          124 of         256
+ P-           0 :          125 of         256
+ P-           0 :          126 of         256
+ P-           0 :          127 of         256
+ P-           0 :          128 of         256
+ P-           1 :          129 of         256
+ P-           1 :          130 of         256
+ P-           1 :          131 of         256
+ P-           1 :          132 of         256
+ P-           1 :          133 of         256
+ P-           1 :          134 of         256
+ P-           1 :          135 of         256
+ P-           1 :          136 of         256
+ P-           1 :          137 of         256
+ P-           1 :          138 of         256
+  
+ information about calculation just performed:
+  
+ calculated the component:           1           2           3 of second order susceptibility
+ tolerance:   2.0000000000000000E-003
+ broadening:   2.0000000000000000E-003 Hartree
+ scissors shift:   0.0000000000000000      Hartree
+ energy window:   34.905373195036610      eV   1.2827489195871136      Hartree
+  nlinopt            2           2           2
+ P-           0 :            1 of         256
+ P-           1 :          139 of         256
+ P-           0 :            2 of         256
+ P-           1 :          140 of         256
+ P-           0 :            3 of         256
+ P-           1 :          141 of         256
+ P-           0 :            4 of         256
+ P-           1 :          142 of         256
+ P-           0 :            5 of         256
+ P-           1 :          143 of         256
+ P-           0 :            6 of         256
+ P-           1 :          144 of         256
+ P-           0 :            7 of         256
+ P-           1 :          145 of         256
+ P-           0 :            8 of         256
+ P-           1 :          146 of         256
+ P-           0 :            9 of         256
+ P-           1 :          147 of         256
+ P-           0 :           10 of         256
+ P-           1 :          148 of         256
+ P-           0 :           11 of         256
+ P-           1 :          149 of         256
+ P-           0 :           12 of         256
+ P-           1 :          150 of         256
+ P-           0 :           13 of         256
+ P-           1 :          151 of         256
+ P-           0 :           14 of         256
+ P-           1 :          152 of         256
+ P-           0 :           15 of         256
+ P-           1 :          153 of         256
+ P-           0 :           16 of         256
+ P-           1 :          154 of         256
+ P-           0 :           17 of         256
+ P-           1 :          155 of         256
+ P-           0 :           18 of         256
+ P-           1 :          156 of         256
+ P-           0 :           19 of         256
+ P-           1 :          157 of         256
+ P-           0 :           20 of         256
+ P-           1 :          158 of         256
+ P-           0 :           21 of         256
+ P-           1 :          159 of         256
+ P-           0 :           22 of         256
+ P-           1 :          160 of         256
+ P-           0 :           23 of         256
+ P-           1 :          161 of         256
+ P-           0 :           24 of         256
+ P-           1 :          162 of         256
+ P-           0 :           25 of         256
+ P-           1 :          163 of         256
+ P-           0 :           26 of         256
+ P-           1 :          164 of         256
+ P-           0 :           27 of         256
+ P-           1 :          165 of         256
+ P-           0 :           28 of         256
+ P-           1 :          166 of         256
+ P-           0 :           29 of         256
+ P-           1 :          167 of         256
+ P-           0 :           30 of         256
+ P-           1 :          168 of         256
+ P-           0 :           31 of         256
+ P-           1 :          169 of         256
+ P-           0 :           32 of         256
+ P-           1 :          170 of         256
+ P-           0 :           33 of         256
+ P-           1 :          171 of         256
+ P-           0 :           34 of         256
+ P-           1 :          172 of         256
+ P-           0 :           35 of         256
+ P-           1 :          173 of         256
+ P-           0 :           36 of         256
+ P-           1 :          174 of         256
+ P-           0 :           37 of         256
+ P-           1 :          175 of         256
+ P-           0 :           38 of         256
+ P-           1 :          176 of         256
+ P-           0 :           39 of         256
+ P-           1 :          177 of         256
+ P-           0 :           40 of         256
+ P-           1 :          178 of         256
+ P-           0 :           41 of         256
+ P-           1 :          179 of         256
+ P-           0 :           42 of         256
+ P-           1 :          180 of         256
+ P-           0 :           43 of         256
+ P-           1 :          181 of         256
+ P-           0 :           44 of         256
+ P-           1 :          182 of         256
+ P-           0 :           45 of         256
+ P-           1 :          183 of         256
+ P-           0 :           46 of         256
+ P-           1 :          184 of         256
+ P-           0 :           47 of         256
+ P-           1 :          185 of         256
+ P-           0 :           48 of         256
+ P-           1 :          186 of         256
+ P-           0 :           49 of         256
+ P-           1 :          187 of         256
+ P-           0 :           50 of         256
+ P-           1 :          188 of         256
+ P-           0 :           51 of         256
+ P-           1 :          189 of         256
+ P-           0 :           52 of         256
+ P-           1 :          190 of         256
+ P-           0 :           53 of         256
+ P-           1 :          191 of         256
+ P-           0 :           54 of         256
+ P-           1 :          192 of         256
+ P-           0 :           55 of         256
+ P-           1 :          193 of         256
+ P-           0 :           56 of         256
+ P-           1 :          194 of         256
+ P-           0 :           57 of         256
+ P-           1 :          195 of         256
+ P-           0 :           58 of         256
+ P-           1 :          196 of         256
+ P-           0 :           59 of         256
+ P-           1 :          197 of         256
+ P-           0 :           60 of         256
+ P-           1 :          198 of         256
+ P-           0 :           61 of         256
+ P-           1 :          199 of         256
+ P-           0 :           62 of         256
+ P-           1 :          200 of         256
+ P-           0 :           63 of         256
+ P-           1 :          201 of         256
+ P-           0 :           64 of         256
+ P-           1 :          202 of         256
+ P-           0 :           65 of         256
+ P-           1 :          203 of         256
+ P-           0 :           66 of         256
+ P-           1 :          204 of         256
+ P-           0 :           67 of         256
+ P-           1 :          205 of         256
+ P-           0 :           68 of         256
+ P-           1 :          206 of         256
+ P-           0 :           69 of         256
+ P-           1 :          207 of         256
+ P-           0 :           70 of         256
+ P-           1 :          208 of         256
+ P-           0 :           71 of         256
+ P-           1 :          209 of         256
+ P-           0 :           72 of         256
+ P-           1 :          210 of         256
+ P-           0 :           73 of         256
+ P-           1 :          211 of         256
+ P-           0 :           74 of         256
+ P-           1 :          212 of         256
+ P-           0 :           75 of         256
+ P-           1 :          213 of         256
+ P-           0 :           76 of         256
+ P-           1 :          214 of         256
+ P-           0 :           77 of         256
+ P-           1 :          215 of         256
+ P-           0 :           78 of         256
+ P-           1 :          216 of         256
+ P-           0 :           79 of         256
+ P-           1 :          217 of         256
+ P-           0 :           80 of         256
+ P-           1 :          218 of         256
+ P-           0 :           81 of         256
+ P-           1 :          219 of         256
+ P-           0 :           82 of         256
+ P-           1 :          220 of         256
+ P-           0 :           83 of         256
+ P-           1 :          221 of         256
+ P-           0 :           84 of         256
+ P-           1 :          222 of         256
+ P-           0 :           85 of         256
+ P-           1 :          223 of         256
+ P-           0 :           86 of         256
+ P-           1 :          224 of         256
+ P-           0 :           87 of         256
+ P-           1 :          225 of         256
+ P-           0 :           88 of         256
+ P-           1 :          226 of         256
+ P-           0 :           89 of         256
+ P-           1 :          227 of         256
+ P-           0 :           90 of         256
+ P-           1 :          228 of         256
+ P-           0 :           91 of         256
+ P-           1 :          229 of         256
+ P-           0 :           92 of         256
+ P-           1 :          230 of         256
+ P-           0 :           93 of         256
+ P-           1 :          231 of         256
+ P-           0 :           94 of         256
+ P-           1 :          232 of         256
+ P-           0 :           95 of         256
+ P-           1 :          233 of         256
+ P-           0 :           96 of         256
+ P-           1 :          234 of         256
+ P-           0 :           97 of         256
+ P-           1 :          235 of         256
+ P-           0 :           98 of         256
+ P-           1 :          236 of         256
+ P-           0 :           99 of         256
+ P-           1 :          237 of         256
+ P-           0 :          100 of         256
+ P-           1 :          238 of         256
+ P-           0 :          101 of         256
+ P-           1 :          239 of         256
+ P-           0 :          102 of         256
+ P-           1 :          240 of         256
+ P-           0 :          103 of         256
+ P-           1 :          241 of         256
+ P-           0 :          104 of         256
+ P-           1 :          242 of         256
+ P-           0 :          105 of         256
+ P-           1 :          243 of         256
+ P-           0 :          106 of         256
+ P-           1 :          244 of         256
+ P-           0 :          107 of         256
+ P-           1 :          245 of         256
+ P-           0 :          108 of         256
+ P-           1 :          246 of         256
+ P-           0 :          109 of         256
+ P-           1 :          247 of         256
+ P-           0 :          110 of         256
+ P-           1 :          248 of         256
+ P-           0 :          111 of         256
+ P-           1 :          249 of         256
+ P-           0 :          112 of         256
+ P-           1 :          250 of         256
+ P-           0 :          113 of         256
+ P-           1 :          251 of         256
+ P-           0 :          114 of         256
+ P-           1 :          252 of         256
+ P-           0 :          115 of         256
+ P-           1 :          253 of         256
+ P-           0 :          116 of         256
+ P-           1 :          254 of         256
+ P-           0 :          117 of         256
+ P-           1 :          255 of         256
+ P-           0 :          118 of         256
+ P-           1 :          256 of         256
+ P-           0 :          119 of         256
+ P-           0 :          120 of         256
+ P-           0 :          121 of         256
+ P-           0 :          122 of         256
+ P-           0 :          123 of         256
+ P-           0 :          124 of         256
+ P-           0 :          125 of         256
+ P-           0 :          126 of         256
+ P-           0 :          127 of         256
+ P-           0 :          128 of         256
+  
+ information about calculation just performed:
+  
+ calculated the component:           2           2           2 of second order susceptibility
+ tolerance:   2.0000000000000000E-003
+ broadening:   2.0000000000000000E-003 Hartree
+ scissors shift:   0.0000000000000000      Hartree
+ energy window:   34.905373195036610      eV   1.2827489195871136      Hartree
+ optic : Call linelop
+ optic : Call nonlinopt
+
+================================================================================
+
+ Calculation completed.
+-
+- Proc.   0 individual time (sec): cpu=          0.6  wall=          0.6
+--- !FinalSummary
+program: optic
+version: 10.0.3
+start_datetime: Sun Nov 15 08:43:46 2026
+end_datetime: Sun Nov 15 08:43:47 2026
+overall_cpu_time:           1.1
+overall_wall_time:           1.1
+mpi_procs: 2
+omp_threads: 1
+...

@@ -1,0 +1,18 @@
+== SA_NO3: DFPT eps_inf with local fields (static) vs IPA optic at its lowest frequency, same scissor
+Frame: calculation frame x||a, y||b, z = x cross y (Cc, point group m; b-unique, so eps_xy = eps_yz = 0 and y = b is a principal axis)
+DFPT: ABINIT 10.0.3 DFPT (PBE), k 5x5x4 Gamma-centred half (kptopt 2), nband nocc (84), ecut 42 Ha, tolvrs 1e-12; PBE+D3(BJ) fixed-cell geometry at the X-ray cell (COD 1577091); snlo-s2 (gcp-skdt-1) 16-17 Nov 2026
+
+-- sciss0: dfpt_sciss 0.0000000 Ha 
+   DFPT eps_inf (calc frame): xx 2.53539 yy 2.79976 zz 2.54434 xz 0.26806 xy -0.0e+00 yz -0.0e+00 (asym 0.0e+00; DDB check 2.1e-12)
+   DFPT principal eps 2.27177 2.79976 2.80796; n 1.50724 1.67325 1.67570; Delta n 0.16846; xz-plane axes at [-44.522, 45.478] deg from x (y principal |e_y| 1.000000)
+   IPA (ABINIT 10.8.3 optic PBE, no scissor, nband_sum 924; scissor 0.0 Ha, nband_sum 924, E 0.00816 eV): xx 3.08055 yy 3.41468 zz 3.07138 xz 0.40115
+   IPA principal eps 2.67479 3.41468 3.47714; n 1.63548 1.84788 1.86471; Delta n 0.22923; xz-plane axes at [-45.328, 44.672] deg
+   local fields: Delta n -26.5 %; principal eps -15.07, -18.01, -19.25 %; principal n -7.84, -9.45, -10.14 %; mean eps -17.64 % (eps-1 -25.69 %)
+
+-- hse: dfpt_sciss 0.0597507 Ha (NC HSE scissor 1.6259 eV, results/stage2/SA_NO3/scissor_nc.json; S2-2)
+   DFPT eps_inf (calc frame): xx 2.34866 yy 2.56171 zz 2.35513 xz 0.22034 xy -0.0e+00 yz -0.0e+00 (asym 0.0e+00; DDB check 1.5e-12)
+   DFPT principal eps 2.13153 2.56171 2.57226; n 1.45998 1.60053 1.60383; Delta n 0.14385; xz-plane axes at [-44.579, 45.421] deg from x (y principal |e_y| 1.000000)
+   IPA (ABINIT 10.8.3 optic, NC scissor, nband_sum 924; scissor 0.0597507 Ha, nband_sum 924, E 0.00816 eV): xx 2.75511 yy 2.99960 zz 2.75067 xz 0.30285
+   IPA principal eps 2.45004 2.99960 3.05575; n 1.56526 1.73194 1.74807; Delta n 0.18281; xz-plane axes at [-45.21, 44.79] deg
+   local fields: Delta n -21.3 %; principal eps -13.00, -14.60, -15.82 %; principal n -6.73, -7.59, -8.25 %; mean eps -14.58 % (eps-1 -22.52 %)
+

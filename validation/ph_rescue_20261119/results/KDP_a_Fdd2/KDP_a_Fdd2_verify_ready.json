@@ -1,0 +1,191 @@
+{
+ "system": "KDP_a_Fdd2",
+ "written": "2026-11-20",
+ "git_commit": "871d5d0",
+ "archive": "/root/sulfa-nlo-archive/msi/runs/KDP_a_Fdd2/04_phonons_rescue_20261120",
+ "archive_MD5SUMS_md5": "86898c7fb3e993d9f3371a7cb262be45",
+ "archive_files": 170,
+ "source_md5": {
+  "collect/dynmat.out": "39f7f297660c3b20eb4c0e5739035fd9",
+  "collect/ph_collect.out": "10a595c481c896a576a9766e9637d06d",
+  "collect/KDP_a_Fdd2_ph.dynG": "529b91f2a1bc1d6332000538ca54c490",
+  "collect/KDP_a_Fdd2_ir.out": "e6abbab744dbf12484b93ce279d1a712",
+  "a1/ph_rescue_a1.out": "12c3b58b36161d20507641fce73ee920",
+  "a2/ph_rescue_a2.out": "196abc91e829675a9c19e2997972485b",
+  "collect/verify.json": "0736e5ffc71db62e255a6e9b07ec489d",
+  "MD5SUMS": "86898c7fb3e993d9f3371a7cb262be45",
+  "script": "07d5f3a5f8c02d6621f1dfba7965b2cf"
+ },
+ "acceptance": {
+  "check_fresh": {
+   "a1": "PASS",
+   "a2": "PASS",
+   "collect": "PASS",
+   "a1_solved": [
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39
+   ],
+   "a2_solved": [
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48
+   ],
+   "collect_done_listed": 48,
+   "collect_solved": []
+  },
+  "hermiticity_maxabs": 0.004955638161889857,
+  "hermiticity_ref_KDP_a_seg1": 0.005,
+  "hermiticity_blocks": {
+   "seg1": 0.004956,
+   "rescue": 0.001182,
+   "cross": 0.001393
+  },
+  "rowASR_max": 0.0018341493635875667,
+  "rowASR_max_irr": 16,
+  "rowASR_ref_fresh_max_KDP_a": 0.0018,
+  "rowASR_rescue_rows_max": 0.0004472,
+  "seg1_rows_vs_forensic_maxdiff": 0.0,
+  "rebuild_vs_dynG": {
+   "max_abs": 0.0051180912990939995,
+   "max_ref": 1.44372396,
+   "rel": 0.003545062242434488
+  },
+  "re_rebuild_vs_dynG_maxabs": 4.999e-09,
+  "eps_dynG_vs_tensors": {
+   "max_abs": 4.2010839251815923e-13,
+   "max_ref": 2.430472387326863,
+   "rel": 1.7285051034058953e-13
+  },
+  "zeu_dynG_vs_tensors": {
+   "max_abs": 4.97990537695614e-13,
+   "max_ref": 3.102477248637181,
+   "rel": 1.6051384032368498e-13
+  },
+  "eps_vs_fresh_printed": {
+   "max_abs": 3.8569332357331085e-09,
+   "max_ref": 2.430472387,
+   "rel": 1.5869068319240726e-09
+  },
+  "zeu_vs_fresh_printed": {
+   "max_abs": 4.9508009417609244e-06,
+   "max_ref": 3.10248,
+   "rel": 1.5957559570926885e-06
+  },
+  "n_below_minus10": 0,
+  "n_abs_below_10": 3,
+  "max_freq": 2281.55
+ },
+ "stability": {
+  "criterion": "HANDOVER/D7 'no imaginary modes' (nothing below -10 cm-1; |w| < 10 cm-1 = acoustic)",
+  "verdict": "MET",
+  "imaginary_beyond_acoustic": [],
+  "raw_acoustic_cm1": [
+   -3.700385,
+   -2.617108,
+   3.389676
+  ],
+  "lowest_real_optical_cm1": 96.46,
+  "max_freq_cm1": 2281.55
+ },
+ "values": {
+  "Gamma_imaginary_modes_QE_ph": {
+   "value": "none",
+   "unit": "cm-1",
+   "source": "/root/sulfa-nlo-archive/msi/runs/KDP_a_Fdd2/04_phonons_rescue_20261120/collect/dynmat.out (md5 39f7f297; msi:/data/runs/KDP_a_Fdd2/04_phonons_rescue/collect; archive MD5SUMS 86898c7f)"
+  },
+  "Gamma_freq_lowest_real_optical_max_QE_ph": {
+   "value": "96.5/2281.6",
+   "unit": "cm-1",
+   "source": "/root/sulfa-nlo-archive/msi/runs/KDP_a_Fdd2/04_phonons_rescue_20261120/collect/dynmat.out (md5 39f7f297; msi:/data/runs/KDP_a_Fdd2/04_phonons_rescue/collect; archive MD5SUMS 86898c7f)"
+  },
+  "Gamma_IR_active_modes_QE_ph": {
+   "value": "10 A1 + 12 B1 + 12 B2 (34 modes)",
+   "unit": "-",
+   "source": "/root/sulfa-nlo-archive/msi/runs/KDP_a_Fdd2/04_phonons_rescue_20261120/collect/dynmat.out (md5 39f7f297; msi:/data/runs/KDP_a_Fdd2/04_phonons_rescue/collect; archive MD5SUMS 86898c7f)"
+  },
+  "Zstar_QE_ph_K_xx_yy_zz": {
+   "value": "1.15908/1.15214/1.33875",
+   "unit": "e",
+   "source": "/root/sulfa-nlo-archive/msi/runs/KDP_a_Fdd2/04_phonons_rescue_20261120/collect/ph_collect.out (md5 10a595c4; msi:/data/runs/KDP_a_Fdd2/04_phonons_rescue/collect; archive MD5SUMS 86898c7f)"
+  },
+  "Zstar_QE_ph_P_xx_yy_zz": {
+   "value": "3.04320/3.10248/3.03565",
+   "unit": "e",
+   "source": "/root/sulfa-nlo-archive/msi/runs/KDP_a_Fdd2/04_phonons_rescue_20261120/collect/ph_collect.out (md5 10a595c4; msi:/data/runs/KDP_a_Fdd2/04_phonons_rescue/collect; archive MD5SUMS 86898c7f)"
+  },
+  "Zstar_QE_ph_O_donor_xx_yy_zz": {
+   "value": "-1.97157/-1.35423/-1.21566",
+   "unit": "e",
+   "source": "/root/sulfa-nlo-archive/msi/runs/KDP_a_Fdd2/04_phonons_rescue_20261120/collect/ph_collect.out (md5 10a595c4; msi:/data/runs/KDP_a_Fdd2/04_phonons_rescue/collect; archive MD5SUMS 86898c7f)"
+  },
+  "Zstar_QE_ph_O_acceptor_xx_yy_zz": {
+   "value": "-1.39066/-2.00394/-1.24666",
+   "unit": "e",
+   "source": "/root/sulfa-nlo-archive/msi/runs/KDP_a_Fdd2/04_phonons_rescue_20261120/collect/ph_collect.out (md5 10a595c4; msi:/data/runs/KDP_a_Fdd2/04_phonons_rescue/collect; archive MD5SUMS 86898c7f)"
+  },
+  "Zstar_QE_ph_H_xx_yy_zz": {
+   "value": "1.25995/1.22982/0.27389",
+   "unit": "e",
+   "source": "/root/sulfa-nlo-archive/msi/runs/KDP_a_Fdd2/04_phonons_rescue_20261120/collect/ph_collect.out (md5 10a595c4; msi:/data/runs/KDP_a_Fdd2/04_phonons_rescue/collect; archive MD5SUMS 86898c7f)"
+  },
+  "Zstar_sum_rule_QE_ph_xx_yy_zz": {
+   "value": "-0.00455/-0.00418/-0.00496",
+   "unit": "e",
+   "source": "/root/sulfa-nlo-archive/msi/runs/KDP_a_Fdd2/04_phonons_rescue_20261120/collect/ph_collect.out (md5 10a595c4; msi:/data/runs/KDP_a_Fdd2/04_phonons_rescue/collect; archive MD5SUMS 86898c7f)"
+  },
+  "eps_ion_1064nm_QE_ph_xx_yy_zz": {
+   "value": "-0.03740/-0.03649/-0.00839",
+   "unit": "-",
+   "source": "validation/ph_rescue_20261119/results/KDP_a_Fdd2/KDP_a_Fdd2_ph_gamma_analysis.json (ph_gamma_analysis.py 07d5f3a5 on /root/sulfa-nlo-archive/msi/runs/KDP_a_Fdd2/04_phonons_rescue_20261120/collect/KDP_a_Fdd2_ph.dynG 529b91f2 + KDP_a_Fdd2_ir.out e6abbab7; msi:/data/runs/KDP_a_Fdd2/04_phonons_rescue/collect; archive MD5SUMS 86898c7f)"
+  },
+  "Delta_n_lattice_term_1064nm_QE_ph": {
+   "value": "-0.00891",
+   "unit": "-",
+   "source": "validation/ph_rescue_20261119/results/KDP_a_Fdd2/KDP_a_Fdd2_ph_gamma_analysis.json (ph_gamma_analysis.py 07d5f3a5 on /root/sulfa-nlo-archive/msi/runs/KDP_a_Fdd2/04_phonons_rescue_20261120/collect/KDP_a_Fdd2_ph.dynG 529b91f2 + KDP_a_Fdd2_ir.out e6abbab7; msi:/data/runs/KDP_a_Fdd2/04_phonons_rescue/collect; archive MD5SUMS 86898c7f)"
+  },
+  "Delta_n_lattice_term_532nm_QE_ph": {
+   "value": "-0.00213",
+   "unit": "-",
+   "source": "validation/ph_rescue_20261119/results/KDP_a_Fdd2/KDP_a_Fdd2_ph_gamma_analysis.json (ph_gamma_analysis.py 07d5f3a5 on /root/sulfa-nlo-archive/msi/runs/KDP_a_Fdd2/04_phonons_rescue_20261120/collect/KDP_a_Fdd2_ph.dynG 529b91f2 + KDP_a_Fdd2_ir.out e6abbab7; msi:/data/runs/KDP_a_Fdd2/04_phonons_rescue/collect; archive MD5SUMS 86898c7f)"
+  }
+ },
+ "eps_inf_dynG": [
+  [
+   2.399532029,
+   -8.33e-07,
+   -9.14e-07
+  ],
+  [
+   -8.3e-07,
+   2.430472387,
+   -2.5e-06
+  ],
+  [
+   -9.14e-07,
+   -2.496e-06,
+   2.27042179
+  ]
+ ],
+ "eps_inf_existing_row": "eps_inf_QE_ph_full_xx_yy_zz 2.39953/2.43047/2.27042 (7f26e32)",
+ "analysis_json_keys": {
+  "frequencies": "modes[].freq_cm1",
+  "imaginary": "imaginary_beyond_acoustic",
+  "zstar": "zstar.<K|P|O_donor|O_acceptor|H>.diag_xx_yy_zz",
+  "sum_rule": "zstar_sum_rule.sum_tensor",
+  "eps_ion": "lattice_term.<1064|532|1550>.eps_ion_diag",
+  "dn": "lattice_term.<1064|532>.n_shift_xyz[0 production, 1 expedge]"
+ }
+}

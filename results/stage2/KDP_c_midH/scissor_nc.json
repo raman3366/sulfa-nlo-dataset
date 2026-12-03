@@ -1,0 +1,100 @@
+{
+ "system": "KDP_c_midH",
+ "protocol": "NC (reports/PLAN_2026-11-16_decisions.md \u00a71, D1 option b)",
+ "nocc": 40,
+ "gap_pbe_eV": 5.7818,
+ "gap_hse_eV": 7.5599,
+ "delta_hse_eV": 1.7781,
+ "gap_qe_kopt_eV": 5.7843,
+ "gap_abinit_kopt_eV": 5.784324,
+ "abinit_kpoints": 4,
+ "qe_minus_abinit_eV": -2.4e-05,
+ "plan_6_3_check": "pass (<= 0.05 eV)",
+ "delta_nc_kset": {
+  "kset": "sub2",
+  "qe_k_reduced": [
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    -0.0,
+    -0.5
+   ],
+   [
+    -0.0,
+    -0.5,
+    0.0
+   ],
+   [
+    -0.5,
+    -0.5,
+    -0.5
+   ]
+  ],
+  "abinit_k_reduced": [
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.5,
+    0.0,
+    0.0
+   ],
+   [
+    0.5,
+    0.5,
+    0.0
+   ],
+   [
+    0.5,
+    0.5,
+    0.5
+   ]
+  ],
+  "qe_direct_gaps_eV": [
+   5.8209,
+   7.5897,
+   7.7601,
+   8.0568
+  ],
+  "abinit_direct_gaps_eV": [
+   5.82106,
+   7.5898,
+   7.760143,
+   8.057019
+  ],
+  "definition": "band-edge gap over the k-set (max HOMO, min LUMO), each code's own IBZ representatives"
+ },
+ "delta_nc_raw_eV": -2.4e-05,
+ "delta_nc_rule": "|delta_NC| < 0.0005 eV counts as 0; otherwise used as measured, rounded to 1e-4 eV (QE prints eigenvalues to 1e-4 eV; 0.0005 eV moves d by <= 0.02 %)",
+ "delta_nc_eV": 0.0,
+ "scissor_eV": 1.7781,
+ "scissor_Ha": 0.065344,
+ "scissor_plus300meV_Ha": 0.0763688,
+ "scissor_minus300meV_Ha": 0.0543192,
+ "formula": "scissor_NC = Delta_HSE^NC + delta_NC; Delta_HSE^NC = E_g(HSE06) - E_g(PBE) of one QE NC run (PBE = its first SCF); delta_NC = E_g(PBE, QE NC) - E_g(PBE, ABINIT psp8) on the k-set",
+ "sources": {
+  "qe_hse_nc": "validation/hse_nc_crosscheck/KDP_c_midH/hse_nc_e90.out",
+  "qe_hse_nc_md5": "03a0bada0dd5fc0c7ea8cccde7bbfa88",
+  "pbe_from_hse": true,
+  "delta_qe": "validation/hse_nc_crosscheck/KDP_c_midH/pbe_nc_e90.out",
+  "delta_qe_md5": "ab3becaa27ad1a05e701d76757d11a49",
+  "delta_abinit": "results/stage2/KDP_c_midH/nscf_ibzo_EIG",
+  "delta_abinit_md5": "4d7420e2b2f80ec0a9555044298c4bdf"
+ },
+ "us_comparison": {
+  "file": "results/stage2/KDP_c_midH/scissor.json",
+  "us_scissor_eV": 1.8211,
+  "us_scissor_Ha": 0.0669227,
+  "us_delta_hse_eV": 1.8499,
+  "us_qe_minus_abinit_eV": -0.0288,
+  "nc_minus_us_scissor_eV": -0.043,
+  "nc_minus_us_delta_hse_eV": -0.0718
+ },
+ "note": "Delta_HSE^NC on the production HSE k-set (4x4x4, 13 k; validation/hse_nc_crosscheck/KDP_c_midH/RESULT.md). delta_NC: QE NC PBE SCF (4x4x4 density) vs the production ABINIT k_opt NSCF (6x6x6 density, eigenvalues to 1e-5 Ha) over the 4 IBZ stars of the 2x2x2 sub-grid both grids contain; the density difference moves the KDP Gamma gap by only 0.0006 eV (PLAN 2026-11-16 \u00a71). Supersedes the 1.7493 eV figure of 15 Nov (it kept the US offset)."
+}

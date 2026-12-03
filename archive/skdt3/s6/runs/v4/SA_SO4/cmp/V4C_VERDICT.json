@@ -1,0 +1,477 @@
+{
+ "nbs": 456,
+ "limits": {
+  "eig_Ha": 1e-10,
+  "evk_rel": 1e-06,
+  "linear_rel": 1e-06,
+  "n_abs": 1e-05,
+  "forbidden_rel": 1e-06
+ },
+ "n_ops": 8,
+ "all_ops_diagonal": true,
+ "1_eigenvalues": {
+  "C1_vs_prod": {
+   "nk": 18,
+   "max_abs_diff": 2.020605904817785e-13
+  },
+  "R_vs_C1": {
+   "nk_test": 20,
+   "nk_ref": 18,
+   "direct_max": 7.51620987671231e-14,
+   "sym_max": 7.427392034742297e-14,
+   "n_direct": 18,
+   "n_sym": 2,
+   "unmatched": 0
+  },
+  "A1ref_vs_C1": {
+   "nk_test": 32,
+   "nk_ref": 18,
+   "direct_max": 0.0,
+   "sym_max": 0.0,
+   "n_direct": 28,
+   "n_sym": 4,
+   "unmatched": 0
+  },
+  "pass_direct": true,
+  "sym_max_reported": 7.427392034742297e-14
+ },
+ "2_R_star_spread": {
+  "nk": 20,
+  "stars": 18,
+  "unmatched": 0,
+  "star_sizes": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   2,
+   2
+  ],
+  "max_spread_Ha": 9.547918011776346e-15,
+  "pass_": true
+ },
+ "3_fft_warning": {
+  "files_with_warning": [],
+  "pass_": true
+ },
+ "4_evk_A3ref_vs_R": {
+  "test": [
+   "run/a3refo_1_EVK.nc",
+   "run/a3refo_2_EVK.nc",
+   "run/a3refo_3_EVK.nc"
+  ],
+  "ref": [
+   "run/r_ddk_xo_EVK.nc",
+   "run/r_ddk_yo_EVK.nc",
+   "run/r_ddk_zo_EVK.nc"
+  ],
+  "nk_test": 18,
+  "nk_ref": 20,
+  "matched": 18,
+  "unmatched": 0,
+  "matched_with_diagonal_op": 18,
+  "blocknorm_rel_nbs": 1.970592566121013e-08,
+  "worst": {
+   "k_test": [
+    0.0,
+    0.5,
+    0.0
+   ],
+   "k_ref": [
+    0.0,
+    0.5,
+    0.0
+   ],
+   "direct": true
+  },
+  "eig_max_abs_diff_nbs": 7.51620987671231e-14,
+  "pass_": true
+ },
+ "4_evk_reported": {
+  "A1ref_vs_R": {
+   "test": [
+    "run/r_ddk_xo_EVK.nc",
+    "run/r_ddk_yo_EVK.nc",
+    "run/r_ddk_zo_EVK.nc"
+   ],
+   "ref": [
+    "run/a1refo_1_EVK.nc",
+    "run/a1refo_2_EVK.nc",
+    "run/a1refo_3_EVK.nc"
+   ],
+   "nk_test": 20,
+   "nk_ref": 32,
+   "matched": 20,
+   "unmatched": 0,
+   "matched_with_diagonal_op": 20,
+   "blocknorm_rel_nbs": 1.9705926056374404e-08,
+   "worst": {
+    "k_test": [
+     0.0,
+     0.5,
+     0.0
+    ],
+    "k_ref": [
+     0.0,
+     0.5,
+     0.0
+    ],
+    "direct": true
+   },
+   "eig_max_abs_diff_nbs": 7.51620987671231e-14
+  },
+  "A3prod_vs_A3ref": {
+   "test": [
+    "run/a3o_1_EVK.nc",
+    "run/a3o_2_EVK.nc",
+    "run/a3o_3_EVK.nc"
+   ],
+   "ref": [
+    "run/a3refo_1_EVK.nc",
+    "run/a3refo_2_EVK.nc",
+    "run/a3refo_3_EVK.nc"
+   ],
+   "nk_test": 18,
+   "nk_ref": 18,
+   "matched": 18,
+   "unmatched": 0,
+   "matched_with_diagonal_op": 18,
+   "blocknorm_rel_nbs": 3.326881095210786e-08,
+   "worst": {
+    "k_test": [
+     0.0,
+     0.5,
+     0.0
+    ],
+    "k_ref": [
+     0.0,
+     0.5,
+     0.0
+    ],
+    "direct": true
+   },
+   "eig_max_abs_diff_nbs": 2.020605904817785e-13
+  }
+ },
+ "5_optic_vs_R": {
+  "pairs": {
+   "A3ref": {
+    "verdict": "PASS",
+    "missing": [],
+    "checks": {
+     "linear_text": [
+      3.2599571320193905e-07,
+      1e-06,
+      true
+     ],
+     "linear_nc": [
+      2.4722959095256918e-09,
+      1e-06,
+      true
+     ],
+     "n": [
+      0.0,
+      1e-05,
+      true
+     ],
+     "dn": [
+      0.0,
+      1e-05,
+      true
+     ],
+     "n_nc": [
+      2.731290749125037e-10,
+      1e-05,
+      true
+     ],
+     "dn_nc": [
+      4.5355275091196745e-11,
+      1e-05,
+      true
+     ]
+    }
+   },
+   "A1ref": {
+    "verdict": "PASS",
+    "missing": [],
+    "checks": {
+     "linear_text": [
+      3.2599571320193905e-07,
+      1e-06,
+      true
+     ],
+     "linear_nc": [
+      2.4722606696199876e-09,
+      1e-06,
+      true
+     ],
+     "n": [
+      0.0,
+      1e-05,
+      true
+     ],
+     "dn": [
+      0.0,
+      1e-05,
+      true
+     ],
+     "n_nc": [
+      2.7313906691972534e-10,
+      1e-05,
+      true
+     ],
+     "dn_nc": [
+      4.535283260054257e-11,
+      1e-05,
+      true
+     ]
+    }
+   },
+   "A3prod_gsr": {
+    "verdict": "PASS",
+    "missing": [],
+    "checks": {
+     "linear_text": [
+      3.48508679057219e-07,
+      1e-06,
+      true
+     ],
+     "linear_nc": [
+      3.318280695479614e-09,
+      1e-06,
+      true
+     ],
+     "n": [
+      0.0,
+      1e-05,
+      true
+     ],
+     "dn": [
+      0.0,
+      1e-05,
+      true
+     ],
+     "n_nc": [
+      2.6037150213653604e-10,
+      1e-05,
+      true
+     ],
+     "dn_nc": [
+      3.1701619107593615e-10,
+      1e-05,
+      true
+     ]
+    }
+   }
+  },
+  "forbidden_components": {
+   "R": {
+    "components": {
+     "11": 7.149305135764029,
+     "22": 3.7553614827106347,
+     "33": 8.467394776429584,
+     "23": 0.0,
+     "13": 0.0,
+     "12": 0.0
+    },
+    "offdiag_rel": {
+     "23": 0.0,
+     "13": 0.0,
+     "12": 0.0
+    },
+    "max_offdiag_rel": 0.0
+   },
+   "A3ref": {
+    "components": {
+     "11": 7.149305144986028,
+     "22": 3.75536148365557,
+     "33": 8.46739477037444,
+     "23": 0.0,
+     "13": 0.0,
+     "12": 0.0
+    },
+    "offdiag_rel": {
+     "23": 0.0,
+     "13": 0.0,
+     "12": 0.0
+    },
+    "max_offdiag_rel": 0.0
+   },
+   "A1ref": {
+    "components": {
+     "11": 7.149305144985856,
+     "22": 3.75536148365572,
+     "33": 8.467394770374792,
+     "23": 0.0,
+     "13": 0.0,
+     "12": 0.0
+    },
+    "offdiag_rel": {
+     "23": 0.0,
+     "13": 0.0,
+     "12": 0.0
+    },
+    "max_offdiag_rel": 0.0
+   },
+   "A3prod_gsr": {
+    "components": {
+     "11": 7.149305142511529,
+     "22": 3.7553614802305533,
+     "33": 8.467394775508499,
+     "23": 0.0,
+     "13": 0.0,
+     "12": 0.0
+    },
+    "offdiag_rel": {
+     "23": 0.0,
+     "13": 0.0,
+     "12": 0.0
+    },
+    "max_offdiag_rel": 0.0
+   }
+  },
+  "pass_": true
+ },
+ "6_A3prod_gsr_vs_wfk": {
+  "text_identical": {
+   "0001_0002-linopt.out": true,
+   "0001_0001-linopt.out": true,
+   "0002_0002-linopt.out": true,
+   "0002_0003-linopt.out": true,
+   "0001_0003-linopt.out": true,
+   "0003_0003-linopt.out": true
+  },
+  "nc_max_abs_diff": {
+   "complex": 0.0,
+   "symbol_length": 0.0,
+   "character_string_length": 0.0,
+   "number_of_cartesian_directions": 0.0,
+   "number_of_reduced_dimensions": 0.0,
+   "number_of_vectors": 0.0,
+   "one": 0.0,
+   "two": 0.0,
+   "three": 0.0,
+   "four": 0.0,
+   "five": 0.0,
+   "six": 0.0,
+   "seven": 0.0,
+   "eight": 0.0,
+   "nine": 0.0,
+   "ten": 0.0,
+   "fnlen": 0.0,
+   "max_number_of_states": 0.0,
+   "number_of_atoms": 0.0,
+   "number_of_atom_species": 0.0,
+   "number_of_components": 0.0,
+   "number_of_kpoints": 0.0,
+   "number_of_spinor_components": 0.0,
+   "number_of_spins": 0.0,
+   "number_of_symmetry_operations": 0.0,
+   "npsp": 0.0,
+   "codvsnlen": 0.0,
+   "psptitlen": 0.0,
+   "number_of_grid_points_vector1": 0.0,
+   "number_of_grid_points_vector2": 0.0,
+   "number_of_grid_points_vector3": 0.0,
+   "nshiftk_orig": 0.0,
+   "nshiftk": 0.0,
+   "bantot": 0.0,
+   "md5_slen": 0.0,
+   "primitive_vectors": 0.0,
+   "reduced_symmetry_matrices": 0.0,
+   "reduced_symmetry_translations": 0.0,
+   "atom_species": 0.0,
+   "reduced_atom_positions": 0.0,
+   "atomic_numbers": 0.0,
+   "symafm": 0.0,
+   "reduced_coordinates_of_kpoints": 0.0,
+   "kpoint_weights": 0.0,
+   "number_of_states": 0.0,
+   "eigenvalues": 0.0,
+   "occupations": 0.0,
+   "number_of_electrons": 0.0,
+   "fermi_energy": 0.0,
+   "smearing_width": 0.0,
+   "date": 0.0,
+   "ixc": 0.0,
+   "intxc": 0.0,
+   "occopt": 0.0,
+   "pertcase": 0.0,
+   "headform": 0.0,
+   "fform": 0.0,
+   "usepaw": 0.0,
+   "usewvl": 0.0,
+   "ecut_eff": 0.0,
+   "ecutdg": 0.0,
+   "ecutsm": 0.0,
+   "etot": 0.0,
+   "residm": 0.0,
+   "stmbias": 0.0,
+   "tphysel": 0.0,
+   "tsmear": 0.0,
+   "istwfk": 0.0,
+   "pspcod": 0.0,
+   "pspdat": 0.0,
+   "pspso": 0.0,
+   "pspxc": 0.0,
+   "qptn": 0.0,
+   "so_psp": 0.0,
+   "zionpsp": 0.0,
+   "znuclpsp": 0.0,
+   "lmn_size": 0.0,
+   "kinetic_energy_cutoff": 0.0,
+   "number_of_coefficients": 0.0,
+   "kptopt": 0.0,
+   "pawcpxocc": 0.0,
+   "icoulomb": 0.0,
+   "nelect": 0.0,
+   "charge": 0.0,
+   "kptrlatt_orig": 0.0,
+   "kptrlatt": 0.0,
+   "shiftk_orig": 0.0,
+   "shiftk": 0.0,
+   "amu": 0.0,
+   "number_of_atom_pseudopotentials": 0.0,
+   "space_group": 0.0,
+   "time_reversal": 0.0,
+   "use_antiferromagnetic_symmetries": 0.0,
+   "atomic_mass_units": 0.0,
+   "valence_charges": 0.0,
+   "symrel_cart": 0.0,
+   "indsym": 0.0,
+   "ngkpt_nshiftk": 0.0,
+   "monkhorst_pack_folding": 0.0,
+   "extrael": 0.0,
+   "ngkpt_shiftk": 0.0,
+   "ntemp": 0.0,
+   "nomega": 0.0,
+   "linopt_ncomp": 0.0,
+   "do_antiresonant": 0.0,
+   "do_ep_renorm": 0.0,
+   "nband_sum": 0.0,
+   "broadening": 0.0,
+   "domega": 0.0,
+   "maxomega": 0.0,
+   "scissor": 0.0,
+   "tolerance": 0.0,
+   "wmesh": 0.0,
+   "linopt_components": 0.0,
+   "linopt_epsilon": 0.0
+  },
+  "missing": [],
+  "pass_": true
+ },
+ "V4C_verdict": "PASS"
+}

@@ -1,0 +1,1129 @@
+{
+ "csv": "candidate_rows.csv",
+ "csv_md5": "5d631031482814b76df9843ace9202dd",
+ "commit": "74f9372",
+ "date": "2026-12-01",
+ "n_rows": 62,
+ "n_pending": 22,
+ "inputs": {
+  "conv/optb88/SA_NO3/scissor/delta_nc/gamma_pbeo_GSR_eigenvalues.txt": "4ad62a348100f408588acf2f31e82d74",
+  "conv/optb88/SA_NO3/scissor/nc_hse/hse_nc_e90.out": "6a7408d3e58d902fedf77146e20a8c94",
+  "conv/optb88/SA_NO3/scissor_nc.json": "10559bb75e19353245f10fe5191f3e3a",
+  "reports/decisions/2026-12-01_G8_ruling.md": "71e2dd752c0528b29569c1508280d864",
+  "reports/item36_20261129/c/GATES_G0_G6.md": "ae78fa2a3b56c7989ed6f368331f8ce7",
+  "reports/item36_20261129/c/c1_delta/delta_geom.json": "3bea911408f89e6ceaaaf739d49e8bf0",
+  "reports/item36_20261129/c/c1_g7/evk_gsr_md5_check.txt": "5253aed59bbab170eff87fb71bf3ce39",
+  "reports/item36_20261129/c/c1_g7/g7_summary.json": "2cf59379f0e488943585fcd0d4d0f8b3",
+  "reports/item36_20261129/c/c1_g8/delta_geom_nbs462_vs_924.txt": "e1798fb5655b49d9682cd4f1ef4fe62c",
+  "reports/item36_20261129/c/c1_g8/scan_SA_NO3_optb88_steps.json": "48445e70b2e01a50531b171bf68a114e",
+  "reports/item36_20261129/c/c1_lin/lin1550.json": "3322e25c6b754b479c1066a018fea17f",
+  "reports/item36_20261129/c/c1_pm/pm_lf_optb88.json": "9f138636beef6ac7df59180f1c552e2b",
+  "reports/item36_20261129/c/c1_pm/san_phase_matched_O1.json": "b0f7d970d85c9057036ceed06e28edf8",
+  "reports/item36_20261129/c/c1_pm/san_phase_matched_O2.json": "e4978e8d6939b1fdb93dbad306cca968",
+  "reports/item36_20261129/c/c1_powder/powder_kdpb.json": "dc1fd438d136c9b762adbcb61a995ec6",
+  "reports/item36_20261129/c/c1_powder/san_powder_benchmark_O1.json": "23d455b046dfe18c8fb2621976f506f8",
+  "reports/item36_20261129/c/c1_powder/san_powder_benchmark_O2.json": "a6d5a26ef82fa04b42fef667139becdb",
+  "reports/item36_20261129/c/c1_q2/q2_range.json": "f44a82988bccfbb8de85554f75b103f1",
+  "reports/item36_20261129/c/delta_geom.py": "74a16902732eba2c2307ee632bdfd409",
+  "reports/item36_20261129/c/g7_extra.py": "0fe26b9508c686a811a0b464df176a87",
+  "reports/item36_20261129/c/g8_evidence/o4_analysis/scan_SA_NO3_optb88_462_693_924_steps.json": "aaff32746c1e1133aa475134753773c0",
+  "reports/item36_20261129/c/lin1550.py": "45b7dfd801e60d0fea670246ffb7d18b",
+  "reports/item36_20261129/c/pm_lf_optb88.py": "be1507cc55f0b5ed3f026b218eb65630",
+  "reports/item36_20261129/c/powder_kdpb.py": "0c91377f0ae1e17e9ac8b2d056ad94f9",
+  "reports/item36_20261129/c/q2_range.py": "0c890514f67ebd01b94696d50f3cb131",
+  "results/stage1/SA_NO3/relax_optb88.out": "9eefe38ace0856710cbbb287b2002221",
+  "results/stage2/SA_NO3/scissor_nc.json": "50481a5951658ffa7f858c3721b72183",
+  "results/stage3/SA_NO3/optb88_ar1083/nband_scan_summary.json": "2c34881d4adf89a425dbb61c9a31dfe5",
+  "results/stage3/SA_NO3/optb88_ar1083/optic_hse.in": "73b8d178da101785752b9d8d7e0852cd",
+  "results/stage3/SA_NO3/optb88_ar1083/optic_hse_analysis.json": "0a72bfa6aa23c77e557e8ebebfea0506",
+  "results/stage3/SA_NO3/optb88_ar1083/optic_hse_nbs462.in": "acaf1dfe3ecd3bac965ebfada662734d",
+  "results/stage3/SA_NO3/optb88_ar1083/optic_hse_nbs462_analysis.json": "7bbced3b370fdf5101aff2e15570d417",
+  "results/stage3/SA_NO3/optb88_ar1083/optic_hse_prodsc.in": "f8e13d8f82a2e7763af8d82fb0398a1d",
+  "results/stage3/SA_NO3/optb88_ar1083/optic_hse_prodsc_analysis.json": "109e214ad71181157006ce90ac0fcef4",
+  "results/stage3/SA_NO3/production_ar1083/optic_hse_analysis.json": "81730d4eb02993f24fc9bddac0eae84f",
+  "results/stage3/SA_NO3/production_ar1083/optic_hse_minus300meV_analysis.json": "3e10a96f4b2291659fcebb2f95b1f1b4",
+  "results/stage3/SA_NO3/production_ar1083/optic_hse_plus300meV_analysis.json": "bc4fd850ee96b196f32cb2e2cff0a483",
+  "results/summary.csv": "b4bd79eeecee25014b6b27d243d2d6cb",
+  "scripts/gonogo_table.py": "98fe353514acb5f5b6b135d981515c44",
+  "scripts/make_ar1083_inputs.py": "45cac5082ffcbe30edef82a171ddc306",
+  "scripts/nband_scan_summary.py": "6a991b5be4c6b9075a94e64343c98718",
+  "scripts/optic_analysis.py": "f0726aba799e893061f3ff2c8b2d96e2",
+  "scripts/optics_tools.py": "1196a3febe8477ecc1b953755cdfc899",
+  "validation/optic1083/p6/kdpb_benchmarks.json": "e956cd44a205e2b4834f823a93d12dbd",
+  "validation/optic1083/reruns/check_rerun.py": "317c0a9b87f58f354d33318e2b0fe204",
+  "validation/optic1083/reruns/scan_SA_NO3_ar1083_steps.json": "91769996483919287410e46524297de2",
+  "validation/optic1083/reruns/scan_doubling.py": "4f3c514458e44f0cf7d71a0cc4d3943a",
+  "validation/optic1083/s18/san_phase_matched.json": "d7853ff522140525edda77e948ab7bdb",
+  "validation/optic1083/s18/san_phase_matched.py": "abeb0eb374df2c20075eb0d37b45f6ef",
+  "validation/optic1083/s18/san_pm_lf.json": "c2aac38f6f732a63ca3e8bd3e74bb99c",
+  "validation/optic1083/s18/san_pm_lf.py": "a87e936a4062bdf704bfe06cc14cf450",
+  "validation/optic1083/s18/san_powder_benchmark.json": "9ae95f520d2955cc0169a3bd7a392928",
+  "validation/optic1083/s18/san_powder_benchmark.py": "efd951c43b4a9ec7cefab1d5bda4cd44"
+ },
+ "scripts": {
+  "optic_analysis": "scripts/optic_analysis.py",
+  "nband_scan_summary": "scripts/nband_scan_summary.py",
+  "scan_doubling": "validation/optic1083/reruns/scan_doubling.py",
+  "check_rerun": "validation/optic1083/reruns/check_rerun.py",
+  "san_powder_benchmark": "validation/optic1083/s18/san_powder_benchmark.py",
+  "optics_tools": "scripts/optics_tools.py",
+  "san_phase_matched": "validation/optic1083/s18/san_phase_matched.py",
+  "san_pm_lf": "validation/optic1083/s18/san_pm_lf.py",
+  "gonogo_table": "scripts/gonogo_table.py",
+  "make_ar1083_inputs": "scripts/make_ar1083_inputs.py",
+  "lin1550": "reports/item36_20261129/c/lin1550.py",
+  "q2_range": "reports/item36_20261129/c/q2_range.py",
+  "powder_kdpb": "reports/item36_20261129/c/powder_kdpb.py",
+  "pm_lf_optb88": "reports/item36_20261129/c/pm_lf_optb88.py",
+  "delta_geom": "reports/item36_20261129/c/delta_geom.py",
+  "g7_extra": "reports/item36_20261129/c/g7_extra.py"
+ },
+ "rows": [
+  {
+   "n": 1,
+   "quantity": "E_gap_Gamma_PBE_NC_optB88geom_ar1083",
+   "value": "3.6681",
+   "unit": "eV",
+   "pending": false,
+   "fields": [
+    [
+     "conv/optb88/SA_NO3/scissor_nc.json",
+     "gap_pbe_eV; gap_abinit_kopt_eV (note)"
+    ],
+    [
+     "conv/optb88/SA_NO3/scissor/nc_hse/hse_nc_e90.out",
+     "first 'highest occupied, lowest unoccupied level' line (note)"
+    ],
+    [
+     "results/stage2/SA_NO3/scissor_nc.json",
+     "gap_pbe_eV, gap_abinit_kopt_eV (production, note)"
+    ],
+    [
+     "reports/item36_20261129/c/c1_delta/delta_geom.json",
+     "rows['E_g(PBE, QE NC, Gamma)'].delta_O1 (note)"
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "quantity": "E_gap_Gamma_HSE06_NC_optB88geom_ar1083",
+   "value": "5.3035",
+   "unit": "eV",
+   "pending": false,
+   "fields": [
+    [
+     "conv/optb88/SA_NO3/scissor_nc.json",
+     "gap_hse_eV"
+    ],
+    [
+     "conv/optb88/SA_NO3/scissor/nc_hse/hse_nc_e90.out",
+     "last 'highest occupied' and 'dexx' lines (note)"
+    ],
+    [
+     "results/stage2/SA_NO3/scissor_nc.json",
+     "gap_hse_eV (note)"
+    ],
+    [
+     "reports/item36_20261129/c/c1_delta/delta_geom.json",
+     "rows['E_g(HSE06, QE NC, Gamma)'].delta_O1 (note)"
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "quantity": "Delta_HSE_NC_optB88geom_ar1083",
+   "value": "1.6354",
+   "unit": "eV",
+   "pending": false,
+   "fields": [
+    [
+     "conv/optb88/SA_NO3/scissor_nc.json",
+     "delta_hse_eV; us_comparison (note)"
+    ],
+    [
+     "results/stage2/SA_NO3/scissor_nc.json",
+     "delta_hse_eV (note)"
+    ],
+    [
+     "reports/item36_20261129/c/c1_delta/delta_geom.json",
+     "rows['Delta_HSE^NC = HSE - PBE'].delta_O1 (note)"
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "quantity": "delta_NC_optB88geom_ar1083",
+   "value": "0",
+   "unit": "eV",
+   "pending": false,
+   "fields": [
+    [
+     "conv/optb88/SA_NO3/scissor_nc.json",
+     "delta_nc_eV (raw delta_nc_raw_eV, rule delta_nc_rule, plan_6_3_check: note)"
+    ],
+    [
+     "results/stage2/SA_NO3/scissor_nc.json",
+     "delta_nc_raw_eV (note)"
+    ]
+   ]
+  },
+  {
+   "n": 5,
+   "quantity": "scissor_NC_optB88geom_ar1083",
+   "value": "1.6354",
+   "unit": "eV",
+   "pending": false,
+   "fields": [
+    [
+     "conv/optb88/SA_NO3/scissor_nc.json",
+     "scissor_eV; scissor_Ha, scissor_plus300meV_Ha, scissor_minus300meV_Ha (note)"
+    ],
+    [
+     "results/stage2/SA_NO3/scissor_nc.json",
+     "scissor_eV, scissor_Ha (note)"
+    ],
+    [
+     "reports/item36_20261129/c/c1_delta/delta_geom.json",
+     "rows['scissor_NC (eV)'].delta_O1 (note)"
+    ]
+   ]
+  },
+  {
+   "n": 6,
+   "quantity": "Re_d_1064nm_d11_d12_d13_d15_d24_d26_d31_d32_d33_d35_optB88geom_ar1083",
+   "value": "-1.0315/0.8092/-0.3685/-0.6335/-0.4908/0.6751/-0.6121/-0.5181/0.8658/-0.5305",
+   "unit": "pm/V",
+   "pending": true,
+   "fields": [
+    [
+     "results/stage3/SA_NO3/optb88_ar1083/optic_hse_analysis.json",
+     "results[0].chi2.at['1064'].d_pm_V[dij][0]"
+    ],
+    [
+     "results/stage3/SA_NO3/production_ar1083/optic_hse_analysis.json",
+     "results[0].chi2.at['1064'].d_pm_V[dij][0] (production, note)"
+    ],
+    [
+     "results/stage3/SA_NO3/optb88_ar1083/optic_hse_prodsc_analysis.json",
+     "results[0].chi2.at['1064'].d_pm_V[dij][0] (O2, note)"
+    ]
+   ]
+  },
+  {
+   "n": 7,
+   "quantity": "max_abs_d_1064nm_optB88geom_ar1083",
+   "value": "1.0317",
+   "unit": "pm/V",
+   "pending": true,
+   "fields": [
+    [
+     "results/stage3/SA_NO3/optb88_ar1083/optic_hse_analysis.json",
+     "results[0].chi2.at['1064'].max_abs_d_pm_V, max_abs_d_component"
+    ],
+    [
+     "reports/item36_20261129/c/c1_delta/delta_geom.json",
+     "rows['max|d| 1064 nm'] (production, O2, delta_O1, delta_O2: note)"
+    ],
+    [
+     "reports/item36_20261129/c/c1_powder/san_powder_benchmark_O1.json",
+     "points['1064'].KDP_a.d36_t_Re, max_abs_d_over_d36 (note)"
+    ],
+    [
+     "reports/item36_20261129/c/c1_powder/powder_kdpb.json",
+     "samples.O1.vs_KDP_b_ice['1064'].d36_t_Re_kdp, max_abs_d_over_d36 (note)"
+    ],
+    [
+     "reports/item36_20261129/c/c1_delta/delta_geom.json",
+     "G8.points['1064'] (note)"
+    ],
+    [
+     "reports/item36_20261129/c/c1_g8/delta_geom_nbs462_vs_924.txt",
+     "line 'max|d| 1064:' (note)"
+    ],
+    [
+     "reports/item36_20261129/c/c1_g7/g7_summary.json",
+     "runs.O1.plan3.omega0_worst, limit (note)"
+    ]
+   ]
+  },
+  {
+   "n": 8,
+   "quantity": "Re_d_1550nm_d11_d12_d13_d15_d24_d26_d31_d32_d33_d35_optB88geom_ar1083",
+   "value": "-0.9596/0.7646/-0.3286/-0.5626/-0.4321/0.6333/-0.5459/-0.4528/0.8031/-0.4832",
+   "unit": "pm/V",
+   "pending": false,
+   "fields": [
+    [
+     "results/stage3/SA_NO3/optb88_ar1083/optic_hse_analysis.json",
+     "results[0].chi2.at['1550'].d_pm_V[dij][0]"
+    ],
+    [
+     "results/stage3/SA_NO3/production_ar1083/optic_hse_analysis.json",
+     "results[0].chi2.at['1550'].d_pm_V[dij][0] (production, note)"
+    ],
+    [
+     "results/stage3/SA_NO3/optb88_ar1083/optic_hse_prodsc_analysis.json",
+     "results[0].chi2.at['1550'].d_pm_V[dij][0] (O2, note)"
+    ]
+   ]
+  },
+  {
+   "n": 9,
+   "quantity": "max_abs_d_1550nm_optB88geom_ar1083",
+   "value": "0.9597",
+   "unit": "pm/V",
+   "pending": false,
+   "fields": [
+    [
+     "results/stage3/SA_NO3/optb88_ar1083/optic_hse_analysis.json",
+     "results[0].chi2.at['1550'].max_abs_d_pm_V, max_abs_d_component"
+    ],
+    [
+     "reports/item36_20261129/c/c1_delta/delta_geom.json",
+     "rows['max|d| 1550 nm'] (production, O2, delta_O1, delta_O2: note)"
+    ],
+    [
+     "reports/item36_20261129/c/c1_powder/san_powder_benchmark_O1.json",
+     "points['1550'].KDP_a.d36_t_Re, max_abs_d_over_d36 (note)"
+    ],
+    [
+     "reports/item36_20261129/c/c1_powder/powder_kdpb.json",
+     "samples.O1.vs_KDP_b_ice['1550'].d36_t_Re_kdp, max_abs_d_over_d36 (note)"
+    ],
+    [
+     "reports/item36_20261129/c/c1_delta/delta_geom.json",
+     "G8.points['1550'] (note)"
+    ],
+    [
+     "reports/item36_20261129/c/c1_g8/delta_geom_nbs462_vs_924.txt",
+     "line 'max|d| 1550:' (note)"
+    ],
+    [
+     "reports/item36_20261129/c/c1_g7/g7_summary.json",
+     "runs.O1.plan3.omega0_worst, limit (note)"
+    ]
+   ]
+  },
+  {
+   "n": 10,
+   "quantity": "Re_d_lowest_omega_d11_d12_d13_d15_d24_d26_d31_d32_d33_d35_optB88geom_ar1083",
+   "value": "-0.9032/0.7284/-0.2981/-0.5087/-0.3879/0.5996/-0.4956/-0.4040/0.7538/-0.4468",
+   "unit": "pm/V",
+   "pending": false,
+   "fields": [
+    [
+     "results/stage3/SA_NO3/optb88_ar1083/optic_hse_analysis.json",
+     "results[0].chi2.static.d_pm_V[dij][0]"
+    ],
+    [
+     "results/stage3/SA_NO3/production_ar1083/optic_hse_analysis.json",
+     "results[0].chi2.static.d_pm_V[dij][0] (production, note)"
+    ],
+    [
+     "results/stage3/SA_NO3/optb88_ar1083/optic_hse_prodsc_analysis.json",
+     "results[0].chi2.static.d_pm_V[dij][0] (O2, note)"
+    ]
+   ]
+  },
+  {
+   "n": 11,
+   "quantity": "max_abs_d_lowest_omega_optB88geom_ar1083",
+   "value": "0.9032",
+   "unit": "pm/V",
+   "pending": false,
+   "fields": [
+    [
+     "results/stage3/SA_NO3/optb88_ar1083/optic_hse_analysis.json",
+     "results[0].chi2.static.max_abs_d_pm_V, max_abs_d_component"
+    ],
+    [
+     "reports/item36_20261129/c/c1_delta/delta_geom.json",
+     "rows['max|d| lowest omega 0.008163 eV'] (production, O2, delta_O1, delta_O2: note)"
+    ],
+    [
+     "reports/item36_20261129/c/c1_powder/san_powder_benchmark_O1.json",
+     "points['static'].KDP_a.d36_t_Re, max_abs_d_over_d36 (note)"
+    ],
+    [
+     "reports/item36_20261129/c/c1_powder/powder_kdpb.json",
+     "samples.O1.vs_KDP_b_ice['static'].d36_t_Re_kdp, max_abs_d_over_d36 (note)"
+    ],
+    [
+     "reports/item36_20261129/c/c1_delta/delta_geom.json",
+     "G8.points['static'] (note)"
+    ],
+    [
+     "reports/item36_20261129/c/c1_g8/delta_geom_nbs462_vs_924.txt",
+     "line 'max|d| static:' (note)"
+    ],
+    [
+     "reports/item36_20261129/c/c1_g7/g7_summary.json",
+     "runs.O1.plan3.omega0_worst, limit (note)"
+    ]
+   ]
+  },
+  {
+   "n": 12,
+   "quantity": "Kleinman_spread_lowest_omega_optB88geom_ar1083",
+   "value": "33.3",
+   "unit": "%",
+   "pending": false,
+   "fields": [
+    [
+     "results/stage3/SA_NO3/optb88_ar1083/optic_hse_analysis.json",
+     "results[0].chi2.kleinman_lowest_omega[].spread (largest), re_chi_pm_V"
+    ],
+    [
+     "reports/item36_20261129/c/c1_delta/delta_geom.json",
+     "rows['Kleinman spread .. (lowest omega)'] (production, O2, delta: note)"
+    ],
+    [
+     "results/stage3/SA_NO3/optb88_ar1083/nband_scan_summary.json",
+     "runs[0].kleinman (O3, note); runs[1].kleinman_worst (check)"
+    ]
+   ]
+  },
+  {
+   "n": 13,
+   "quantity": "Delta_n_532nm_optB88geom_ar1083",
+   "value": "0.20876",
+   "unit": "-",
+   "pending": false,
+   "fields": [
+    [
+     "results/stage3/SA_NO3/optb88_ar1083/optic_hse_analysis.json",
+     "results[0].linear.at['532'].delta_n; n_principal (note)"
+    ],
+    [
+     "reports/item36_20261129/c/c1_delta/delta_geom.json",
+     "rows['Delta n 532 nm'], rows['n1..3 532 nm'] (production, O2, delta: note)"
+    ]
+   ]
+  },
+  {
+   "n": 14,
+   "quantity": "Delta_n_546nm_optB88geom_ar1083",
+   "value": "0.20748",
+   "unit": "-",
+   "pending": false,
+   "fields": [
+    [
+     "results/stage3/SA_NO3/optb88_ar1083/optic_hse_analysis.json",
+     "results[0].linear.at['546'].delta_n; n_principal (note)"
+    ],
+    [
+     "reports/item36_20261129/c/c1_delta/delta_geom.json",
+     "rows['Delta n 546 nm'], rows['n1..3 546 nm'] (production, O2, delta: note)"
+    ]
+   ]
+  },
+  {
+   "n": 15,
+   "quantity": "Delta_n_1064nm_optB88geom_ar1083",
+   "value": "0.19137",
+   "unit": "-",
+   "pending": false,
+   "fields": [
+    [
+     "results/stage3/SA_NO3/optb88_ar1083/optic_hse_analysis.json",
+     "results[0].linear.at['1064'].delta_n; n_principal (note)"
+    ],
+    [
+     "reports/item36_20261129/c/c1_delta/delta_geom.json",
+     "rows['Delta n 1064 nm'], rows['n1..3 1064 nm'] (production, O2, delta: note)"
+    ]
+   ]
+  },
+  {
+   "n": 16,
+   "quantity": "Delta_n_1550nm_optB88geom_ar1083",
+   "value": "0.18864",
+   "unit": "-",
+   "pending": false,
+   "fields": [
+    [
+     "reports/item36_20261129/c/c1_lin/lin1550.json",
+     "runs.O1.at_1550.delta_n; n_principal (note)"
+    ],
+    [
+     "reports/item36_20261129/c/c1_delta/delta_geom.json",
+     "rows['Delta n 1550 nm'], rows['n1..3 1550 nm'] (production, O2, delta: note)"
+    ]
+   ]
+  },
+  {
+   "n": 17,
+   "quantity": "Delta_n_static_IPA_optB88geom_ar1083",
+   "value": "0.18627",
+   "unit": "-",
+   "pending": false,
+   "fields": [
+    [
+     "results/stage3/SA_NO3/optb88_ar1083/optic_hse_analysis.json",
+     "results[0].linear.at['lowest_omega'].delta_n; n_principal (note)"
+    ],
+    [
+     "reports/item36_20261129/c/c1_delta/delta_geom.json",
+     "rows['Delta n static (lowest omega)'], rows['n1..3 static (lowest omega)'] (production, O2, delta: note)"
+    ]
+   ]
+  },
+  {
+   "n": 18,
+   "quantity": "Delta_n_546nm_apparent_principal_cuts_optB88geom_ar1083",
+   "value": "0.01560/0.19187/0.20748",
+   "unit": "-",
+   "pending": false,
+   "fields": [
+    [
+     "reports/item36_20261129/c/c1_q2/q2_range.json",
+     "runs.O1.cuts; n, axes_columns, Vz_deg, window, ok (note)"
+    ],
+    [
+     "reports/item36_20261129/c/c1_q2/q2_range.json",
+     "runs.prod.cuts, runs.O2.cuts (note)"
+    ],
+    [
+     "reports/item36_20261129/c/c1_delta/delta_geom.json",
+     "rows['Q2 apparent Delta n span ..'] (note)"
+    ]
+   ]
+  },
+  {
+   "n": 19,
+   "quantity": "powder_SHG_x_KDP_1064nm_optB88geom_ar1083",
+   "value": "6.44",
+   "unit": "x KDP",
+   "pending": true,
+   "fields": [
+    [
+     "reports/item36_20261129/c/c1_powder/san_powder_benchmark_O1.json",
+     "points['1064'].powder_ratio; points['1550'|'static'].powder_ratio, powder_ratio_complex, powder_ratio_perp, ratio_to_measured, SA_NO3/KDP_a.d_par2 (note)"
+    ],
+    [
+     "reports/item36_20261129/c/c1_delta/delta_geom.json",
+     "rows['powder ratio x KDP_a 1064 nm'] (production, O2, delta: note)"
+    ]
+   ]
+  },
+  {
+   "n": 20,
+   "quantity": "powder_SHG_x_KDP_b_1064nm_optB88geom_ar1083",
+   "value": "6.85",
+   "unit": "x KDP",
+   "pending": true,
+   "fields": [
+    [
+     "reports/item36_20261129/c/c1_powder/powder_kdpb.json",
+     "samples.O1.vs_KDP_b_ice['1064'].powder_ratio; ['1550'|'static'].powder_ratio, powder_ratio_with_Im, powder_ratio_perp, ratio_to_measured, d_par2_sample/_kdp (note)"
+    ],
+    [
+     "reports/item36_20261129/c/c1_delta/delta_geom.json",
+     "rows['powder ratio x KDP_b 1064 nm'] (production, O2, delta: note)"
+    ]
+   ]
+  },
+  {
+   "n": 21,
+   "quantity": "powder_SHG_PM_x_KDP_a_1064nm_IPA_optB88geom_ar1083",
+   "value": "0.734",
+   "unit": "x KDP",
+   "pending": true,
+   "fields": [
+    [
+     "reports/item36_20261129/c/c1_pm/san_phase_matched_O1.json",
+     "ratios['SA_NO3/KDP_a_Fdd2'].total; type_I, type_II, total_*, vs_measured, ratios['SA_NO3/KDP_a_42m'|'.._42m_nexp'|'KDP_exp'].total (note)"
+    ],
+    [
+     "reports/item36_20261129/c/c1_delta/delta_geom.json",
+     "rows['PM ratio IPA SA_NO3/KDP_a_Fdd2'] (production, O2, delta: note)"
+    ]
+   ]
+  },
+  {
+   "n": 22,
+   "quantity": "powder_SHG_PM_x_KDP_a_1064nm_LF_static_mul_optB88geom_ar1083",
+   "value": "0.860",
+   "unit": "x KDP",
+   "pending": true,
+   "fields": [
+    [
+     "reports/item36_20261129/c/c1_pm/pm_lf_optb88.json",
+     "samples.O1.ratios['LFmul (dfpt axes)/KDP_a_Fdd2 LFmul'].total; type_I, type_II, total_meridian, vs_measured, ratios['LFmul (ipa axes)/KDP_a_Fdd2 LFmul'|'LFadd (dfpt axes)/KDP_a_Fdd2 LFadd'].total (note)"
+    ],
+    [
+     "reports/item36_20261129/c/c1_pm/pm_lf_optb88.json",
+     "label, production_factors.dfpt, lf_crystals[..].own_ipa_axes_vs_production_lf_axes_deg, control (note)"
+    ],
+    [
+     "reports/item36_20261129/c/c1_delta/delta_geom.json",
+     "rows['PM ratio LFmul SA_NO3/KDP_a_Fdd2 (DFPT axes, main; production LF factors reused)'] (production, O2, delta: note)"
+    ]
+   ]
+  },
+  {
+   "n": 23,
+   "quantity": "powder_SHG_PM_x_KDP_a_1064nm_LF_static_add_optB88geom_ar1083",
+   "value": "0.826",
+   "unit": "x KDP",
+   "pending": true,
+   "fields": [
+    [
+     "reports/item36_20261129/c/c1_pm/pm_lf_optb88.json",
+     "samples.O1.ratios['LFadd (dfpt axes)/KDP_a_Fdd2 LFadd'].total; type_I, type_II, total_meridian, vs_measured, ratios['LFadd (ipa axes)/KDP_a_Fdd2 LFadd'|'LFmul (dfpt axes)/KDP_a_Fdd2 LFmul'].total (note)"
+    ],
+    [
+     "reports/item36_20261129/c/c1_pm/pm_lf_optb88.json",
+     "label, production_factors.dfpt, lf_crystals[..].own_ipa_axes_vs_production_lf_axes_deg, control (note)"
+    ],
+    [
+     "reports/item36_20261129/c/c1_delta/delta_geom.json",
+     "rows['PM ratio LFadd SA_NO3/KDP_a_Fdd2 (DFPT axes, main; production LF factors reused)'] (production, O2, delta: note)"
+    ]
+   ]
+  },
+  {
+   "n": 24,
+   "quantity": "Re_d_1064nm_d11_d12_d13_d15_d24_d26_d31_d32_d33_d35_delta_geom_O1_optB88geom_ar1083",
+   "value": "+7.71/+5.33/-8.60/+7.09/+11.85/+5.28/+7.54/+9.17/-8.19/-4.67",
+   "unit": "%",
+   "pending": true,
+   "fields": [
+    [
+     "reports/item36_20261129/c/c1_delta/delta_geom.json",
+     "rows['Re d11 1064 nm' | 'Re d12 1064 nm' | 'Re d13 1064 nm' | 'Re d15 1064 nm' | 'Re d24 1064 nm' | 'Re d26 1064 nm' | 'Re d31 1064 nm' | 'Re d32 1064 nm' | 'Re d33 1064 nm' | 'Re d35 1064 nm'].delta_O1; production, O1 (note)"
+    ]
+   ]
+  },
+  {
+   "n": 25,
+   "quantity": "Re_d_1064nm_d11_d12_d13_d15_d24_d26_d31_d32_d33_d35_delta_geom_O2_optB88geom_ar1083",
+   "value": "+8.21/+5.64/-8.08/+7.70/+12.55/+5.65/+8.06/+9.83/-7.80/-4.23",
+   "unit": "%",
+   "pending": true,
+   "fields": [
+    [
+     "reports/item36_20261129/c/c1_delta/delta_geom.json",
+     "rows['Re d11 1064 nm' | 'Re d12 1064 nm' | 'Re d13 1064 nm' | 'Re d15 1064 nm' | 'Re d24 1064 nm' | 'Re d26 1064 nm' | 'Re d31 1064 nm' | 'Re d32 1064 nm' | 'Re d33 1064 nm' | 'Re d35 1064 nm'].delta_O2; production, O2 (note)"
+    ]
+   ]
+  },
+  {
+   "n": 26,
+   "quantity": "Re_d_1550nm_d11_d12_d13_d15_d24_d26_d31_d32_d33_d35_delta_geom_O1_optB88geom_ar1083",
+   "value": "+7.55/+5.30/-9.59/+7.01/+11.53/+5.19/+7.43/+8.88/-7.99/-5.15",
+   "unit": "%",
+   "pending": false,
+   "fields": [
+    [
+     "reports/item36_20261129/c/c1_delta/delta_geom.json",
+     "rows['Re d11 1550 nm' | 'Re d12 1550 nm' | 'Re d13 1550 nm' | 'Re d15 1550 nm' | 'Re d24 1550 nm' | 'Re d26 1550 nm' | 'Re d31 1550 nm' | 'Re d32 1550 nm' | 'Re d33 1550 nm' | 'Re d35 1550 nm'].delta_O1; production, O1 (note)"
+    ]
+   ]
+  },
+  {
+   "n": 27,
+   "quantity": "Re_d_1550nm_d11_d12_d13_d15_d24_d26_d31_d32_d33_d35_delta_geom_O2_optB88geom_ar1083",
+   "value": "+8.02/+5.60/-9.11/+7.59/+12.19/+5.54/+7.91/+9.50/-7.62/-4.74",
+   "unit": "%",
+   "pending": false,
+   "fields": [
+    [
+     "reports/item36_20261129/c/c1_delta/delta_geom.json",
+     "rows['Re d11 1550 nm' | 'Re d12 1550 nm' | 'Re d13 1550 nm' | 'Re d15 1550 nm' | 'Re d24 1550 nm' | 'Re d26 1550 nm' | 'Re d31 1550 nm' | 'Re d32 1550 nm' | 'Re d33 1550 nm' | 'Re d35 1550 nm'].delta_O2; production, O2 (note)"
+    ]
+   ]
+  },
+  {
+   "n": 28,
+   "quantity": "Re_d_lowest_omega_d11_d12_d13_d15_d24_d26_d31_d32_d33_d35_delta_geom_O1_optB88geom_ar1083",
+   "value": "+7.43/+5.27/-10.42/+6.97/+11.31/+5.12/+7.35/+8.66/-7.82/-5.54",
+   "unit": "%",
+   "pending": false,
+   "fields": [
+    [
+     "reports/item36_20261129/c/c1_delta/delta_geom.json",
+     "rows['Re d11 lowest omega 0.008163 eV' | 'Re d12 lowest omega 0.008163 eV' | 'Re d13 lowest omega 0.008163 eV' | 'Re d15 lowest omega 0.008163 eV' | 'Re d24 lowest omega 0.008163 eV' | 'Re d26 lowest omega 0.008163 eV' | 'Re d31 lowest omega 0.008163 eV' | 'Re d32 lowest omega 0.008163 eV' | 'Re d33 lowest omega 0.008163 eV' | 'Re d35 lowest omega 0.008163 eV'].delta_O1; production, O1 (note)"
+    ]
+   ]
+  },
+  {
+   "n": 29,
+   "quantity": "Re_d_lowest_omega_d11_d12_d13_d15_d24_d26_d31_d32_d33_d35_delta_geom_O2_optB88geom_ar1083",
+   "value": "+7.88/+5.56/-9.96/+7.52/+11.95/+5.46/+7.80/+9.24/-7.47/-5.15",
+   "unit": "%",
+   "pending": false,
+   "fields": [
+    [
+     "reports/item36_20261129/c/c1_delta/delta_geom.json",
+     "rows['Re d11 lowest omega 0.008163 eV' | 'Re d12 lowest omega 0.008163 eV' | 'Re d13 lowest omega 0.008163 eV' | 'Re d15 lowest omega 0.008163 eV' | 'Re d24 lowest omega 0.008163 eV' | 'Re d26 lowest omega 0.008163 eV' | 'Re d31 lowest omega 0.008163 eV' | 'Re d32 lowest omega 0.008163 eV' | 'Re d33 lowest omega 0.008163 eV' | 'Re d35 lowest omega 0.008163 eV'].delta_O2; production, O2 (note)"
+    ]
+   ]
+  },
+  {
+   "n": 30,
+   "quantity": "max_abs_d_1064nm_delta_geom_O1_optB88geom_ar1083",
+   "value": "+7.71",
+   "unit": "%",
+   "pending": true,
+   "fields": [
+    [
+     "reports/item36_20261129/c/c1_delta/delta_geom.json",
+     "rows['max|d| 1064 nm'].delta_O1; production, O1 (note)"
+    ]
+   ]
+  },
+  {
+   "n": 31,
+   "quantity": "max_abs_d_1064nm_delta_geom_O2_optB88geom_ar1083",
+   "value": "+8.21",
+   "unit": "%",
+   "pending": true,
+   "fields": [
+    [
+     "reports/item36_20261129/c/c1_delta/delta_geom.json",
+     "rows['max|d| 1064 nm'].delta_O2; production, O2 (note)"
+    ]
+   ]
+  },
+  {
+   "n": 32,
+   "quantity": "max_abs_d_1550nm_delta_geom_O1_optB88geom_ar1083",
+   "value": "+7.55",
+   "unit": "%",
+   "pending": false,
+   "fields": [
+    [
+     "reports/item36_20261129/c/c1_delta/delta_geom.json",
+     "rows['max|d| 1550 nm'].delta_O1; production, O1 (note)"
+    ]
+   ]
+  },
+  {
+   "n": 33,
+   "quantity": "max_abs_d_1550nm_delta_geom_O2_optB88geom_ar1083",
+   "value": "+8.02",
+   "unit": "%",
+   "pending": false,
+   "fields": [
+    [
+     "reports/item36_20261129/c/c1_delta/delta_geom.json",
+     "rows['max|d| 1550 nm'].delta_O2; production, O2 (note)"
+    ]
+   ]
+  },
+  {
+   "n": 34,
+   "quantity": "max_abs_d_lowest_omega_delta_geom_O1_optB88geom_ar1083",
+   "value": "+7.43",
+   "unit": "%",
+   "pending": false,
+   "fields": [
+    [
+     "reports/item36_20261129/c/c1_delta/delta_geom.json",
+     "rows['max|d| lowest omega 0.008163 eV'].delta_O1; production, O1 (note)"
+    ]
+   ]
+  },
+  {
+   "n": 35,
+   "quantity": "max_abs_d_lowest_omega_delta_geom_O2_optB88geom_ar1083",
+   "value": "+7.88",
+   "unit": "%",
+   "pending": false,
+   "fields": [
+    [
+     "reports/item36_20261129/c/c1_delta/delta_geom.json",
+     "rows['max|d| lowest omega 0.008163 eV'].delta_O2; production, O2 (note)"
+    ]
+   ]
+  },
+  {
+   "n": 36,
+   "quantity": "Kleinman_spread_lowest_omega_delta_geom_O1_optB88geom_ar1083",
+   "value": "+12.26",
+   "unit": "%",
+   "pending": false,
+   "fields": [
+    [
+     "reports/item36_20261129/c/c1_delta/delta_geom.json",
+     "rows['Kleinman spread d13/d35 (lowest omega)'].delta_O1; production, O1 (note)"
+    ]
+   ]
+  },
+  {
+   "n": 37,
+   "quantity": "Kleinman_spread_lowest_omega_delta_geom_O2_optB88geom_ar1083",
+   "value": "+12.03",
+   "unit": "%",
+   "pending": false,
+   "fields": [
+    [
+     "reports/item36_20261129/c/c1_delta/delta_geom.json",
+     "rows['Kleinman spread d13/d35 (lowest omega)'].delta_O2; production, O2 (note)"
+    ]
+   ]
+  },
+  {
+   "n": 38,
+   "quantity": "Delta_n_532nm_delta_geom_O1_optB88geom_ar1083",
+   "value": "+1.84",
+   "unit": "%",
+   "pending": false,
+   "fields": [
+    [
+     "reports/item36_20261129/c/c1_delta/delta_geom.json",
+     "rows['Delta n 532 nm'].delta_O1; production, O1 (note)"
+    ]
+   ]
+  },
+  {
+   "n": 39,
+   "quantity": "Delta_n_532nm_delta_geom_O2_optB88geom_ar1083",
+   "value": "+2.00",
+   "unit": "%",
+   "pending": false,
+   "fields": [
+    [
+     "reports/item36_20261129/c/c1_delta/delta_geom.json",
+     "rows['Delta n 532 nm'].delta_O2; production, O2 (note)"
+    ]
+   ]
+  },
+  {
+   "n": 40,
+   "quantity": "Delta_n_546nm_delta_geom_O1_optB88geom_ar1083",
+   "value": "+1.84",
+   "unit": "%",
+   "pending": false,
+   "fields": [
+    [
+     "reports/item36_20261129/c/c1_delta/delta_geom.json",
+     "rows['Delta n 546 nm'].delta_O1; production, O1 (note)"
+    ]
+   ]
+  },
+  {
+   "n": 41,
+   "quantity": "Delta_n_546nm_delta_geom_O2_optB88geom_ar1083",
+   "value": "+2.00",
+   "unit": "%",
+   "pending": false,
+   "fields": [
+    [
+     "reports/item36_20261129/c/c1_delta/delta_geom.json",
+     "rows['Delta n 546 nm'].delta_O2; production, O2 (note)"
+    ]
+   ]
+  },
+  {
+   "n": 42,
+   "quantity": "Delta_n_1064nm_delta_geom_O1_optB88geom_ar1083",
+   "value": "+1.88",
+   "unit": "%",
+   "pending": false,
+   "fields": [
+    [
+     "reports/item36_20261129/c/c1_delta/delta_geom.json",
+     "rows['Delta n 1064 nm'].delta_O1; production, O1 (note)"
+    ]
+   ]
+  },
+  {
+   "n": 43,
+   "quantity": "Delta_n_1064nm_delta_geom_O2_optB88geom_ar1083",
+   "value": "+2.01",
+   "unit": "%",
+   "pending": false,
+   "fields": [
+    [
+     "reports/item36_20261129/c/c1_delta/delta_geom.json",
+     "rows['Delta n 1064 nm'].delta_O2; production, O2 (note)"
+    ]
+   ]
+  },
+  {
+   "n": 44,
+   "quantity": "Delta_n_1550nm_delta_geom_O1_optB88geom_ar1083",
+   "value": "+1.89",
+   "unit": "%",
+   "pending": false,
+   "fields": [
+    [
+     "reports/item36_20261129/c/c1_delta/delta_geom.json",
+     "rows['Delta n 1550 nm'].delta_O1; production, O1 (note)"
+    ]
+   ]
+  },
+  {
+   "n": 45,
+   "quantity": "Delta_n_1550nm_delta_geom_O2_optB88geom_ar1083",
+   "value": "+2.01",
+   "unit": "%",
+   "pending": false,
+   "fields": [
+    [
+     "reports/item36_20261129/c/c1_delta/delta_geom.json",
+     "rows['Delta n 1550 nm'].delta_O2; production, O2 (note)"
+    ]
+   ]
+  },
+  {
+   "n": 46,
+   "quantity": "Delta_n_static_IPA_delta_geom_O1_optB88geom_ar1083",
+   "value": "+1.90",
+   "unit": "%",
+   "pending": false,
+   "fields": [
+    [
+     "reports/item36_20261129/c/c1_delta/delta_geom.json",
+     "rows['Delta n static (lowest omega)'].delta_O1; production, O1 (note)"
+    ]
+   ]
+  },
+  {
+   "n": 47,
+   "quantity": "Delta_n_static_IPA_delta_geom_O2_optB88geom_ar1083",
+   "value": "+2.01",
+   "unit": "%",
+   "pending": false,
+   "fields": [
+    [
+     "reports/item36_20261129/c/c1_delta/delta_geom.json",
+     "rows['Delta n static (lowest omega)'].delta_O2; production, O2 (note)"
+    ]
+   ]
+  },
+  {
+   "n": 48,
+   "quantity": "Delta_n_546nm_apparent_principal_cuts_lower_upper_delta_geom_O1_optB88geom_ar1083",
+   "value": "-0.77/+1.84",
+   "unit": "%",
+   "pending": false,
+   "fields": [
+    [
+     "reports/item36_20261129/c/c1_delta/delta_geom.json",
+     "rows['Q2 apparent Delta n span at 546 nm, lower end (smallest principal cut)' | 'Q2 apparent Delta n span at 546 nm, upper end (n_max - n_min)'].delta_O1; production, O1 (note)"
+    ]
+   ]
+  },
+  {
+   "n": 49,
+   "quantity": "Delta_n_546nm_apparent_principal_cuts_lower_upper_delta_geom_O2_optB88geom_ar1083",
+   "value": "-0.77/+2.00",
+   "unit": "%",
+   "pending": false,
+   "fields": [
+    [
+     "reports/item36_20261129/c/c1_delta/delta_geom.json",
+     "rows['Q2 apparent Delta n span at 546 nm, lower end (smallest principal cut)' | 'Q2 apparent Delta n span at 546 nm, upper end (n_max - n_min)'].delta_O2; production, O2 (note)"
+    ]
+   ]
+  },
+  {
+   "n": 50,
+   "quantity": "powder_SHG_x_KDP_1064nm_delta_geom_O1_optB88geom_ar1083",
+   "value": "+7.32",
+   "unit": "%",
+   "pending": true,
+   "fields": [
+    [
+     "reports/item36_20261129/c/c1_delta/delta_geom.json",
+     "rows['powder ratio x KDP_a 1064 nm'].delta_O1; production, O1 (note)"
+    ]
+   ]
+  },
+  {
+   "n": 51,
+   "quantity": "powder_SHG_x_KDP_1064nm_delta_geom_O2_optB88geom_ar1083",
+   "value": "+8.37",
+   "unit": "%",
+   "pending": true,
+   "fields": [
+    [
+     "reports/item36_20261129/c/c1_delta/delta_geom.json",
+     "rows['powder ratio x KDP_a 1064 nm'].delta_O2; production, O2 (note)"
+    ]
+   ]
+  },
+  {
+   "n": 52,
+   "quantity": "powder_SHG_x_KDP_b_1064nm_delta_geom_O1_optB88geom_ar1083",
+   "value": "+7.32",
+   "unit": "%",
+   "pending": true,
+   "fields": [
+    [
+     "reports/item36_20261129/c/c1_delta/delta_geom.json",
+     "rows['powder ratio x KDP_b 1064 nm'].delta_O1; production, O1 (note)"
+    ]
+   ]
+  },
+  {
+   "n": 53,
+   "quantity": "powder_SHG_x_KDP_b_1064nm_delta_geom_O2_optB88geom_ar1083",
+   "value": "+8.37",
+   "unit": "%",
+   "pending": true,
+   "fields": [
+    [
+     "reports/item36_20261129/c/c1_delta/delta_geom.json",
+     "rows['powder ratio x KDP_b 1064 nm'].delta_O2; production, O2 (note)"
+    ]
+   ]
+  },
+  {
+   "n": 54,
+   "quantity": "powder_SHG_PM_x_KDP_a_1064nm_IPA_delta_geom_O1_optB88geom_ar1083",
+   "value": "+4.86",
+   "unit": "%",
+   "pending": true,
+   "fields": [
+    [
+     "reports/item36_20261129/c/c1_delta/delta_geom.json",
+     "rows['PM ratio IPA SA_NO3/KDP_a_Fdd2'].delta_O1; production, O1 (note)"
+    ]
+   ]
+  },
+  {
+   "n": 55,
+   "quantity": "powder_SHG_PM_x_KDP_a_1064nm_IPA_delta_geom_O2_optB88geom_ar1083",
+   "value": "+5.61",
+   "unit": "%",
+   "pending": true,
+   "fields": [
+    [
+     "reports/item36_20261129/c/c1_delta/delta_geom.json",
+     "rows['PM ratio IPA SA_NO3/KDP_a_Fdd2'].delta_O2; production, O2 (note)"
+    ]
+   ]
+  },
+  {
+   "n": 56,
+   "quantity": "powder_SHG_PM_x_KDP_a_1064nm_LF_static_mul_delta_geom_O1_optB88geom_ar1083",
+   "value": "+6.82",
+   "unit": "%",
+   "pending": true,
+   "fields": [
+    [
+     "reports/item36_20261129/c/c1_delta/delta_geom.json",
+     "rows['PM ratio LFmul SA_NO3/KDP_a_Fdd2 (DFPT axes, main; production LF factors reused)'].delta_O1; production, O1 (note)"
+    ]
+   ]
+  },
+  {
+   "n": 57,
+   "quantity": "powder_SHG_PM_x_KDP_a_1064nm_LF_static_mul_delta_geom_O2_optB88geom_ar1083",
+   "value": "+7.55",
+   "unit": "%",
+   "pending": true,
+   "fields": [
+    [
+     "reports/item36_20261129/c/c1_delta/delta_geom.json",
+     "rows['PM ratio LFmul SA_NO3/KDP_a_Fdd2 (DFPT axes, main; production LF factors reused)'].delta_O2; production, O2 (note)"
+    ]
+   ]
+  },
+  {
+   "n": 58,
+   "quantity": "powder_SHG_PM_x_KDP_a_1064nm_LF_static_add_delta_geom_O1_optB88geom_ar1083",
+   "value": "+6.09",
+   "unit": "%",
+   "pending": true,
+   "fields": [
+    [
+     "reports/item36_20261129/c/c1_delta/delta_geom.json",
+     "rows['PM ratio LFadd SA_NO3/KDP_a_Fdd2 (DFPT axes, main; production LF factors reused)'].delta_O1; production, O1 (note)"
+    ]
+   ]
+  },
+  {
+   "n": 59,
+   "quantity": "powder_SHG_PM_x_KDP_a_1064nm_LF_static_add_delta_geom_O2_optB88geom_ar1083",
+   "value": "+6.74",
+   "unit": "%",
+   "pending": true,
+   "fields": [
+    [
+     "reports/item36_20261129/c/c1_delta/delta_geom.json",
+     "rows['PM ratio LFadd SA_NO3/KDP_a_Fdd2 (DFPT axes, main; production LF factors reused)'].delta_O2; production, O2 (note)"
+    ]
+   ]
+  },
+  {
+   "n": 60,
+   "quantity": "nband_sum_scan_rel_change_max_abs_d_1064nm_optB88geom_ar1083",
+   "value": "5.19",
+   "unit": "%",
+   "pending": true,
+   "fields": [
+    [
+     "reports/item36_20261129/c/c1_g8/scan_SA_NO3_optb88_steps.json",
+     "steps[462->924].points['1064'].rel_change; max_abs_d_a/b, comp_a/b, components[].change_of_max_b, worst_component, re_sign_changes (note)"
+    ],
+    [
+     "reports/item36_20261129/c/c1_delta/delta_geom.json",
+     "G8.points['1064'].production_rel_change, meets_5pct (note)"
+    ],
+    [
+     "results/stage3/SA_NO3/optb88_ar1083/nband_scan_summary.json",
+     "verdict.rel_change_delta_n_1064 (note)"
+    ],
+    [
+     "reports/item36_20261129/c/c1_g8/delta_geom_nbs462_vs_924.txt",
+     "line 'max|d| 1064:' (note)"
+    ]
+   ]
+  },
+  {
+   "n": 61,
+   "quantity": "nband_sum_scan_rel_change_max_abs_d_1550nm_optB88geom_ar1083",
+   "value": "3.79",
+   "unit": "%",
+   "pending": false,
+   "fields": [
+    [
+     "reports/item36_20261129/c/c1_g8/scan_SA_NO3_optb88_steps.json",
+     "steps[462->924].points['1550'].rel_change; max_abs_d_a/b, comp_a/b, components[].change_of_max_b, worst_component, re_sign_changes (note)"
+    ],
+    [
+     "reports/item36_20261129/c/c1_delta/delta_geom.json",
+     "G8.points['1550'].production_rel_change, meets_5pct (note)"
+    ],
+    [
+     "results/stage3/SA_NO3/optb88_ar1083/nband_scan_summary.json",
+     "verdict.rel_change_delta_n_1064 (note)"
+    ],
+    [
+     "reports/item36_20261129/c/c1_g8/delta_geom_nbs462_vs_924.txt",
+     "line 'max|d| 1550:' (note)"
+    ]
+   ]
+  },
+  {
+   "n": 62,
+   "quantity": "nband_sum_scan_rel_change_max_abs_d_lowest_omega_optB88geom_ar1083",
+   "value": "2.66",
+   "unit": "%",
+   "pending": false,
+   "fields": [
+    [
+     "reports/item36_20261129/c/c1_g8/scan_SA_NO3_optb88_steps.json",
+     "steps[462->924].points['static'].rel_change; max_abs_d_a/b, comp_a/b, components[].change_of_max_b, worst_component, re_sign_changes (note)"
+    ],
+    [
+     "reports/item36_20261129/c/c1_delta/delta_geom.json",
+     "G8.points['static'].production_rel_change, meets_5pct (note)"
+    ],
+    [
+     "results/stage3/SA_NO3/optb88_ar1083/nband_scan_summary.json",
+     "verdict.rel_change_delta_n_1064 (note)"
+    ],
+    [
+     "reports/item36_20261129/c/c1_g8/delta_geom_nbs462_vs_924.txt",
+     "line 'max|d| static:' (note)"
+    ]
+   ]
+  }
+ ]
+}

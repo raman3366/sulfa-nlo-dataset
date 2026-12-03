@@ -1,0 +1,17 @@
+PseudoDojo NC scalar-relativistic LDA (PW, pspxc -1012) v0.4 'standard', GitHub PseudoDojo/ONCVPSP-LDA-PDv0.4,
+commit ed48f671d7866d3dddaf8ed1893e1b6c36dee54c (2023-08-29, 'Update djson files'; head of main on 19 Nov 2026),
+tree 07f23b78260e6bf7f9166e1092f8a44ce4635c07 (api.github.com recursive listing, 782 entries, not truncated).
+PLAN D11: LDA v0.4 only for PLAN.md section 6.5 (the LF chi(2) pilot, step 1). Fetched by fetch_lda04.sh.
+Sources:
+  https://raw.githubusercontent.com/PseudoDojo/ONCVPSP-LDA-PDv0.4/ed48f671d7866d3dddaf8ed1893e1b6c36dee54c/standard.djson, H/H.psp8, O/O.psp8, K/K-sp.psp8 (downloaded)
+  P.psp8: copied from validation/optic_antiresonant/normalisation/psp/Pseudodojo_nc_sr_04_pw_standard_psp8/P.psp8
+  (ABINIT's test copy used for the AlP normalisation, md5 2a0308b6be4894e5247c756ed155c369); its git blob equals P/P.psp8 at the commit
+Checks (check_lda04.py, CHECK_LDA04_ed48f67.json): A size + git blob = pinned tree; B md5 = standard.djson;
+C P md5 = ABINIT test copy; D headers zatom/zion/pspcod 8/pspxc -1012. All PASS.
+file            bytes   git blob SHA-1                            md5                               zion pspxc fchrg  hints low/normal/high (Ha)
+H.psp8           75139  870bca20109a153749a51fb10e2a0b0f409166c0  314bcaf03656e059fe5e18308886932b     1 -1012     0  31.0/37.0/43.0
+O.psp8          267389  e87185dfcd90ae0c53789816f4d430bc118e12fc  53efa4611cf1d581a18f615e1ccbb85d     6 -1012     4  36.0/42.0/48.0
+P.psp8          280041  01c8b0f626442596bf4d1d174af7762b0a4cc6f9  2a0308b6be4894e5247c756ed155c369     5 -1012     5  18.0/24.0/30.0
+K-sp.psp8       187056  e87e2748265ed64e8b7f89058f3c5162c9fc62d6  c046f2e14fdca37f2c42ce3579e19be5     9 -1012     5  32.0/36.0/42.0
+standard.djson   25545  50d57953db360dfadc8158dc7e9bbc32e34cf6ac  68e556a7f1f313abc9a99464c47d5e9d
+nelec of the 16-atom KDP_a cell (H4 O8 P2 K2) = 80, so nband = nocc = 40.

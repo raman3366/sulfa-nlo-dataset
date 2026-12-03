@@ -1,0 +1,228 @@
+{
+ "salt": "SA_NO3",
+ "model": "C3 self-consistent embedded ESP (MK shells 1.4/1.6/1.8/2.0 x Bondi, ~1 pt/A^2, sum q exact, no restraint)",
+ "converged": true,
+ "criterion": {
+  "dq_tol_e": 0.001,
+  "dmu_tol_au": 0.001,
+  "max_cycles": 8,
+  "residual_tol_e": 0.001,
+  "accel": "anderson",
+  "anderson_depth": 3
+ },
+ "history": [
+  {
+   "cycle": 1,
+   "dq_max": 1.070378141619245,
+   "residual_max": 1.070378141619245,
+   "dmu_max_au": null
+  },
+  {
+   "cycle": 2,
+   "dq_max": 0.112204933747031,
+   "residual_max": 0.112204933747031,
+   "dmu_max_au": 0.6380038169342506
+  },
+  {
+   "cycle": 3,
+   "dq_max": 0.019139952344870724,
+   "residual_max": 0.024552418291093663,
+   "dmu_max_au": 0.16918595034612893
+  },
+  {
+   "cycle": 4,
+   "dq_max": 0.007327089125900271,
+   "residual_max": 0.005887108087778259,
+   "dmu_max_au": 0.0669717726361211
+  },
+  {
+   "cycle": 5,
+   "dq_max": 0.0012858154952348766,
+   "residual_max": 0.0004828228491284836,
+   "dmu_max_au": 0.011143847302557467
+  },
+  {
+   "cycle": 6,
+   "dq_max": 0.00020181290008158825,
+   "residual_max": 8.070139379956487e-05,
+   "dmu_max_au": 0.0013627440666389074
+  },
+  {
+   "cycle": 7,
+   "dq_max": 3.0527554101822396e-05,
+   "residual_max": 2.367007722725578e-05,
+   "dmu_max_au": 0.000152659627127852
+  }
+ ],
+ "level": {
+  "xc": "camb3lyp",
+  "basis": "aug-cc-pvdz",
+  "grid_level": 5,
+  "rc_A": 20.0,
+  "fit_set": "spheres"
+ },
+ "cation": {
+  "symbols": [
+   "C",
+   "C",
+   "C",
+   "H",
+   "C",
+   "H",
+   "C",
+   "H",
+   "C",
+   "H",
+   "N",
+   "H",
+   "H",
+   "H",
+   "O",
+   "S",
+   "N",
+   "H",
+   "H",
+   "O"
+  ],
+  "atoms_0based": [
+   0,
+   2,
+   4,
+   6,
+   8,
+   10,
+   12,
+   14,
+   16,
+   18,
+   20,
+   22,
+   24,
+   26,
+   30,
+   32,
+   40,
+   42,
+   44,
+   46
+  ],
+  "q": [
+   0.5039857991950445,
+   -0.1664554662543578,
+   -0.30093557091340467,
+   0.2318345992846998,
+   -0.28947201931482147,
+   0.21316749916184438,
+   -0.08676754234329898,
+   0.19197609477361005,
+   -0.1623178023645652,
+   0.23742061552977836,
+   -0.7729411666835896,
+   0.4613593888727661,
+   0.49495346652001165,
+   0.4731617592965591,
+   -0.653379907061493,
+   1.2785243868742697,
+   -0.8420214673896163,
+   0.4447163693402017,
+   0.4368746364861949,
+   -0.6936836730098337
+  ],
+  "q_loewdin_C1": [
+   0.12364000000000015,
+   -0.22666000000000014,
+   -0.15466000000000008,
+   0.1872399999999999,
+   -0.15785999999999972,
+   0.17734,
+   -0.14236000000000032,
+   0.17924,
+   -0.13345999999999975,
+   0.17683999999999994,
+   -0.4349599999999996,
+   0.32034,
+   0.31783999999999996,
+   0.33293999999999996,
+   -0.79986,
+   2.2299399999999996,
+   -0.8129599999999997,
+   0.30373999999999995,
+   0.31493999999999994,
+   -0.8012600000000003
+  ]
+ },
+ "anion": {
+  "symbols": [
+   "N",
+   "O",
+   "O",
+   "O"
+  ],
+  "atoms_0based": [
+   28,
+   34,
+   36,
+   38
+  ],
+  "q": [
+   1.0537279756646913,
+   -0.6111883171825218,
+   -0.7822901101749478,
+   -0.6602495483072217
+  ],
+  "q_loewdin_C1": [
+   0.5973749999999998,
+   -0.5091249999999998,
+   -0.5527250000000004,
+   -0.5355249999999996
+  ]
+ },
+ "frame": "crystal Cartesian frame of the calculation cell: x || a, y || b, z = x cross y (system_info 'frame')",
+ "meta": {
+  "script": {
+   "path": "/data/runs/pyscf_prod_20261126/scripts/sc_esp_charges.py",
+   "md5": "9384e3462a4fa5ab4fb02073b8878905"
+  },
+  "modules": {
+   "cut_cluster_gen": {
+    "path": "/data/runs/pyscf_prod_20261126/scripts/cut_cluster_gen.py",
+    "md5": "ddbcbff7b2558aa1b574f1d62c10c472"
+   },
+   "esp_fit": {
+    "path": "/data/runs/pyscf_prod_20261126/scripts/esp_fit.py",
+    "md5": "7a569c36f33a9669d29b2a74e769f8e4"
+   }
+  },
+  "args": {
+   "salt": "SA_NO3",
+   "relax_out": "/data/runs/pyscf_prod_20261126/inputs/SA_NO3/relax_fixedcell.out",
+   "scf_in": "/data/runs/pyscf_prod_20261126/inputs/SA_NO3/scf.in",
+   "projwfc_out": "/data/runs/pyscf_prod_20261126/inputs/SA_NO3/projwfc.out",
+   "clusters": "/data/runs/pyscf_prod_20261126/clusters/SA_NO3",
+   "charges_dir": "/data/runs/pyscf_prod_20261126/charges/SA_NO3",
+   "rc": 20.0,
+   "partner_radii": "15,25",
+   "fit_set": "spheres",
+   "basis": "aug-cc-pvdz",
+   "xc": "camb3lyp",
+   "grid_level": 5,
+   "conv_tol": 1e-12,
+   "conv_tol_grad": 1e-08,
+   "max_memory": 4500,
+   "max_cycles": 8,
+   "dq_tol": 0.001,
+   "dmu_tol": 0.001,
+   "esp_density": 1.0,
+   "accel": "anderson",
+   "anderson_depth": 3
+  },
+  "versions": {
+   "pyscf": "2.14.0",
+   "numpy": "2.5.4",
+   "python": "3.12.16"
+  },
+  "host": "msi",
+  "omp_threads": 4,
+  "start": "2026-11-26 22:12:28"
+ }
+}

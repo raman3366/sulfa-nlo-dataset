@@ -1,0 +1,318 @@
+{
+ "system": "SA_Cl",
+ "frame": "calculation frame x||a (7.4608 A), y||b (7.7278 A), z||c (31.694 A) of the orthorhombic Pbnb (Pccn) cell (point group mmm, eps diagonal)",
+ "dfpt_settings": "ABINIT 10.0.3 DFPT (PBE), k 5x4x1 Gamma-centred half (kptopt 2, 11 k), nband nocc (272), ecut 42 Ha, tolvrs 1e-12 (E-field; DDK and NSCF tolwfr 1e-22); PBE+D3(BJ) fixed-cell geometry at the X-ray cell (= the V4 optics input); GS = s3's V4 gso (gso_DEN 999ba893, gso_WFK 6af15525), NSCF half rerun on rit-hpc (eigenvalues = s6's to 3.4e-15 Ha); rit-hpc (own hardware), ABINIT 10.0.3 be6b0e90 (mrgddb 9f1212fb, anaddb c5e8dae4), 11 ranks (DDK, E-field), 26-29 Nov 2026",
+ "note": "29 Nov 2026 (sciss0), 30 Nov 2026 (hse added): stage-5 DFPT eps_inf (local fields included, static) vs the IPA optic eps at its lowest frequency (0.00816 eV), same scissor, for SA_Cl from the rit-hpc Q2 chain, cases sciss0 (dfpt_sciss 0) and hse (NC HSE scissor 0.051269 Ha, results/stage2/SA_Cl/scissor_nc.json); scripts/dfpt_eps_lf.py unchanged (313ea5b5). SA_ClO4 is the control, copied unchanged from results/stage5/dfpt_eps_lf_config_KDP_b_20261119.json (must reproduce its committed rows). The SA_Cl sciss0 IPA reference carries the optic scissor guard 1e-10 Ha in place of 0 (owner's NaN rule, 26 Nov 2026: effect <= 1.3e-8 relative, validation/v4/SA_Cl/diag_sc1e-10/NAN_GUARD.md); the script's scissor check (|scissor - ipa_sciss_Ha| <= 5e-8) takes ipa_sciss_Ha = 1e-10 as given, so no script change is needed. Run dates in dfpt_settings are UTC. Static eps_inf only.",
+ "script": "scripts/dfpt_eps_lf.py",
+ "config": "results/stage5/dfpt_eps_lf_config_SA_Cl_20261129.json",
+ "cases": [
+  {
+   "case": "sciss0",
+   "scissor_Ha": 0.0,
+   "scissor_note": "",
+   "dfpt": {
+    "eps_cart": {
+     "xx": 2.90531408972387,
+     "yy": 2.36902031731783,
+     "zz": 2.8689670886366,
+     "yz": -0.0,
+     "xz": 8.59737428723915e-33,
+     "xy": -0.0
+    },
+    "eps_matrix": [
+     [
+      2.90531408972387,
+      -0.0,
+      8.59737428723915e-33
+     ],
+     [
+      -0.0,
+      2.36902031731783,
+      -0.0
+     ],
+     [
+      8.59737428723915e-33,
+      -0.0,
+      2.8689670886366
+     ]
+    ],
+    "asymmetry_max": 0.0,
+    "principal": {
+     "eps": [
+      2.3690203173178292,
+      2.8689670886366,
+      2.90531408972387
+     ],
+     "n": [
+      1.539162212802091,
+      1.6938025530257652,
+      1.7044981929365222
+     ],
+     "delta_n": 0.16533598013443118,
+     "axes_columns": [
+      [
+       -0.0,
+       0.9999999999999998,
+       -3.330669073875469e-16
+      ],
+      [
+       0.0,
+       6.661338147750939e-16,
+       0.9999999999999999
+      ],
+      [
+       1.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "y_principal_index": 0,
+     "y_axis_alignment": 0.9999999999999998,
+     "xz_angles_from_x_deg": [
+      -90.0,
+      0.0
+     ]
+    },
+    "emacro_file": "results/stage5/SA_Cl/emacro_cart.txt",
+    "emacro_md5": "6e369527e9aacb5fc8f93fe0a9f2fbc0",
+    "section": "sciss0",
+    "anaddb_nc": "results/stage5/SA_Cl/anaddb_eps_sciss0_anaddb.nc",
+    "anaddb_nc_md5": "efa71e88a28594bd4e3301e0442495ba",
+    "ddb": "results/stage5/SA_Cl/eps_sciss0_DDB",
+    "ddb_md5": "6b7ceeb93740a917e1a67e61d8f613a8",
+    "ddb_title": "SA_Cl DFPT eps_inf, dfpt_sciss 0.0000000000 Ha",
+    "ddb_check_max_abs_diff": 5.329070518200751e-15,
+    "omega_bohr3": 12331.472698041549,
+    "natom": 168,
+    "source": "rit-hpc:/data/runs/q2_SA_Cl/SA_Cl/05_abinit_dfpt_eps (main copy: nscf_half, mrgddb, anaddb; DDK and E-field lanes rit-hpc:/data/runs/q2_SA_Cl/lanes/dfpt_<step>/SA_Cl/05_abinit_dfpt_eps); archive /root/sulfa-nlo-archive/rit-hpc/autobackup/SA_Cl-dfpt_anaddb_sciss0/work (keeper copy, md5 both ends, MD5SUMS 8bb66847)"
+   },
+   "ipa": {
+    "json": "results/stage3/SA_Cl/msi_reruns_ar1083/optic_pbe_analysis.json",
+    "json_md5": "4cd468fd9e8bac63cea36c6a7640f97b",
+    "E_eV": 0.008163416,
+    "scissor_Ha": 1e-10,
+    "nband_sum": 1632,
+    "do_antiresonant": null,
+    "eps_cart": {
+     "xx": 3.538252,
+     "yy": 2.675277,
+     "zz": 3.405087,
+     "yz": 0.0,
+     "xz": 4.949466e-28,
+     "xy": 0.0
+    },
+    "principal": {
+     "eps": [
+      2.675276999999999,
+      3.405087,
+      3.538252
+     ],
+     "n": [
+      1.6356274025584185,
+      1.8452877824339486,
+      1.881024189105499
+     ],
+     "delta_n": 0.24539678654708053,
+     "axes_columns": [
+      [
+       -0.0,
+       0.9999999999999999,
+       3.330669073875469e-16
+      ],
+      [
+       0.0,
+       -5.551115123125783e-16,
+       0.9999999999999999
+      ],
+      [
+       1.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "y_principal_index": 0,
+     "y_axis_alignment": 0.9999999999999999,
+     "xz_angles_from_x_deg": [
+      -90.0,
+      0.0
+     ]
+    },
+    "label": "ABINIT 10.8.3 optic PBE, scissor 1e-10 Ha guard (0 of record; owner's NaN rule 26 Nov), nband_sum 1632 (6 x nocc); V4 A3 route on the s3 production IBZ WFK; msi rerun, archive /root/sulfa-nlo-archive/msi/v4_reruns/SA_Cl/run/optic_pbe"
+   },
+   "lf_change_pct": {
+    "delta_n": -32.625042707023916,
+    "principal_eps": [
+     -11.447662529232296,
+     -15.744675873579737,
+     -17.888435031652072
+    ],
+    "principal_n": [
+     -5.897748448420372,
+     -8.209301055923822,
+     -9.384568108766423
+    ],
+    "mean_eps": -15.338116256244147,
+    "eps_minus_1_mean": -22.290377691071676,
+    "diag_eps": {
+     "xx": -17.888435031652072,
+     "yy": -11.447662529232291,
+     "zz": -15.744675873579737
+    }
+   }
+  },
+  {
+   "case": "hse",
+   "scissor_Ha": 0.051269,
+   "scissor_note": "(NC HSE scissor, results/stage2/SA_Cl/scissor_nc.json)",
+   "dfpt": {
+    "eps_cart": {
+     "xx": 2.6710765944283,
+     "yy": 2.22382862891393,
+     "zz": 2.63673261355796,
+     "yz": -0.0,
+     "xz": -8.59737428723915e-33,
+     "xy": -0.0
+    },
+    "eps_matrix": [
+     [
+      2.6710765944283,
+      -0.0,
+      -8.59737428723915e-33
+     ],
+     [
+      -0.0,
+      2.22382862891393,
+      -0.0
+     ],
+     [
+      -8.59737428723915e-33,
+      -0.0,
+      2.63673261355796
+     ]
+    ],
+    "asymmetry_max": 0.0,
+    "principal": {
+     "eps": [
+      2.2238286289139295,
+      2.6367326135579594,
+      2.6710765944283
+     ],
+     "n": [
+      1.4912506928460854,
+      1.6238019009589684,
+      1.6343428631802752
+     ],
+     "delta_n": 0.14309217033418986,
+     "axes_columns": [
+      [
+       -0.0,
+       0.9999999999999999,
+       5.551115123125782e-16
+      ],
+      [
+       0.0,
+       -7.771561172376096e-16,
+       0.9999999999999999
+      ],
+      [
+       1.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "y_principal_index": 0,
+     "y_axis_alignment": 0.9999999999999999,
+     "xz_angles_from_x_deg": [
+      -90.0,
+      0.0
+     ]
+    },
+    "emacro_file": "results/stage5/SA_Cl/emacro_cart.txt",
+    "emacro_md5": "6e369527e9aacb5fc8f93fe0a9f2fbc0",
+    "section": "hse",
+    "anaddb_nc": "results/stage5/SA_Cl/anaddb_eps_hse_anaddb.nc",
+    "anaddb_nc_md5": "5d83742409c34b03cf999ea19c993616",
+    "ddb": "results/stage5/SA_Cl/eps_hse_DDB",
+    "ddb_md5": "97e938edff6c01727b48c261dc8bc2df",
+    "ddb_title": "SA_Cl DFPT eps_inf, dfpt_sciss 0.0512690000 Ha",
+    "ddb_check_max_abs_diff": 5.329070518200751e-15,
+    "omega_bohr3": 12331.472698041549,
+    "natom": 168,
+    "source": "rit-hpc:/data/runs/q2_SA_Cl/SA_Cl/05_abinit_dfpt_eps (main copy: nscf_half, mrgddb, anaddb; DDK and E-field lanes rit-hpc:/data/runs/q2_SA_Cl/lanes/dfpt_<step>/SA_Cl/05_abinit_dfpt_eps); archive /root/sulfa-nlo-archive/rit-hpc/autobackup/SA_Cl-dfpt_anaddb_hse/work (keeper copy, md5 both ends, MD5SUMS 9a09dfa0)"
+   },
+   "ipa": {
+    "json": "results/stage3/SA_Cl/msi_reruns_ar1083/optic_hse_analysis.json",
+    "json_md5": "e85efcea4b554de375b7bb42d5302de5",
+    "E_eV": 0.008163416,
+    "scissor_Ha": 0.051269,
+    "nband_sum": 1632,
+    "do_antiresonant": null,
+    "eps_cart": {
+     "xx": 3.148984,
+     "yy": 2.476858,
+     "zz": 3.036609,
+     "yz": 0.0,
+     "xz": 3.626937e-28,
+     "xy": 0.0
+    },
+    "principal": {
+     "eps": [
+      2.4768580000000004,
+      3.0366090000000003,
+      3.148984
+     ],
+     "n": [
+      1.5738036726351863,
+      1.7425868701444989,
+      1.7745376862721174
+     ],
+     "delta_n": 0.2007340136369311,
+     "axes_columns": [
+      [
+       0.0,
+       1.0,
+       -7.771561172376096e-16
+      ],
+      [
+       -0.0,
+       8.881784197001252e-16,
+       1.0
+      ],
+      [
+       1.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "y_principal_index": 0,
+     "y_axis_alignment": 1.0,
+     "xz_angles_from_x_deg": [
+      -90.0,
+      0.0
+     ]
+    },
+    "label": "ABINIT 10.8.3 optic, NC scissor 0.051269 Ha, nband_sum 1632 (6 x nocc); V4 A3 route on the s3 production IBZ WFK; msi rerun, archive /root/sulfa-nlo-archive/msi/v4_reruns/SA_Cl/run/optic_hse"
+   },
+   "lf_change_pct": {
+    "delta_n": -28.715533684788674,
+    "principal_eps": [
+     -10.21573990459166,
+     -13.168517462802782,
+     -15.176558711371662
+    ],
+    "principal_n": [
+     -5.245443330988911,
+     -6.816588097882352,
+     -7.900357607302115
+    ],
+    "mean_eps": -13.054194050850167,
+    "eps_minus_1_mean": -19.97038319801462,
+    "diag_eps": {
+     "xx": -15.176558711371662,
+     "yy": -10.215739904591626,
+     "zz": -13.168517462802754
+    }
+   }
+  }
+ ]
+}

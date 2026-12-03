@@ -1,0 +1,106 @@
+{
+ "label": "KDP_c optic_hse (piserver, NC scissor)",
+ "run_dir": "/data/runs/validation/optic1083/reruns/data/piserver_KDP_c_midH_production_ar1083",
+ "stem": "optic_hse",
+ "input_log": {
+  "do_antiresonant": "FALSE",
+  "nonlin_comp": [
+   123,
+   213,
+   312
+  ],
+  "scissor_Ha": 0.065344,
+  "optic_version": "10.8.3",
+  "ar_line": true,
+  "completed": true,
+  "nc_version": "10.8.3",
+  "nc_do_antiresonant": 0,
+  "nc_components": [
+   123,
+   213,
+   312
+  ],
+  "ok": true
+ },
+ "static_RAR_minus_2R": {
+  "E_eV": 0.0081634158737943,
+  "max_abs_2R": 4.128363379732391e-09,
+  "components": {
+   "123": {
+    "R_plus_AR": 4.027105007237698e-09,
+    "two_R": 4.034741270245899e-09,
+    "diff_of_max_2R": 0.0018497070886952247,
+    "ratio": 1.996214744640746
+   },
+   "213": {
+    "R_plus_AR": 4.027105007237698e-09,
+    "two_R": 4.034741270245899e-09,
+    "diff_of_max_2R": 0.0018497070886952247,
+    "ratio": 1.996214744640746
+   },
+   "312": {
+    "R_plus_AR": 4.120572336629045e-09,
+    "two_R": 4.128363379732391e-09,
+    "diff_of_max_2R": 0.0018871989664462738,
+    "ratio": 1.9962256020671074
+   }
+  },
+  "worst": 0.0018871989664462738,
+  "worst_component": "312",
+  "limit": 0.004,
+  "ok": true
+ },
+ "static_omega_trend_info": {
+  "E_eV": [
+   0.0081634158737943,
+   0.0163268317475886,
+   0.0244902476213829
+  ],
+  "components": {
+   "123": {
+    "signed_at_E1_E2_E3": [
+     -0.0018497070886952247,
+     -0.003773671546804095,
+     -0.005697699214029141
+    ],
+    "extrapolated_omega0": 7.429950882442925e-05
+   },
+   "213": {
+    "signed_at_E1_E2_E3": [
+     -0.0018497070886952247,
+     -0.003773671546804095,
+     -0.005697699214029141
+    ],
+    "extrapolated_omega0": 7.429950882442925e-05
+   },
+   "312": {
+    "signed_at_E1_E2_E3": [
+     -0.0018871989664462738,
+     -0.0038506137607161564,
+     -0.005814094040862912
+    ],
+    "extrapolated_omega0": 7.625948507485415e-05
+   }
+  },
+  "worst_abs_extrapolated_omega0": 7.625948507485415e-05
+ },
+ "chitot_text_vs_nc_full": {
+  "max_rel_to_file_max": {
+   "123 Re": 8.258457110295271e-08,
+   "123 Im": 7.892141623541512e-08,
+   "213 Re": 8.258457110295271e-08,
+   "213 Im": 7.892141623541512e-08,
+   "312 Re": 1.0261953055621623e-07,
+   "312 Im": 7.468758378442449e-08
+  },
+  "worst": 1.0261953055621623e-07,
+  "text_rows": [
+   1332
+  ],
+  "first_text_E_eV": 0.008163,
+  "static_index_matches": true,
+  "ok": true
+ },
+ "ok_plan_checks": true,
+ "ok_consistency": true
+}

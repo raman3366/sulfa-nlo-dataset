@@ -1,0 +1,65 @@
+abinit/abinit@f77dbb12b4dd: 30/30 files verified in /data/validate/_cache/abinit-10.0.3
+2026-11-14T11:07:35Z [abinit_toptic] run directory /data/validate/abinit_toptic/20261114T110735Z; abinit /data/miniforge3/envs/abinit/bin/abinit; NP=2
+2026-11-14T11:07:35Z [abinit_toptic] ref chain
+2026-11-14T11:07:42Z [abinit_toptic] fullddk chain
+  PASS cmp_ddk_toptic_2_0001_0001-linopt.out: succeeded (byte-identical: True)
+  PASS cmp_ddk_toptic_2_0001_0002_0003-ChiAbs.out: succeeded (byte-identical: True)
+  PASS cmp_ddk_toptic_2_0001_0002_0003-ChiIm.out: succeeded (byte-identical: True)
+  PASS cmp_ddk_toptic_2_0001_0002_0003-ChiImDec.out: succeeded (byte-identical: True)
+  PASS cmp_ddk_toptic_2_0001_0002_0003-ChiRe.out: succeeded (byte-identical: True)
+  PASS cmp_ddk_toptic_2_0001_0002_0003-ChiReDec.out: succeeded (byte-identical: True)
+  PASS cmp_ddk_toptic_2_0001_0002_0003-ChiTotIm.out: succeeded (byte-identical: True)
+  PASS cmp_ddk_toptic_2_0001_0002_0003-ChiTotRe.out: succeeded (byte-identical: True)
+  PASS cmp_ddk_toptic_2_0002_0002_0002-ChiAbs.out: succeeded (byte-identical: True)
+  PASS cmp_ddk_toptic_2_0002_0002_0002-ChiIm.out: succeeded (byte-identical: True)
+  PASS cmp_ddk_toptic_2_0002_0002_0002-ChiImDec.out: succeeded (byte-identical: True)
+  PASS cmp_ddk_toptic_2_0002_0002_0002-ChiRe.out: succeeded (byte-identical: True)
+  PASS cmp_ddk_toptic_2_0002_0002_0002-ChiReDec.out: succeeded (byte-identical: True)
+  PASS cmp_ddk_toptic_2_0002_0002_0002-ChiTotIm.out: succeeded (byte-identical: True)
+  PASS cmp_ddk_toptic_2_0002_0002_0002-ChiTotRe.out: succeeded (byte-identical: True)
+  PASS cmp_ref_toptic_1.abo: succeeded (byte-identical: False)
+  PASS cmp_ref_toptic_2_0001_0001-linopt.out: succeeded (byte-identical: False)
+  PASS cmp_ref_toptic_2_0001_0002_0003-ChiTotIm.out: succeeded (byte-identical: False)
+  PASS cmp_ref_toptic_2_0001_0002_0003-ChiTotRe.out: succeeded (byte-identical: False)
+PASSED: /data/validate/abinit_toptic/20261114T110735Z/summary.json
+QEF/q-e@770a0b2d1292: 16/16 files verified in /data/validate/_cache/qe-7.5
+2026-11-14T11:08:10Z [qe_testsuite] run directory /data/validate/qe_testsuite/20261114T110810Z; pw.x /data/miniforge3/envs/qe/bin/pw.x; launcher: mpirun -np 4 --bind-to core
+2026-11-14T11:08:13Z [qe_testsuite] pw.x vdw-d3.in
+2026-11-14T11:08:18Z [qe_testsuite] pw.x vdw-d3-bj.in
+2026-11-14T11:08:24Z [qe_testsuite] pw.x vdw-d3-bj2b.in
+2026-11-14T11:08:26Z [qe_testsuite] pw.x hse-si111.in
+2026-11-14T11:08:28Z [qe_testsuite] pw.x hse-si222.in
+PASS vdw-d3.out: 10 values compared with benchmark.out.git.inp=vdw-d3.in
+PASS hse-si111.out: 29 values compared with benchmark.out.git.inp=hse-si111.in
+PASS hse-si222.out: 29 values compared with benchmark.out.git.inp=hse-si222.in
+  PASS vdw-d3-bj.out: E_D3 = -0.04553253 Ry (zero damping -0.02692854 Ry); non-dispersion terms {'one_electron': 0.0, 'hartree': 0.0, 'xc': 0.0, 'ewald': 0.0, 'total_minus_d3': 1.000000082740371e-08}
+  PASS vdw-d3-bj2b.out: E_D3 = -0.04848993 Ry (zero damping -0.02692854 Ry); non-dispersion terms {'one_electron': 0.0, 'hartree': 0.0, 'xc': 0.0, 'ewald': 0.0, 'total_minus_d3': 1.000000082740371e-08}
+PASSED: /data/validate/qe_testsuite/20261114T110810Z/summary.json
+d3ref env absent under /data/miniforge3: skipping the simple-dftd3 cross-check (vm/setup.sh --with-d3ref)
+QEF/q-e@770a0b2d1292: 16/16 files verified in /data/validate/_cache/qe-7.5
+2026-11-14T11:08:37Z [qe_ph_d3hess] run directory /data/validate/qe_ph_d3hess/20261114T110834Z; launcher: mpirun -np 4 --bind-to core
+PASS c.scf.out: 11 values compared with benchmark.out.git.inp=c.scf.in.args=1
+PASS c.phG.out: 63 values compared with benchmark.out.git.inp=c.phG.in.args=2
+2026-11-14T11:08:51Z [qe_ph_d3hess] graphite nod3: scf
+2026-11-14T11:08:55Z [qe_ph_d3hess] graphite nod3: ph.x
+2026-11-14T11:09:22Z [qe_ph_d3hess] graphite nod3: finite displacement x plus (0.01,0,0 bohr)
+2026-11-14T11:09:28Z [qe_ph_d3hess] graphite nod3: finite displacement x minus (-0.01,0,0 bohr)
+2026-11-14T11:09:35Z [qe_ph_d3hess] graphite nod3: finite displacement z plus (0,0,0.01 bohr)
+2026-11-14T11:09:38Z [qe_ph_d3hess] graphite nod3: finite displacement z minus (0,0,-0.01 bohr)
+2026-11-14T11:09:42Z [qe_ph_d3hess] graphite d3: scf
+2026-11-14T11:09:50Z [qe_ph_d3hess] graphite d3: d3hess.x
+2026-11-14T11:10:01Z [qe_ph_d3hess] graphite d3: ph.x
+2026-11-14T11:10:32Z [qe_ph_d3hess] graphite d3: finite displacement x plus (0.01,0,0 bohr)
+2026-11-14T11:10:38Z [qe_ph_d3hess] graphite d3: finite displacement x minus (-0.01,0,0 bohr)
+2026-11-14T11:10:45Z [qe_ph_d3hess] graphite d3: finite displacement z plus (0,0,0.01 bohr)
+2026-11-14T11:10:49Z [qe_ph_d3hess] graphite d3: finite displacement z minus (0,0,-0.01 bohr)
+ph.x + D3(BJ) two-body via d3hess.x: works
+  direction x: max |D3 part| (FD) 1.034e-03 Ry/bohr^2, max |DFPT-FD| 1.340e-06 (rel 0.0013)
+  direction z: max |D3 part| (FD) 5.470e-04 Ry/bohr^2, max |DFPT-FD| 1.110e-06 (rel 0.00203)
+  baseline (no D3) rel. DFPT-FD difference 0.000171; fildyn self-check 5.01e-05 cm^-1
+  nod3 q=0 frequencies (cm^-1): 8.9 28.0 28.0 72.6 72.6 204.5 810.4 822.6 1574.2 1574.2 1585.0 1585.0
+  d3 q=0 frequencies (cm^-1): 8.9 28.0 28.0 72.7 72.7 201.9 810.0 822.2 1573.5 1573.5 1584.3 1584.3
+verdict: works; baseline: c.phG.out PASS, c.scf.out PASS
+report: /data/validate/qe_ph_d3hess/20261114T110834Z/summary.json and /data/validate/qe_ph_d3hess/20261114T110834Z/d3hess_report.json
+validation finished; results under /data/validate (exit 0)
+EXIT 0

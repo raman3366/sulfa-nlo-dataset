@@ -1,0 +1,48 @@
+{
+ "label": "KDP_b optic_pbe_lin11 (piserver ARM64, one-component linear job, scissor 0 unchanged)",
+ "run_dir": "/data/runs/validation/optic1083/reruns/data/piserver_KDP_b_ice_production_ar1083",
+ "stem": "optic_pbe_lin11",
+ "input_log": {
+  "do_antiresonant": "FALSE",
+  "lin_comp": [
+   11
+  ],
+  "num_nonlin_comp": 0,
+  "scissor_Ha": 0.0,
+  "optic_version": "10.8.3",
+  "ar_line": true,
+  "completed": true,
+  "nc_version": "10.8.3",
+  "nc_do_antiresonant": 0,
+  "linopt_files": [
+   "optic_pbe_lin11_0001_0001-linopt.out"
+  ],
+  "ok": true
+ },
+ "linopt_vs_archive": {
+  "archive_dir": "/data/runs/validation/optic1083/reruns/ref/KDP_b_ice_r1_final",
+  "archive_stem": "optic_pbe",
+  "files": [
+   {
+    "a": "optic_pbe_lin11_0001_0001-linopt.out",
+    "b": "/data/runs/validation/optic1083/reruns/ref/KDP_b_ice_r1_final/optic_pbe_0001_0001-linopt.out",
+    "rows": 9324,
+    "identical_rows": 5042,
+    "identical_value_rows": 9302,
+    "energy_max_abs_eV": 1.000000000139778e-05,
+    "energy_max_rel": 9.92688846679357e-07,
+    "max_rel_to_file_max": 1.2372936136315775e-07,
+    "ok": false
+   }
+  ],
+  "n_files": 1,
+  "limit": 1e-06,
+  "worst_value_rel": 1.2372936136315775e-07,
+  "worst_energy_abs_eV": 1.000000000139778e-05,
+  "worst_energy_rel": 9.92688846679357e-07,
+  "values_ok": true,
+  "identical_value_rows": false
+ },
+ "ok_plan_checks": true,
+ "ok_consistency": true
+}

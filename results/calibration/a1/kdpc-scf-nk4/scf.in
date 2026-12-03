@@ -1,0 +1,55 @@
+&CONTROL
+  calculation = 'scf'
+  prefix = 'KDP_c_midH'
+  outdir = './tmp'
+  restart_mode = 'from_scratch'
+  max_seconds = 10800
+  tprnfor = .true.
+  tstress = .true.
+  verbosity = 'high'
+/
+&SYSTEM
+  ibrav = 0
+  nat = 16
+  ntyp = 4
+  ecutwfc = 70
+  ecutrho = 560
+  occupations = 'fixed'
+  vdw_corr = 'dft-d3'
+  dftd3_version = 4
+  dftd3_threebody = .false.
+  nbnd = 56
+/
+&ELECTRONS
+  conv_thr = 1.6d-09
+  mixing_beta = 0.4
+  electron_maxstep = 200
+/
+ATOMIC_SPECIES
+  H  1.00800 H.pbe-rrkjus_psl.1.0.0.UPF
+  O  15.99900 O.pbe-n-kjpaw_psl.0.1.UPF
+  P  30.97376 P.pbe-n-rrkjus_psl.1.0.0.UPF
+  K  39.09830 K.pbe-spn-kjpaw_psl.1.0.0.UPF
+CELL_PARAMETERS angstrom
+     -3.7260500000     3.7260500000     3.4870000000
+      3.7260500000    -3.7260500000     3.4870000000
+      3.7260500000     3.7260500000    -3.4870000000
+ATOMIC_POSITIONS crystal
+  K    0.5000000000   0.5000000000   0.0000000000
+  K    0.2500000000   0.7500000000   0.5000000000
+  P    0.0000000000   0.0000000000   0.0000000000
+  P    0.7500000000   0.2500000000   0.5000000000
+  O    0.2084800000   0.2742300000   0.2310300000
+  O    0.7274500000   0.2932000000   0.2689700000
+  O    0.7257700000   0.9568000000   0.9342500000
+  O    0.7068000000   0.9757700000   0.4342500000
+  O    0.0432000000   0.9774500000   0.7689700000
+  O    0.0242300000   0.4584800000   0.7310300000
+  O    0.0225500000   0.7915200000   0.0657500000
+  O    0.5415200000   0.2725500000   0.5657500000
+  H    0.3750000000   0.2733900000   0.3983900000
+  H    0.7266100000   0.1250000000   0.1016100000
+  H    0.8750000000   0.9766100000   0.6016100000
+  H    0.0233900000   0.6250000000   0.8983900000
+K_POINTS automatic
+  4 4 4 0 0 0

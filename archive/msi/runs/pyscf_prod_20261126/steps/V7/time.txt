@@ -1,0 +1,23 @@
+	Command being timed: "/data/venvs/pyscfprop_20261120/bin/python -I -c import json,sys;v=json.load(open(sys.argv[1]));ok=v['gate']=='PASS' and bool(v['G2_beta_A_vs_ff']['pass']);json.dump({'pass':ok,'gate':v['gate'],'production_route':v['production_route'],'G2_beta_A_pass':v['G2_beta_A_vs_ff']['pass']},open(sys.argv[2],'w'),indent=1);print('V7','PASS' if ok else 'FAIL');sys.exit(0 if ok else 1) /data/runs/pyscf_prod_20261126/runs/SA_NO3/M6_V7/verdict.json /data/runs/pyscf_prod_20261126/v/V7.json"
+	User time (seconds): 0.01
+	System time (seconds): 0.00
+	Percent of CPU this job got: 85%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:00.01
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 11232
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 1211
+	Voluntary context switches: 1
+	Involuntary context switches: 1
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 16
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

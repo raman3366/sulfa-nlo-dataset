@@ -1,0 +1,33 @@
+{
+ "run_dir": "/data/validate/qe_testsuite/20261028T133154Z",
+ "rows": [
+  {
+   "case": "vdw-d3",
+   "damping": "ZeroDampingParam",
+   "three_body": true,
+   "qe_d3_ry": -0.02692854,
+   "sdftd3_ry": -0.026928542538431226,
+   "diff_ry": 2.5384312256349073e-09,
+   "agree_1e-5_ry": true
+  },
+  {
+   "case": "vdw-d3-bj",
+   "damping": "RationalDampingParam",
+   "three_body": true,
+   "qe_d3_ry": -0.04553253,
+   "sdftd3_ry": -0.04553252646108784,
+   "diff_ry": -3.5389121633144782e-09,
+   "agree_1e-5_ry": true
+  },
+  {
+   "case": "vdw-d3-bj2b",
+   "damping": "RationalDampingParam",
+   "three_body": false,
+   "qe_d3_ry": -0.04848993,
+   "sdftd3_ry": -0.04848992533361192,
+   "diff_ry": -4.666388081497885e-09,
+   "agree_1e-5_ry": true
+  }
+ ],
+ "note": "report only; 1e-5 Ry agreement flag is my threshold"
+}
