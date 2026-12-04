@@ -1,5 +1,11 @@
 # Changes
 
+## After 1.0.0 (GitHub only; not a new release)
+
+- 4 December 2026: `README.md` and `CITATION.cff` give the Zenodo DOI of version 1.0.0 (10.5281/zenodo.24815266) and the concept DOI
+  of all versions (10.5281/zenodo.24815265); `MD5SUMS` gives the md5 of the three edited files. The Zenodo archive of version
+  1.0.0 is unchanged; its copies of these files still say that the DOI was to be assigned.
+
 ## 1.0.0 (4 December 2026)
 
 First release, made for the article submitted to the Journal of Physics and Chemistry of Solids on 4 December 2026.

@@ -1,5 +1,7 @@
 # Dataset for: Linear and nonlinear optics of 4-sulfamoylanilinium salts from first principles
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24815266.svg)](https://doi.org/10.5281/zenodo.24815266)
+
 **Full title of the article:** *Linear and nonlinear optics of 4-sulfamoylanilinium salts from first principles: local
 fields and the reliability of second-harmonic ratios to KDP*, by A. R. Lakshmipathi, D. Saravanakkumar and C. Muthuselvi.
 Submitted to the Journal of Physics and Chemistry of Solids, 4 December 2026.
@@ -12,7 +14,8 @@ This dataset holds what the article's data statement promises:
 
 It also holds the text outputs needed to re-derive those numbers, and the validation records behind the methods.
 
-- Dataset version: 1.0.0 (4 December 2026). DOI: to be assigned by Zenodo.
+- Dataset version: 1.0.0 (4 December 2026). DOI: [10.5281/zenodo.24815266](https://doi.org/10.5281/zenodo.24815266) (this version); all versions:
+  [10.5281/zenodo.24815265](https://doi.org/10.5281/zenodo.24815265).
 - Author of the dataset: Anantha Raman Lakshmipathi (ORCID [0000-0003-3465-286X](https://orcid.org/0000-0003-3465-286X)),
   Centre of Excellence in Computational Discovery, Department of Mechanical Engineering, Rajalakshmi Institute of
   Technology, Chennai 600124, Tamil Nadu, India. Contact: raman3366@gmail.com.
@@ -413,7 +416,7 @@ Please cite both the dataset and the article.
 
 - **Dataset:** A. R. Lakshmipathi, *Dataset for: Linear and nonlinear optics of 4-sulfamoylanilinium salts from first
   principles: local fields and the reliability of second-harmonic ratios to KDP*, version 1.0.0, Zenodo (2026).
-  DOI to be assigned by Zenodo.
+  [doi:10.5281/zenodo.24815266](https://doi.org/10.5281/zenodo.24815266).
 - **Article:** A. R. Lakshmipathi, D. Saravanakkumar, C. Muthuselvi, *Linear and nonlinear optics of
   4-sulfamoylanilinium salts from first principles: local fields and the reliability of second-harmonic ratios to
   KDP*, submitted to the Journal of Physics and Chemistry of Solids (2026).
