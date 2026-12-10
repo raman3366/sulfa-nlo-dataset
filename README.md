@@ -2,9 +2,9 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24815266.svg)](https://doi.org/10.5281/zenodo.24815266)
 
-**Full title of the article:** *Linear and nonlinear optics of 4-sulfamoylanilinium salts from first principles: local
-fields and the reliability of second-harmonic ratios to KDP*, by A. R. Lakshmipathi, D. Saravanakkumar and C. Muthuselvi.
-Submitted to the Journal of Physics and Chemistry of Solids, 4 December 2026.
+**Article:** *Local fields and the reliability of computed second-harmonic ratios to KDP: a static first-principles
+test with 4-sulfamoylanilinium salts*, by A. R. Lakshmipathi, D. Saravanakkumar and C. Muthuselvi. Submitted for
+publication. The title of this dataset is the article's title at its first submission.
 
 This dataset holds what the article's data statement promises:
 - the relaxed structures;
@@ -417,8 +417,8 @@ Please cite both the dataset and the article.
 - **Dataset:** A. R. Lakshmipathi, *Dataset for: Linear and nonlinear optics of 4-sulfamoylanilinium salts from first
   principles: local fields and the reliability of second-harmonic ratios to KDP*, version 1.0.0, Zenodo (2026).
   [doi:10.5281/zenodo.24815266](https://doi.org/10.5281/zenodo.24815266).
-- **Article:** A. R. Lakshmipathi, D. Saravanakkumar, C. Muthuselvi, *Linear and nonlinear optics of
-  4-sulfamoylanilinium salts from first principles: local fields and the reliability of second-harmonic ratios to
-  KDP*, submitted to the Journal of Physics and Chemistry of Solids (2026).
+- **Article:** A. R. Lakshmipathi, D. Saravanakkumar, C. Muthuselvi, *Local fields and the reliability of computed
+  second-harmonic ratios to KDP: a static first-principles test with 4-sulfamoylanilinium salts*, submitted for
+  publication (2026).
 
 `CITATION.cff` gives the same information in machine-readable form.
