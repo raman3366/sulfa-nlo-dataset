@@ -38,7 +38,7 @@ its starting structure.
 | SSSP 1.3 PBE efficiency | Quantum ESPRESSO (relaxations, bands, HSE06, phonons) | Materials Cloud Archive, record `rcyfm-68h65` (doi:10.24435/materialscloud:rz-77); each file keeps the licence of its original library | C.pbe-n-kjpaw_psl.1.0.0.UPF `5d2aebdfa2cae82b50a7e79e9516da0f`; H.pbe-rrkjus_psl.1.0.0.UPF `f52b6d4d1c606e5624b1dc7b2218f220`; K.pbe-spn-kjpaw_psl.1.0.0.UPF `7d58810084cac21f60fbe77ea2b688fd`; N.pbe-n-radius_5.UPF `16739722b17309cd8fe442a2ace49922`; O.pbe-n-kjpaw_psl.0.1.UPF `0234752ac141de4415c5fc33072bef88`; P.pbe-n-rrkjus_psl.1.0.0.UPF `8b930f418f0a4573dca56cd030ffe088`; cl_pbe_v1.4.uspp.F.UPF `fc6f6913ecf08c9257cb748ef0700058`; s_pbe_v1.4.uspp.F.UPF `88d86576ff6df21479756cfb9bdac1df` |
 | PseudoDojo ONCVPSP-PBE-PDv0.4, standard (psp8) | ABINIT (optics, DFPT) | github.com/PseudoDojo/ONCVPSP-PBE-PDv0.4, commit 134d757178552b8228a43a848b0e53f232cdda84 | H `20698c48a21fe3532638b4d685fd1c8b`; C `8af239e6261c16367070328997070877`; N `01bdf84d59ae6bc236a02b05a98ec0f5`; O `abbcf0645b4a6d69360cd16bcad3e730`; P `35592df3bc13b6b759c1537803003316`; S `bfa270bf1631b0df1a1d98e9ab044d60`; Cl `a99ff832005f996c014846e25d8c3f0d`; K-sp `9b4846a554d2721f6419834272679039` |
 | PseudoDojo ONCVPSP-PBE-PDv0.4, standard (UPF) | Quantum ESPRESSO norm-conserving HSE06 cross-check (`stage2_nc/`) | the same PseudoDojo release, UPF format | listed in `validation/hse_nc_crosscheck/pseudos/MD5SUMS_upf` (and `MD5SUMS_upf_gz`) |
-| PseudoDojo ONCVPSP-LDA-PDv0.4, standard | ABINIT (local-field χ(2) pilot and LDA local-field rows) | github.com/PseudoDojo/ONCVPSP-LDA-PDv0.4, commit ed48f671d7866d3dddaf8ed1893e1b6c36dee54c | listed in `validation/lf_chi2_pilot/psp/*/MD5SUMS.txt` and `validation/lf_chi2_pilot/psp/*/SOURCE.txt` |
+| PseudoDojo ONCVPSP-LDA-PDv0.4, standard | ABINIT (static same-footing test of local fields in χ(2), folder `validation/lf_chi2_pilot/`, and LDA local-field rows) | github.com/PseudoDojo/ONCVPSP-LDA-PDv0.4, commit ed48f671d7866d3dddaf8ed1893e1b6c36dee54c | listed in `validation/lf_chi2_pilot/psp/*/MD5SUMS.txt` and `validation/lf_chi2_pilot/psp/*/SOURCE.txt` |
 | PseudoDojo NC-SR v0.4 PW standard (ABINIT test copies) | AlP normalisation check | ABINIT test suite | `validation/optic_antiresonant/normalisation/psp/MD5SUMS.txt` |
 
 `tools/get_pseudos.sh <folder>` downloads the two production sets (SSSP and PseudoDojo PBE) into a folder of your
@@ -48,8 +48,8 @@ to `/data/pseudo` and checks the SSSP archive as a whole and the PseudoDojo file
 ## Basis sets
 
 - `analysis/pyscf_prod_20261126/basis/d-aug-cc-pvdz.nw` (md5 `daeb3eae9687dd5f1e565b1ea566f95d`; the same file under
-  `archive/msi/runs/pyscf_prod_20261126/`) is aug-cc-pVDZ (Dunning, J. Chem. Phys. 90 (1989) 1007; Kendall, Dunning &
-  Harrison, J. Chem. Phys. 96 (1992) 6796; Woon & Dunning, J. Chem. Phys. 98 (1993) 1358 for P, S and Cl). It was taken
+  `archive/msi/runs/pyscf_prod_20261126/`) is aug-cc-pVDZ (Dunning 1989, doi:10.1063/1.456153; Kendall, Dunning &
+  Harrison 1992, doi:10.1063/1.462569; Woon & Dunning 1993, doi:10.1063/1.464303 for P, S and Cl). It was taken
   from the basis library of PySCF 2.14.0 (`pyscf/gto/basis/aug-cc-pvdz.dat`, md5 `f71ea5310cd1fb49342ec715ba1f8db8`,
   which gives the EMSL Basis Set Exchange as its source), with one even-tempered diffuse function added per angular
   momentum. Its header and `d-aug-cc-pvdz.nw.json` describe the construction, that is, the change made to the PySCF
@@ -65,8 +65,8 @@ to `/data/pseudo` and checks the SSSP archive as a whole and the PseudoDojo file
   4 December 2026), which allows redistribution with the notice below. Please cite it as asked there: Pritchard, Altarawy,
   Didier, Gibson & Windus, J. Chem. Inf. Model. 59 (2019) 4814; Feller, J. Comput. Chem. 17 (1996) 1571; Schuchardt
   et al., J. Chem. Inf. Model. 47 (2007) 1045; and the original papers of each basis set (above; aug-cc-pV(D+d)Z:
-  Dunning, Peterson & Wilson, J. Chem. Phys. 114 (2001) 9244; d-aug-cc-pVDZ: Woon & Dunning, J. Chem. Phys. 100
-  (1994) 2975).
+  Dunning, Peterson & Wilson 2001, doi:10.1063/1.1367373; d-aug-cc-pVDZ: Woon & Dunning 1994,
+  doi:10.1063/1.466439).
 
   Notice of the Basis Set Exchange (BSD 3-Clause), for the files in `bse_ref/`:
 

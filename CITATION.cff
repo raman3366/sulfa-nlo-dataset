@@ -1,33 +1,37 @@
 cff-version: 1.2.0
 message: "If you use this dataset, please cite it as below, and cite the article it supports."
 type: dataset
-title: "Dataset for: Linear and nonlinear optics of 4-sulfamoylanilinium salts from first principles: local fields and the reliability of second-harmonic ratios to KDP"
-version: 1.0.0
-date-released: "2026-12-04"
-doi: 10.5281/zenodo.24815266
+title: "First-principles linear and nonlinear optics of 4-sulfamoylanilinium salts and KDP: structures, inputs, scripts and results"
+version: 1.1.0
+date-released: "2026-12-19"
+doi: 10.5281/zenodo.24815265
 identifiers:
+  - type: doi
+    value: 10.5281/zenodo.24815265
+    description: "Zenodo concept DOI (all versions; resolves to the latest version)"
   - type: doi
     value: 10.5281/zenodo.24815266
     description: "Zenodo DOI of version 1.0.0"
-  - type: doi
-    value: 10.5281/zenodo.24815265
-    description: "Zenodo concept DOI (all versions)"
 repository-code: "https://github.com/raman3366/sulfa-nlo-dataset"
 license: CC-BY-4.0
 authors:
   - family-names: Lakshmipathi
     given-names: Anantha Raman
     orcid: "https://orcid.org/0000-0003-3465-286X"
-    affiliation: "Centre of Excellence in Computational Discovery, Department of Mechanical Engineering, Rajalakshmi Institute of Technology, Chennai 600124, Tamil Nadu, India"
+    affiliation: "Centre of Excellence in Computational Discovery, Department of Mechanical Engineering, Rajalakshmi Institute of Technology, Chennai, Tamil Nadu, India - 600124"
     email: raman3366@gmail.com
 abstract: >-
-  Relaxed structures, calculation inputs, text outputs, analysis and figure scripts, validation records and the
-  summary table (one row per reported number, with the md5 of its source file) behind a first-principles study of the
-  linear optics, birefringence and second-harmonic generation of five 4-sulfamoylanilinium salts (chloride, sulfate,
-  nitrate, dihydrogen phosphate, perchlorate) and of KDP (two proton-ordered models, KDP-a Fdd2 and KDP-b ice-rule,
-  and a mid-H model KDP-c as a check of the optics chain), including local-field effects and the reliability of
-  second-harmonic ratios to KDP. Calculations with Quantum ESPRESSO 7.5, ABINIT 10.0.3 and 10.8.3
-  (optic, DFPT) and PySCF 2.14.0.
+  Data behind a first-principles optics study of five 4-sulfamoylanilinium salts (chloride, sulfate, nitrate,
+  dihydrogen phosphate, perchlorate) and of KDP (two proton-ordered models, KDP-a Fdd2 and KDP-b ice-rule, and a
+  mid-H model KDP-c as a check of the optics chain): a static same-footing test of whether local-field effects cancel
+  in second-harmonic ratios to KDP (nonlinear DFPT, which includes local fields, against the independent-particle
+  approximation (IPA), which does not; LDA, without a scissor; for the nitrate and KDP-a); the local-field change of
+  the high-frequency dielectric constant in linear DFPT against the IPA at the same scissor, for the five salts and
+  KDP-a and KDP-b; and the IPA linear optics and birefringence of the salts and the KDP models, with the IPA
+  second-harmonic ratios to KDP of the three polar salts (nitrate, dihydrogen phosphate, perchlorate). The dataset
+  holds the relaxed structures, calculation inputs, text outputs, analysis and figure scripts, validation records
+  and the summary table (one row per reported number, with the md5 of its source file). Calculations with Quantum
+  ESPRESSO 7.5, ABINIT 10.0.3 and 10.8.3 (optic, DFPT) and PySCF 2.14.0.
 keywords:
   - nonlinear optics
   - second-harmonic generation
@@ -41,7 +45,7 @@ keywords:
   - Quantum ESPRESSO
 references:
   - type: article
-    title: "Local fields and the reliability of computed second-harmonic ratios to KDP: a static first-principles test with 4-sulfamoylanilinium salts"
+    title: "Local-field effects need not cancel in first-principles second-harmonic ratios to KDP: a same-footing test on organic–inorganic salts"
     authors:
       - family-names: Lakshmipathi
         given-names: Anantha Raman

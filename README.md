@@ -1,10 +1,10 @@
-# Dataset for: Linear and nonlinear optics of 4-sulfamoylanilinium salts from first principles
+# First-principles linear and nonlinear optics of 4-sulfamoylanilinium salts and KDP: structures, inputs, scripts and results
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24815266.svg)](https://doi.org/10.5281/zenodo.24815266)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24815265.svg)](https://doi.org/10.5281/zenodo.24815265)
 
-**Article:** *Local fields and the reliability of computed second-harmonic ratios to KDP: a static first-principles
-test with 4-sulfamoylanilinium salts*, by A. R. Lakshmipathi, D. Saravanakkumar and C. Muthuselvi. Submitted for
-publication. The title of this dataset is the article's title at its first submission.
+**Article:** *Local-field effects need not cancel in first-principles second-harmonic ratios to KDP: a same-footing
+test on organic–inorganic salts*, by A. R. Lakshmipathi, D. Saravanakkumar and C. Muthuselvi. Submitted for
+publication.
 
 This dataset holds what the article's data statement promises:
 - the relaxed structures;
@@ -14,26 +14,64 @@ This dataset holds what the article's data statement promises:
 
 It also holds the text outputs needed to re-derive those numbers, and the validation records behind the methods.
 
-- Dataset version: 1.0.0 (4 December 2026). DOI: [10.5281/zenodo.24815266](https://doi.org/10.5281/zenodo.24815266) (this version); all versions:
-  [10.5281/zenodo.24815265](https://doi.org/10.5281/zenodo.24815265).
+- Dataset version: 1.1.0 (19 December 2026). It changes the documentation only; the data, the summary table and the
+  scripts are those of version 1.0.0 (4 December 2026). `CHANGES.md` lists every changed file.
+- DOIs: this version, assigned by Zenodo at its release (shown on the Zenodo record); all versions:
+  [10.5281/zenodo.24815265](https://doi.org/10.5281/zenodo.24815265); version 1.0.0:
+  [10.5281/zenodo.24815266](https://doi.org/10.5281/zenodo.24815266).
 - Author of the dataset: Anantha Raman Lakshmipathi (ORCID [0000-0003-3465-286X](https://orcid.org/0000-0003-3465-286X)),
   Centre of Excellence in Computational Discovery, Department of Mechanical Engineering, Rajalakshmi Institute of
-  Technology, Chennai 600124, Tamil Nadu, India. Contact: raman3366@gmail.com.
+  Technology, Chennai, Tamil Nadu, India - 600124. Contact: raman3366@gmail.com.
 - Licences: data and documentation under CC BY 4.0 (`LICENSE`); code under MIT (`LICENSE-CODE`). See
   [Licences](#licences).
 
 ## Contents
 
-1. [Quick start](#quick-start)
-2. [The summary table](#the-summary-table)
-3. [Directory guide](#directory-guide)
-4. [Systems and structure references](#systems-and-structure-references)
-5. [Methods and software](#methods-and-software)
-6. [Reproducing numbers, tables and figures](#reproducing-numbers-tables-and-figures)
-7. [What is not included, and why](#what-is-not-included-and-why)
-8. [Machine and folder labels](#machine-and-folder-labels)
-9. [Licences](#licences)
-10. [How to cite](#how-to-cite)
+1. [The article's results in this dataset](#the-articles-results-in-this-dataset)
+2. [Quick start](#quick-start)
+3. [The summary table](#the-summary-table)
+4. [Directory guide](#directory-guide)
+5. [Systems and structure references](#systems-and-structure-references)
+6. [Methods and software](#methods-and-software)
+7. [Reproducing numbers, tables and figures](#reproducing-numbers-tables-and-figures)
+   - [Figure and table numbers of the article](#figure-and-table-numbers-of-the-article)
+8. [What is not included, and why](#what-is-not-included-and-why)
+9. [Machine and folder labels](#machine-and-folder-labels)
+10. [Licences](#licences)
+11. [How to cite](#how-to-cite)
+
+## The article's results in this dataset
+
+The article's central calculation is the static same-footing test of local fields in the second-order
+susceptibility χ(2): nonlinear DFPT, which includes local fields, against the independent-particle approximation
+(IPA), which does not, with the same functional (LDA), potentials and geometry and without a scissor, for SA_NO3 and
+the Fdd2-ordered KDP model KDP_a_Fdd2 ((SA)NO3 and KDP-a in the article; see
+[Systems and structure references](#systems-and-structure-references)). Its records are in
+`validation/lf_chi2_pilot/` (a working folder name, kept because rows of `results/summary.csv` and the scripts cite
+the path): `RESULT_step1.md` for KDP_a_Fdd2 and `RESULT_q3.md` for SA_NO3. Its numbers are these lines of
+`results/summary.csv` (header = line 1):
+
+| quantity in the article | value | line |
+|---|---|---|
+| powder local-field factor R_LF,∥ of SA_NO3 | 0.5259 | 618 |
+| R_LF,∥ of KDP_a_Fdd2 | 0.6999 | 520 |
+| T = R_LF,∥(SA_NO3) / R_LF,∥(KDP_a_Fdd2) | 0.7514 | 619 |
+| \|T − 1\| | 0.2486 | 1339 |
+| the limit of \|T − 1\| fixed in advance | 20 % | 1427 |
+| T², the factor on the powder intensity ratio | 0.5645 | 1119 |
+| R_LF = d(DFPT)/d(IPA) per component: SA_NO3; KDP_a_Fdd2 (Fdd2 frame); d36 and d14 of KDP_a_Fdd2 (tetragonal frame) | – | 620; 521; 519 |
+| the static d of the two sides: SA_NO3 (DFPT; IPA); KDP_a_Fdd2 (DFPT; IPA) | – | 621, 622; 522, 523 |
+| IPA powder ratio of SA_NO3 to KDP_a_Fdd2 at 1064 nm scaled by T² (an estimate), and its ratio to the measured powder value of 2.5 × KDP (line 188) | 3.39; 1.35 | 1120; 1121 |
+
+Fig. 1 of the article is the figure file `fig5_local_fields` (script `paper/figures/scripts/fig5_localfields.py`;
+`paper/figures/TRACE_fig5.md` lists its 34 rows). Its panels (b) and (c) show the test; panel (a), the local-field
+change of Δn and of the mean ε∞ in linear DFPT against the IPA at the same scissor (with the HSE06 scissor and
+without a scissor), uses lines 796–827 (from `results/stage5/`; the KDP_c_midH lines are not drawn). The figure
+files keep the numbers they had in version 1.0.0; the section
+[Figure and table numbers of the article](#figure-and-table-numbers-of-the-article) maps them. For every other
+printed number, `results/printed_values_index.csv` gives its line and the places where the article prints it. The
+notes of these rows use working terms of the project; "Row notes and internal records" in
+[The summary table](#the-summary-table) explains them.
 
 ## Quick start
 
@@ -43,9 +81,11 @@ sh tools/restore.sh            # decompress the *.xz files in place and check th
 ```
 
 To trace a number printed in the article:
-1. Find the number in `results/printed_values_index.csv`, which gives its line in `results/summary.csv`.
+1. Find the number in `results/printed_values_index.csv`, which gives its line in `results/summary.csv` and the
+   places where the article prints it.
 2. Read that line of `results/summary.csv`. Its `source_file` column names the output files it comes from, with their
-   md5 values.
+   md5 values. Its `note` keeps the working terms of the project; "Row notes and internal records" in
+   [The summary table](#the-summary-table) explains them.
 3. Open those files in this dataset. The paths follow the rule in the next section.
 
 ## The summary table
@@ -86,7 +126,23 @@ number, the row, the component and the rounding.
 - **Row notes and internal records.** Many row notes refer to internal project records: the authors' rulings (for
   example "ruling 1A", "approved by ..."), decision notes (`reports/decisions/*.md`), planning notes and run books.
   These records are not part of this dataset. The notes are kept as written because they are part of the record of
-  each row.
+  each row. They also keep the working terms of the project. In the rows of the static same-footing test (the lines
+  listed in [The article's results in this dataset](#the-articles-results-in-this-dataset): the quantities that begin
+  `R_LF_static_LDA`, `d_static_DFPT_LDA` or `d_static_IPA_LDA`, the two estimate rows of lines 1120 and 1121, and
+  the limit `protocol_lf_pilot_T_minus_1_limit` of line 1427):
+  - "LF pilot", "local-field pilot", "the pilot" and "PLAN 6.5" are working names of the test (section 6.5 of the
+    authors' plan, which is not included). The article calls it the static same-footing test.
+  - The marker `INFORMATION` and the words "diagnostic at the LDA gap, not a go/no-go or production number" say that
+    the test was not part of the go/no-go table of the authors' plan, which held numbers of the production protocol
+    (HSE06 gaps, and IPA optics with the HSE06 scissor), and that its numbers are not production-protocol numbers:
+    the test is static, in the LDA and without a scissor. As the article states (Sec. II D), the test examines
+    whether the powder ratio to KDP cancels local fields and is not used to correct the production ratios. The
+    values are those the article reports.
+  - `validation/lf_chi2_pilot/RESULT_step1.md` and `RESULT_q3.md` give the verdict of each analysis script as
+    written, `FAIL: G4_dfpt_tensor` (KDP_a_Fdd2) and `FAIL: G11_sign` (SA_NO3), and the verdict under the authors'
+    rulings, PASS. G4 failed on a small symmetry-forbidden part of the full DFPT tensor of KDP_a_Fdd2 (5.8e-4 of its
+    largest component), and the tensor projected onto point group mm2 is used, as the rows state. G11 failed because
+    d11 of SA_NO3 has opposite signs in the IPA and in DFPT, which the article reports (Sec. III A and Fig. 1).
 - **Files changed for publication.** A few files differ from the authors' working copies in notes only (local folder
   names, cloud host names, and notes on machines not used for the published calculations). `results/summary.csv` is
   one of them: the note of line 65 lost one clause, and no value or row number changed. `CHANGES.md` lists each
@@ -99,14 +155,20 @@ number, the row, the component and the rounding.
   Read the table with a CSV reader that accepts both line endings.
 - **`git_commit`** refers to the authors' private working repository at the time the row was written. It is a
   timestamp of the record, not a commit in this dataset.
-- **`results/printed_values_index.csv`** lists every number printed in the article and its supplementary information.
-  It has 1955 entries from 920 lines of the table. Its columns:
+- **`results/printed_values_index.csv`** lists the numbers printed in the article and its supplementary material,
+  each with its line of the table and the places where it is printed. It has 1955 entries from 920 lines, one for
+  each value that the article's sources take from the table. A number that the sources take more than once (for
+  example for the text, a table and a caption) has one entry each time, and each of these entries lists all the
+  places where the number is printed. 1869 entries, from 915 lines, are printed; the other 86 entries
+  are values that the sources define but the article does not print (`where` = `not printed`). Its columns:
   - `summary_line`;
   - `system`, `quantity`, `row_value` (from the table);
   - `part`: the 0-based position in a `/`-separated value;
   - `transform`: the rounding or absolute value applied before printing;
   - `printed`, `unit`;
-  - `where`: a table identifier, or the part of the text.
+  - `where`: the places where the number is printed, as a reader finds them (for example `Table II`, `Sec. III C`,
+    `Fig. 1 caption`, `abstract`, `SI Table S14`, `SI Sec. S5.1`; `SI ` = the article's supplementary material), or
+    `not printed`; `results/COLUMNS.md` lists the forms.
 
 ## Directory guide
 
@@ -117,7 +179,7 @@ number, the row, the component and the rounding.
 | `results/stage2/` | band edges, gaps, HSE06 corrections, scissor values, band structures; projected DOS as `pdos_projwfc.tar.gz` |
 | `results/stage3/` | linear and second-harmonic optics: optic inputs and analysis JSON of the production, band-scan and edge runs |
 | `results/stage4/` | Γ phonons and ph.x dielectric constants |
-| `results/stage5/` | DFPT ε∞ with and without local fields (DDB, anaddb inputs and outputs; anaddb netCDF as `.xz`) |
+| `results/stage5/` | DFPT ε∞ with local fields, and its comparison with the IPA ε∞ (without local fields) at the same scissor (DDB, anaddb inputs and outputs; anaddb netCDF as `.xz`) |
 | `results/conv/`, `results/conv_ar1083/`, `results/calibration/` | convergence tests and calibration runs |
 | `structures/expected_cells.csv` | experimental cells, COD ids and the original structure papers |
 | `structures/ordered/` | the KDP models built from the experimental KDP structures: the two proton-ordered models KDP_a_Fdd2 and KDP_b_ice, and the mid-H model KDP_c_midH |
@@ -128,8 +190,8 @@ number, the row, the component and the rounding.
 | `archive/<label>/...` | inputs and text outputs of the archived runs behind the rows, by machine label |
 | `analysis/` | analysis tracks: descriptors, local fields, linear and SHG optics, PDOS, derived rows, protocol rows, PySCF hyperpolarisabilities, quality checks; each with scripts, candidate rows and verification notes |
 | `reports/item36_20261129/c/` | analysis data and scripts of the optB88 SA_NO3 optics check. The folder keeps its working name so that the paths in summary.csv resolve; it holds data, not reports |
-| `paper/figures/` | figure scripts (`scripts/`), their numeric outputs (`scripts/out/`), trace and verification records; the rendered figures are not included |
-| `validation/` | method, route and build checks behind rows and behind the methods text |
+| `paper/figures/` | figure scripts (`scripts/`), their numeric outputs (`scripts/out/`), trace and verification records, named by the figure numbers of version 1.0.0 (see [Figure and table numbers of the article](#figure-and-table-numbers-of-the-article)); the rendered figures are not included |
+| `validation/` | method, route and build checks behind rows and behind the methods text, and the static same-footing test of local fields in χ(2) (`validation/lf_chi2_pilot/`) |
 | `scripts/`, `tools/` | input generators, analysis and row-builder scripts, the append-only row tool, and the dataset tools |
 | `envs/` | software environment locks (conda; `figures_lock.txt` for the figure stack), build scripts and the pseudopotential download script |
 | `MD5SUMS`, `XZ_ORIGINAL_MD5SUMS`, `CHANGES.md`, `THIRD_PARTY.md` | checksums, the record of how the dataset was assembled, third-party material |
@@ -150,21 +212,24 @@ cite, and they appear in the relaxation inputs `systems/<ID>/01_qe_relax/*.in`,
 as every pw.x input must give them. The H-normalised CIF copies are not included; `scripts/make_inputs.py`
 regenerates them from the downloaded CIFs.
 
+The IDs below are those of the dataset; the article writes the systems (SA)Cl, (SA)2SO4, (SA)NO3, (SA)H2PO4,
+(SA)ClO4, KDP-a, KDP-b and KDP-c, in the order of the table.
+
 | ID | compound | role | space group | COD | original structure paper |
 |---|---|---|---|---|---|
 | SA_Cl | 4-sulfamoylanilinium chloride | studied salt | Pbnb (centrosymmetric) | 2226098 | Zaouali Zgolli, Boughzala & Driss, Acta Cryst. E66 (2010) o1488, [doi:10.1107/S1600536810019471](https://doi.org/10.1107/S1600536810019471) |
 | SA_SO4 | bis(4-sulfamoylanilinium) sulfate | studied salt | Pbcn (centrosymmetric) | 2237608 | Ravikumar, Pandiarajan & Athimoolam, Acta Cryst. E69 (2013) o596, [doi:10.1107/S1600536813007216](https://doi.org/10.1107/S1600536813007216); same salt also reported by Essghaier et al., Microbiol. Res. 169 (2014) 504–510, [doi:10.1016/j.micres.2013.11.005](https://doi.org/10.1016/j.micres.2013.11.005) |
-| SA_NO3 | 4-sulfamoylanilinium nitrate | studied salt; experimental benchmark | Cc | 1577091 | Zhang, Zhao, Wu, Yin, Zhang, Chen, Guo & Zhou, Regulating KBBF-like structures via a charge-assisted hydrogen-bonded framework to enable easily grown ultraviolet nonlinear optical crystals, Chem. Sci. 17 (2026) 9930–9937, [doi:10.1039/d5sc09306f](https://doi.org/10.1039/d5sc09306f); first structure Pandiarajan et al., Acta Cryst. E67 (2011) o2788, [doi:10.1107/S1600536811038827](https://doi.org/10.1107/S1600536811038827) |
+| SA_NO3 | 4-sulfamoylanilinium nitrate | studied salt; benchmark (measured powder SHG and a published IPA tensor) | Cc | 1577091 | Zhang, Zhao, Wu, Yin, Zhang, Chen, Guo & Zhou, Regulating KBBF-like structures via a charge-assisted hydrogen-bonded framework to enable easily grown ultraviolet nonlinear optical crystals, Chem. Sci. 17 (2026) 9930–9937, [doi:10.1039/d5sc09306f](https://doi.org/10.1039/d5sc09306f); first structure Pandiarajan et al., Acta Cryst. E67 (2011) o2788, [doi:10.1107/S1600536811038827](https://doi.org/10.1107/S1600536811038827) |
 | SA_H2PO4 | 4-sulfamoylanilinium dihydrogen phosphate | studied salt | Pc | 2239894 | Muthuselvi, Mala, Srinivasan, Pandiarajan & Krishnakumar, Acta Cryst. E70 (2014) o997, [doi:10.1107/S1600536814017462](https://doi.org/10.1107/S1600536814017462) (CCDC 1016950) |
 | SA_ClO4 | 4-sulfamoylanilinium perchlorate | studied salt | P2₁ | 2238404 | Anitha, Athimoolam, Gunasekaran & Sridhar, Acta Cryst. E69 (2013) o1236, [doi:10.1107/S1600536813017972](https://doi.org/10.1107/S1600536813017972) |
 | KDP_a_Fdd2 | KH2PO4, proton-ordered model (a), ferroelectric Fdd2 structure | reference (SHG ratios) | Fdd2 | 1008193 | Levy, Peterson & Simonsen, Phys. Rev. 93 (1954) 1120–1121, [doi:10.1103/PhysRev.93.1120](https://doi.org/10.1103/PhysRev.93.1120) |
 | KDP_b_ice | KH2PO4, proton-ordered model (b), nonpolar ice-rule arrangement | reference (SHG ratios) | P2₁2₁2₁ | 9010000 | Nelmes, Meyer & Tibballs, J. Phys. C 15 (1982) 59–75, [doi:10.1088/0022-3719/15/1/005](https://doi.org/10.1088/0022-3719/15/1/005) |
-| KDP_c_midH | KH2PO4, mid-H model (c), protons at the bond midpoints | check of the optics chain (supplementary information only) | I-42d | 9010000 | Nelmes, Meyer & Tibballs (as above) |
+| KDP_c_midH | KH2PO4, mid-H model (c), protons at the bond midpoints | check of the optics chain (numbers in the supplementary material only) | I-42d | 9010000 | Nelmes, Meyer & Tibballs (as above) |
 
 H is disordered in tetragonal KDP. The article uses two proton-ordered models that obey the ice rules as the reference
 of the SHG ratios: KDP_a_Fdd2 (the ferroelectric Fdd2 structure) and KDP_b_ice (a nonpolar P2₁2₁2₁ arrangement built
 on the room-temperature I-42d structure). The mid-H model KDP_c_midH, with the protons at the bond midpoints, serves
-only as a check of the optics chain (supplementary information). The three models were built by
+only as a check of the optics chain (its numbers are in the supplementary material). The three models were built by
 `scripts/build_kdp_models.py`, as described in `structures/ordered/README.md`. `structures/expected_cells.csv` has one KDP row, the I-42d cell of models (b) and
 (c); the Fdd2 cell of model (a) (64 atoms, from COD 1008193) is given in `structures/ordered/README.md`. The space groups above are those of the published structures, and for KDP those
 of the models. `structures/relaxed/README.md` gives the space group of each relaxed structure.
@@ -189,10 +254,14 @@ The article and the `level_of_theory` column give the full settings of every num
   used ABINIT 10.0.3. Each row's `level_of_theory` names the version. SHG values are quoted as
   ratios to KDP computed with the same protocol.
 - **Local fields.**
-  - ε∞ with and without local fields: ABINIT DFPT with anaddb (`results/stage5/`), and Quantum ESPRESSO ph.x
-    (`results/stage4/`).
-  - A static nonlinear DFPT χ(2) pilot (`validation/lf_chi2_pilot/`), run with LDA and PseudoDojo LDA
-    pseudopotentials.
+  - ε∞ with local fields from ABINIT DFPT with anaddb (`results/stage5/`), against the IPA ε∞ of `optic` at the same
+    scissor (with the HSE06 scissor and without a scissor); without a scissor also from Quantum ESPRESSO ph.x
+    (`results/stage4/`), as a cross-check.
+  - The static same-footing test of local fields in the second-order susceptibility: the static χ(2) from nonlinear
+    DFPT, which includes local fields, against the static independent-particle χ(2) from `optic`, which does not,
+    with the same functional, potentials and geometry, for SA_NO3 and KDP_a_Fdd2, in the LDA with PseudoDojo LDA
+    pseudopotentials, without a scissor. Its folder, `validation/lf_chi2_pilot/`, keeps its working name, because
+    rows of `summary.csv` and the scripts cite that path.
 - **Molecular hyperpolarisabilities.** PySCF cluster calculations with embedding charges (`analysis/pyscf_prod_20261126/`).
 
 | software | version | record |
@@ -239,8 +308,34 @@ ARM64 (aarch64) environment locks are in `envs/locks/linux-aarch64/`. The build 
     `paper/figures/verify/`.
   - The scripts read the archived spectra and `results/summary.csv`, and check the md5 of every input.
   - `paper/figures/scripts/out/*.json` holds the plotted numbers. `TRACE_*.md` maps each plotted value to its row.
+  - The files are named by the figure numbers of version 1.0.0; the next section gives the numbers in the article.
 - **Structures.** `python3 tools/export_structures.py` rewrites `structures/relaxed/` from the relaxation outputs
   (`--out <folder>` writes elsewhere).
+
+### Figure and table numbers of the article
+
+The figure scripts, their outputs and their records are named by the numbers the figures had in version 1.0.0 of
+this dataset (4 December 2026). The names are kept, because rows of `summary.csv`, the scripts and the check records
+refer to them. In the article the figures are now numbered as follows (figure = file stem of the rendered figure,
+which the script writes; the rendered files are not included):
+
+| figure | script (`paper/figures/scripts/`) | records (`paper/figures/`, `scripts/out/`) | in the article | in the records and in version 1.0.0 |
+|---|---|---|---|---|
+| `fig5_local_fields` | `fig5_localfields.py` | `TRACE_fig5.md`, `fig5_check.json` | Fig. 1 | Fig. 5 |
+| `fig3_linear_dispersion` | `fig3_linear.py` | `TRACE_fig3.md`, `fig3_check.json` | Fig. 2 | Fig. 3 |
+| `fig4_shg_dispersion` | `fig4_shg.py` | `TRACE_fig4.md`, `fig4_check.json` | Fig. 3 | Fig. 4 |
+| `fig1_packing` | `fig1_geometry.py` (step 1), `fig1_packing.py` | `TRACE_fig1.md`, `fig1_geometry.json`, `fig1_check.json` | Fig. 4 | Fig. 1 |
+| `figS1_signed_re_d` | `figS_si.py` | `TRACE_figS1.md`, `figS_check.json` | SI Fig. S1 | SI Fig. S1 |
+| `figS2_clo4_band_trend` | `figS_si.py` | `TRACE_figS2.md`, `figS_check.json` | SI Fig. S2 | SI Fig. S2 |
+| `fig2_bands_pdos` | `fig2_bands_pdos.py` | `TRACE_fig2.md`, `fig2_check.json` | SI Fig. S3 | Fig. 2 |
+| `figS3_kdp_bands_pdos` | `fig2_bands_pdos.py` | `TRACE_figS3.md`, `fig2_check.json` | SI Fig. S4 | SI Fig. S3 |
+
+The tables of the article are not part of the dataset; their numbers come from `summary.csv` rows, and
+`results/printed_values_index.csv` names the table each number is printed in. The records call the five tables of
+the article of that time Tables 1 to 5 or by their identifiers, as the column `where` of version 1.0.0 of the index
+did: `table1_structures` (Table 1) and `table2_gaps` (Table 2) are now SI Tables S1 and S2, and `table3_linear`,
+`table4_shg` and `table5_budget` (Tables 3 to 5) are Tables I, II and III. Other figure and table numbers in row
+notes and records refer to the document they were written about: the article at that time, or a cited paper.
 
 ### Re-running the scripts
 
@@ -285,7 +380,8 @@ a record still fails. Two more cases make a check fail for reasons outside the d
   `analysis/s2_20261203/` ran on the table cut to its first N lines (`head -n N`): N = 1118 for `derived2`, 1333 for
   `derived3` and `protocol`, 1157 for `inputs`.
 
-**What runs from this dataset alone.** Tested on 4 December 2026 on a copy of this release, after
+**What runs from this dataset alone.** Tested on 4 December 2026 on a copy of release 1.0.0 (release 1.1.0 has the
+same data, summary table and scripts), after
 `sh tools/restore.sh`, with the two paths mapped to the copy, in Python 3.12 with the packages of
 `envs/analysis/requirements-pi.txt`:
 - `md5sum -c MD5SUMS` and `tools/restore.sh` (1225 files restored, each with its original md5);
@@ -322,8 +418,9 @@ a record still fails. Two more cases make a check fail for reasons outside the d
   - `scripts/stage1_summary_rows.py --dry-run`: "0 row(s) would be added".
 
 **What does not run from this dataset alone** (same test):
-- `paper/figures/scripts/fig1_geometry.py` (step 1 of Fig. 1) stops at the md5 of the public `system_info.json` files.
-  Its output, `scripts/out/fig1_geometry.json`, is shipped, and `fig1_packing.py` draws Fig. 1 from it.
+- `paper/figures/scripts/fig1_geometry.py` (step 1 of `fig1_packing`, Fig. 4 of the article) stops at the md5 of the
+  public `system_info.json` files. Its output, `scripts/out/fig1_geometry.json`, is shipped, and `fig1_packing.py`
+  draws the figure from it.
 - The `--check` modes of the tracks in `analysis/s2_20261202/` (`lf`, `descriptors`, `shg`, `linear`, `pdos`) and
   `analysis/s2_20261203/` (`derived2`, `derived3`, `inputs`, `protocol`): they compare with their recorded check
   files, which hold the original md5 values of the table and of the scripts, and most of them also read files that
@@ -414,11 +511,12 @@ JSON files keep the machine's own user and host names). The labels are:
 
 Please cite both the dataset and the article.
 
-- **Dataset:** A. R. Lakshmipathi, *Dataset for: Linear and nonlinear optics of 4-sulfamoylanilinium salts from first
-  principles: local fields and the reliability of second-harmonic ratios to KDP*, version 1.0.0, Zenodo (2026).
-  [doi:10.5281/zenodo.24815266](https://doi.org/10.5281/zenodo.24815266).
-- **Article:** A. R. Lakshmipathi, D. Saravanakkumar, C. Muthuselvi, *Local fields and the reliability of computed
-  second-harmonic ratios to KDP: a static first-principles test with 4-sulfamoylanilinium salts*, submitted for
+- **Dataset:** A. R. Lakshmipathi, *First-principles linear and nonlinear optics of 4-sulfamoylanilinium salts and
+  KDP: structures, inputs, scripts and results*, version 1.1.0, Zenodo (2026). Cite the DOI of this version, shown on
+  its Zenodo record; the concept DOI [10.5281/zenodo.24815265](https://doi.org/10.5281/zenodo.24815265) cites all
+  versions.
+- **Article:** A. R. Lakshmipathi, D. Saravanakkumar, C. Muthuselvi, *Local-field effects need not cancel in
+  first-principles second-harmonic ratios to KDP: a same-footing test on organic–inorganic salts*, submitted for
   publication (2026).
 
 `CITATION.cff` gives the same information in machine-readable form.

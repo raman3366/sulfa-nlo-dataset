@@ -7,9 +7,10 @@ this stack, with an install line and a version check, is `envs/figures_lock.txt`
 - `apt-packages.tsv`: the Ubuntu packages and versions used (`dpkg-query`), among them `python3` 3.12.3,
   `python3-matplotlib` 3.6.3-1ubuntu5, `python3-numpy` 1:1.26.4+ds-6ubuntu1 and `libfreetype6` 2.13.2.
 - `fonts-md5.txt`: the md5 of the Arial font files, from `ttf-mscorefonts-installer` 3.8.1ubuntu1.
-  `figcommon.setup_style` registers them from `/usr/share/fonts/truetype/msttcorefonts/`. Fig. 5 also uses
-  matplotlib's bundled STIXGeneral for one sign.
-- `fig1_geometry.py` (Fig. 1, step 1) ran on `piserver` in the Python environment of `envs/analysis/`
+  `figcommon.setup_style` registers them from `/usr/share/fonts/truetype/msttcorefonts/`. `fig5_local_fields`
+  (Fig. 1 of the article) also uses matplotlib's bundled STIXGeneral for one sign.
+- `fig1_geometry.py` (step 1 of `fig1_packing`, Fig. 4 of the article) ran on `piserver` in the Python environment of
+  `envs/analysis/`
   (`requirements-pi.txt`: ASE 3.29.0, numpy 2.5.4).
 
 **What reproduces where.** With this stack, the scripts reproduce the rendered PDF and PNG files byte for byte (their

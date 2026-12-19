@@ -22,7 +22,11 @@
 
 ## `printed_values_index.csv`
 
-One entry per number printed in the article or its supplementary information.
+One entry per value that the article's sources take from `summary.csv` (1869 entries printed in the article
+or its supplementary material, 86 not printed). A number that the sources take more than once (for example for
+the text, a table and a caption) has one entry each time, and each of these entries lists all the places where the
+number is printed. Values that the sources define but the article does not print have `where` = `not printed`.
+Columns 1 to 8 and the order of the rows are those of version 1.0.0.
 
 | column | meaning |
 |---|---|
@@ -33,4 +37,4 @@ One entry per number printed in the article or its supplementary information.
 | `transform` | what was applied before printing: `round:N` (N decimals), `abs` (absolute value), or empty (printed as in the row) |
 | `printed` | the number as printed |
 | `unit` | the unit of the row |
-| `where` | `table: <table id>` for tables (ids beginning `tableS` are in the supplementary information), or the part of the text |
+| `where` | the places where the number is printed, in the order of the article and separated by `; `: `abstract`; `Sec. <n>` for the text of a section or subsection of the main article (for example `Sec. III C`); `Table I` to `Table III`; `Fig. <n> caption`; the same with the prefix `SI ` for the article's supplementary material (for example `SI Sec. S5.1`, `SI Table S14`, `SI Fig. S3 caption`); or `not printed`. All entries of the same number (same `summary_line`, `part` and `printed`) give the same places. Read from the article's sources of 19 December 2026. In version 1.0.0 this column gave a table identifier (`table: <id>`) or the part of the text; `CHANGES.md` maps those identifiers to the table numbers |

@@ -1,14 +1,99 @@
 # Changes
 
+## 1.1.0 (19 December 2026)
+
+Documentation only. The data, the summary table and the scripts are those of version 1.0.0: every file not listed in
+"Files changed in 1.1.0" below is byte-identical to its copy in version 1.0.0, and `MD5SUMS` gives the md5 of every
+file as shipped.
+
+- **Title.** The dataset is now called "First-principles linear and nonlinear optics of 4-sulfamoylanilinium salts
+  and KDP: structures, inputs, scripts and results". The title of version 1.0.0 was the words "Dataset for"
+  followed by the article's title of 4 December 2026; the new title describes the dataset and does not depend on
+  the article's title.
+- **Article.** `README.md`, `CITATION.cff` and `.zenodo.json` name the article by its current title, *Local-field
+  effects need not cancel in first-principles second-harmonic ratios to KDP: a same-footing test on
+  organic–inorganic salts* (A. R. Lakshmipathi, D. Saravanakkumar, C. Muthuselvi), submitted for publication. As
+  in the article, the documentation calls the local-field χ(2) calculation the static same-footing test. Its folder
+  keeps its working name, `validation/lf_chi2_pilot/`, because rows of `results/summary.csv` and the scripts cite that
+  path.
+- **The article's results.** A new section of `README.md`, "The article's results in this dataset", gives the records
+  and the lines of `results/summary.csv` of the static same-footing test, and the figure file of Fig. 1. The bullet
+  "Row notes and internal records" of `README.md` explains the working terms in the notes of those rows ("LF pilot",
+  `INFORMATION`, "not a go/no-go or production number") and the verdicts of their result notes. `README.md` and the
+  description in `.zenodo.json` describe the local-field calculations more exactly: nonlinear DFPT, which includes
+  local fields, against the independent-particle approximation, which does not.
+- **Figure and table numbers.** The article's figures were renumbered; the figure files keep their names. A new
+  section of `README.md`, "Figure and table numbers of the article", maps each figure file to its number in the
+  article and in the records, and the table identifiers of version 1.0.0 to the table numbers now. `README.md`,
+  `envs/figures/README.md` and `envs/figures_lock.txt` name the figures by file and current number.
+- **Places of the printed numbers.** In `results/printed_values_index.csv` only the column `where` changed. It now
+  gives the places where each number is printed, as a reader finds them (`abstract`, `Sec. III C`, `Table II`,
+  `Fig. 1 caption`, `SI Sec. S5.1`, `SI Table S14`, `SI Fig. S3 caption`, ...), read from the article's sources of
+  19 December 2026; the 1.0.0 column gave a table identifier or a part of the text. Columns 1 to 8 and the order of the
+  1955 rows are unchanged. A number that the sources take more than once has one entry each time, and each of these
+  entries lists all the places where the number is printed. 1869 entries are printed; 86 entries are values
+  that the sources define but the article does not print, and their `where` is `not printed` (the 1.0.0 column gave
+  them the part of the text of their value list). `results/COLUMNS.md` describes the new column. The table
+  identifiers of 1.0.0 are now printed as:
+  `table3_linear` Table I; `table4_shg` Table II; `table5_budget` Table III; `table1_structures` SI Table S1;
+  `table2_gaps` SI Table S2; `tableS_settings` S3; `tableS_convergence` S4; `tableS_alp` S5; `tableS_kdpc` S9;
+  `tableS_tensors` S10; `tableS_tensors_ClO4` S11; `tableS_tensors_KDP` S12; `tableS_powder` S13; `tableS_zhang` S14;
+  `tableS_T2` S15; `tableS_lf` S16; `tableS_lf_tensors` S17; `tableS_lf_chi2` S18; `tableS_phonons` S19;
+  `tableS_kpath` S20; `tableS_pdos` S21; `tableS_pdos_cation` S22; `tableS_hbonds` S23; `tableS_descriptors` S24;
+  `tableS_geometry` S26; `tableS_scissor` S27 (SI Tables S6 to S8 and S25 had no identifier).
+- **Figure note.** `paper/figures/README.md`, a copy of the authors' working note on the figures, begins with a note
+  on the figure numbers. Two places of it that named a publication venue are worded generically, because GitHub shows
+  this note as the page of the folder `paper/figures/`, where it reads as documentation of the dataset: line 3 of
+  version 1.0.0 named the journal the figures were first laid out for (now "the article's version of 4 December
+  2026"), and line 292 named a publisher in a column-width remark (now "1.5-column width"). Nothing else in it
+  changed. It is listed below with its md5 in version 1.0.0 and its public md5.
+- **Basis-set papers.** `THIRD_PARTY.md` cites the five original papers of the basis sets by authors, year and DOI
+  (doi:10.1063/1.456153, 10.1063/1.462569, 10.1063/1.464303, 10.1063/1.1367373, 10.1063/1.466439).
+- **Author affiliation** in the form the author now uses, as in the article: "Centre of Excellence in Computational
+  Discovery, Department of Mechanical Engineering, Rajalakshmi Institute of Technology, Chennai, Tamil Nadu, India -
+  600124" (`README.md`, `CITATION.cff`, `.zenodo.json`).
+- **DOIs.** The concept DOI 10.5281/zenodo.24815265 cites all versions and resolves to the latest; version 1.0.0
+  keeps 10.5281/zenodo.24815266. Zenodo assigns the DOI of version 1.1.0 at its release, so the files of this release
+  give the concept DOI; the version DOI is added to `README.md` and `CITATION.cff` on GitHub after the release, as for
+  version 1.0.0.
+- **GitHub changes after 1.0.0.** Version 1.1.0 includes and supersedes the two GitHub-only edits listed under
+  "After 1.0.0" below, and its `MD5SUMS` gives the md5 of every file (the edit of 10 December 2026 had left `MD5SUMS`
+  unchanged). The Zenodo archive of version 1.0.0 is unchanged.
+- **Copied working files keep their wording.** The copies of the authors' working files (notes, check records,
+  scripts, run outputs and `results/summary.csv`) are unchanged in 1.1.0, apart from `paper/figures/README.md`. Some
+  of them say "pilot" for the static same-footing test, number figures and tables as the article did when they were
+  written, or carry the authors' comments on the figure layout. They are kept as they were because rows of
+  `summary.csv`, scripts and check records cite their paths or md5 values. The outputs of ABINIT and Quantum ESPRESSO
+  print the programs' own literature references.
+
+### Files changed in 1.1.0 (11)
+
+| file | md5 in 1.0.0 | md5 in 1.1.0 | change |
+|---|---|---|---|
+| `.zenodo.json` | 480d0b70f99edbc10ee1228fc8b5af42 | 0c3d5f0a59603d0b54811c20f4bab0e0 | record title; the article (current title, submitted for publication); version 1.1.0; affiliation; description (the static same-footing test, the local-field calculations, version 1.1.0); notes |
+| `CHANGES.md` | ecda75b7ae0204ca7d6100407285bc58 | this file | the 1.1.0 entry; a line for 10 December 2026 under "After 1.0.0"; the 1.0.0 entry reworded (date and contents unchanged) (this file: md5 in `MD5SUMS`) |
+| `CITATION.cff` | 4af252efde5aa2d808088ab1f54eb60e | fbc132531aca50c789ca5a2bcdacd064 | title; version 1.1.0; release date; concept DOI and the DOI of 1.0.0; affiliation; abstract; the article |
+| `MD5SUMS` | 5d5a775deb82614eb859e3a44cefb71f | - | the md5 of the changed files (this file is not listed in itself) |
+| `README.md` | 15bd833682aebe6f4c888b3736c9dee1 | 67a7c78e56d318733df77c3cf7a201ca | title; DOI badge and DOIs; the article and its status; affiliation; new section "The article's results in this dataset" and the Contents; the working terms of the row notes; the printed-values index; the directory-guide rows of `results/stage5/`, `paper/figures/` and `validation/`; the role of SA_NO3; the local-field calculations; new section "Figure and table numbers of the article"; figure names in the re-run notes; citation |
+| `THIRD_PARTY.md` | d9ab7e169e2ca0676b339a331568711d | 9bc08e1c5ecba68995be7719970781fe | one table cell: the static same-footing test (folder `validation/lf_chi2_pilot/`); the five basis-set papers cited by DOI |
+| `envs/figures/README.md` | f652b6b74bd099d1592bde567ffd6286 | ba3d392fa8650751dd6633fdf59da5ac | figures named by file and current number |
+| `envs/figures_lock.txt` | 447464ced25cd6fe12a88282da82ec2a | ee1eb39ac2e97a33ae4383676bd0b57e | comment lines: figures named by file and current number |
+| `paper/figures/README.md` | ecc8c9539f4a9a0c1d2995c8477d90de | 3709ce4dceae3300390ddf99eac8300a | copy of a working note: a note on the figure numbers added; two places that named a publication venue worded generically (line 3 of 1.0.0, the journal the figures were first laid out for; line 292, a publisher in a column-width remark) |
+| `results/COLUMNS.md` | 4e03ac766aa0c2c4669833bb831589ad | 3e1c0167a3a8b4e55399e52f59a0cc70 | the description of the index and of the column `where` |
+| `results/printed_values_index.csv` | 16b832ad3c310545e309286d36b7005f | bababe83e27d1d5343851ef16e828703 | column `where` only (the places of each printed number in the article); columns 1 to 8 and the row order unchanged |
+
 ## After 1.0.0 (GitHub only; not a new release)
 
 - 4 December 2026: `README.md` and `CITATION.cff` give the Zenodo DOI of version 1.0.0 (10.5281/zenodo.24815266) and the concept DOI
   of all versions (10.5281/zenodo.24815265); `MD5SUMS` gives the md5 of the three edited files. The Zenodo archive of version
   1.0.0 is unchanged; its copies of these files still say that the DOI was to be assigned.
+- 10 December 2026: `README.md`, `CITATION.cff` and `.zenodo.json` give the article's status, submitted for
+  publication, and its title of that day. `MD5SUMS` was not updated, so `md5sum -c MD5SUMS` reported these three
+  files until version 1.1.0.
 
 ## 1.0.0 (4 December 2026)
 
-First release, made for the article submitted to the Journal of Physics and Chemistry of Solids on 4 December 2026.
+First release, made for the article as submitted for publication on 4 December 2026.
 
 ### How the files were assembled
 

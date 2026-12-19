@@ -1,6 +1,14 @@
 # paper/figures: manuscript and SI figures (S2 figures track, 3 Dec 2026)
 
-Figures for the sulfa-nlo paper (J. Phys. Chem. Solids, framing A), made under decision S2-3 and defaults
+> **Note added in dataset version 1.1.0.** This is the authors' working note on the figures (3 and 4 December
+> 2026). Its figure numbers are those of version 1.0.0 of this dataset; the article now numbers the figures
+> differently, and `README.md` at the top of the dataset maps each figure file to its number ("Figure and table
+> numbers of the article"). The note also uses the working name "pilot" for the calculation that the article calls
+> the static same-footing test. Two places that named a publication venue are worded generically here (line 3 of
+> version 1.0.0 named the journal the figures were first laid out for, line 292 a publisher in a column-width
+> remark); nothing else in this file changed.
+
+Figures for the sulfa-nlo paper (the article's version of 4 December 2026, framing A), made under decision S2-3 and defaults
 D-12, D-13, D-14 (`reports/s2_20261202/S2_DEFAULTS.md`). The owner's rule applies: use only numbers that are rows
 in `results/summary.csv`; no new compute. Everything here comes from parsing, arithmetic, diagonalization and
 plotting of archived outputs. Every source file is md5-checked before use. Every plotted headline value is
@@ -289,7 +297,7 @@ cell becomes `\rv{key}` once the rows are appended.
    - Views: (SA)NO3 and (SA)H2PO4 along b; (SA)ClO4 along a with b vertical; (SA)Cl and (SA)2SO4 along a with c horizontal.
    - No <u> arrow is drawn.
    - The scale is 2.672 mm per A for all panels and is stated only in the TRACE file (not on the figure, not in the caption).
-8. The SI figures S2 and S3 are 140 mm wide (Elsevier 1.5-column).
+8. The SI figures S2 and S3 are 140 mm wide (1.5-column width).
 9. **Fonts are 7-8 pt, at the low end of the 7-9 pt brief:** tick labels, legends, k labels and annotations are 7 pt, axis labels 7.5 pt, panel letters 8 pt; 7 pt is the floor checked by the scripts.
 10. **New candidate rows** (7, k labels) were needed for the SI table of fix 2; the earlier figures track wrote none. They are now L1324-L1330.
 

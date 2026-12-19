@@ -1,9 +1,11 @@
-# Figure stack lock: the environment that rendered the article's figures (dataset version 1.0.0)
+# Figure stack lock: the environment that rendered the article's figures (dataset version 1.0.0; the figures have not
+# been rendered again since)
 #
 # Machine: the authors' control computer (label `arya`), Ubuntu 24.04 LTS (noble), aarch64 (ARM64).
 # Packages: the Ubuntu archive's own packages (apt), not a virtual environment or pip.
 # Scripts: paper/figures/scripts/{fig1_packing,fig2_bands_pdos,fig3_linear,fig4_shg,fig5_localfields,figS_si,make_traces}.py
-# (fig1_geometry.py, step 1 of Fig. 1, ran in the analysis environment of envs/analysis/requirements-pi.txt).
+# (fig1_geometry.py, step 1 of fig1_packing, Fig. 4 of the article, ran in the analysis environment of
+# envs/analysis/requirements-pi.txt).
 #
 # With exactly this stack the scripts reproduce the rendered PDF and PNG files byte for byte (md5 values in
 # paper/figures/README.md and paper/figures/TRACE_*.md). Any other stack (another matplotlib or FreeType version, or a
@@ -49,4 +51,4 @@ font	arial.ttf	f11c0317db527bdd80fa0afa04703441	md5; /usr/share/fonts/truetype/m
 font	arialbd.ttf	34cd8fd9e4fae9f075d4c9a2c971d065	md5; /usr/share/fonts/truetype/msttcorefonts/ (figcommon.setup_style loads [Aa]rial*.ttf)
 font	arialbi.ttf	a2b3bcdb39097b6aed17a766652b92b2	md5; /usr/share/fonts/truetype/msttcorefonts/ (figcommon.setup_style loads [Aa]rial*.ttf)
 font	ariali.ttf	25633f73d92a0646e733e50cf2cc3b07	md5; /usr/share/fonts/truetype/msttcorefonts/ (figcommon.setup_style loads [Aa]rial*.ttf)
-font	STIXGeneral	matplotlib 3.6.3 bundled	one sign in Fig. 5
+font	STIXGeneral	matplotlib 3.6.3 bundled	one sign in fig5_local_fields (Fig. 1 of the article)
