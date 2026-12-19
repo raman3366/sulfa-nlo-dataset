@@ -1,5 +1,11 @@
 # Changes
 
+## After 1.1.0 (GitHub only; not a new release)
+
+- 19 December 2026: `README.md` and `CITATION.cff` give the Zenodo DOI of version 1.1.0 (10.5281/zenodo.25410892);
+  `MD5SUMS` gives the md5 of the three edited files. The Zenodo archive of version 1.1.0 is unchanged; its copies
+  of these files give the concept DOI 10.5281/zenodo.24815265 for the version DOI that was not yet assigned.
+
 ## 1.1.0 (19 December 2026)
 
 Documentation only. The data, the summary table and the scripts are those of version 1.0.0: every file not listed in

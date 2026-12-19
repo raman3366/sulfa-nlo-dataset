@@ -1,6 +1,6 @@
 # First-principles linear and nonlinear optics of 4-sulfamoylanilinium salts and KDP: structures, inputs, scripts and results
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24815265.svg)](https://doi.org/10.5281/zenodo.24815265)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25410892.svg)](https://doi.org/10.5281/zenodo.25410892)
 
 **Article:** *Local-field effects need not cancel in first-principles second-harmonic ratios to KDP: a same-footing
 test on organic–inorganic salts*, by A. R. Lakshmipathi, D. Saravanakkumar and C. Muthuselvi. Submitted for
@@ -16,7 +16,7 @@ It also holds the text outputs needed to re-derive those numbers, and the valida
 
 - Dataset version: 1.1.0 (19 December 2026). It changes the documentation only; the data, the summary table and the
   scripts are those of version 1.0.0 (4 December 2026). `CHANGES.md` lists every changed file.
-- DOIs: this version, assigned by Zenodo at its release (shown on the Zenodo record); all versions:
+- DOIs: this version: [10.5281/zenodo.25410892](https://doi.org/10.5281/zenodo.25410892); all versions:
   [10.5281/zenodo.24815265](https://doi.org/10.5281/zenodo.24815265); version 1.0.0:
   [10.5281/zenodo.24815266](https://doi.org/10.5281/zenodo.24815266).
 - Author of the dataset: Anantha Raman Lakshmipathi (ORCID [0000-0003-3465-286X](https://orcid.org/0000-0003-3465-286X)),
@@ -512,9 +512,9 @@ JSON files keep the machine's own user and host names). The labels are:
 Please cite both the dataset and the article.
 
 - **Dataset:** A. R. Lakshmipathi, *First-principles linear and nonlinear optics of 4-sulfamoylanilinium salts and
-  KDP: structures, inputs, scripts and results*, version 1.1.0, Zenodo (2026). Cite the DOI of this version, shown on
-  its Zenodo record; the concept DOI [10.5281/zenodo.24815265](https://doi.org/10.5281/zenodo.24815265) cites all
-  versions.
+  KDP: structures, inputs, scripts and results*, version 1.1.0, Zenodo (2026).
+  [doi:10.5281/zenodo.25410892](https://doi.org/10.5281/zenodo.25410892); all versions: the concept DOI
+  [10.5281/zenodo.24815265](https://doi.org/10.5281/zenodo.24815265).
 - **Article:** A. R. Lakshmipathi, D. Saravanakkumar, C. Muthuselvi, *Local-field effects need not cancel in
   first-principles second-harmonic ratios to KDP: a same-footing test on organic–inorganic salts*, submitted for
   publication (2026).
